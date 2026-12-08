@@ -61,7 +61,7 @@ http.createServer(async (req, res) => {
       if (j.model) { const m = PP[j.model]; if (!m) return send(res, 400, { error: 'Unknown model.' });
         const saved = path.join(ROOT, 'catalogue/tryons', m.id + '_' + g.id + '.jpg');
         if (fs.existsSync(saved)) return send(res, 200, { status: 'success', url: '/catalogue/tryons/' + m.id + '_' + g.id + '.jpg', saved: true });
-        person = fs.readFileSync(path.join(ROOT, 'catalogue/people', m.file || (m.id + '.jpg')));
+        person = fs.readFileSync(path.join(ROOT, 'catalogue', m.file || ('people/' + m.id + '.jpg')));
         cacheAs = path.join(TMP, 'saved', m.id + '_' + g.id + '.jpg');
         if (fs.existsSync(cacheAs)) return send(res, 200, { status: 'success', url: '/api/saved/' + m.id + '_' + g.id + '.jpg', saved: true });
       } else {
@@ -73,7 +73,7 @@ http.createServer(async (req, res) => {
       if (!KEY || c == null || c <= FLOOR) return send(res, 503, { error: 'Live try-ons are paused: the demo has used its try-on allowance. Saved results still work.', live: false });
       if (!allowed(ip)) return send(res, 429, { error: 'This demo allows ' + PER_IP_DAY + ' live try-ons per visitor per day. Saved results still work.', live: false });
       bump(ip);
-      const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, garment: fs.readFileSync(path.join(ROOT, 'catalogue/garments', g.file || (g.id + '.jpg'))), garmentId: g.id, title: g.title, cacheAs };
+      const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, garment: fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))), garmentId: g.id, title: g.title, cacheAs };
       jobs.set(id, job); queue.push(job); pump();
       return send(res, 202, { job: id, position: queue.length });
     }
