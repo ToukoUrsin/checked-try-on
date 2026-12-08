@@ -1,0 +1,53 @@
+{
+ "example": {
+  "person": "p06",
+  "garment": "g13",
+  "w": 832,
+  "h": 1216,
+  "colour": {
+   "status": "match",
+   "deltaE": 1.87,
+   "paletteDeltaE": 2.02,
+   "productName": "burgundy",
+   "tryonName": "burgundy",
+   "productHex": "#7c011e",
+   "tryonHex": "#780121",
+   "drift": [],
+   "solid": true,
+   "productShare": 0.97,
+   "tryonShare": 0.98,
+   "shift": [
+    0.7791557312011719,
+    0.7698707580566406,
+    3.395009994506836
+   ]
+  },
+  "fit": {
+   "ok": true,
+   "persons": 1,
+   "hem": {
+    "y": 846,
+    "u": 0.893,
+    "bin": 4,
+    "text": "just above your knee",
+    "sure": true
+   },
+   "sleeve": {
+    "t": 0.287,
+    "bin": 1,
+    "text": "short sleeves",
+    "sure": true
+   },
+   "feetIn": true,
+   "landmarks": {
+    "shY": 333.35913276672363,
+    "hipY": 637.4917697906494,
+    "kneeY": 870.8995552062988,
+    "ankY": 1076.4359169006348
+   }
+  },
+  "ms": 1343,
+  "text": "Burgundy dress. Colour checked: the try-on matches the product photo. On you it ends just above your knee. Short sleeves. This is a saved try-on.",
+  "latency": 17.0
+ }
+}

@@ -1,0 +1,4 @@
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const root = path.resolve(process.argv[2] || '.'); const port = +(process.argv[3] || 8765);
+const T = { '.html':'text/html', '.js':'text/javascript', '.mjs':'text/javascript', '.json':'application/json', '.jpg':'image/jpeg', '.png':'image/png', '.wasm':'application/wasm', '.task':'application/octet-stream', '.tflite':'application/octet-stream', '.css':'text/css' };
+http.createServer((q, r) => { const p = path.join(root, decodeURIComponent(q.url.split('?')[0])); if (!p.startsWith(root) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { r.writeHead(404); return r.end('nf'); } r.writeHead(200, { 'content-type': T[path.extname(p)] || 'application/octet-stream' }); fs.createReadStream(p).pipe(r); }).listen(port, () => console.log('serving', root, port));

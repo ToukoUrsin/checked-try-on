@@ -1,0 +1,46 @@
+[
+ {
+  "id": "p03_g05",
+  "person": "/public/catalogue/people/p03.jpg",
+  "garment": "/public/catalogue/garments/g05.jpg",
+  "tryon": "/public/catalogue/tryons/p03_g05.jpg",
+  "meta": {
+   "id": "g05",
+   "file": "garments/g05.jpg",
+   "title": "Cream pintucked silk day dress",
+   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.204",
+   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_002",
+   "licence": "CC0 1.0 (Smithsonian Open Access)",
+   "institution_or_author": "Smithsonian National Museum of African American History and Culture",
+   "object_date": "1950s",
+   "garment_type": "dress",
+   "colour_name": "cream",
+   "sleeve": "short",
+   "length_hint": "Length (shoulder to hem): 43 1/2 in. (110.5 cm)",
+   "view": "back",
+   "record_title": "Cream silk dress with pintucks"
+  }
+ },
+ {
+  "id": "p06_g13",
+  "person": "/public/catalogue/people/p06.jpg",
+  "garment": "/public/catalogue/garments/g13.jpg",
+  "tryon": "/public/catalogue/tryons/p06_g13.jpg",
+  "meta": {
+   "id": "g13",
+   "file": "garments/g13.jpg",
+   "title": "Red wool collared shirt dress",
+   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.814",
+   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_002",
+   "licence": "CC0 1.0 (Smithsonian Open Access)",
+   "institution_or_author": "Smithsonian National Museum of African American History and Culture",
+   "object_date": "1960s",
+   "garment_type": "dress",
+   "colour_name": "red",
+   "sleeve": "short",
+   "length_hint": "Length (shoulder to hem): 38 1/2 in. (97.8 cm)",
+   "view": "back",
+   "record_title": "Red collared dress with pink lining"
+  }
+ }
+]

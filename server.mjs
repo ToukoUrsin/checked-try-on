@@ -1,0 +1,90 @@
+// Checked Try-On server: static files + a thin, rate-limited proxy to the Clothsy AI try-on API.
+// The Clothsy key stays here (env CLOTHSY_API_KEY); the browser never sees it.
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
+const PORT = +process.env.PORT || 8080; const ROOT = path.resolve('public');
+const KEY = process.env.CLOTHSY_API_KEY || ''; const API = 'https://api.clothsyai.fabricvton.com/api/v1';
+const FLOOR = +(process.env.CREDIT_FLOOR || 5);          // never spend below this many credits
+const PER_IP_DAY = +(process.env.PER_IP_DAY || 4);       // live try-ons per visitor per day
+const DAY_CAP = +(process.env.DAY_CAP || 25);            // live try-ons per day in total
+const TMP = '/tmp/checked'; fs.mkdirSync(TMP, { recursive: true });
+const GARMENTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/garments.json'), 'utf8'));
+const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/people.json'), 'utf8'));
+const G = Object.fromEntries(GARMENTS.map(g => [g.id, g])); const PP = Object.fromEntries(PEOPLE.map(p => [p.id, p]));
+const T = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.wasm': 'application/wasm', '.task': 'application/octet-stream', '.tflite': 'application/octet-stream', '.css': 'text/css', '.webmanifest': 'application/manifest+json', '.woff2': 'font/woff2' };
+
+const H = () => ({ Authorization: 'Bearer ' + KEY });
+let credits = null, creditsAt = 0;
+async function getCredits(force) { if (!KEY) return 0; if (!force && Date.now() - creditsAt < 60000 && credits != null) return credits; try { const r = await fetch(API + '/account', { headers: H() }); const j = await r.json(); credits = j.credits; creditsAt = Date.now(); } catch { } return credits; }
+async function upload(buf, name) { const fd = new FormData(); fd.append('file', new Blob([buf], { type: 'image/jpeg' }), name); const r = await fetch(API + '/images', { method: 'POST', headers: H(), body: fd }); if (!r.ok) throw new Error('upload ' + r.status + ' ' + (await r.text()).slice(0, 200)); return (await r.json()).id; }
+const imgIds = new Map(); // sha -> {id, at}
+async function imageId(buf, name) { const h = crypto.createHash('sha256').update(buf).digest('hex'); const c = imgIds.get(h); if (c && Date.now() - c.at < 20 * 3600e3) return c.id; const id = await upload(buf, name); imgIds.set(h, { id, at: Date.now() }); return id; }
+
+// one Clothsy start at a time (parallel starts return 502)
+const jobs = new Map(); const queue = []; let busy = false;
+const day = () => new Date().toISOString().slice(0, 10); const ipCount = new Map(); let dayCount = { d: day(), n: 0 };
+function bump(ip) { if (dayCount.d !== day()) { dayCount = { d: day(), n: 0 }; ipCount.clear(); } dayCount.n++; ipCount.set(ip, (ipCount.get(ip) || 0) + 1); }
+function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < DAY_CAP && (ipCount.get(ip) || 0) < PER_IP_DAY; }
+async function pump() {
+  if (busy || !queue.length) return; busy = true; const job = queue.shift();
+  try {
+    job.status = 'uploading';
+    const pid = await imageId(job.person, 'person.jpg'); const gid = await imageId(job.garment, job.garmentId + '.jpg');
+    job.status = 'pending'; job.startedAt = Date.now();
+    let r, tries = 0;
+    while (true) { r = await fetch(API + '/tryons', { method: 'POST', headers: { ...H(), 'Content-Type': 'application/json', 'Idempotency-Key': job.id }, body: JSON.stringify({ personImageId: pid, garmentImageId: gid, title: job.title.slice(0, 120), consent: true }) }); if (r.status === 202 || r.status === 200 || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 1500)); }
+    const j = await r.json().catch(() => ({}));
+    if (r.status !== 202 && r.status !== 200) throw new Error((j.error && (j.error.code || j.error.message)) || j.code || ('start ' + r.status));
+    let g = j; const tid = j.id;
+    while (g.status === 'pending' || g.status === 'processing') { await new Promise(ok => setTimeout(ok, 2500)); g = await (await fetch(API + '/tryons/' + tid, { headers: H() })).json(); }
+    if (g.status !== 'success') throw new Error(g.code || g.errorCode || g.message || 'failed');
+    const img = Buffer.from(await (await fetch(g.resultUrl)).arrayBuffer());
+    fs.writeFileSync(path.join(TMP, job.id + '.jpg'), img);
+    if (job.cacheAs) { fs.mkdirSync(path.dirname(job.cacheAs), { recursive: true }); fs.writeFileSync(job.cacheAs, img); }
+    Object.assign(job, { status: 'success', url: '/api/result/' + job.id + '.jpg', latency: +((Date.now() - job.startedAt) / 1000).toFixed(1) });
+    credits = credits != null ? credits - 1 : null;
+  } catch (e) { job.status = 'failed'; job.error = String(e.message || e).slice(0, 200); }
+  finally { job.person = job.garment = null; busy = false; setTimeout(pump, 300); }
+}
+setInterval(() => { const now = Date.now(); for (const [id, j] of jobs) if (now - j.created > 3600e3) { jobs.delete(id); fs.rm(path.join(TMP, id + '.jpg'), () => { }); } }, 600e3);
+
+const send = (res, code, obj) => { res.writeHead(code, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(obj)); };
+async function body(req, max = 6e6) { const ch = []; let n = 0; for await (const c of req) { n += c.length; if (n > max) throw new Error('too large'); ch.push(c); } return Buffer.concat(ch); }
+function ipOf(req) { return (req.headers['fly-client-ip'] || req.socket.remoteAddress || '').toString(); }
+
+http.createServer(async (req, res) => {
+  try {
+    const url = new URL(req.url, 'http://x'); const p = url.pathname;
+    if (p === '/api/status') { const c = await getCredits(); return send(res, 200, { live: !!KEY && c != null && c > FLOOR && allowed(ipOf(req)), queue: queue.length + (busy ? 1 : 0) }); }
+    if (p === '/api/tryon' && req.method === 'POST') {
+      const j = JSON.parse((await body(req)).toString()); const g = G[j.garment]; if (!g) return send(res, 400, { error: 'Unknown garment.' });
+      let person, cacheAs = null;
+      if (j.model) { const m = PP[j.model]; if (!m) return send(res, 400, { error: 'Unknown model.' });
+        const saved = path.join(ROOT, 'catalogue/tryons', m.id + '_' + g.id + '.jpg');
+        if (fs.existsSync(saved)) return send(res, 200, { status: 'success', url: '/catalogue/tryons/' + m.id + '_' + g.id + '.jpg', saved: true });
+        person = fs.readFileSync(path.join(ROOT, 'catalogue/people', m.file || (m.id + '.jpg')));
+        cacheAs = path.join(TMP, 'saved', m.id + '_' + g.id + '.jpg');
+        if (fs.existsSync(cacheAs)) return send(res, 200, { status: 'success', url: '/api/saved/' + m.id + '_' + g.id + '.jpg', saved: true });
+      } else {
+        if (j.consent !== true) return send(res, 400, { error: 'Please confirm the photo is of you and you are 18 or over.' });
+        const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(j.photo || ''); if (!m) return send(res, 400, { error: 'Please send a JPEG or PNG photo.' });
+        person = Buffer.from(m[2], 'base64'); if (person.length > 4e6) return send(res, 400, { error: 'The photo must be under 4 MB.' });
+      }
+      const ip = ipOf(req); const c = await getCredits();
+      if (!KEY || c == null || c <= FLOOR) return send(res, 503, { error: 'Live try-ons are paused: the demo has used its try-on allowance. Saved results still work.', live: false });
+      if (!allowed(ip)) return send(res, 429, { error: 'This demo allows ' + PER_IP_DAY + ' live try-ons per visitor per day. Saved results still work.', live: false });
+      bump(ip);
+      const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, garment: fs.readFileSync(path.join(ROOT, 'catalogue/garments', g.file || (g.id + '.jpg'))), garmentId: g.id, title: g.title, cacheAs };
+      jobs.set(id, job); queue.push(job); pump();
+      return send(res, 202, { job: id, position: queue.length });
+    }
+    if (p.startsWith('/api/job/')) { const j = jobs.get(p.slice(9)); if (!j) return send(res, 404, { error: 'Unknown job.' }); return send(res, 200, { status: j.status, url: j.url, latency: j.latency, error: j.error, position: j.status === 'queued' ? queue.indexOf(j) + 1 : 0 }); }
+    if (p.startsWith('/api/result/') || p.startsWith('/api/saved/')) { const f = p.startsWith('/api/result/') ? path.join(TMP, path.basename(p)) : path.join(TMP, 'saved', path.basename(p)); if (!fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': 'image/jpeg', 'cache-control': 'private, max-age=3600' }); return fs.createReadStream(f).pipe(res); }
+    // static
+    let f = path.join(ROOT, decodeURIComponent(p)); if (!f.startsWith(ROOT)) { res.writeHead(403); return res.end(); }
+    if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
+    if (!fs.existsSync(f)) { res.writeHead(404, { 'content-type': 'text/plain' }); return res.end('Not found'); }
+    const ext = path.extname(f); const long = /\/(vendor|models|catalogue)\//.test(f);
+    res.writeHead(200, { 'content-type': T[ext] || 'application/octet-stream', 'cache-control': long ? 'public, max-age=604800' : 'no-cache' });
+    fs.createReadStream(f).pipe(res);
+  } catch (e) { send(res, 500, { error: 'Server error.' }); }
+}).listen(PORT, () => console.log('listening', PORT));

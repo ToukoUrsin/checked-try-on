@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><body><script type="module">
+import { initModels, analyse, describe, correctedCanvas, checkPersonPhoto } from '/public/js/measure.js';
+const load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+window.__log = [];
+try {
+  await initModels('/public/');
+  const cases = await (await fetch(new URLSearchParams(location.search).get('cases') || '/eval/cases.json')).json();
+  const out = [];
+  for (const c of cases) {
+    const [p, g, t] = await Promise.all([load(c.person), load(c.garment), load(c.tryon)]);
+    const pc = checkPersonPhoto(p);
+    const r = analyse({ personImg: p, tryonImg: t, productImg: g, garment: c.meta || {} });
+    let corrected = null; if (r.colour && r.colour.status === 'corrected') { const id = correctedCanvas(r); const cv = new OffscreenCanvas(r.w, r.h); cv.getContext('2d').putImageData(id, 0, 0); const b = await cv.convertToBlob({ type: 'image/jpeg', quality: 0.92 }); corrected = await new Promise(ok => { const fr = new FileReader(); fr.onload = () => ok(fr.result); fr.readAsDataURL(b); }); }
+    // mask overlay for inspection
+    const ov = new OffscreenCanvas(r.w, r.h); const ox = ov.getContext('2d'); ox.drawImage(t, 0, 0); const od = ox.getImageData(0, 0, r.w, r.h); for (let i = 0; i < r.w * r.h; i++) if (r._gm[i]) { od.data[i*4] = (od.data[i*4] + 255) >> 1; od.data[i*4+1] >>= 1; od.data[i*4+2] >>= 1; } ox.putImageData(od, 0, 0);
+    if (r.fit.ok) { ox.strokeStyle = '#00f'; ox.lineWidth = 3; for (const k of ['shY','hipY','kneeY','ankY']) { const y = r.fit.landmarks[k]; ox.beginPath(); ox.moveTo(0, y); ox.lineTo(60, y); ox.stroke(); } if (r.fit.hem) { ox.strokeStyle = '#0a0'; ox.beginPath(); ox.moveTo(0, r.fit.hem.y); ox.lineTo(r.w, r.fit.hem.y); ox.stroke(); } }
+    const ob = await ov.convertToBlob({ type: 'image/jpeg', quality: 0.8 }); const overlay = await new Promise(ok => { const fr = new FileReader(); fr.onload = () => ok(fr.result); fr.readAsDataURL(ob); });
+    const { _gm, _tid, ...keep } = r;
+    out.push({ id: c.id, photoCheck: pc, result: keep, text: describe(r, c.meta || {}), corrected, overlay });
+  }
+  window.__results = out;
+} catch (e) { window.__error = String(e && e.stack || e); }
+window.__done = true;
+</script>
