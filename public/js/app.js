@@ -22,7 +22,7 @@ const ICON = {
 // ---------- data ----------
 const DATA = Promise.all([getJSON('/catalogue/garments.json', []), getJSON('/catalogue/people.json', []), getJSON('/catalogue/checks.json', {}), getJSON('/numbers.json', null), getJSON('/catalogue/tryons/index.json', [])])
   .then(([g, p, checks, numbers, saved]) => ({ G: Object.fromEntries(g.map(x => [x.id, x])), garments: g, P: Object.fromEntries(p.map(x => [x.id, x])), people: p, checks, numbers, saved: new Set(saved) }));
-const modelLabel = p => (p.description || '').split(' — ')[0];
+const modelLabel = p => p.short || (p.description || '').split(' — ')[0];
 const credit = g => esc(g.object_date ? g.object_date + ' · ' : '') + 'Smithsonian NMAAHC · <a href="' + esc(g.source_url) + '" target="_blank" rel="noopener">CC0</a>';
 
 // ---------- measuring models: loaded lazily, never block the first screen ----------
@@ -34,7 +34,7 @@ const canSpeak = 'speechSynthesis' in window;
 function speak(text) { sayBox.textContent = ''; setTimeout(() => sayBox.textContent = text, 60); if (!canSpeak) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.rate = 0.98; speechSynthesis.speak(u); }
 
 // ---------- status pill ----------
-async function status() { const s = await getJSON('/api/status', null); if (!s) return null; liveEl.hidden = false; liveEl.dataset.on = s.live ? '1' : '0'; liveEl.textContent = s.live ? 'Live try-ons on' : 'Live try-ons paused'; return s; }
+async function status() { const s = await getJSON('/api/status', null); if (!s) return null; liveEl.hidden = false; liveEl.dataset.on = s.live ? '1' : '0'; liveEl.innerHTML = s.live ? 'Live<span class="long"> try-ons on</span>' : '<span class="long">Live try-ons </span>paused'; return s; }
 
 // ---------- slip ----------
 function lineHTML(key, label, icon, value, note = '', extra = '', cls = '') {
@@ -43,26 +43,26 @@ function lineHTML(key, label, icon, value, note = '', extra = '', cls = '') {
 function colourLine(c) {
   if (!c) return lineHTML('colour', 'Colour', 'unsure', 'I could not find the garment to check its colour.', '', '', 'flag');
   const sw = '<span class="sw"><span><i style="background:' + c.productHex + '"></i>Product photo: ' + esc(c.productName) + '</span><span><i style="background:' + c.tryonHex + '"></i>Try-on: ' + esc(c.tryonName) + '</span></span>';
-  const n = 'ΔE00 ' + c.deltaE.toFixed(1) + (c.status === 'match' ? ' (under 3 = matches)' : '');
+  const n = 'colour difference ΔE00 ' + c.deltaE.toFixed(1) + (c.status === 'match' ? ' · under 3 is a match' : ' before adjusting');
   if (c.status === 'match') return lineHTML('colour', 'Colour', 'ok', 'Matches the product photo: ' + esc(c.productName), n, sw);
-  if (c.status === 'corrected') return lineHTML('colour', 'Colour', 'ok', 'Adjusted to the product photo: ' + esc(c.productName), n + ' before adjusting · came out ' + esc(c.drift.join(', ') || 'off'), sw);
-  return lineHTML('colour', 'Colour', 'flag', 'May not be true to the product: it came out ' + esc(c.drift.join(' and ') || 'different') + '. The product is ' + esc(c.productName) + '.', n + ' · patterned or mixed colours, so not adjusted', sw, 'flag');
+  if (c.status === 'corrected') return lineHTML('colour', 'Colour', 'ok', 'Adjusted to the product photo: ' + esc(c.productName), n + ' · came out ' + esc(c.drift.join(', ') || 'off'), sw);
+  return lineHTML('colour', 'Colour', 'flag', 'May not be true to the product: it came out ' + esc(c.drift.join(' and ') || 'different') + '. The product is ' + esc(c.productName) + '.', 'colour difference ΔE00 ' + c.deltaE.toFixed(1) + ' · mixed colours, so not adjusted', sw, 'flag');
 }
 function hemLine(f) {
   if (!f || !f.ok || !f.hem) return lineHTML('hem', 'Length', 'unsure', 'I can\'t measure where it ends on this photo.', '', '', 'flag');
   if (!f.hem.sure) return lineHTML('hem', 'Length', 'unsure', 'I can\'t tell exactly where it ends: ' + (f.feetIn ? 'the knee is hidden' : 'the feet are out of the frame') + '.', '', '', 'flag');
-  return lineHTML('hem', 'Length', 'ok', 'Ends ' + esc(f.hem.text), 'measured on the try-on · ' + f.hem.u.toFixed(2) + ' (0 hip, 1 knee, 2 ankle)');
+  return lineHTML('hem', 'Length', 'ok', 'Ends ' + esc(f.hem.text), 'measured: ' + along(f.hem.u, 'hip', 'knee', 'ankle'));
 }
 function sleeveLine(f) {
   if (!f || !f.ok || !f.sleeve) return lineHTML('sleeve', 'Sleeves', 'unsure', 'I can\'t see the arms well enough to measure.', '', '', 'flag');
   if (!f.sleeve.sure) return lineHTML('sleeve', 'Sleeves', 'unsure', 'The two sleeves measure differently in this photo.', '', '', 'flag');
-  return lineHTML('sleeve', 'Sleeves', 'ok', cap(esc(f.sleeve.text)), 'measured shoulder to wrist · ' + f.sleeve.t.toFixed(2));
+  return lineHTML('sleeve', 'Sleeves', 'ok', cap(esc(f.sleeve.text)), 'measured: ' + along(f.sleeve.t * 2, 'shoulder', 'elbow', 'wrist'));
 }
+function along(u, a, b, c) { if (u < 0) return 'above the ' + a; if (u <= 1) return Math.round(u * 100) + '% of the way from ' + a + ' to ' + b; if (u <= 2) return Math.round((u - 1) * 100) + '% of the way from ' + b + ' to ' + c; return 'past the ' + c; }
 function slipHTML(g, opts = {}) {
   const head = '<h2>' + esc(g.title) + '</h2><p class="meta">' + credit(g) + '</p>';
-  return '<section class="slip" aria-label="Check results">' + head + '<ul class="lines">' + (opts.lines || '') + '</ul>' +
-    '<p class="total">' + (opts.total || '') + '</p>' +
-    '<div class="say row">' + (canSpeak ? '<button class="btn ghost" type="button" data-speak disabled>' + ICON.speak + 'Read it to me</button>' : '') + '</div></section>';
+  return '<section class="slip" aria-label="Check results">' + head + '<div class="say row">' + (canSpeak ? '<button class="btn ghost" type="button" data-speak disabled>' + ICON.speak + 'Read it to me</button>' : '') + '</div>' +
+    '<ul class="lines">' + (opts.lines || '') + '</ul><p class="total">' + (opts.total || '') + '</p>' + (opts.next ? '<div class="next">' + opts.next + '</div>' : '') + '</section>';
 }
 async function printLines(slip, htmls) {
   const ul = qs('.lines', slip);
@@ -91,7 +91,7 @@ async function home() {
     '<p class="lede">Every virtual try-on here comes back checked. Its colour is measured against the product photo, and the hem and sleeves are measured on the body. You can hear the result read aloud.</p>' +
     '<div class="row"><a class="btn primary" href="#/pick">Try on a garment' + ICON.arrow + '</a></div>' + proof + '</div>' +
     (ex ? '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="AI-generated try-on: ' + esc(g.title) + ' on an AI-generated model." fetchpriority="high"><span class="tag">AI-generated try-on</span>' + staffHTML(ex) + '</div>' +
-      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(g, { total: '<span>Saved try-on · ' + ex.latency.toFixed(1) + ' s to make</span><span>checked in ' + (ex.ms / 1000).toFixed(1) + ' s</span>' }) + '</div>' : '') + '</div>';
+      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(g, { total: '<span>saved try-on, made with Clothsy in ' + ex.latency.toFixed(1) + ' s</span><span>checked in ' + (ex.ms / 1000).toFixed(1) + ' s</span>' }) + '</div>' : '') + '</div>';
   if (ex) { const slip = qs('.slip', view); await printLines(slip, [colourLine(ex.colour), hemLine(ex.fit), sleeveLine(ex.fit)]); wireSpeak(view, ex.text); }
 }
 
@@ -109,12 +109,14 @@ async function who(gid) {
     '<div class="chosen"><img src="/catalogue/thumbs/' + g.id + '.jpg" alt=""><div><b>' + esc(g.title) + '</b><small>' + credit(g) + '</small></div></div>' +
     '<div class="head" style="margin-top:22px"><h1 tabindex="-1">Who should wear it?</h1></div>' +
     '<div class="choices"><section aria-labelledby="h-m"><h2 id="h-m">An AI-generated model</h2><p class="sub">These people are not real; they were made with an image model for this demo. Saved try-ons show at once; live ones take about 20 seconds.</p>' +
-    '<ul class="models">' + D.people.map((p, i) => { const s = D.saved.has(p.id + '_' + g.id); return '<li><a href="#/r/' + g.id + '/' + p.id + '"><img loading="lazy" src="/catalogue/thumbs/' + p.id + '.jpg" alt=""><span><em>' + (s ? 'saved' : 'live') + '</em><br>' + esc(modelLabel(p)) + '</span></a></li>'; }).join('') + '</ul></section>' +
+    '<ul class="models"></ul></section>' +
     '<section aria-labelledby="h-y"><h2 id="h-y">Your own photo</h2><p class="sub">One full-length photo of you, head to feet, facing the camera. Fitted clothes and a plain wall work best.</p>' +
     '<div class="upload"><div class="file"><span class="btn ghost">' + ICON.camera + 'Choose or take a photo</span><input type="file" accept="image/jpeg,image/png" aria-label="Choose or take a full-length photo of yourself"></div>' +
     '<div class="preview" hidden><img alt="Your photo"><p class="note" role="status"></p></div>' +
     '<label class="check"><input type="checkbox" id="consent"> <span>This is a photo of me, I am 18 or over, and I agree to send it to Clothsy to make the try-on.</span></label>' +
     '<button class="btn primary" type="button" id="go" disabled>Try it on' + ICON.arrow + '</button><p class="err" hidden></p></div></section></div>';
+  const drawModels = live => { qs('.models', view).innerHTML = [...D.people].sort((a, b) => D.saved.has(b.id + '_' + g.id) - D.saved.has(a.id + '_' + g.id)).map(p => { const s = D.saved.has(p.id + '_' + g.id); const inner = '<img loading="lazy" src="/catalogue/thumbs/' + p.id + '.jpg" alt=""><span><em' + (s ? ' class="ready"' : '') + '>' + (s ? 'Ready' : live ? 'Live · 20 s' : 'Paused') + '</em><br>' + esc(modelLabel(p)) + '</span>'; return '<li>' + (s || live ? '<a href="#/r/' + g.id + '/' + p.id + '" aria-label="' + esc(modelLabel(p)) + (s ? ', saved try-on' : ', live try-on') + '">' + inner + '</a>' : '<span class="off" aria-label="' + esc(modelLabel(p)) + ', paused">' + inner + '</span>') + '</li>'; }).join(''); };
+  drawModels(true);
   const inp = qs('input[type=file]', view), pv = qs('.preview', view), note = qs('.note', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view);
   let ok = false; const upd = () => go.disabled = !(ok && consent.checked);
   consent.onchange = upd;
@@ -129,7 +131,7 @@ async function who(gid) {
     } catch (e) { note.textContent = 'That file could not be read as a photo. Try a JPEG or PNG.'; note.classList.add('bad'); }
   };
   go.onclick = () => { if (go.disabled) return; go.disabled = true; location.hash = '/r/' + g.id + '/me'; };
-  st.then(s => { if (s && !s.live) { err.hidden = false; err.textContent = 'Live try-ons are paused right now, so your own photo cannot be tried on. The models marked saved still work.'; } });
+  st.then(s => { if (s && !s.live) { drawModels(false); qs('.upload', view).innerHTML = '<p class="note">Live try-ons are paused right now, so your own photo cannot be tried on today. The models marked Ready still work.</p>'; } });
 }
 async function shrink(file) {
   const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
@@ -145,17 +147,15 @@ async function result(gid, pid) {
   const personUrl = p ? '/catalogue/people/' + p.id + '.jpg' : myPhoto.url;
   view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="result"><h1 tabindex="-1">' + esc(cap(g.garment_type)) + (p ? ' on an AI-generated model' : ' on you') + '</h1>' +
     '<div class="pair"><figure class="plate"><div class="pic"><div class="wait-art" role="status"><div><b>0 s</b><span class="w">Sending to Clothsy…</span></div></div></div><figcaption>' + (p ? 'Model: AI-generated (' + esc(modelLabel(p)) + ').' : 'Your photo is used only for this try-on.') + '</figcaption></figure>' +
-    slipHTML(g, { lines: lineHTML('tryon', 'Try-on', 'wait', 'Making the try-on', 'usually about 20 s', '', 'wait') + lineHTML('colour', 'Colour', 'wait', 'Waiting for the try-on', '', '', 'wait') + lineHTML('hem', 'Length', 'wait', 'Waiting for the try-on', '', '', 'wait') + lineHTML('sleeve', 'Sleeves', 'wait', 'Waiting for the try-on', '', '', 'wait') }) + '</div>' +
-    '<div class="after"><a class="btn ghost" href="#/pick">Try another garment</a></div></div>';
+    slipHTML(g, { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: lineHTML('colour', 'Colour', 'wait', 'Waiting for the try-on', '', '', 'wait') + lineHTML('hem', 'Length', 'wait', 'Waiting for the try-on', '', '', 'wait') + lineHTML('sleeve', 'Sleeves', 'wait', 'Waiting for the try-on', '', '', 'wait') }) + '</div>' +
+    '</div>';
   const pic = qs('.pic', view), slip = qs('.slip', view), clock = qs('.wait-art b', view), w = qs('.wait-art .w', view);
   const t0 = performance.now(); const tick = setInterval(() => { if (my !== nav) return clearInterval(tick); clock.textContent = Math.round((performance.now() - t0) / 1000) + ' s'; }, 500);
   sayBox.textContent = 'Making the try-on. This usually takes about 20 seconds.';
   let res;
   try { res = await tryon(g, p, my, s => { w.textContent = s; }); }
-  catch (e) { clearInterval(tick); if (my !== nav) return; qs('.wait-art', view).innerHTML = '<div>' + esc(e.message) + '</div>'; await printLines(slip, [lineHTML('tryon', 'Try-on', 'flag', esc(e.message), '', '', 'flag'), lineHTML('colour', 'Colour', 'unsure', 'Not checked', ''), lineHTML('hem', 'Length', 'unsure', 'Not measured', ''), lineHTML('sleeve', 'Sleeves', 'unsure', 'Not measured', '')]); speak(e.message); return; }
+  catch (e) { clearInterval(tick); if (my !== nav) return; qs('.wait-art', view).innerHTML = '<div>' + esc(e.message) + '</div>'; await printLines(slip, [lineHTML('colour', 'Colour', 'unsure', 'Not checked', ''), lineHTML('hem', 'Length', 'unsure', 'Not measured', ''), lineHTML('sleeve', 'Sleeves', 'unsure', 'Not measured', '')]); speak(e.message); return; }
   clearInterval(tick); if (my !== nav) return;
-  const tryonLine = lineHTML('tryon', 'Try-on', 'ok', res.saved ? 'Saved try-on' : 'Made just now', res.saved ? 'made earlier with Clothsy; not a live result' : 'live with Clothsy · ' + res.latency.toFixed(1) + ' s');
-  await printLines(slip, [tryonLine]);
   w.textContent = 'Checking colour and fit…';
   try {
     const [m, pi, ti, gi] = await Promise.all([models(), loadImg(personUrl), loadImg(res.url), loadImg('/catalogue/' + g.file)]);
@@ -172,7 +172,7 @@ async function result(gid, pid) {
       sw.onclick = e => { const b = e.target.closest('button'); if (b) show(b.dataset.v); };
       pic.parentElement.append(sw); show('adj');
     }
-    qs('.total', slip).innerHTML = '<span>' + (res.saved ? 'saved try-on' : 'try-on ' + res.latency.toFixed(1) + ' s') + '</span><span>checked in your browser in ' + (r.ms / 1000).toFixed(1) + ' s</span>';
+    qs('.total', slip).innerHTML = '<span>' + (res.saved ? 'saved try-on, made earlier with Clothsy' : 'live try-on by Clothsy in ' + res.latency.toFixed(1) + ' s') + '</span><span>checked in your browser in ' + (r.ms / 1000).toFixed(1) + ' s</span>';
     await printLines(slip, [colourLine(r.colour), hemLine(r.fit), sleeveLine(r.fit)]);
     wireSpeak(view, text); sayBox.textContent = text;
   } catch (e) { if (my !== nav) return; await printLines(slip, [lineHTML('colour', 'Colour', 'flag', 'The check could not run in this browser: ' + esc(e.message), '', '', 'flag')]); }

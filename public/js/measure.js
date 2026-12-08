@@ -29,9 +29,15 @@ function resizeNearest(m, w, h) {
   for (let y = 0; y < h; y++) { const sy = Math.min(m.h - 1, Math.floor(y * m.h / h)); for (let x = 0; x < w; x++) o[y * w + x] = m.d[sy * m.w + Math.min(m.w - 1, Math.floor(x * m.w / w))]; }
   return o;
 }
+// MediaPipe's pose graph assumes a square input ("NORM_RECT without IMAGE_DIMENSIONS"): on a tall photo the
+// landmarks drift. Pad to a square (top-left anchored), detect, then map back to the original's normalised coords.
 function landmarks(canvas) {
-  const r = pose.detect(canvas);
-  return { n: r.landmarks.length, lm: r.landmarks[0] || null };
+  const w = canvas.width, h = canvas.height, S = Math.max(w, h);
+  const sq = (typeof OffscreenCanvas !== 'undefined') ? new OffscreenCanvas(S, S) : Object.assign(document.createElement('canvas'), { width: S, height: S });
+  const x = sq.getContext('2d'); x.fillStyle = '#808080'; x.fillRect(0, 0, S, S); x.drawImage(canvas, 0, 0);
+  const r = pose.detect(sq);
+  const map = lms => lms.map(p => ({ ...p, x: p.x * S / w, y: p.y * S / h }));
+  return { n: r.landmarks.length, lm: r.landmarks[0] ? map(r.landmarks[0]) : null };
 }
 function boxBlurLab(id) { // returns Float32Array L,a,b per pixel after 3x3 blur
   const { width: w, height: h, data } = id; const lab = new Float32Array(w * h * 3);

@@ -5,8 +5,9 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a woman, petite and slim (US size XS), East Asian, light skin, about 28 years old, shoulder-length black hair tied back, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "petite/slim (US XS), 25-34, woman — woman, petite and slim (US size XS), East Asian, light skin, about 28 years old, shoulder-length black hair tied back",
-  "label": "AI-generated person"
+  "description": "petite/slim (US XS), 25-34, woman \u2014 woman, petite and slim (US size XS), East Asian, light skin, about 28 years old, shoulder-length black hair tied back",
+  "label": "AI-generated person",
+  "short": "Woman \u00b7 XS"
  },
  {
   "id": "p02",
@@ -14,8 +15,9 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a woman, average build (US size 8), Black, dark brown skin, about 34 years old, short natural hair, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "average (US 8), 25-34, woman — woman, average build (US size 8), Black, dark brown skin, about 34 years old, short natural hair",
-  "label": "AI-generated person"
+  "description": "average (US 8), 25-34, woman \u2014 woman, average build (US size 8), Black, dark brown skin, about 34 years old, short natural hair",
+  "label": "AI-generated person",
+  "short": "Woman \u00b7 US 8"
  },
  {
   "id": "p03",
@@ -23,8 +25,9 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a woman, plus-size curvy (US size 22), white, fair skin, about 45 years old, auburn hair in a low ponytail, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "plus-size (US 22), 45-54, woman — woman, plus-size curvy (US size 22), white, fair skin, about 45 years old, auburn hair in a low ponytail",
-  "label": "AI-generated person"
+  "description": "plus-size (US 22), 45-54, woman \u2014 woman, plus-size curvy (US size 22), white, fair skin, about 45 years old, auburn hair in a low ponytail",
+  "label": "AI-generated person",
+  "short": "Woman \u00b7 US 22"
  },
  {
   "id": "p04",
@@ -32,8 +35,9 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a woman, tall and athletic (US size 6), South Asian, medium brown skin, about 30 years old, long dark hair in a bun, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "tall athletic (US 6), 25-34, woman — woman, tall and athletic (US size 6), South Asian, medium brown skin, about 30 years old, long dark hair in a bun",
-  "label": "AI-generated person"
+  "description": "tall athletic (US 6), 25-34, woman \u2014 woman, tall and athletic (US size 6), South Asian, medium brown skin, about 30 years old, long dark hair in a bun",
+  "label": "AI-generated person",
+  "short": "Woman \u00b7 tall, US 6"
  },
  {
   "id": "p05",
@@ -41,8 +45,9 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a woman, mid-size soft build (US size 14), Latina, olive skin, about 58 years old, grey-streaked hair in a bun, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "mid-size (US 14), 55-64, woman — woman, mid-size soft build (US size 14), Latina, olive skin, about 58 years old, grey-streaked hair in a bun",
-  "label": "AI-generated person"
+  "description": "mid-size (US 14), 55-64, woman \u2014 woman, mid-size soft build (US size 14), Latina, olive skin, about 58 years old, grey-streaked hair in a bun",
+  "label": "AI-generated person",
+  "short": "Woman \u00b7 US 14"
  },
  {
   "id": "p06",
@@ -50,8 +55,9 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a man, slim build, white, light skin, about 27 years old, short brown hair, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "slim, 25-34, man — man, slim build, white, light skin, about 27 years old, short brown hair",
-  "label": "AI-generated person"
+  "description": "slim, 25-34, man \u2014 man, slim build, white, light skin, about 27 years old, short brown hair",
+  "label": "AI-generated person",
+  "short": "Man \u00b7 slim"
  },
  {
   "id": "p07",
@@ -59,8 +65,9 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a man, broad heavy build, plus-size (XXL), Black, deep brown skin, about 50 years old, close-cropped grey hair, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "plus-size broad (XXL), 45-54, man — man, broad heavy build, plus-size (XXL), Black, deep brown skin, about 50 years old, close-cropped grey hair",
-  "label": "AI-generated person"
+  "description": "plus-size broad (XXL), 45-54, man \u2014 man, broad heavy build, plus-size (XXL), Black, deep brown skin, about 50 years old, close-cropped grey hair",
+  "label": "AI-generated person",
+  "short": "Man \u00b7 XXL"
  },
  {
   "id": "p08",
@@ -68,7 +75,8 @@
   "model": "FLUX.1-schnell (Apache-2.0) via HF Space black-forest-labs/FLUX.1-schnell, 832x1216, 4 steps",
   "prompt": "Full-length studio photograph of a man, average build with slight belly, Middle Eastern, light olive skin, about 63 years old, short grey hair, clean-shaven, standing straight facing the camera, arms held slightly away from the body, neutral expression, wearing a fitted plain grey tank top and black leggings, barefoot, entire body visible from top of head to feet with empty space above the head and below the feet, plain light grey seamless studio background, even soft lighting, realistic photo, natural skin texture, 50mm lens",
   "seed": 1234,
-  "description": "average with slight belly, 55-65, man — man, average build with slight belly, Middle Eastern, light olive skin, about 63 years old, short grey hair, clean-shaven",
-  "label": "AI-generated person"
+  "description": "average with slight belly, 55-65, man \u2014 man, average build with slight belly, Middle Eastern, light olive skin, about 63 years old, short grey hair, clean-shaven",
+  "label": "AI-generated person",
+  "short": "Man \u00b7 average"
  }
 ]

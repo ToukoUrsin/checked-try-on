@@ -27,27 +27,27 @@
    "persons": 1,
    "hem": {
     "y": 846,
-    "u": 0.893,
+    "u": 0.895,
     "bin": 4,
     "text": "just above your knee",
     "sure": true
    },
    "sleeve": {
-    "t": 0.287,
-    "bin": 1,
-    "text": "short sleeves",
+    "t": 0.3,
+    "bin": 2,
+    "text": "short sleeves that end just above your elbow",
     "sure": true
    },
    "feetIn": true,
    "landmarks": {
-    "shY": 333.35913276672363,
-    "hipY": 637.4917697906494,
-    "kneeY": 870.8995552062988,
-    "ankY": 1076.4359169006348
+    "shY": 333.45982456207275,
+    "hipY": 636.0658855438232,
+    "kneeY": 870.638484954834,
+    "ankY": 1078.030460357666
    }
   },
-  "ms": 1343,
-  "text": "Burgundy dress. Colour checked: the try-on matches the product photo. On you it ends just above your knee. Short sleeves. This is a saved try-on.",
+  "ms": 1521,
+  "text": "Burgundy dress. Colour checked: the try-on matches the product photo. On you it ends just above your knee. Short sleeves that end just above your elbow. This is a saved try-on.",
   "latency": 17.0
  }
 }
