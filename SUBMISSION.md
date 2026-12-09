@@ -8,7 +8,7 @@ How it uses the Clothsy API
 1. Pick a garment (40 museum pieces, CC0) and a model (AI-generated) or your own photo.
 2. The server sends both photos to the Clothsy try-on API and polls the job.
 3. A vision model reads the try-on: colour, where the hem lands, sleeve length.
-4. Each fact is checked against the listing. When they disagree it says so: the red-on-white dress came back beige, so it tells you to check the colour.
+4. Each fact is checked against the listing. If the colour or sleeves disagree, it says so and tells you to check. Prints count as one: a red-on-white dress read as one colour is not flagged.
 5. Tap "Read it to me" and the browser speaks it.
 
 "Read me any photo" reads a try-on from any shop, after a person check in the browser.

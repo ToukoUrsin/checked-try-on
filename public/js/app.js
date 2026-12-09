@@ -36,7 +36,8 @@ function speak(text, onend) { sayBox.textContent = ''; setTimeout(() => sayBox.t
 const LABEL_SPEAK = ICON.speak + 'Read it to me', LABEL_STOP = ICON.speak + 'Stop reading';
 function speakButton(b, text, before) {
   b.disabled = false;
-  b.onclick = () => { if (b.getAttribute('aria-pressed') === 'true') { speechSynthesis.cancel(); return; }
+  let last = 0;
+  b.onclick = () => { const now = Date.now(); if (now - last < 500) return; last = now; if (b.getAttribute('aria-pressed') === 'true') { speechSynthesis.cancel(); return; }
     const idle = b.dataset.idle || b.innerHTML; b.dataset.idle = idle; before && before();
     b.setAttribute('aria-pressed', 'true'); b.innerHTML = LABEL_STOP;
     speak(text, () => { b.setAttribute('aria-pressed', 'false'); b.innerHTML = idle; }); };
@@ -65,11 +66,13 @@ const waitLines = () => lineHTML('colour', 'Colour', 'wait', 'Waiting for the pi
 const FAM = { red: 'red', burgundy: 'red', maroon: 'red', crimson: 'red', wine: 'red', scarlet: 'red', ruby: 'red', cherry: 'red', brick: 'red', oxblood: 'red', rust: 'red orange', pink: 'pink', rose: 'pink', blush: 'pink', magenta: 'pink purple', fuchsia: 'pink purple', coral: 'pink orange', salmon: 'pink orange', orange: 'orange', peach: 'orange pink light', apricot: 'orange', champagne: 'light yellow', yellow: 'yellow', mustard: 'yellow', gold: 'yellow', golden: 'yellow', green: 'green', olive: 'green', mint: 'green', sage: 'green', emerald: 'green', teal: 'green blue', turquoise: 'blue green', aqua: 'blue green', blue: 'blue', navy: 'blue', cobalt: 'blue', denim: 'blue', cornflower: 'blue', sky: 'blue', indigo: 'blue purple', purple: 'purple', lilac: 'purple', lavender: 'purple', violet: 'purple', plum: 'purple', mauve: 'purple pink', brown: 'brown', tan: 'brown', camel: 'brown', taupe: 'brown grey', chocolate: 'brown', khaki: 'brown green', beige: 'brown light', white: 'light', ivory: 'light', cream: 'light', ecru: 'light', 'off-white': 'light', silver: 'grey light', grey: 'grey', gray: 'grey', charcoal: 'grey black', black: 'black' };
 const famsOf = s => new Set(String(s || '').toLowerCase().split(/[^a-z-]+/).flatMap(w => (FAM[w] || '').split(' ').filter(Boolean)));
 // the listing's main colour: the words before "with" or "on" ("red on white (print)" -> red); "/" and "and" give alternatives
-function colourVsListing(rd, g) { if (!g || !g.colour_name || !rd.colour) return null; const main = g.colour_name.split(/ with | on /)[0]; const a = famsOf(rd.colour), b = famsOf(main); if (!a.size || !b.size) return null; return { agree: [...a].some(x => b.has(x)), listing: g.colour_name }; }
+// a print ("red on white (print)", "black with pink stripes") has several colours: a one-word read-out of any of them is not a mismatch
+const isPrint = s => /print|stripe|dots|floral|check| with | on /.test(s);
+function colourVsListing(rd, g) { if (!g || !g.colour_name || !rd.colour) return null; const print = isPrint(g.colour_name); const main = print ? g.colour_name : g.colour_name.split(/ with | on /)[0]; const a = famsOf(rd.colour), b = famsOf(main); if (!a.size || !b.size) return null; return { agree: [...a].some(x => b.has(x)), listing: g.colour_name, print }; }
 function readLines(rd, g, cropped = false) {
   const out = [];
   const cc = colourVsListing(rd, g);
-  out.push(!rd.colour ? lineHTML('colour', 'Colour', 'unsure', 'I could not tell the colour.', '', 'flag') : cc && !cc.agree ? lineHTML('colour', 'Colour', 'flag', esc(cap(rd.colour)), 'the listing says ' + esc(cc.listing) + ', so check the colour', 'flag') : cc ? lineHTML('colour', 'Colour', 'ok', esc(cap(rd.colour)), 'checked: the listing says ' + esc(cc.listing)) : lineHTML('colour', 'Colour', 'read', esc(cap(rd.colour)), g && g.colour_name ? 'read from the picture · listing: ' + esc(g.colour_name) : 'read from the picture'));
+  out.push(!rd.colour ? lineHTML('colour', 'Colour', 'unsure', 'I could not tell the colour.', '', 'flag') : cc && !cc.agree ? lineHTML('colour', 'Colour', 'flag', esc(cap(rd.colour)), 'the listing says ' + esc(cc.listing) + ', so check the colour', 'flag') : cc ? lineHTML('colour', 'Colour', 'ok', esc(cap(rd.colour)), (cc.print ? 'a print: the listing says ' : 'checked: the listing says ') + esc(cc.listing)) : lineHTML('colour', 'Colour', 'read', esc(cap(rd.colour)), g && g.colour_name ? 'read from the picture · listing: ' + esc(g.colour_name) : 'read from the picture'));
   out.push(!rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'unsure', 'Ends ' + esc(rd.hem) + '?', 'the feet are out of the picture, so this is a guess', 'flag') : lineHTML('hem', 'Length', 'read', 'Ends ' + esc(rd.hem), 'read from the picture'));
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
   if (!rd.sleeve) out.push(lineHTML('sleeve', 'Sleeves', 'unsure', 'I can\'t see the sleeves well enough.', '', 'flag'));
@@ -79,7 +82,7 @@ function readLines(rd, g, cropped = false) {
 }
 function readText(rd, g, extra = '', cropped = false) {
   const s = [];
-  const what = [rd.colour, rd.garment].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.'); const cc = colourVsListing(rd, g); if (cc && !cc.agree) s.push('But the listing says ' + cc.listing.replace(/ \(print\)/, ' print') + ', so the colour may be off.');
+  const what = [rd.colour, rd.garment].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.'); const cc = colourVsListing(rd, g); const lw = cc ? cc.listing.replace(/ \(print\)/, ' print') : ''; if (cc && !cc.agree) s.push('But the listing says ' + lw + ', so the colour may be off.'); else if (cc) s.push(cc.print ? 'It is a print: the listing says ' + lw + '.' : 'The listing says ' + lw + ' too.');
   s.push(!rd.hem ? 'I can\'t tell where it ends in this picture.' : cropped ? 'The feet are out of the picture, so the length is a guess: it may end ' + rd.hem + '.' : 'It ends ' + rd.hem + '.');
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
   if (rd.sleeve) s.push(cap(rd.sleeve) + (c ? (c.agree ? ', as the listing says.' : '. But the listing says ' + c.listing + ', so the try-on may have changed them.') : '.'));
@@ -109,7 +112,7 @@ async function readPhoto(body) {
 async function home() {
   const D = await DATA; const ex = D.checks.example; const g = ex && D.G[ex.garment]; const p = ex && D.P[ex.person]; const rd = ex && D.readings[ex.person + '_' + ex.garment];
   const proof = D.numbers && D.numbers.home ? '<p class="proof wide">' + esc(D.numbers.home) + ' <a href="https://github.com/ToukoUrsin/checked-try-on#the-number">How it was tested</a></p>' : '';
-  view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Hear how it fits <span class="a">before you buy.</span></h1>' +
+  view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Hear the try-on <span class="a">before you buy.</span></h1>' +
     '<p class="lede">Try a garment on with Clothsy, then hear the try-on read aloud: the colour, where it ends on the body and the sleeves, checked against the shop\'s listing. Made for shoppers who can\'t see the picture.</p>' +
     (ex && rd ? '<div class="row"><button class="btn primary big" type="button" id="hear" aria-pressed="false">' + ICON.speak + 'Hear the example</button></div>' : '') +
     '<div class="row second"><a class="btn ghost" href="#/pick" id="tryBtn">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/read">Read me any photo</a></div>' + proof + '</div>' +
@@ -192,7 +195,7 @@ async function result(gid, pid) {
   if (pid === 'me' && !myPhoto && isLive(lastStatus)) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Back</a><div class="head"><h1 tabindex="-1">Choose your photo again</h1><p>Your photo is kept only while this page is open, so it is gone after a reload.</p></div><a class="btn primary" href="#/who/' + g.id + '">Choose a photo</a>'; return; }
   if (!(p && D.saved.has(p.id + '_' + g.id))) { const s = await statusQuick(); if (my !== nav) return; if (s && !isLive(s)) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="head"><h1 tabindex="-1">Live try-ons are paused</h1></div><div class="stop"><p>' + (p ? 'This try-on isn\'t saved, and the demo\'s live try-ons are paused right now, so nothing was sent.' : 'Live try-ons are paused right now, so your own photo can\'t be tried on today. Nothing was sent.') + '</p><div class="row"><a class="btn primary" href="#/who/' + g.id + '">See the saved ones</a><a class="btn ghost" href="#/read">Read me any photo</a></div></div>'; return; } }
   view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="result"><h1 tabindex="-1">' + esc(cap(g.garment_type)) + (p ? ' on an AI-generated model' : ' on you') + '</h1>' +
-    '<div class="pair"><figure class="plate"><div class="pic"><div class="wait-art" role="status"><div><b>0 s</b><span class="w">Sending to Clothsy…</span></div></div></div><figcaption>' + (p ? 'Model: AI-generated (' + esc(modelLabel(p)) + ').' : 'Your photo is used only for this try-on.') + '</figcaption></figure>' +
+    '<div class="pair"><figure class="plate"><div class="pic"><div class="wait-art"><div><b aria-hidden="true">0 s</b><span class="w" role="status">Sending to Clothsy…</span></div></div></div><figcaption>' + (p ? 'Model: AI-generated (' + esc(modelLabel(p)) + ').' : 'Your photo is used only for this try-on.') + '</figcaption></figure>' +
     slipHTML(garmentHead(g), { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: waitLines() }) + '</div></div>';
   const pic = qs('.pic', view), slip = qs('.slip', view), clock = qs('.wait-art b', view), w = qs('.wait-art .w', view);
   const t0 = performance.now(); const tick = setInterval(() => { if (my !== nav) return clearInterval(tick); clock.textContent = Math.round((performance.now() - t0) / 1000) + ' s'; }, 500);
