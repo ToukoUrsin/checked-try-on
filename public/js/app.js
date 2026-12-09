@@ -86,11 +86,11 @@ const ends = h => h === 'to the floor' ? 'reaches the floor' : 'ends ' + h;
 // try-on vs the shop's own product photo: what the try-on changed
 const FW = { colour: 'colour', pattern: 'print or surface', collar: 'collar', sleeves: 'sleeves', length: 'length', type: 'garment type' };
 const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
-function keptLine(c) {
+function keptLine(c, mine = false) {
   if (!c) return lineHTML('kept', 'Vs shop photo', 'unsure', 'I could not compare it with the shop photo.', '', 'flag');
-  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 3) return lineHTML('kept', 'Vs shop photo', 'flag', 'Looks like a different garment', c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
+  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 3) return lineHTML('kept', 'Vs shop photo', 'flag', 'Looks like a different garment', c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + (mine ? ', your photo ' : ', try-on ') + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
   if (!c.changed.length) return lineHTML('kept', 'Vs shop photo', 'ok', 'Nothing changed', 'colour, print, collar and sleeves match the shop photo');
-  return lineHTML('kept', 'Vs shop photo', 'flag', 'Changed the ' + esc(andList(c.changed.map(x => FW[x.field] || x.field))), c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
+  return lineHTML('kept', 'Vs shop photo', 'flag', 'Changed the ' + esc(andList(c.changed.map(x => FW[x.field] || x.field))), c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + (mine ? ', your photo ' : ', try-on ') + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
 }
 function keptText(c, mine = false) {
   if (!c) return '';
@@ -318,7 +318,7 @@ async function readAny() {
       const slip = qs('.slip', out); const took = rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s';
       if ((!rd.colour && !rd.hem && !rd.sleeve) || /no (garment|clothing)|not visible|^none$/i.test(rd.garment || '')) { out.innerHTML = ''; fail('I couldn\'t find any clothing in this photo. Try a photo of someone wearing the outfit.'); speak('I couldn\'t find any clothing in this photo.'); }
       else { if (gname(rd.garment)) qs('h2', slip).textContent = cap(gname(rd.garment)); const gl = parseListing(qs('#listing', view).value); await printLines(slip, [...readLines(rd, gl, cropped), ...(cmpP ? [lineHTML('kept', 'Vs shop photo', 'wait', 'Comparing with the product photo…', '', 'wait')] : [])]); if (mine !== nav) return;
-        const cmp = cmpP ? await cmpP : null; if (mine !== nav) return; if (cmpP) await printLines(slip, [keptLine(cmp)]);
+        const cmp = cmpP ? await cmpP : null; if (mine !== nav) return; if (cmpP) await printLines(slip, [keptLine(cmp, true)]);
         qs('.total', slip).innerHTML = '<span>' + took + '</span><span>' + (gl ? 'checked against your listing' : 'no listing to check against') + '</span>' + (cmp ? '<span>' + (cmp.cached ? 'compared earlier (same photos)' : 'compared with the product photo in ' + ((tc - t1) / 1000).toFixed(1) + ' s') + '</span>' : ''); const text = readText(rd, gl, cmpP ? keptText(cmp, true) : '', cropped); wireSpeak(out, text); sayBox.textContent = text; done = true;
         slip.insertAdjacentHTML('beforeend', '<div class="next"><button class="btn ghost" type="button" id="again">Read another photo</button></div>'); qs('#again', slip).onclick = () => { inp.value = ''; qs('#listing', view).value = ''; pinp.value = ''; prodUrl = null; prodp.hidden = true; qs('.fl2', view).textContent = 'Add the product photo'; bw = false; out.innerHTML = ''; sayBox.textContent = ''; consent.checked = false; err.hidden = true; picked.hidden = true; note.hidden = true; url = null; okPerson = false; done = false; qs('.fl', view).textContent = 'Choose or take a photo'; upd(); window.scrollTo(0, 0); inp.click(); };
         qs('h2', slip).focus({ preventScroll: true }); } }

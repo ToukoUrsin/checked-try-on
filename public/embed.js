@@ -8,7 +8,7 @@
   const FW = { colour: 'colour', pattern: 'print or surface', collar: 'collar', sleeves: 'sleeves', length: 'length', type: 'garment type' };
   const and = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
   const strip = s => String(s || '').replace(/\b(long|short|half|cap|three[- ]quarter|3\/4|elbow)[- ]sleeved?\b|\bsleeveless\b|\b(knee|ankle|floor|calf|tea|hip|thigh|full|mid[- ]calf)[- ]length\b|\b(midi|maxi|mini|cropped)\b/gi, '').replace(/\s+/g, ' ').trim();
-  const load = el => new Promise((ok, no) => { const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => ok(im); im.onerror = () => no(new Error('That image could not be loaded.')); im.src = el.currentSrc || el.src; });
+  const load = el => new Promise((ok, no) => { const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => ok(im); im.onerror = () => no(new Error('That image could not be read. If it is on another site, that site must allow it (CORS).')); im.src = el.currentSrc || el.src; });
   async function dataUrl(sel, max) {
     const el = document.querySelector(sel); if (!el) throw new Error('No image at ' + sel);
     const im = await load(el); const k = Math.min(1, max / Math.max(im.naturalWidth, im.naturalHeight));

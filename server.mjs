@@ -163,7 +163,7 @@ http.createServer(async (req, res) => {
     if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
     if (!fs.existsSync(f)) { res.writeHead(404, { 'content-type': 'text/html; charset=utf-8' }); return res.end('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Not found · Checked Try-On</title><body style="font:17px/1.5 system-ui,sans-serif;margin:40px 20px;color:#161616;background:#ebebeb"><h1>Nothing here</h1><p>That page does not exist. <a href="/">Go to Checked Try-On</a></p>'); }
     const ext = path.extname(f); const long = /\/(vendor|models|catalogue)\//.test(f);
-    res.writeHead(200, { 'content-type': T[ext] || 'application/octet-stream', 'cache-control': long ? 'public, max-age=604800' : 'no-cache' });
+    res.writeHead(200, { 'content-type': T[ext] || 'application/octet-stream', 'access-control-allow-origin': '*', 'cache-control': long ? 'public, max-age=604800' : 'no-cache' });
     fs.createReadStream(f).pipe(res);
   } catch (e) { send(res, 500, { error: 'Server error.' }); }
 }).listen(PORT, () => console.log('listening', PORT));

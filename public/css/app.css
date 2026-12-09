@@ -62,7 +62,7 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .proof b{font:500 15px var(--mono);color:var(--ink)}
 .home .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .proof.narrow{display:none}
-@media (max-width:619px){.home .pair{grid-template-columns:minmax(0,1fr)}.home{gap:22px}.proof.wide{display:none}.proof.narrow{display:block;margin-top:0}.home .row.second{flex-wrap:nowrap;gap:8px}.home .row.second .btn{flex:1 1 0;padding:0 12px;font-size:15px;white-space:nowrap}}
+@media (max-width:619px){.home .pair{grid-template-columns:minmax(0,1fr)}.home{gap:22px}.proof.wide{display:none}.proof.narrow{display:block;margin-top:0}.home .row.second{flex-wrap:wrap;gap:8px}.home .row.second .btn{flex:1 1 40%;padding:0 12px;font-size:15px;white-space:nowrap}}
 @media (min-width:900px){.home{grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr)}.home .intro{position:sticky;top:24px;padding-top:24px}}
 
 /* the pair: try-on plate + slip */
