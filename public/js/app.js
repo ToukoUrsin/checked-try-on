@@ -75,32 +75,33 @@ const LEN = [[/\bmini\b/, 'mini', [2, 4]], [/knee[- ]length|\bknee\b/, 'knee-len
 function lengthOf(text) { const t = String(text || '').toLowerCase(); for (const [re, word, range] of LEN) if (re.test(t)) return { word, range }; return null; }
 function parseListing(text) {
   const t = String(text || '').toLowerCase().replace(/\s+/g, ' ').trim(); if (!t) return null;
-  const cols = []; for (const w of t.split(/[^a-z-]+/)) if (FAM[w] && !cols.includes(w)) cols.push(w);
+  const cols = []; let run = []; for (const w of t.split(/[^a-z-]+/)) { if (FAM[w]) run.push(w); else { if (run.length) cols.push(run.join(' ')); run = []; } } if (run.length) cols.push(run.join(' '));
   const print = /print|floral|stripe|dots|check|plaid|pattern/.test(t);
-  const sleeve = /sleeveless|strapless|spaghetti|\bcami|tank|halter/.test(t) ? 'none' : /three[- ]quarter|3\/4/.test(t) ? 'three-quarter' : /elbow/.test(t) ? 'elbow' : /long[- ]sleeve/.test(t) ? 'long' : /short[- ]sleeve|cap[- ]sleeve|t-shirt|\btee\b/.test(t) ? 'short' : null;
-  return { colour_name: cols.length ? cols.slice(0, 3).join(' and ') + (print && cols.length ? ' (print)' : '') : null, sleeve, len: lengthOf(t), pasted: true };
+  // sleeve words written out beat what a garment type implies ("tank top with long sleeves" -> long)
+  const sleeve = /sleeveless|strapless|spaghetti/.test(t) ? 'none' : /three[- ]quarter|3\/4/.test(t) ? 'three-quarter' : /elbow/.test(t) ? 'elbow' : /long[- ]sleeve/.test(t) ? 'long' : /short[- ]sleeve|cap[- ]sleeve/.test(t) ? 'short' : /\bcami|tank|halter/.test(t) ? 'none' : /t-shirt|\btee\b/.test(t) ? 'short' : null;
+  return { colour_name: cols.length ? [...new Set(cols)].slice(0, 3).join(' and ') + (print && cols.length ? ' (print)' : '') : null, sleeve, len: lengthOf(t), pasted: true };
 }
 function hemVsListing(rd, g) { const L = g && (g.len || lengthOf(g.title)); const i = HEM_I.indexOf(rd.hem); if (!L || i < 0) return null; return { agree: i >= L.range[0] - 1 && i <= L.range[1] + 1, listing: L.word }; }
 const ends = h => h === 'to the floor' ? 'reaches the floor' : 'ends ' + h;
 function readLines(rd, g, cropped = false) {
-  const out = [];
+  const out = []; if (cropped === 'none') rd = { ...rd, hem: null, noPerson: true };
   const cc = colourVsListing(rd, g);
   out.push(!rd.colour ? lineHTML('colour', 'Colour', 'unsure', 'I could not tell the colour.', '', 'flag') : cc && !cc.agree ? lineHTML('colour', 'Colour', 'flag', esc(cap(rd.colour)), 'the listing says ' + esc(cc.listing) + ', so check the colour', 'flag') : cc ? lineHTML('colour', 'Colour', 'ok', esc(cap(rd.colour)), (cc.print ? 'a print: the listing says ' : 'matches the listing: ') + esc(cc.listing)) : lineHTML('colour', 'Colour', 'read', esc(cap(rd.colour)), g && g.colour_name ? 'read from the picture · listing: ' + esc(g.colour_name) : 'read from the picture'));
   const hc = rd.hem && !cropped ? hemVsListing(rd, g) : null;
-  out.push(!rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'unsure', cap(esc(ends(rd.hem))) + '?', 'the feet are out of the picture, so this is a guess', 'flag') : hc && !hc.agree ? lineHTML('hem', 'Length', 'flag', cap(esc(ends(rd.hem))), 'the listing says ' + esc(hc.listing) + ', so the try-on may have changed the length', 'flag') : hc ? lineHTML('hem', 'Length', 'ok', cap(esc(ends(rd.hem))), 'matches the listing: ' + esc(hc.listing)) : lineHTML('hem', 'Length', 'read', cap(esc(ends(rd.hem))), 'read from the picture'));
+  out.push(rd.noPerson ? lineHTML('hem', 'Length', 'unsure', 'No one is wearing it, so I can\'t tell where it would end on you.', '', 'flag') : !rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'unsure', cap(esc(ends(rd.hem))) + '?', 'the feet are out of the picture, so this is a guess', 'flag') : hc && !hc.agree ? lineHTML('hem', 'Length', 'flag', cap(esc(ends(rd.hem))), 'the listing says ' + esc(hc.listing) + (g.pasted ? ', so the photo may not match it' : ', so the try-on may have changed the length'), 'flag') : hc ? lineHTML('hem', 'Length', 'ok', cap(esc(ends(rd.hem))), 'matches the listing: ' + esc(hc.listing)) : lineHTML('hem', 'Length', 'read', cap(esc(ends(rd.hem))), 'read from the picture'));
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
   if (!rd.sleeve) out.push(lineHTML('sleeve', 'Sleeves', 'unsure', 'I can\'t see the sleeves well enough.', '', 'flag'));
-  else if (c && !c.agree) out.push(lineHTML('sleeve', 'Sleeves', 'flag', cap(esc(rd.sleeve)), 'the listing says ' + c.listing + ', so the try-on may have changed them', 'flag'));
+  else if (c && !c.agree) out.push(lineHTML('sleeve', 'Sleeves', 'flag', cap(esc(rd.sleeve)), 'the listing says ' + c.listing + (g.pasted ? ', so the photo may not match it' : ', so the try-on may have changed them'), 'flag'));
   else out.push(c ? lineHTML('sleeve', 'Sleeves', 'ok', cap(esc(rd.sleeve)), 'checked: matches the listing') : lineHTML('sleeve', 'Sleeves', 'read', cap(esc(rd.sleeve)), 'read from the picture'));
   return out;
 }
 function readText(rd, g, extra = '', cropped = false) {
-  const s = [];
+  const s = []; if (cropped === 'none') rd = { ...rd, hem: null, noPerson: true };
   const what = rd.garment && rd.colour && String(rd.garment).toLowerCase().includes(String(rd.colour).toLowerCase()) ? rd.garment : [rd.colour, rd.garment].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.'); const cc = colourVsListing(rd, g); const lw = cc ? cc.listing.replace(/ \(print\)/, ' print') : ''; if (cc && !cc.agree) s.push('But the listing says ' + lw + ', so the colour may be off.'); else if (cc) s.push(cc.print ? 'It is a print: the listing says ' + lw + '.' : lw.toLowerCase() === String(rd.colour).toLowerCase() ? 'Same colour as the listing.' : 'That matches the listing, which says ' + lw + '.');
   const hc = rd.hem && !cropped ? hemVsListing(rd, g) : null;
-  s.push(!rd.hem ? 'I can\'t tell where it ends in this picture.' : cropped ? 'The feet are out of the picture, so the length is a guess: it may ' + (rd.hem === 'to the floor' ? 'reach the floor' : 'end ' + rd.hem) + '.' : 'It ' + ends(rd.hem) + (hc ? (hc.agree ? ', as the listing says.' : '. But the listing says ' + hc.listing + ', so the length may be off.') : '.'));
+  s.push(rd.noPerson ? 'No one is wearing it, so I can\'t tell where it would end on you.' : !rd.hem ? 'I can\'t tell where it ends in this picture.' : cropped ? 'The feet are out of the picture, so the length is a guess: it may ' + (rd.hem === 'to the floor' ? 'reach the floor' : 'end ' + rd.hem) + '.' : 'It ' + ends(rd.hem) + (hc ? (hc.agree ? ', as the listing says.' : '. But the listing says ' + hc.listing + ', so the length may be off.') : '.'));
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
-  if (rd.sleeve) s.push(cap(rd.sleeve) + (c ? (c.agree ? ', as the listing says.' : '. But the listing says ' + c.listing + ', so the try-on may have changed them.') : '.'));
+  if (rd.sleeve) s.push(cap(rd.sleeve) + (c ? (c.agree ? ', as the listing says.' : '. But the listing says ' + c.listing + (g.pasted ? ', so the photo may not match it.' : ', so the try-on may have changed them.')) : '.'));
   return s.join(' ') + (extra ? ' ' + extra : '');
 }
 function slipHTML(head, opts = {}) {
@@ -267,8 +268,8 @@ async function readAny() {
     picked.hidden = false; qs('img', picked).src = url; qs('span', picked).textContent = f.name; qs('.fl', view).textContent = 'Choose another photo';
     note.hidden = false; note.className = 'note'; note.textContent = 'Looking for a person…';
     try { const m = await models(); const c = m.checkPersonPhoto(await loadImg(url));
-      okPerson = true; const none = !c.ok && c.code === 'NO_PERSON'; cropped = none || (c.issues ? c.issues.some(x => /feet/.test(x)) : false);
-      note.textContent = none ? 'I could not find a whole person here, so I may read it wrong and the length will be a guess. You can still try.' : c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? 'The feet are out of the picture, so the length will be a guess.' : 'A person in full view. Ready.'; note.classList.toggle('bad', none);
+      okPerson = true; const none = !c.ok && c.code === 'NO_PERSON'; cropped = none ? 'none' : (c.issues ? c.issues.some(x => /feet/.test(x)) : false);
+      note.textContent = none ? 'I could not find a person wearing this, so I can only say the colour and sleeves, and may get them wrong. You can still try.' : c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? 'The feet are out of the picture, so the length will be a guess.' : 'A person in full view. Ready.'; note.classList.toggle('bad', none);
     } catch { okPerson = true; note.hidden = true; }
     upd();
   };
