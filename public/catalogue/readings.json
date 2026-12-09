@@ -10,5 +10,23 @@
   "colour": "burgundy",
   "hem": "just above your knee",
   "sleeve": "short sleeves"
+ },
+ "p02_g03": {
+  "garment": "sleeveless maxi dress",
+  "colour": "beige",
+  "hem": "at your ankle",
+  "sleeve": "sleeveless"
+ },
+ "p04_g14": {
+  "garment": "long-sleeved midi dress",
+  "colour": "beige",
+  "hem": "at mid-calf",
+  "sleeve": "three-quarter sleeves that end on your forearm"
+ },
+ "p05_g21": {
+  "garment": "long coat",
+  "colour": "grey",
+  "hem": "at your ankle",
+  "sleeve": "long sleeves that reach your wrist"
  }
 }

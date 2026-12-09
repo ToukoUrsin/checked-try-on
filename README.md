@@ -50,7 +50,7 @@ We first measured fit and colour with computer vision in the browser (MediaPipe 
 
 - The read-out is a model's reading of a picture, not a tape measure: 1 in 5 facts was wrong in the test.
 - Lengths are guesses when the feet are out of the picture; the app says so.
-- Live try-ons are paused when the demo's Clothsy credits run low; saved try-ons and "Read me any photo" still work.
+- Live try-ons are paused: the demo's free Clothsy credits are used up. The 5 saved try-ons (made with Clothsy, read by the same read-out) and "Read me any photo" still work.
 
 ## Run it
 
