@@ -20,7 +20,7 @@ Real vs made: try-ons are real Clothsy output. The 79% test uses Fashionpedia va
 Limits: hem length is the weak spot; the photo check skips length. If the feet are cut off, it says the length is a guess.
 
 New build, started 8 Dec 2026.
-Video: VIDEO_URL
+Video: https://youtu.be/zmj3BE3un3w
 Repo: https://github.com/ToukoUrsin/checked-try-on (MIT)
 
 Built by AI agents (Claude) run by Touko Ursin.
