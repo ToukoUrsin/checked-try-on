@@ -11,7 +11,7 @@ How it uses the Clothsy API
 4. Each fact is checked against the listing. If the colour or sleeves disagree, it says so and tells you to check. Prints count as one: a red-on-white dress read as one colour is not flagged.
 5. Tap "Read it to me" and the browser speaks it.
 
-"Read me any photo" reads a try-on from any shop, after a person check in the browser.
+"Read me any photo" reads any try-on live in about 2 s. Paste the shop's listing too and it checks colour, length and sleeves against it, so you can test the check yourself.
 
 Clothsy team: our free credits are used up, so live try-ons are paused and the 5 saved try-ons are labelled as saved. Paste your own Clothsy key in the app to run live try-ons; it stays in page memory, never stored.
 
