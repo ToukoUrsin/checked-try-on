@@ -16,12 +16,17 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/people.json
 const G = Object.fromEntries(GARMENTS.map(g => [g.id, g])); const PP = Object.fromEntries(PEOPLE.map(p => [p.id, p]));
 const T = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.wasm': 'application/wasm', '.task': 'application/octet-stream', '.tflite': 'application/octet-stream', '.css': 'text/css', '.webmanifest': 'application/manifest+json', '.woff2': 'font/woff2' };
 
-const H = () => ({ Authorization: 'Bearer ' + KEY });
+const H = k => ({ Authorization: 'Bearer ' + (k || KEY) });
+// a visitor's own Clothsy key (e.g. the sponsor's): used for that visitor's try-ons only, kept in memory for the job, never logged or stored
+const KEY_RE = /^[\x21-\x7e]{16,200}$/; const keyCredits = new Map(); // sha(key) -> {c, at}
+async function creditsOf(k) { const h = crypto.createHash('sha256').update(k).digest('hex'); const m = keyCredits.get(h); if (m && Date.now() - m.at < 30000) return m.c; try { const r = await fetch(API + '/account', { headers: H(k) }); if (!r.ok) return null; const c = (await r.json()).credits; keyCredits.set(h, { c, at: Date.now() }); if (keyCredits.size > 200) keyCredits.delete(keyCredits.keys().next().value); return c; } catch { return null; } }
+const byoIp = new Map(); let byoDay = day0(); function day0() { return new Date().toISOString().slice(0, 10); }
+function byoAllowed(ip, n = 30) { if (byoDay !== day0()) { byoDay = day0(); byoIp.clear(); } return (byoIp.get(ip) || 0) < n; } function byoBump(ip) { byoIp.set(ip, (byoIp.get(ip) || 0) + 1); }
 let credits = null, creditsAt = 0;
 async function getCredits(force) { if (!KEY) return 0; if (!force && Date.now() - creditsAt < 60000 && credits != null) return credits; try { const r = await fetch(API + '/account', { headers: H() }); const j = await r.json(); credits = j.credits; creditsAt = Date.now(); } catch { } return credits; }
-async function upload(buf, name) { const fd = new FormData(); fd.append('file', new Blob([buf], { type: 'image/jpeg' }), name); const r = await fetch(API + '/images', { method: 'POST', headers: H(), body: fd }); if (!r.ok) throw new Error('upload ' + r.status + ' ' + (await r.text()).slice(0, 200)); return (await r.json()).id; }
+async function upload(buf, name, k) { const fd = new FormData(); fd.append('file', new Blob([buf], { type: 'image/jpeg' }), name); const r = await fetch(API + '/images', { method: 'POST', headers: H(k), body: fd }); if (!r.ok) throw new Error('upload ' + r.status + ' ' + (await r.text()).slice(0, 200)); return (await r.json()).id; }
 const imgIds = new Map(); // sha -> {id, at}
-async function imageId(buf, name) { const h = crypto.createHash('sha256').update(buf).digest('hex'); const c = imgIds.get(h); if (c && Date.now() - c.at < 20 * 3600e3) return c.id; const id = await upload(buf, name); imgIds.set(h, { id, at: Date.now() }); return id; }
+async function imageId(buf, name, k) { const h = crypto.createHash('sha256').update(buf).digest('hex') + (k ? ':' + crypto.createHash('sha256').update(k).digest('hex').slice(0, 16) : ''); const c = imgIds.get(h); if (c && Date.now() - c.at < 20 * 3600e3) return c.id; const id = await upload(buf, name, k); imgIds.set(h, { id, at: Date.now() }); if (imgIds.size > 2000) imgIds.delete(imgIds.keys().next().value); return id; }
 
 // one Clothsy start at a time (parallel starts return 502)
 const jobs = new Map(); const queue = []; let busy = false;
@@ -47,22 +52,22 @@ async function pump() {
   if (busy || !queue.length) return; busy = true; const job = queue.shift();
   try {
     job.status = 'uploading';
-    const pid = await imageId(job.person, 'person.jpg'); const gid = await imageId(job.garment, job.garmentId + '.jpg');
+    const k = job.key; const pid = await imageId(job.person, 'person.jpg', k); const gid = await imageId(job.garment, job.garmentId + '.jpg', k);
     job.status = 'pending'; job.startedAt = Date.now();
     let r, tries = 0;
-    while (true) { r = await fetch(API + '/tryons', { method: 'POST', headers: { ...H(), 'Content-Type': 'application/json', 'Idempotency-Key': job.id }, body: JSON.stringify({ personImageId: pid, garmentImageId: gid, title: job.title.slice(0, 120), consent: true }) }); if (r.status === 202 || r.status === 200 || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 1500)); }
+    while (true) { r = await fetch(API + '/tryons', { method: 'POST', headers: { ...H(k), 'Content-Type': 'application/json', 'Idempotency-Key': job.id }, body: JSON.stringify({ personImageId: pid, garmentImageId: gid, title: job.title.slice(0, 120), consent: true }) }); if (r.status === 202 || r.status === 200 || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 1500)); }
     const j = await r.json().catch(() => ({}));
     if (r.status !== 202 && r.status !== 200) throw new Error((j.error && (j.error.code || j.error.message)) || j.code || ('start ' + r.status));
     let g = j; const tid = j.id;
-    while (g.status === 'pending' || g.status === 'processing') { await new Promise(ok => setTimeout(ok, 2500)); g = await (await fetch(API + '/tryons/' + tid, { headers: H() })).json(); }
+    while (g.status === 'pending' || g.status === 'processing') { await new Promise(ok => setTimeout(ok, 2500)); g = await (await fetch(API + '/tryons/' + tid, { headers: H(k) })).json(); }
     if (g.status !== 'success') throw new Error(g.code || g.errorCode || g.message || 'failed');
     const img = Buffer.from(await (await fetch(g.resultUrl)).arrayBuffer());
     fs.writeFileSync(path.join(TMP, job.id + '.jpg'), img);
     if (job.cacheAs) { fs.mkdirSync(path.dirname(job.cacheAs), { recursive: true }); fs.writeFileSync(job.cacheAs, img); }
     Object.assign(job, { status: 'success', url: '/api/result/' + job.id + '.jpg', latency: +((Date.now() - job.startedAt) / 1000).toFixed(1) });
-    credits = credits != null ? credits - 1 : null;
+    if (!k) credits = credits != null ? credits - 1 : null;
   } catch (e) { job.status = 'failed'; job.error = String(e.message || e).slice(0, 200); }
-  finally { job.person = job.garment = null; busy = false; setTimeout(pump, 300); }
+  finally { job.person = job.garment = job.key = null; busy = false; setTimeout(pump, 300); }
 }
 setInterval(() => { const now = Date.now(); for (const [id, j] of jobs) if (now - j.created > 3600e3) { jobs.delete(id); fs.rm(path.join(TMP, id + '.jpg'), () => { }); } }, 600e3);
 
@@ -88,7 +93,13 @@ http.createServer(async (req, res) => {
         const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(j.photo || ''); if (!m) return send(res, 400, { error: 'Please send a JPEG or PNG photo.' });
         person = Buffer.from(m[2], 'base64'); if (person.length > 4e6) return send(res, 400, { error: 'The photo must be under 4 MB.' });
       }
-      const ip = ipOf(req); const c = await getCredits();
+      const ip = ipOf(req);
+      if (j.apiKey != null) { const uk = String(j.apiKey).trim(); if (!KEY_RE.test(uk)) return send(res, 400, { error: 'That does not look like a Clothsy API key.' });
+        if (!byoAllowed(ip)) return send(res, 429, { error: 'This demo runs 30 try-ons per visitor per day, even on your own key.' });
+        const kc = await creditsOf(uk); if (kc == null) return send(res, 401, { error: 'Clothsy did not accept that key.' }); if (kc < 1) return send(res, 402, { error: 'That Clothsy key has no credits left.' });
+        byoBump(ip); const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, key: uk, garment: fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))), garmentId: g.id, title: g.title, cacheAs };
+        jobs.set(id, job); queue.push(job); pump(); return send(res, 202, { job: id, position: queue.length }); }
+      const c = await getCredits();
       if (!KEY || c == null || c <= FLOOR) return send(res, 503, { error: 'Live try-ons are paused: the demo has used its try-on allowance. Saved results still work.', live: false });
       if (!allowed(ip)) return send(res, 429, { error: 'This demo allows ' + PER_IP_DAY + ' live try-ons per visitor per day. Saved results still work.', live: false });
       bump(ip);
@@ -110,12 +121,13 @@ http.createServer(async (req, res) => {
       readBump(ip);
       try { return send(res, 200, await readOut(buf)); } catch (e) { return send(res, 502, { error: 'The reader did not answer. Try again in a minute.' }); }
     }
+    if (p === '/api/key-check' && req.method === 'POST') { const j = JSON.parse((await body(req, 4000)).toString()); const uk = String(j.apiKey || '').trim(); if (!KEY_RE.test(uk)) return send(res, 400, { error: 'That does not look like a Clothsy API key.' }); const ip = ipOf(req); if (!byoAllowed(ip, 20)) return send(res, 429, { error: 'Too many key checks today.' }); byoBump(ip); const kc = await creditsOf(uk); if (kc == null) return send(res, 401, { error: 'Clothsy did not accept that key.' }); return send(res, 200, { ok: true, credits: kc }); }
     if (p.startsWith('/api/job/')) { const j = jobs.get(p.slice(9)); if (!j) return send(res, 404, { error: 'Unknown job.' }); return send(res, 200, { status: j.status, url: j.url, latency: j.latency, error: j.error, position: j.status === 'queued' ? queue.indexOf(j) + 1 : 0 }); }
     if (p.startsWith('/api/result/') || p.startsWith('/api/saved/')) { const f = p.startsWith('/api/result/') ? path.join(TMP, path.basename(p)) : path.join(TMP, 'saved', path.basename(p)); if (!fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': 'image/jpeg', 'cache-control': 'private, max-age=3600' }); return fs.createReadStream(f).pipe(res); }
     // static
     let f = path.join(ROOT, decodeURIComponent(p)); if (!f.startsWith(ROOT)) { res.writeHead(403); return res.end(); }
     if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
-    if (!fs.existsSync(f)) { res.writeHead(404, { 'content-type': 'text/plain' }); return res.end('Not found'); }
+    if (!fs.existsSync(f)) { res.writeHead(404, { 'content-type': 'text/html; charset=utf-8' }); return res.end('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Not found · Checked Try-On</title><body style="font:17px/1.5 system-ui,sans-serif;margin:40px 20px;color:#161616;background:#ebebeb"><h1>Nothing here</h1><p>That page does not exist. <a href="/">Go to Checked Try-On</a></p>'); }
     const ext = path.extname(f); const long = /\/(vendor|models|catalogue)\//.test(f);
     res.writeHead(200, { 'content-type': T[ext] || 'application/octet-stream', 'cache-control': long ? 'public, max-age=604800' : 'no-cache' });
     fs.createReadStream(f).pipe(res);

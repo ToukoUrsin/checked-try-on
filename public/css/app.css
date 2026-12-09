@@ -61,7 +61,8 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .proof{margin-top:26px;padding-top:16px;border-top:1px solid var(--rule);max-width:46ch;font-size:15px;color:var(--ink-2)}
 .proof b{font:500 15px var(--mono);color:var(--ink)}
 .home .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-@media (max-width:619px){.home .pair{grid-template-columns:minmax(0,1fr)}.home{display:flex;flex-direction:column;gap:0}.home .intro{display:contents}.home h1{order:0}.home .lede{order:1}.home .row:not(.second){order:2}.home .pair{order:3;margin-top:22px}.home .row.second{order:4;margin-top:18px}.home .proof{order:5}.home .row.second .btn{flex:1 1 auto;justify-content:center}}
+.proof.narrow{display:none}
+@media (max-width:619px){.home .pair{grid-template-columns:minmax(0,1fr)}.home{gap:22px}.proof.wide{display:none}.proof.narrow{display:block;margin-top:0}.home .row.second{flex-wrap:nowrap;gap:8px}.home .row.second .btn{flex:1 1 0;padding:0 12px;font-size:15px;white-space:nowrap}}
 @media (min-width:900px){.home{grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr)}.home .intro{position:sticky;top:24px;padding-top:24px}}
 
 /* the pair: try-on plate + slip */
@@ -162,6 +163,8 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .err{background:#f7e9e2;color:var(--flag);border-radius:10px;padding:12px 14px;font-size:15px}
 
 /* read me any photo */
+.byo{margin-top:18px;border-top:1px solid var(--rule);padding-top:14px}.byo summary{cursor:pointer;font-size:15px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}.byo .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.byo input{flex:1 1 220px;min-height:48px;border:1px solid var(--rule);border-radius:12px;padding:0 14px;font:400 16px var(--mono);background:var(--paper);color:var(--ink)}
+.hint{margin:8px 0 0;font-size:14px;color:var(--ink-2);min-height:1.4em}
 .picked{display:flex;gap:12px;align-items:center}
 .picked img{width:56px;height:56px;object-fit:cover;border-radius:10px;background:var(--rule-2)}
 .picked span{font-size:14px;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:28ch}
