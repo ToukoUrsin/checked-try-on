@@ -240,31 +240,31 @@ async function readAny() {
     '<button class="btn primary" type="button" id="go" disabled aria-describedby="hint">Read it' + ICON.arrow + '</button><p class="hint" id="hint"></p><p class="err" role="alert" hidden></p></div><div class="out" aria-live="off"></div>';
   const inp = qs('input[type=file]', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view), out = qs('.out', view), picked = qs('.picked', view), note = qs('.note', view);
   let url = null, cropped = false, okPerson = false, busy = false, done = false; models();
-  const hint = qs('.hint', view); const upd = () => { go.disabled = busy || !(url && okPerson && consent.checked); go.hidden = done; hint.textContent = busy || done || !go.disabled ? '' : !url ? 'Choose a photo first.' : !okPerson ? '' : 'Tick the box to say you may use this photo.'; }; consent.onchange = upd; upd();
+  const hint = qs('.hint', view); const upd = () => { go.disabled = busy || !(url && okPerson && consent.checked); go.hidden = done; hint.textContent = busy || done || !go.disabled || !err.hidden ? '' : !url ? 'Choose a photo first.' : !okPerson ? '' : 'Tick the box to say you may use this photo.'; }; consent.onchange = upd; upd();
   const fail = m => { err.textContent = m; err.hidden = false; };
   inp.onchange = async () => {
-    const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; note.hidden = true; out.innerHTML = ''; done = false; window.speechSynthesis && speechSynthesis.cancel(); okPerson = false; url = null; upd();
+    const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; note.hidden = true; out.innerHTML = ''; sayBox.textContent = ''; consent.checked = false; done = false; window.speechSynthesis && speechSynthesis.cancel(); okPerson = false; url = null; upd();
     try { url = await shrink(f); } catch { picked.hidden = true; return fail('That file could not be read as a photo. Try a JPEG or PNG.'); }
     picked.hidden = false; qs('img', picked).src = url; qs('span', picked).textContent = f.name; qs('.fl', view).textContent = 'Choose another photo';
     note.hidden = false; note.className = 'note'; note.textContent = 'Looking for a person…';
     try { const m = await models(); const c = m.checkPersonPhoto(await loadImg(url));
-      if (!c.ok && c.code === 'NO_PERSON') { note.hidden = true; return fail('I could not find a person in this photo. Choose a photo of someone wearing the outfit.'); }
+      if (!c.ok && c.code === 'NO_PERSON') { note.hidden = true; fail('I could not find a person in this photo. Choose a photo of someone wearing the outfit.'); return upd(); }
       okPerson = true; cropped = c.issues ? c.issues.some(x => /feet/.test(x)) : false;
       note.textContent = c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? 'The feet are out of the picture, so the length will be a guess.' : 'A person in full view. Ready.';
     } catch { okPerson = true; note.hidden = true; }
     upd();
   };
   go.onclick = async () => {
-    if (go.disabled) return; busy = true; upd(); err.hidden = true; const mine = nav;
+    if (go.disabled) return; busy = true; err.hidden = true; sayBox.textContent = ''; upd(); const mine = nav;
     go.innerHTML = ICON.wait + 'Reading your photo…'; out.setAttribute('aria-busy', 'true');
     out.innerHTML = '<div class="pair"><figure class="plate"><div class="pic"><img alt="The photo you chose."></div></figure>' + slipHTML('<h2 tabindex="-1">Your photo</h2>', { lines: waitLines() }) + '</div>';
     const im = qs('img', out); im.onload = () => qs('.plate', out).style.setProperty('--ar', im.naturalWidth + '/' + im.naturalHeight); im.src = url;
     qs('.slip', out).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     try { const t1 = performance.now(); const rd = await readPhoto({ photo: url, consent: true }); if (mine !== nav) return;
-      const slip = qs('.slip', out); qs('.total', slip).innerHTML = '<span>' + (rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s') + '</span><span>no listing to check against</span>';
+      const slip = qs('.slip', out); const took = rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s';
       if (!rd.colour && !rd.hem && !rd.sleeve) { out.innerHTML = ''; fail('I could not read an outfit in this photo. Try a clearer photo of one person.'); }
-      else { if (rd.garment) qs('h2', slip).textContent = cap(rd.garment); await printLines(slip, readLines(rd, null, cropped)); const text = readText(rd, null, '', cropped); wireSpeak(out, text); sayBox.textContent = text; done = true;
-        slip.insertAdjacentHTML('beforeend', '<div class="next"><button class="btn ghost" type="button" id="again">Read another photo</button></div>'); qs('#again', slip).onclick = () => { inp.value = ''; out.innerHTML = ''; picked.hidden = true; note.hidden = true; url = null; okPerson = false; done = false; qs('.fl', view).textContent = 'Choose or take a photo'; upd(); window.scrollTo(0, 0); inp.click(); };
+      else { if (rd.garment) qs('h2', slip).textContent = cap(rd.garment); await printLines(slip, readLines(rd, null, cropped)); if (mine !== nav) return; qs('.total', slip).innerHTML = '<span>' + took + '</span><span>no listing to check against</span>'; const text = readText(rd, null, '', cropped); wireSpeak(out, text); sayBox.textContent = text; done = true;
+        slip.insertAdjacentHTML('beforeend', '<div class="next"><button class="btn ghost" type="button" id="again">Read another photo</button></div>'); qs('#again', slip).onclick = () => { inp.value = ''; out.innerHTML = ''; sayBox.textContent = ''; consent.checked = false; err.hidden = true; picked.hidden = true; note.hidden = true; url = null; okPerson = false; done = false; qs('.fl', view).textContent = 'Choose or take a photo'; upd(); window.scrollTo(0, 0); inp.click(); };
         qs('h2', slip).focus({ preventScroll: true }); } }
     catch (e) { if (mine !== nav) return; out.innerHTML = ''; fail(e.message); speak(e.message); }
     out.removeAttribute('aria-busy'); go.innerHTML = 'Read it' + ICON.arrow; busy = false; upd();
@@ -276,7 +276,7 @@ function notFound() { document.title = 'Not found · Checked Try-On'; view.inner
 // ---------- router ----------
 const TITLES = { '': 'Checked Try-On', pick: 'Pick a garment · Checked Try-On', who: 'Who should wear it? · Checked Try-On', r: 'Your try-on, read aloud · Checked Try-On', read: 'Read me a photo · Checked Try-On' };
 async function route() {
-  if (canSpeak) speechSynthesis.cancel(); sayBox.textContent = '';
+  if (canSpeak) speechSynthesis.cancel(); sayBox.textContent = ''; if (liveEl.hidden) status();
   if (location.hash && !location.hash.startsWith('#/')) { if (route.ran) return; history.replaceState(null, '', '#/'); }
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean); nav++;
   document.title = TITLES[parts[0] || ''] || TITLES[''];
