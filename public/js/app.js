@@ -88,14 +88,14 @@ const FW = { colour: 'colour', pattern: 'print or surface', collar: 'collar', sl
 const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
 function keptLine(c) {
   if (!c) return lineHTML('kept', 'Vs shop photo', 'unsure', 'I could not compare it with the shop photo.', '', 'flag');
-  if (c.changed.some(x => x.field === 'type')) return lineHTML('kept', 'Vs shop photo', 'flag', 'Looks like a different garment', c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
+  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 3) return lineHTML('kept', 'Vs shop photo', 'flag', 'Looks like a different garment', c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
   if (!c.changed.length) return lineHTML('kept', 'Vs shop photo', 'ok', 'Nothing changed', 'colour, print, collar and sleeves match the shop photo');
   return lineHTML('kept', 'Vs shop photo', 'flag', 'Changed the ' + esc(andList(c.changed.map(x => FW[x.field] || x.field))), c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
 }
 function keptText(c, mine = false) {
   if (!c) return '';
   const src = mine ? 'the product photo' : 'the shop photo', it = mine ? 'your photo' : 'the try-on';
-  if (c.changed.some(x => x.field === 'type')) return 'This looks like a different garment from ' + src + '. ' + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
+  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 3) return 'This looks like a different garment from ' + src + '. ' + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
   if (!c.changed.length) return 'It matches ' + src + ': same colour, print, collar and sleeves.';
   return 'Compared with ' + src + ', ' + (mine ? 'the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + (c.changed.length > 1 ? ' are' : ' is') + ' different. ' : it + ' changed the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + '. ') + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
 }
@@ -298,7 +298,7 @@ async function readAny() {
     try { url = await shrink(f); } catch { picked.hidden = true; return fail('That file could not be read as a photo. Try a JPEG or PNG.'); }
     picked.hidden = false; qs('img', picked).src = url; qs('span', picked).textContent = f.name; qs('.fl', view).textContent = 'Choose another photo';
     note.hidden = false; note.className = 'note'; note.textContent = 'Looking for a person…';
-    try { const li = await loadImg(url); if (isBlankImg(li)) { url = null; okPerson = false; note.hidden = true; picked.hidden = true; upd(); return fail('This photo looks blank, so there is nothing to read. Try a photo of someone wearing the outfit.'); } bw = isGreyImg(li); const m = await models(); const c = m.checkPersonPhoto(li);
+    try { const li = await loadImg(url); if (isBlankImg(li)) { url = null; okPerson = false; note.hidden = true; picked.hidden = true; upd(); return fail('I can\'t see anything in this photo: it looks blank or like noise. Try a photo of someone wearing the outfit.'); } bw = isGreyImg(li); const m = await models(); const c = m.checkPersonPhoto(li);
       okPerson = true; const none = !c.ok && c.code === 'NO_PERSON'; cropped = none ? 'none' : (c.issues ? c.issues.some(x => /feet/.test(x)) : false);
       note.textContent = none ? 'I could not find a person wearing this, so I can only say the colour and sleeves, and may get them wrong. You can still try.' : c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? 'The feet are out of the picture, so the length will be a guess.' : 'A person in full view. Ready.'; if (bw) note.textContent += ' The photo is black and white, so I can\'t say the colour.'; note.classList.toggle('bad', none);
     } catch { okPerson = true; note.hidden = true; }
