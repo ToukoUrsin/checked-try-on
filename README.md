@@ -38,7 +38,7 @@ We first measured fit and colour with computer vision in the browser (MediaPipe 
 1. Pick one of 40 CC0 garments (Smithsonian National Museum of African American History and Culture) and a person: one of 8 labelled AI-generated people, or your own full-length photo (18+, consent).
 2. `server.mjs` (Node 22, no dependencies) sends both images to the Clothsy try-on API and polls the job; starts run one at a time, with retries, a credit floor and per-visitor limits. Keys never reach the browser.
 3. The finished try-on goes to one vision-model call (`read_prompt.json`, the exact prompt that was tested) that returns garment, colour, length and sleeves from fixed word lists.
-4. The app checks the sleeves against the listing and says so when they differ ("the listing says long sleeves, so the try-on may have changed them"), then prints the slip line by line and reads it aloud (speechSynthesis + an aria-live region).
+4. The app checks the colour and the sleeves against the listing and says so when they differ ("the listing says red on white print, so the colour may be off"), then prints the slip line by line and reads it aloud (speechSynthesis + an aria-live region).
 5. **Read me any photo** does the same for any photo of a person in an outfit, such as a try-on from another shop.
 
 ## What is real and what is synthetic
@@ -51,6 +51,7 @@ We first measured fit and colour with computer vision in the browser (MediaPipe 
 - The read-out is a model's reading of a picture, not a tape measure: 1 in 5 facts was wrong in the test.
 - Lengths are guesses when the feet are out of the picture; the app says so.
 - Live try-ons are paused: the demo's free Clothsy credits are used up. The 5 saved try-ons (made with Clothsy, read by the same read-out) and "Read me any photo" still work.
+- Anyone with a Clothsy API key can run live try-ons on their own credits: open a garment and use "Have a Clothsy API key?". The key stays in the page's memory, goes to the server only with that visitor's try-ons, and is never stored or logged.
 
 ## Run it
 
