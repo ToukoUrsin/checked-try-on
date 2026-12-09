@@ -1,5 +1,5 @@
 """Score the try-on vs shop-photo check (compare_prompt.json) on 20 real Clothsy try-ons.
-Truth: a detail counts as changed when both independent labellers (two Claude agents, each alone, never shown the check's output)
+Truth: a detail counts as changed when both labellers (two Claude agents, each alone, never shown the check's output)
 marked it changed, and as unchanged when both marked it unchanged. Details they disagree on are left out.
 passes.json: 4 independent passes of the vision call over all 20 pairs (pass -> pair -> raw JSON answer).
 The app takes two looks per pair and reports a detail as changed if either look says so (server.mjs, compareOut),

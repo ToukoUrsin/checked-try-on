@@ -88,14 +88,14 @@ const FW = { colour: 'colour', pattern: 'print or surface', collar: 'collar', sl
 const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
 function keptLine(c, mine = false) {
   if (!c) return lineHTML('kept', 'Vs shop photo', 'unsure', 'I could not compare it with the shop photo.', '', 'flag');
-  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 3) return lineHTML('kept', 'Vs shop photo', 'flag', 'Looks like a different garment', c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + (mine ? ', your photo ' : ', try-on ') + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
+  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 4) return lineHTML('kept', 'Vs shop photo', 'flag', 'Looks like a different garment', c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + (mine ? ', your photo ' : ', try-on ') + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
   if (!c.changed.length) return lineHTML('kept', 'Vs shop photo', 'ok', 'Nothing changed', 'colour, print, collar and sleeves match the shop photo');
   return lineHTML('kept', 'Vs shop photo', 'flag', 'Changed the ' + esc(andList(c.changed.map(x => FW[x.field] || x.field))), c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + (mine ? ', your photo ' : ', try-on ') + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
 }
 function keptText(c, mine = false) {
   if (!c) return '';
   const src = mine ? 'the product photo' : 'the shop photo', it = mine ? 'your photo' : 'the try-on';
-  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 3) return 'This looks like a different garment from ' + src + '. ' + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
+  if (c.changed.some(x => x.field === 'type') || c.changed.length >= 4) return 'This looks like a different garment from ' + src + '. ' + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
   if (!c.changed.length) return 'It matches ' + src + ': same colour, print, collar and sleeves.';
   return 'Compared with ' + src + ', ' + (mine ? 'the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + (c.changed.length > 1 ? ' are' : ' is') + ' different. ' : it + ' changed the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + '. ') + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
 }
@@ -110,7 +110,10 @@ const gname = s => String(s || '').replace(/\b(long|short|half|cap|three[- ]quar
 function isGreyImg(im) { try { const c = document.createElement('canvas'); c.width = c.height = 48; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, 48, 48); const d = x.getImageData(0, 0, 48, 48).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (Math.max(d[i], d[i + 1], d[i + 2]) - Math.min(d[i], d[i + 1], d[i + 2]) > 18) n++; if (n < 48 * 48 * 0.03) return true;
   // tinted monochrome (sepia): nearly every pixel carries the same hue, background included
   let k = 0, cs = 0, sn = 0; for (let i = 0; i < d.length; i += 4) { const r = d[i], g = d[i + 1], b = d[i + 2]; if (Math.max(r, g, b) - Math.min(r, g, b) <= 10) continue; k++; const h = Math.atan2(Math.sqrt(3) * (g - b), 2 * r - g - b); cs += Math.cos(h); sn += Math.sin(h); }
-  return k > 48 * 48 * 0.85 && Math.hypot(cs, sn) / k > 0.97; } catch { return false; } }
+  // in a tinted black-and-white photo the colour depends only on brightness; in a warm colour photo, same-brightness pixels differ in colour
+  if (!(k > 48 * 48 * 0.85 && Math.hypot(cs, sn) / k > 0.97)) return false; const B = Array.from({ length: 16 }, () => [0, 0, 0, 0, 0]); const px = [];
+  for (let i = 0; i < d.length; i += 4) { const r = d[i], g = d[i + 1], b = d[i + 2], L = (r + g + b) / 3, j = Math.min(15, L >> 4); B[j][0] += r - L; B[j][1] += g - L; B[j][2] += b - L; B[j][3]++; px.push([j, r - L, g - L, b - L]); }
+  let e = 0; for (const [j, a, g, b] of px) { const m = B[j]; e += (a - m[0] / m[3]) ** 2 + (g - m[1] / m[3]) ** 2 + (b - m[2] / m[3]) ** 2; } return Math.sqrt(e / px.length) < 5.2; } catch { return false; } }
 function readLines(rd, g, cropped = false) {
   const out = []; if (cropped === 'none') rd = { ...rd, hem: null, noPerson: true };
   const cc = rd.bw ? null : colourVsListing(rd, g);
@@ -318,7 +321,7 @@ async function readAny() {
       const slip = qs('.slip', out); const took = rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s';
       if ((!rd.colour && !rd.hem && !rd.sleeve) || /no (garment|clothing)|not visible|^none$/i.test(rd.garment || '')) { out.innerHTML = ''; fail('I couldn\'t find any clothing in this photo. Try a photo of someone wearing the outfit.'); speak('I couldn\'t find any clothing in this photo.'); }
       else { if (gname(rd.garment)) qs('h2', slip).textContent = cap(gname(rd.garment)); const gl = parseListing(qs('#listing', view).value); await printLines(slip, [...readLines(rd, gl, cropped), ...(cmpP ? [lineHTML('kept', 'Vs shop photo', 'wait', 'Comparing with the product photo…', '', 'wait')] : [])]); if (mine !== nav) return;
-        const cmp = cmpP ? await cmpP : null; if (mine !== nav) return; if (cmpP) await printLines(slip, [keptLine(cmp, true)]);
+        let cmp = cmpP ? await cmpP : null; if (cmp && bw && cmp.changed) cmp = { ...cmp, changed: cmp.changed.filter(x => x.field !== 'colour') }; if (mine !== nav) return; if (cmpP) await printLines(slip, [keptLine(cmp, true)]);
         qs('.total', slip).innerHTML = '<span>' + took + '</span><span>' + (gl ? 'checked against your listing' : 'no listing to check against') + '</span>' + (cmp ? '<span>' + (cmp.cached ? 'compared earlier (same photos)' : 'compared with the product photo in ' + ((tc - t1) / 1000).toFixed(1) + ' s') + '</span>' : ''); const text = readText(rd, gl, cmpP ? keptText(cmp, true) : '', cropped); wireSpeak(out, text); sayBox.textContent = text; done = true;
         slip.insertAdjacentHTML('beforeend', '<div class="next"><button class="btn ghost" type="button" id="again">Read another photo</button></div>'); qs('#again', slip).onclick = () => { inp.value = ''; qs('#listing', view).value = ''; pinp.value = ''; prodUrl = null; prodp.hidden = true; qs('.fl2', view).textContent = 'Add the product photo'; bw = false; out.innerHTML = ''; sayBox.textContent = ''; consent.checked = false; err.hidden = true; picked.hidden = true; note.hidden = true; url = null; okPerson = false; done = false; qs('.fl', view).textContent = 'Choose or take a photo'; upd(); window.scrollTo(0, 0); inp.click(); };
         qs('h2', slip).focus({ preventScroll: true }); } }

@@ -21,7 +21,7 @@
     if (rd.hem) s.push(rd.hem === 'to the floor' ? 'It reaches the floor.' : 'It ends ' + rd.hem + '.'); if (rd.sleeve) s.push(cap(rd.sleeve) + '.');
     if (cx) { const ch = cx.changed || []; const src = 'the product photo';
       if (!ch.length) s.push('It matches ' + src + ': same colour, print, collar and sleeves.');
-      else s.push((ch.some(x => x.field === 'type') || ch.length >= 3 ? 'This looks like a different garment from ' + src + '. ' : 'Compared with ' + src + ', the try-on changed the ' + and(ch.map(x => FW[x.field] || x.field)) + '. ') + ch.map(x => cap(FW[x.field] || x.field) + ': ' + String(x.shop).toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + String(x.tryon).toLowerCase().replace(/\.$/, '') + ' in the try-on.').join(' ')); }
+      else s.push((ch.some(x => x.field === 'type') || ch.length >= 4 ? 'This looks like a different garment from ' + src + '. ' : 'Compared with ' + src + ', the try-on changed the ' + and(ch.map(x => FW[x.field] || x.field)) + '. ') + ch.map(x => cap(FW[x.field] || x.field) + ': ' + String(x.shop).toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + String(x.tryon).toLowerCase().replace(/\.$/, '') + ' in the try-on.').join(' ')); }
     return s.join(' ');
   }
   for (const box of document.querySelectorAll('[data-hear-tryon]')) {

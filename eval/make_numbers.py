@@ -18,7 +18,7 @@ k = json.load(open('eval/kept/score.json')); k.pop('rows', None)
 a = k['app_two_runs']; r = k['app_runs']
 k['caught_pct'] = round(100 * a['caught'] / (a['caught'] + a['missed']))
 n['kept'] = k
-n['home_kept'] = (f"On {k['n_pairs']} real Clothsy try-ons, two independent AI labellers (Claude agents) both marked {k['agreed_changes_per_run']} changes. In two separate runs the check caught "
+n['home_kept'] = (f"On {k['n_pairs']} real Clothsy try-ons, two AI labellers (Claude agents, each working alone) both marked {k['agreed_changes_per_run']} changes. In two separate runs the check caught "
                   f"{r[0]['caught']} and {r[1]['caught']} of them ({k['caught_pct']}%), with {r[0]['false_flags']} false alarm in {r[0]['unchanged_details']} unchanged details each run.")
 n['home'] = (f"Tested on {t['n']} fashion photos labelled by people: this read-out got {round(t['ours_pct'])}% of lengths and sleeves right. "
              f"A general AI photo description got {round(t['generic_pct'])}%; in {t['generic_no_hem']} of the {t['n']} photos it never said where the garment ends.")
