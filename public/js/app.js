@@ -217,9 +217,9 @@ async function who(gid) {
         byoHTML;
       wireByo(view); } });
 }
-async function shrink(file) {
+async function shrink(file, max = 1280) {
   const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
-  const s = Math.min(1, 1280 / Math.max(bmp.width, bmp.height)); const c = document.createElement('canvas'); c.width = Math.round(bmp.width * s); c.height = Math.round(bmp.height * s);
+  const s = Math.min(1, max / Math.max(bmp.width, bmp.height)); const c = document.createElement('canvas'); c.width = Math.round(bmp.width * s); c.height = Math.round(bmp.height * s);
   c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', 0.9);
 }
 
@@ -285,7 +285,7 @@ async function readAny() {
   const inp = qs('input[type=file]', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view), out = qs('.out', view), picked = qs('.picked', view), note = qs('.note', view);
   let url = null, prodUrl = null, bw = false, cropped = false, okPerson = false, busy = false, done = false; models();
   const pinp = qs('#prod', view), prodp = qs('.prodp', view);
-  pinp.onchange = async () => { const f = pinp.files && pinp.files[0]; if (!f) return; err.hidden = true; try { prodUrl = await shrink(f); } catch { prodUrl = null; prodp.hidden = true; return fail('That product photo could not be read. Try a JPEG or PNG.'); } prodp.hidden = false; qs('img', prodp).src = prodUrl; qs('span', prodp).textContent = f.name; qs('.fl2', view).textContent = 'Change the product photo'; };
+  pinp.onchange = async () => { const f = pinp.files && pinp.files[0]; if (!f) return; err.hidden = true; try { prodUrl = await shrink(f, 1600); } catch { prodUrl = null; prodp.hidden = true; return fail('That product photo could not be read. Try a JPEG or PNG.'); } prodp.hidden = false; qs('img', prodp).src = prodUrl; qs('span', prodp).textContent = f.name; qs('.fl2', view).textContent = 'Change the product photo'; };
   const hint = qs('.hint', view); const upd = () => { go.disabled = busy || !(url && okPerson && consent.checked); go.hidden = done; hint.textContent = busy || done || !go.disabled || !err.hidden ? '' : !url ? 'Choose a photo first.' : !okPerson ? '' : 'Tick the box to say you may use this photo.'; }; consent.onchange = upd; upd();
   const fail = m => { err.textContent = m; err.hidden = false; };
   inp.onchange = async () => {
