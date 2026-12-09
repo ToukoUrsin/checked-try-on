@@ -123,6 +123,8 @@ export function checkPersonPhoto(img) {
   // a long hem can hide the ankles; the heel and toe points still show the feet are in the frame
   if (feet > 0.985 || Math.min(Math.max(v(27), v(29), v(31)), Math.max(v(28), v(30), v(32))) < 0.4) issues.push('your feet are out of the frame');
   if (Math.min(v(11), v(12)) < 0.5) issues.push('your shoulders are hidden');
+  // sitting: the thighs run sideways, so a hem can't be placed on the body
+  { const hy = (lm[23].y + lm[24].y) / 2, ky = (lm[25].y + lm[26].y) / 2, sy = (lm[11].y + lm[12].y) / 2; if (Math.min(v(25), v(26)) > 0.5 && hy > sy && ky - hy < 0.35 * (hy - sy)) issues.push('you seem to be sitting'); }
   const full = issues.length === 0;
   return { ok: true, full, issues, say: full ? 'Good photo: your whole body is in the frame.' : 'I can try this on, but ' + issues.join(' and ') + ', so I can\'t tell where a hem lands. Step back so your head and feet are both in the frame.' };
 }

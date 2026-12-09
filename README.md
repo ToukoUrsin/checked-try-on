@@ -27,7 +27,7 @@ OPENAI_API_KEY=... python3 arms.py cases.json img arms.json   # both read-outs
 python3 score_fp.py . > score.json && cd ../.. && python3 eval/make_numbers.py
 ```
 
-Secondary check on real Clothsy output (small, not the headline): on the 17 Clothsy try-ons we hold, the read-out matched two AI labellers (Claude agents, each working alone) on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
+Secondary check on real Clothsy output (small, not the headline): on an earlier set of 17 Clothsy try-ons (not the same set as the 20 below), the read-out matched two AI labellers (Claude agents, each working alone) on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
 
 ## Did the try-on keep the garment?
 
