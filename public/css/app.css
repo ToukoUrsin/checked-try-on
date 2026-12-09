@@ -28,7 +28,7 @@ h1:focus{outline:none}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:8px;z-index:9}.skip:focus{left:8px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,4vw,40px);max-width:1180px;width:100%;margin:0 auto}
 .mark{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:600;letter-spacing:-.01em}
-.live{font:500 13px/1 var(--mono);color:var(--ink-2);display:inline-flex;align-items:center;gap:7px}
+.live{font:500 13px/1 var(--sans);color:var(--ink-2);display:inline-flex;align-items:center;gap:7px}
 .live::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
 .live[data-on="1"]{color:#1f5a2e}
 @media (max-width:440px){.live .long{display:none}}
@@ -45,7 +45,7 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
 .btn.ghost:hover{background:var(--paper)}
 .btn:active{transform:translateY(1px)}
-.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn[disabled]{cursor:not-allowed}.btn.primary[disabled]{background:#dedad5;color:#57534e;border-color:#dedad5}.btn.ghost[disabled]{opacity:.55}
 .btn svg{flex:none}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .back{display:inline-flex;align-items:center;gap:6px;color:var(--ink-2);text-decoration:none;font-size:15px;margin:4px 0 14px;min-height:40px}
@@ -61,7 +61,7 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .proof{margin-top:26px;padding-top:16px;border-top:1px solid var(--rule);max-width:46ch;font-size:15px;color:var(--ink-2)}
 .proof b{font:500 15px var(--mono);color:var(--ink)}
 .home .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-@media (max-width:619px){.home .pair{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:619px){.home .pair{grid-template-columns:minmax(0,1fr)}.home{display:flex;flex-direction:column;gap:0}.home .intro{display:contents}.home h1{order:0}.home .lede{order:1}.home .row:not(.second){order:2}.home .pair{order:3;margin-top:22px}.home .row.second{order:4;margin-top:18px}.home .proof{order:5}.home .row.second .btn{flex:1 1 auto;justify-content:center}}
 @media (min-width:900px){.home{grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr)}.home .intro{position:sticky;top:24px;padding-top:24px}}
 
 /* the pair: try-on plate + slip */
@@ -100,7 +100,7 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .sw>span{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--ink-2)}
 .sw i{width:26px;height:26px;border-radius:5px;box-shadow:inset 0 0 0 1px rgb(22 22 22/.18);display:inline-block}
 .slip .total{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-top:12px;font:400 12.5px/1.5 var(--mono);color:var(--ink-2);font-variant-numeric:tabular-nums}
-.slip .total span{white-space:nowrap}
+.slip .total span{white-space:normal}
 .slip .say{margin-top:14px}
 .slip .next{margin-top:16px}
 .slip .next .btn{width:100%}
@@ -126,6 +126,9 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .item .im{aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--rule-2);display:grid;place-items:center;padding:10px}
 .item .im img{width:100%;height:100%;object-fit:contain}
 .item b{font-weight:500;font-size:14.5px;line-height:1.3;margin:9px 4px 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.item .im{position:relative}.chip{position:absolute;left:8px;top:8px;font:600 11.5px/1 var(--sans,inherit);font-style:normal;padding:5px 8px;border-radius:999px;background:var(--paper);color:var(--ink-2);box-shadow:0 1px 2px rgb(22 22 22/.08)}.chip.ready{background:var(--ink);color:var(--paper)}
+.item.off{opacity:.55;box-shadow:none;cursor:default}.item.off:hover{transform:none;box-shadow:none}
+@media (max-width:619px){.item b{-webkit-line-clamp:3;min-height:3.9em}}
 .item small{font-size:12.5px;color:var(--ink-2);margin:0 4px 4px}
 
 /* who */

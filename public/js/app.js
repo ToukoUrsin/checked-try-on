@@ -43,7 +43,9 @@ function speakButton(b, text, before) {
 }
 
 // ---------- status pill ----------
-async function status() { const s = await getJSON('/api/status', null); if (!s) return null; liveEl.hidden = false; liveEl.dataset.on = s.live ? '1' : '0'; liveEl.innerHTML = s.live ? 'Live<span class="long"> try-ons on</span>' : '<span class="long">Live try-ons </span>paused'; return s; }
+async function status() { const s = await getJSON('/api/status', null); if (!s) return null; lastStatus = s; liveEl.hidden = false; liveEl.dataset.on = s.live ? '1' : '0'; liveEl.textContent = s.live ? 'Live try-ons on' : 'Try-ons paused'; return s; }
+let lastStatus = null;
+const statusQuick = () => Promise.race([status(), new Promise(ok => setTimeout(() => ok(lastStatus), 3000))]);
 
 // ---------- read-out ----------
 // sleeve classes, coarse: the listing gives one word, the read-out one of seven phrases
@@ -104,25 +106,29 @@ async function home() {
   view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Hear how it fits <span class="a">before you buy.</span></h1>' +
     '<p class="lede">Try a garment on with Clothsy, then hear the try-on read aloud: the colour, where it ends on the body and the sleeves, checked against the shop\'s listing. Made for shoppers who can\'t see the picture.</p>' +
     (ex && rd ? '<div class="row"><button class="btn primary big" type="button" id="hear" aria-pressed="false">' + ICON.speak + 'Hear the example</button></div>' : '') +
-    '<div class="row second"><a class="btn ghost" href="#/pick">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/read">Read me any photo</a></div>' + proof + '</div>' +
+    '<div class="row second"><a class="btn ghost" href="#/pick" id="tryBtn">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/read">Read me any photo</a></div>' + proof + '</div>' +
     (ex && rd ? '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="AI-generated try-on: ' + esc(g.title) + ' on an AI-generated model." fetchpriority="high"><span class="tag">AI-generated try-on</span></div>' +
-      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(garmentHead(g), { total: '<span>saved try-on, made with Clothsy in ' + D.numbers.example.latency_s.toFixed(1) + ' s</span><span>read-out saved with it</span>' }) + '</div>' : '') + '</div>';
+      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(garmentHead(g), { total: '<span>saved try-on · Clothsy · ' + D.numbers.example.latency_s.toFixed(1) + ' s</span><span>read-out saved with it</span>' }) + '</div>' : '') + '</div>';
   if (ex && rd) { const slip = qs('.slip', view); const lines = readLines(rd, g), text = readText(rd, g, 'This is a saved try-on.');
     await printLines(slip, lines); wireSpeak(slip, text);
     // the big button: read it aloud and print the slip again as it is spoken
     speakButton(qs('#hear', view), text, () => { qs('.lines', slip).innerHTML = ''; printLines(slip, lines); }); }
+  const my = nav; status().then(s => { if (my !== nav || !s || s.live) return; const b = qs('#tryBtn', view); if (b) b.innerHTML = 'Saved try-ons' + ICON.arrow; });
 }
 
 async function pick() {
-  const D = await DATA; status();
-  view.innerHTML = '<a class="back" href="#/">' + ICON.back + 'Home</a><div class="head"><h1 tabindex="-1">Pick a garment</h1><p>' + D.garments.length + ' garments from the Smithsonian\'s open collection, free to use (CC0). Pick one to try on.</p></div>' +
-    '<ul class="grid">' + D.garments.map(g => '<li><a class="item" href="#/who/' + g.id + '"><span class="im"><img loading="lazy" src="/catalogue/thumbs/' + g.id + '.jpg" alt=""></span><b>' + esc(g.title) + '</b><small>' + esc(cap(g.garment_type)) + (g.object_date ? ' · ' + esc(g.object_date) : '') + '</small></a></li>').join('') + '</ul>';
+  const D = await DATA; const s = await statusQuick(); const paused = !(s && s.live);
+  const has = g => [...D.saved].some(k => k.endsWith('_' + g.id)); const list = paused ? [...D.garments].sort((a, b) => has(b) - has(a)) : D.garments; const nSaved = D.garments.filter(has).length;
+  const item = g => { const on = !paused || has(g); const tag = paused ? (on ? '<em class="chip ready">Saved try-on</em>' : '<em class="chip">Paused</em>') : ''; const inner = '<span class="im"><img loading="lazy" src="/catalogue/thumbs/' + g.id + '.jpg" alt="">' + tag + '</span><b>' + esc(g.title) + '</b><small>' + esc(cap(g.garment_type)) + (g.object_date ? ' · ' + esc(g.object_date) : '') + '</small>';
+    return '<li>' + (on ? '<a class="item" href="#/who/' + g.id + '">' + inner + '</a>' : '<span class="item off" aria-label="' + esc(g.title) + ', paused">' + inner + '</span>') + '</li>'; };
+  view.innerHTML = '<a class="back" href="#/">' + ICON.back + 'Home</a><div class="head"><h1 tabindex="-1">Pick a garment</h1><p>' + D.garments.length + ' garments from the Smithsonian\'s open collection, free to use (CC0). ' + (paused ? nSaved + ' have a saved try-on you can hear now; the other ' + (D.garments.length - nSaved) + ' come back when live try-ons resume.' : 'Pick one to try on.') + '</p></div>' +
+    '<ul class="grid">' + list.map(item).join('') + '</ul>';
 }
 
 let myPhoto = null; // {url, check}, kept in memory only
 async function who(gid) {
   const D = await DATA; const g = D.G[gid]; if (!g) return notFound();
-  const st = status(); models(); // start loading the photo check while the visitor chooses
+  const st = Promise.resolve(await statusQuick()); models(); // start loading the photo check while the visitor chooses
   view.innerHTML = '<a class="back" href="#/pick">' + ICON.back + 'All garments</a>' +
     '<div class="chosen"><img src="/catalogue/thumbs/' + g.id + '.jpg" alt=""><div><b>' + esc(g.title) + '</b><small>' + credit(g) + '</small></div></div>' +
     '<div class="head" style="margin-top:22px"><h1 tabindex="-1">Who should wear it?</h1></div>' +
@@ -134,7 +140,7 @@ async function who(gid) {
     '<label class="check"><input type="checkbox" id="consent"> <span>This is a photo of me, I am 18 or over, and I agree to send it to Clothsy to make the try-on.</span></label>' +
     '<button class="btn primary" type="button" id="go" disabled>Try it on' + ICON.arrow + '</button><p class="err" hidden></p></div></section></div>';
   const drawModels = live => { qs('.models', view).innerHTML = [...D.people].sort((a, b) => D.saved.has(b.id + '_' + g.id) - D.saved.has(a.id + '_' + g.id)).map(p => { const s = D.saved.has(p.id + '_' + g.id); const inner = '<img loading="lazy" src="/catalogue/thumbs/' + p.id + '.jpg" alt=""><span><em' + (s ? ' class="ready"' : '') + '>' + (s ? 'Ready' : live ? 'Live · 20 s' : 'Paused') + '</em><br>' + esc(modelLabel(p)) + '</span>'; return '<li>' + (s || live ? '<a href="#/r/' + g.id + '/' + p.id + '" aria-label="' + esc(modelLabel(p)) + (s ? ', saved try-on' : ', live try-on') + '">' + inner + '</a>' : '<span class="off" aria-label="' + esc(modelLabel(p)) + ', paused">' + inner + '</span>') + '</li>'; }).join(''); };
-  drawModels(true);
+  drawModels(!!(lastStatus && lastStatus.live));
   const inp = qs('input[type=file]', view), pv = qs('.preview', view), note = qs('.note', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view);
   let ok = false; const upd = () => go.disabled = !(ok && consent.checked);
   consent.onchange = upd;
@@ -164,8 +170,8 @@ let nav = 0;
 async function result(gid, pid) {
   const my = ++nav; const D = await DATA; const g = D.G[gid]; const p = pid === 'me' ? null : D.P[pid];
   if (!g || (pid !== 'me' && !p)) return notFound();
-  if (pid === 'me' && !myPhoto) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Back</a><div class="head"><h1 tabindex="-1">Choose your photo again</h1><p>Your photo is kept only while this page is open, so it is gone after a reload.</p></div><a class="btn primary" href="#/who/' + g.id + '">Choose a photo</a>'; return; }
-  if (!(p && D.saved.has(p.id + '_' + g.id))) { const s = await status(); if (my !== nav) return; if (s && !s.live) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="head"><h1 tabindex="-1">Live try-ons are paused</h1></div><div class="stop"><p>This try-on isn\'t saved, and the demo\'s live try-ons are paused right now, so nothing was sent.</p><div class="row"><a class="btn primary" href="#/who/' + g.id + '">See the saved ones</a><a class="btn ghost" href="#/read">Read me any photo</a></div></div>'; return; } }
+  if (pid === 'me' && !myPhoto && !(lastStatus && !lastStatus.live)) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Back</a><div class="head"><h1 tabindex="-1">Choose your photo again</h1><p>Your photo is kept only while this page is open, so it is gone after a reload.</p></div><a class="btn primary" href="#/who/' + g.id + '">Choose a photo</a>'; return; }
+  if (!(p && D.saved.has(p.id + '_' + g.id))) { const s = await statusQuick(); if (my !== nav) return; if (s && !s.live) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="head"><h1 tabindex="-1">Live try-ons are paused</h1></div><div class="stop"><p>' + (p ? 'This try-on isn\'t saved, and the demo\'s live try-ons are paused right now, so nothing was sent.' : 'Live try-ons are paused right now, so your own photo can\'t be tried on today. Nothing was sent.') + '</p><div class="row"><a class="btn primary" href="#/who/' + g.id + '">See the saved ones</a><a class="btn ghost" href="#/read">Read me any photo</a></div></div>'; return; } }
   view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="result"><h1 tabindex="-1">' + esc(cap(g.garment_type)) + (p ? ' on an AI-generated model' : ' on you') + '</h1>' +
     '<div class="pair"><figure class="plate"><div class="pic"><div class="wait-art" role="status"><div><b>0 s</b><span class="w">Sending to Clothsy…</span></div></div></div><figcaption>' + (p ? 'Model: AI-generated (' + esc(modelLabel(p)) + ').' : 'Your photo is used only for this try-on.') + '</figcaption></figure>' +
     slipHTML(garmentHead(g), { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: waitLines() }) + '</div></div>';
@@ -214,11 +220,11 @@ async function readAny() {
     '<label class="check"><input type="checkbox" id="consent"> <span>I may use this photo, and anyone in it is me or agreed to it and is 18 or over. It is sent to an AI model to be read and is not kept by this site.</span></label>' +
     '<button class="btn primary" type="button" id="go" disabled>Read it' + ICON.arrow + '</button><p class="err" role="alert" hidden></p></div><div class="out" aria-live="off"></div>';
   const inp = qs('input[type=file]', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view), out = qs('.out', view), picked = qs('.picked', view), note = qs('.note', view);
-  let url = null, cropped = false, okPerson = false, busy = false; models();
-  const upd = () => go.disabled = busy || !(url && okPerson && consent.checked); consent.onchange = upd;
+  let url = null, cropped = false, okPerson = false, busy = false, done = false; models();
+  const upd = () => { go.disabled = busy || !(url && okPerson && consent.checked); go.hidden = done; }; consent.onchange = upd;
   const fail = m => { err.textContent = m; err.hidden = false; };
   inp.onchange = async () => {
-    const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; note.hidden = true; out.innerHTML = ''; window.speechSynthesis && speechSynthesis.cancel(); okPerson = false; url = null; upd();
+    const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; note.hidden = true; out.innerHTML = ''; done = false; window.speechSynthesis && speechSynthesis.cancel(); okPerson = false; url = null; upd();
     try { url = await shrink(f); } catch { picked.hidden = true; return fail('That file could not be read as a photo. Try a JPEG or PNG.'); }
     picked.hidden = false; qs('img', picked).src = url; qs('span', picked).textContent = f.name; qs('.fl', view).textContent = 'Choose another photo';
     note.hidden = false; note.className = 'note'; note.textContent = 'Looking for a person…';
@@ -238,7 +244,9 @@ async function readAny() {
     try { const t1 = performance.now(); const rd = await readPhoto({ photo: url, consent: true }); if (mine !== nav) return;
       const slip = qs('.slip', out); qs('.total', slip).innerHTML = '<span>' + (rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s') + '</span><span>no listing to check against</span>';
       if (!rd.colour && !rd.hem && !rd.sleeve) { out.innerHTML = ''; fail('I could not read an outfit in this photo. Try a clearer photo of one person.'); }
-      else { await printLines(slip, readLines(rd, null, cropped)); const text = readText(rd, null, '', cropped); wireSpeak(out, text); sayBox.textContent = text; qs('h2', slip).focus({ preventScroll: true }); } }
+      else { if (rd.garment) qs('h2', slip).textContent = cap(rd.garment); await printLines(slip, readLines(rd, null, cropped)); const text = readText(rd, null, '', cropped); wireSpeak(out, text); sayBox.textContent = text; done = true;
+        slip.insertAdjacentHTML('beforeend', '<div class="next"><button class="btn ghost" type="button" id="again">Read another photo</button></div>'); qs('#again', slip).onclick = () => { inp.value = ''; out.innerHTML = ''; picked.hidden = true; note.hidden = true; url = null; okPerson = false; done = false; qs('.fl', view).textContent = 'Choose or take a photo'; upd(); window.scrollTo(0, 0); inp.click(); };
+        qs('h2', slip).focus({ preventScroll: true }); } }
     catch (e) { if (mine !== nav) return; out.innerHTML = ''; fail(e.message); speak(e.message); }
     out.removeAttribute('aria-busy'); go.innerHTML = 'Read it' + ICON.arrow; busy = false; upd();
   };
@@ -249,7 +257,8 @@ function notFound() { document.title = 'Not found · Checked Try-On'; view.inner
 // ---------- router ----------
 const TITLES = { '': 'Checked Try-On', pick: 'Pick a garment · Checked Try-On', who: 'Who should wear it? · Checked Try-On', r: 'Your try-on, read aloud · Checked Try-On', read: 'Read me a photo · Checked Try-On' };
 async function route() {
-  if (canSpeak) speechSynthesis.cancel();
+  if (canSpeak) speechSynthesis.cancel(); sayBox.textContent = '';
+  if (location.hash && !location.hash.startsWith('#/')) { if (route.ran) return; history.replaceState(null, '', '#/'); }
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean); nav++;
   document.title = TITLES[parts[0] || ''] || TITLES[''];
   const first = !route.ran; route.ran = true;
