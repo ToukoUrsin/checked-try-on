@@ -82,7 +82,7 @@ function readLines(rd, g, cropped = false) {
 }
 function readText(rd, g, extra = '', cropped = false) {
   const s = [];
-  const what = [rd.colour, rd.garment].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.'); const cc = colourVsListing(rd, g); const lw = cc ? cc.listing.replace(/ \(print\)/, ' print') : ''; if (cc && !cc.agree) s.push('But the listing says ' + lw + ', so the colour may be off.'); else if (cc) s.push(cc.print ? 'It is a print: the listing says ' + lw + '.' : 'The listing says ' + lw + ' too.');
+  const what = [rd.colour, rd.garment].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.'); const cc = colourVsListing(rd, g); const lw = cc ? cc.listing.replace(/ \(print\)/, ' print') : ''; if (cc && !cc.agree) s.push('But the listing says ' + lw + ', so the colour may be off.'); else if (cc) s.push(cc.print ? 'It is a print: the listing says ' + lw + '.' : lw.toLowerCase() === String(rd.colour).toLowerCase() ? 'Same colour as the listing.' : 'The listing calls it ' + lw + '.');
   s.push(!rd.hem ? 'I can\'t tell where it ends in this picture.' : cropped ? 'The feet are out of the picture, so the length is a guess: it may end ' + rd.hem + '.' : 'It ends ' + rd.hem + '.');
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
   if (rd.sleeve) s.push(cap(rd.sleeve) + (c ? (c.agree ? ', as the listing says.' : '. But the listing says ' + c.listing + ', so the try-on may have changed them.') : '.'));
