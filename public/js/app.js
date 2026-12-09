@@ -88,12 +88,14 @@ const FW = { colour: 'colour', pattern: 'print or surface', collar: 'collar', sl
 const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
 function keptLine(c) {
   if (!c) return lineHTML('kept', 'Vs shop photo', 'unsure', 'I could not compare it with the shop photo.', '', 'flag');
+  if (c.changed.some(x => x.field === 'type')) return lineHTML('kept', 'Vs shop photo', 'flag', 'Looks like a different garment', c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
   if (!c.changed.length) return lineHTML('kept', 'Vs shop photo', 'ok', 'Nothing changed', 'colour, print, collar and sleeves match the shop photo');
   return lineHTML('kept', 'Vs shop photo', 'flag', 'Changed the ' + esc(andList(c.changed.map(x => FW[x.field] || x.field))), c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
 }
 function keptText(c, mine = false) {
   if (!c) return '';
   const src = mine ? 'the product photo' : 'the shop photo', it = mine ? 'your photo' : 'the try-on';
+  if (c.changed.some(x => x.field === 'type')) return 'This looks like a different garment from ' + src + '. ' + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
   if (!c.changed.length) return 'It matches ' + src + ': same colour, print, collar and sleeves.';
   return 'Compared with ' + src + ', ' + (mine ? 'the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + (c.changed.length > 1 ? ' are' : ' is') + ' different. ' : it + ' changed the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + '. ') + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
 }
@@ -102,6 +104,9 @@ async function comparePhoto(body) {
   const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The checker did not answer.'); return j;
 }
 // a black-and-white photo carries no colour: say so instead of guessing grey
+function isBlankImg(im) { try { const c = document.createElement('canvas'); c.width = c.height = 48; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, 48, 48); const d = x.getImageData(0, 0, 48, 48).data; let s = 0, s2 = 0, n = d.length / 4; for (let i = 0; i < d.length; i += 4) { const l = 0.3 * d[i] + 0.59 * d[i + 1] + 0.11 * d[i + 2]; s += l; s2 += l * l; } return Math.sqrt(Math.max(0, s2 / n - (s / n) ** 2)) < 6; } catch { return false; } }
+// the garment name without sleeve words: the Sleeves line says the sleeves, so the heading can't contradict it
+const gname = s => String(s || '').replace(/\b(long|short|half|cap|three[- ]quarter|3\/4|elbow)[- ]sleeved?\b|\bsleeveless\b/gi, '').replace(/\s+/g, ' ').replace(/^[\s,-]+|[\s,-]+$/g, '').trim();
 function isGreyImg(im) { try { const c = document.createElement('canvas'); c.width = c.height = 48; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, 48, 48); const d = x.getImageData(0, 0, 48, 48).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (Math.max(d[i], d[i + 1], d[i + 2]) - Math.min(d[i], d[i + 1], d[i + 2]) > 18) n++; return n < 48 * 48 * 0.03; } catch { return false; } }
 function readLines(rd, g, cropped = false) {
   const out = []; if (cropped === 'none') rd = { ...rd, hem: null, noPerson: true };
@@ -117,7 +122,7 @@ function readLines(rd, g, cropped = false) {
 }
 function readText(rd, g, extra = '', cropped = false) {
   const s = []; if (cropped === 'none') rd = { ...rd, hem: null, noPerson: true };
-  const bw = rd.bw; if (bw) rd = { ...rd, colour: '' }; const what = rd.garment && rd.colour && String(rd.garment).toLowerCase().includes(String(rd.colour).toLowerCase()) ? rd.garment : [rd.colour, rd.garment].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.'); if (bw) s.push('The photo is black and white, so I can\'t tell the colour.'); const cc = colourVsListing(rd, g); const lw = cc ? cc.listing.replace(/ \(print\)/, ' print') : ''; if (cc && !cc.agree) s.push('But the listing says ' + lw + ', so the colour may be off.'); else if (cc) s.push(cc.print ? 'It is a print: the listing says ' + lw + '.' : lw.toLowerCase() === String(rd.colour).toLowerCase() ? 'Same colour as the listing.' : 'That matches the listing, which says ' + lw + '.');
+  const bw = rd.bw; if (bw) rd = { ...rd, colour: '' }; const gn = gname(rd.garment); const what = gn && rd.colour && gn.toLowerCase().includes(String(rd.colour).toLowerCase()) ? gn : [rd.colour, gn].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.'); if (bw) s.push('The photo is black and white, so I can\'t tell the colour.'); const cc = colourVsListing(rd, g); const lw = cc ? cc.listing.replace(/ \(print\)/, ' print') : ''; if (cc && !cc.agree) s.push('But the listing says ' + lw + ', so the colour may be off.'); else if (cc) s.push(cc.print ? 'It is a print: the listing says ' + lw + '.' : lw.toLowerCase() === String(rd.colour).toLowerCase() ? 'Same colour as the listing.' : 'That matches the listing, which says ' + lw + '.');
   const hc = rd.hem && !cropped ? hemVsListing(rd, g) : null;
   s.push(rd.noPerson ? 'No one is wearing it, so I can\'t tell where it would end on you.' : !rd.hem ? 'I can\'t tell where it ends in this picture.' : cropped ? 'The feet are out of the picture, so the length is a guess: it may ' + (rd.hem === 'to the floor' ? 'reach the floor' : 'end ' + rd.hem) + '.' : 'It ' + ends(rd.hem) + (hc ? (hc.agree ? ', as the listing says.' : '. But the listing says ' + hc.listing + ', so the length may be off.') : '.'));
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
@@ -293,7 +298,7 @@ async function readAny() {
     try { url = await shrink(f); } catch { picked.hidden = true; return fail('That file could not be read as a photo. Try a JPEG or PNG.'); }
     picked.hidden = false; qs('img', picked).src = url; qs('span', picked).textContent = f.name; qs('.fl', view).textContent = 'Choose another photo';
     note.hidden = false; note.className = 'note'; note.textContent = 'Looking for a person…';
-    try { const li = await loadImg(url); bw = isGreyImg(li); const m = await models(); const c = m.checkPersonPhoto(li);
+    try { const li = await loadImg(url); if (isBlankImg(li)) { url = null; okPerson = false; note.hidden = true; picked.hidden = true; upd(); return fail('This photo looks blank, so there is nothing to read. Try a photo of someone wearing the outfit.'); } bw = isGreyImg(li); const m = await models(); const c = m.checkPersonPhoto(li);
       okPerson = true; const none = !c.ok && c.code === 'NO_PERSON'; cropped = none ? 'none' : (c.issues ? c.issues.some(x => /feet/.test(x)) : false);
       note.textContent = none ? 'I could not find a person wearing this, so I can only say the colour and sleeves, and may get them wrong. You can still try.' : c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? 'The feet are out of the picture, so the length will be a guess.' : 'A person in full view. Ready.'; if (bw) note.textContent += ' The photo is black and white, so I can\'t say the colour.'; note.classList.toggle('bad', none);
     } catch { okPerson = true; note.hidden = true; }
@@ -306,10 +311,10 @@ async function readAny() {
     const im = qs('img', out); im.onload = () => qs('.plate', out).style.setProperty('--ar', im.naturalWidth + '/' + im.naturalHeight); im.src = url;
     qs('.slip', out).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     try { const t1 = performance.now(); let tc = 0; const cmpP = prodUrl ? comparePhoto({ photo: url, product: prodUrl, consent: true }).then(c => { tc = performance.now(); return c; }, () => null) : null;
-      const rd0 = await readPhoto({ photo: url, consent: true }); if (mine !== nav) return; const rd = bw ? { ...rd0, bw: true } : rd0;
+      const rd0 = await readPhoto({ photo: url, consent: true, noperson: cropped === 'none' }); if (mine !== nav) return; const rd = bw ? { ...rd0, bw: true } : rd0;
       const slip = qs('.slip', out); const took = rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s';
       if ((!rd.colour && !rd.hem && !rd.sleeve) || /no (garment|clothing)|not visible|^none$/i.test(rd.garment || '')) { out.innerHTML = ''; fail('I couldn\'t find any clothing in this photo. Try a photo of someone wearing the outfit.'); speak('I couldn\'t find any clothing in this photo.'); }
-      else { if (rd.garment) qs('h2', slip).textContent = cap(rd.garment); const gl = parseListing(qs('#listing', view).value); await printLines(slip, [...readLines(rd, gl, cropped), ...(cmpP ? [lineHTML('kept', 'Vs shop photo', 'wait', 'Comparing with the product photo…', '', 'wait')] : [])]); if (mine !== nav) return;
+      else { if (gname(rd.garment)) qs('h2', slip).textContent = cap(gname(rd.garment)); const gl = parseListing(qs('#listing', view).value); await printLines(slip, [...readLines(rd, gl, cropped), ...(cmpP ? [lineHTML('kept', 'Vs shop photo', 'wait', 'Comparing with the product photo…', '', 'wait')] : [])]); if (mine !== nav) return;
         const cmp = cmpP ? await cmpP : null; if (mine !== nav) return; if (cmpP) await printLines(slip, [keptLine(cmp)]);
         qs('.total', slip).innerHTML = '<span>' + took + '</span><span>' + (gl ? 'checked against your listing' : 'no listing to check against') + '</span>' + (cmp ? '<span>' + (cmp.cached ? 'compared earlier (same photos)' : 'compared with the product photo in ' + ((tc - t1) / 1000).toFixed(1) + ' s') + '</span>' : ''); const text = readText(rd, gl, cmpP ? keptText(cmp, true) : '', cropped); wireSpeak(out, text); sayBox.textContent = text; done = true;
         slip.insertAdjacentHTML('beforeend', '<div class="next"><button class="btn ghost" type="button" id="again">Read another photo</button></div>'); qs('#again', slip).onclick = () => { inp.value = ''; qs('#listing', view).value = ''; pinp.value = ''; prodUrl = null; prodp.hidden = true; qs('.fl2', view).textContent = 'Add the product photo'; bw = false; out.innerHTML = ''; sayBox.textContent = ''; consent.checked = false; err.hidden = true; picked.hidden = true; note.hidden = true; url = null; okPerson = false; done = false; qs('.fl', view).textContent = 'Choose or take a photo'; upd(); window.scrollTo(0, 0); inp.click(); };

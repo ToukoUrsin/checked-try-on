@@ -37,14 +37,15 @@ const readIp = new Map(); let readDay = { d: day(), n: 0 };
 function readAllowed(ip) { if (readDay.d !== day()) { readDay = { d: day(), n: 0 }; readIp.clear(); } return readDay.n < READ_DAY_CAP && (readIp.get(ip) || 0) < READ_PER_IP_DAY; }
 function readBump(ip) { readDay.n++; readIp.set(ip, (readIp.get(ip) || 0) + 1); }
 const readCache = new Map(); // sha -> reading
-async function readOut(buf) {
-  const h = crypto.createHash('sha256').update(buf).digest('hex'); if (readCache.has(h)) return { ...readCache.get(h), cached: true };
+async function readOut(buf, noperson = false) {
+  const h = crypto.createHash('sha256').update(buf).update(noperson ? 'np' : '').digest('hex'); if (readCache.has(h)) return { ...readCache.get(h), cached: true };
   const t0 = Date.now(); let r, tries = 0;
-  const bodyJ = { model: READ.model, messages: [{ role: 'user', content: [{ type: 'text', text: READ.prompt }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + buf.toString('base64') } }] }], max_tokens: READ.max_tokens, response_format: { type: 'json_object' } };
+  const bodyJ = { model: READ.model, messages: [{ role: 'user', content: [{ type: 'text', text: READ.prompt + (noperson ? ' Also add key "clothing": true if a garment is clearly visible (worn or laid flat), false if the photo shows no garment (blank, noise, scenery, an object).' : '') }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + buf.toString('base64') } }] }], max_tokens: READ.max_tokens, response_format: { type: 'json_object' } };
   while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 2000 * tries)); }
   if (!r.ok) throw new Error('reader ' + r.status);
   let j = {}; try { j = JSON.parse((await r.json()).choices[0].message.content); } catch { }
   const clean = v => { const s = String(v || '').trim(); return /^(unknown|not visible|none|n\/a|unclear|no garment|-)$/i.test(s) ? '' : s; };
+  if (noperson && j.clothing === false) { const out = { garment: 'no garment', colour: '', hem: null, sleeve: null, ms: Date.now() - t0 }; readCache.set(h, out); return out; }
   const out = { garment: clean(j.garment).slice(0, 60), colour: clean(j.colour).replace(/\bgray\b/g, 'grey').replace(/\bGray\b/g, 'Grey').slice(0, 40), hem: READ.hem.includes(j.hem) ? j.hem : null, sleeve: READ.sleeve.includes(j.sleeve) ? j.sleeve : null, ms: Date.now() - t0 };
   readCache.set(h, out); if (readCache.size > 500) readCache.delete(readCache.keys().next().value); return out;
 }
@@ -137,7 +138,7 @@ http.createServer(async (req, res) => {
       if (!RELAY_TOKEN) return send(res, 503, { error: 'Reading is switched off on this server.' });
       if (!readAllowed(ip)) return send(res, 429, { error: 'This demo reads ' + READ_PER_IP_DAY + ' photos per visitor per day. Saved results still work.' });
       readBump(ip);
-      try { return send(res, 200, await readOut(buf)); } catch (e) { return send(res, 502, { error: 'The reader did not answer. Try again in a minute.' }); }
+      try { return send(res, 200, await readOut(buf, j.noperson === true)); } catch (e) { return send(res, 502, { error: 'The reader did not answer. Try again in a minute.' }); }
     }
     if (p === '/api/compare' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); let prod, tbuf;
