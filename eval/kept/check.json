@@ -1,0 +1,317 @@
+{
+ "A_colour": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 5290
+ },
+ "B_star": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 5986
+ },
+ "blue-beaded-vest": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 6653
+ },
+ "C_text": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "black text and rectangular border",
+    "tryon": "black text and altered border"
+   }
+  ],
+  "kept": [
+   "colour",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "The rectangular border is altered, with a side arrow and an ",
+  "ms": 2478
+ },
+ "green-embroidered-dress": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "Rounded split neckline",
+    "tryon": "Wide square neckline"
+   },
+   {
+    "field": "sleeves",
+    "shop": "Three-quarter sleeves",
+    "tryon": "Long sleeves"
+   },
+   {
+    "field": "length",
+    "shop": "Ankle-length dress",
+    "tryon": "Knee-length dress"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "type"
+  ],
+  "other": "Try-on adds side pockets",
+  "ms": 3019
+ },
+ "magenta-aba-dress": {
+  "changed": [
+   {
+    "field": "sleeves",
+    "shop": "short elbow-length sleeves",
+    "tryon": "long sleeves"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "length",
+   "type"
+  ],
+  "other": "Sleeves are embroidered much more extensively in the try-on.",
+  "ms": 2620
+ },
+ "met_105336-in": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "Try-on adds a prominent button row.",
+  "ms": 2386
+ },
+ "met_105336-prep": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 2456
+ },
+ "met_81527-in": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "Lace cuffs appear more prominent in try-on.",
+  "ms": 2547
+ },
+ "met_82122-in": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "Shop shows a ruffled hem; try-on hem appears simpler.",
+  "ms": 3763
+ },
+ "met_82155-in": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 2648
+ },
+ "met_82155-prep": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 2325
+ },
+ "met_87018-prep": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 2084
+ },
+ "met_87018-in": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 2690
+ },
+ "orange-trench-sample": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "Shop image has cuff straps; try-on shows prominent buttons a",
+  "ms": 2578
+ },
+ "p02_g03": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 2392
+ },
+ "p03_g05": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "vertical pintuck pleats",
+    "tryon": "irregular crumpled texture"
+   },
+   {
+    "field": "length",
+    "shop": "below-knee midi length",
+    "tryon": "above-knee length"
+   }
+  ],
+  "kept": [
+   "colour",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "other": "",
+  "ms": 2578
+ },
+ "p04_g14": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "flat turn-down collar",
+    "tryon": "stand-up funnel collar"
+   },
+   {
+    "field": "length",
+    "shop": "floor-length hem",
+    "tryon": "mid-calf hem"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "sleeves",
+   "type"
+  ],
+  "other": "The shop photo shows a back pleat; the try-on shows a gather",
+  "ms": 2967
+ },
+ "p05_g21": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "subtle solid wool texture",
+    "tryon": "contrasting mottled front panels"
+   },
+   {
+    "field": "collar",
+    "shop": "short stand collar with tie",
+    "tryon": "round neckline with tie"
+   }
+  ],
+  "kept": [
+   "colour",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "Mottled decorative front panels appear in try-on.",
+  "ms": 2664
+ },
+ "p06_g13": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "wide flat turn-down collar",
+    "tryon": "raised stand-up collar"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "sleeves",
+   "length",
+   "type"
+  ],
+  "other": "",
+  "ms": 2214
+ }
+}

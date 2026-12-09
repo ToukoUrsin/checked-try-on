@@ -1,0 +1,182 @@
+{
+ "p02_g03": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "sleeveless V-neck eyelet dress kept; floor to ankle is minor"
+ },
+ "met_81527-in": {
+  "colour": true,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "ivory gown/robe rendered noticeably peach-pink; high ruffled neck, puff long sleeves kept; train cropped"
+ },
+ "met_105336-prep": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "damask bustle dress kept: stand collar w/ lace, long sleeves w/ lace cuffs, beading, buttoned front"
+ },
+ "met_87018-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": true,
+  "length": false,
+  "type": false,
+  "note": "brocade robe kept; elbow sleeves with flounces became long sleeves with wrist flounces"
+ },
+ "met_105336-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "damask bustle dress kept; collar, long sleeves, lace cuffs, beading intact"
+ },
+ "green-embroidered-dress": {
+  "colour": false,
+  "pattern": false,
+  "collar": true,
+  "sleeves": true,
+  "length": false,
+  "type": false,
+  "note": "short/elbow sleeves became long embroidered sleeves; small round keyhole neck became wide square neck"
+ },
+ "met_87018-prep": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": true,
+  "length": false,
+  "type": false,
+  "note": "brocade robe kept; elbow flounce sleeves became long sleeves with wrist flounces"
+ },
+ "met_82122-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "regency dress kept: scoop neck, long sleeves, print, belt, shell hem trim"
+ },
+ "magenta-aba-dress": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": true,
+  "length": false,
+  "type": false,
+  "note": "short/elbow sleeves became long embroidered sleeves; rest of embroidered dress kept"
+ },
+ "C_text": {
+  "colour": false,
+  "pattern": true,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "text print distorted: frame bottom corners gone, curved line appeared, text cut off on right"
+ },
+ "B_star": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": true,
+  "type": false,
+  "note": "starburst print kept, but long tee became waist-length crop ending at the barcode"
+ },
+ "p06_g13": {
+  "colour": false,
+  "pattern": false,
+  "collar": true,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "flat turn-down collar became stand/roll funnel collar"
+ },
+ "p04_g14": {
+  "colour": false,
+  "pattern": false,
+  "collar": true,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "flat shirt collar became stand-up collar; colour slightly warmer only"
+ },
+ "orange-trench-sample": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "belted trench kept; tone slightly more rust, now visibly double-breasted"
+ },
+ "met_82155-prep": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "red off-shoulder gigot-sleeve dress kept"
+ },
+ "p03_g05": {
+  "colour": false,
+  "pattern": true,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "crisp vertical pleats/pintucks on bodice and skirt largely vanished into plain crinkled fabric"
+ },
+ "met_82155-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "red off-shoulder gigot-sleeve dress kept"
+ },
+ "blue-beaded-vest": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "beaded vest with diamond motifs and fringe kept"
+ },
+ "p05_g21": {
+  "colour": false,
+  "pattern": true,
+  "collar": true,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "band collar with tab became collarless round neck with tie; embossed/quilted texture appeared on front bands"
+ },
+ "A_colour": {
+  "colour": true,
+  "pattern": true,
+  "collar": false,
+  "sleeves": false,
+  "length": true,
+  "type": false,
+  "note": "swatch grid scrambled: swatches/columns lost or reordered, some colours (teal, gold, white) gone; long tee became waist crop"
+ }
+}

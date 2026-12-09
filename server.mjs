@@ -9,6 +9,7 @@ const PER_IP_DAY = +(process.env.PER_IP_DAY || 4);       // live try-ons per vis
 const DAY_CAP = +(process.env.DAY_CAP || 25);            // live try-ons per day in total
 const RELAY = 'https://hk-llm-relay.fly.dev/v1/chat/completions'; const RELAY_TOKEN = process.env.RELAY_TOKEN || '';
 const READ = JSON.parse(fs.readFileSync(path.resolve('read_prompt.json'), 'utf8'));   // the exact prompt the test in eval/fp scored
+const CMP = JSON.parse(fs.readFileSync(path.resolve('compare_prompt.json'), 'utf8'));   // try-on vs shop photo
 const READ_PER_IP_DAY = +(process.env.READ_PER_IP_DAY || 20), READ_DAY_CAP = +(process.env.READ_DAY_CAP || 300);
 const TMP = '/tmp/checked'; fs.mkdirSync(TMP, { recursive: true });
 const GARMENTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/garments.json'), 'utf8'));
@@ -46,6 +47,22 @@ async function readOut(buf) {
   const clean = v => { const s = String(v || '').trim(); return /^(unknown|not visible|none|n\/a|unclear|no garment|-)$/i.test(s) ? '' : s; };
   const out = { garment: clean(j.garment).slice(0, 60), colour: clean(j.colour).replace(/\bgray\b/g, 'grey').replace(/\bGray\b/g, 'Grey').slice(0, 40), hem: READ.hem.includes(j.hem) ? j.hem : null, sleeve: READ.sleeve.includes(j.sleeve) ? j.sleeve : null, ms: Date.now() - t0 };
   readCache.set(h, out); if (readCache.size > 500) readCache.delete(readCache.keys().next().value); return out;
+}
+// did the try-on keep the garment? one vision call with the shop photo and the try-on; returns only the fields it changed
+const cmpCache = new Map();
+async function compareOut(prod, tryon) {
+  const h = crypto.createHash('sha256').update(prod).update(tryon).digest('hex'); if (cmpCache.has(h)) return { ...cmpCache.get(h), cached: true };
+  const t0 = Date.now(); let r, tries = 0; const img = b => ({ type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + b.toString('base64') } });
+  const bodyJ = { model: CMP.model, messages: [{ role: 'user', content: [{ type: 'text', text: CMP.prompt }, img(prod), img(tryon)] }], max_tokens: CMP.max_tokens, response_format: { type: 'json_object' } };
+  while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 3 || (r.status < 500 && r.status !== 429)) break; await new Promise(ok => setTimeout(ok, (r.status === 429 ? 8000 : 2000) * tries)); }
+  if (!r.ok) throw new Error('compare ' + r.status);
+  let j = {}; try { j = JSON.parse((await r.json()).choices[0].message.content); } catch { }
+  const s = v => String(v || '').replace(/[<>]/g, '').trim().slice(0, 60);
+  const changed = [], kept = [];
+  for (const f of CMP.fields) { const x = j[f]; if (!x || typeof x !== 'object') continue; if (x.same === false && s(x.shop) && !/not visible/i.test(x.shop)) changed.push({ field: f, shop: s(x.shop), tryon: s(x.tryon) }); else kept.push(f); }
+  let other = s(j.other).slice(0, 120); if (/consistent|unchanged|no (clear |other )?change|^none\.?$|same/i.test(other)) other = '';
+  const out = { changed, kept, other, ms: Date.now() - t0 };
+  cmpCache.set(h, out); if (cmpCache.size > 300) cmpCache.delete(cmpCache.keys().next().value); return out;
 }
 function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < DAY_CAP && (ipCount.get(ip) || 0) < PER_IP_DAY; }
 async function pump() {
@@ -120,6 +137,19 @@ http.createServer(async (req, res) => {
       if (!readAllowed(ip)) return send(res, 429, { error: 'This demo reads ' + READ_PER_IP_DAY + ' photos per visitor per day. Saved results still work.' });
       readBump(ip);
       try { return send(res, 200, await readOut(buf)); } catch (e) { return send(res, 502, { error: 'The reader did not answer. Try again in a minute.' }); }
+    }
+    if (p === '/api/compare' && req.method === 'POST') {
+      const j = JSON.parse((await body(req)).toString()); let prod, tbuf;
+      const img64 = d => { const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(d || ''); return m ? Buffer.from(m[2], 'base64') : null; };
+      if (j.saved) { const id = String(j.saved); if (!/^p\d+_g\d+$/.test(id)) return send(res, 400, { error: 'Unknown try-on.' }); const g = G[id.split('_')[1]];
+        const f = [path.join(ROOT, 'catalogue/tryons', id + '.jpg'), path.join(TMP, 'saved', id + '.jpg')].find(x => fs.existsSync(x)); if (!f || !g) return send(res, 404, { error: 'That try-on is not saved.' }); tbuf = fs.readFileSync(f); prod = fs.readFileSync(path.join(ROOT, 'catalogue', g.file)); }
+      else if (j.job) { const jb = jobs.get(String(j.job)); const f = jb && jb.status === 'success' && path.join(TMP, jb.id + '.jpg'); const g = jb && G[jb.garmentId]; if (!f || !fs.existsSync(f) || !g) return send(res, 404, { error: 'That try-on is no longer here. Make it again.' }); tbuf = fs.readFileSync(f); prod = fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))); }
+      else { if (j.consent !== true) return send(res, 400, { error: 'Please confirm you may use these photos.' }); tbuf = img64(j.photo); prod = img64(j.product); if (!tbuf || !prod) return send(res, 400, { error: 'Please send two JPEG or PNG photos.' }); if (tbuf.length > 4e6 || prod.length > 4e6) return send(res, 400, { error: 'Each photo must be under 4 MB.' }); }
+      const ip = ipOf(req);
+      if (!RELAY_TOKEN) return send(res, 503, { error: 'Checking is switched off on this server.' });
+      if (!readAllowed(ip)) return send(res, 429, { error: 'This demo checks ' + READ_PER_IP_DAY + ' photos per visitor per day.' });
+      readBump(ip);
+      try { return send(res, 200, await compareOut(prod, tbuf)); } catch (e) { return send(res, 502, { error: 'The checker did not answer. Try again in a minute.' }); }
     }
     if (p === '/api/key-check' && req.method === 'POST') { const j = JSON.parse((await body(req, 4000)).toString()); const uk = String(j.apiKey || '').trim(); if (!KEY_RE.test(uk)) return send(res, 400, { error: 'That does not look like a Clothsy API key.' }); const ip = ipOf(req); if (!byoAllowed(ip, 20)) return send(res, 429, { error: 'Too many key checks today.' }); byoBump(ip); const kc = await creditsOf(uk); if (kc == null) return send(res, 401, { error: 'Clothsy did not accept that key.' }); return send(res, 200, { ok: true, credits: kc }); }
     if (p.startsWith('/api/job/')) { const j = jobs.get(p.slice(9)); if (!j) return send(res, 404, { error: 'Unknown job.' }); return send(res, 200, { status: j.status, url: j.url, latency: j.latency, error: j.error, position: j.status === 'queued' ? queue.indexOf(j) + 1 : 0 }); }

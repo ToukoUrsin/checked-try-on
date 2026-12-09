@@ -1,0 +1,86 @@
+{
+ "p02_g03": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "other": "",
+  "saved": true
+ },
+ "p03_g05": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "vertical pintuck pleats",
+    "tryon": "irregular crumpled texture"
+   }
+  ],
+  "kept": [
+   "colour",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "other": "",
+  "saved": true
+ },
+ "p04_g14": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "flat turn-down collar",
+    "tryon": "stand-up funnel collar"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "sleeves",
+   "type"
+  ],
+  "other": "The shop photo shows a back pleat; the try-on shows a gather",
+  "saved": true
+ },
+ "p05_g21": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "subtle solid wool texture",
+    "tryon": "contrasting mottled front panels"
+   },
+   {
+    "field": "collar",
+    "shop": "short stand collar with tie",
+    "tryon": "round neckline with tie"
+   }
+  ],
+  "kept": [
+   "colour",
+   "sleeves",
+   "type"
+  ],
+  "other": "Mottled decorative front panels appear in try-on.",
+  "saved": true
+ },
+ "p06_g13": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "wide flat turn-down collar",
+    "tryon": "raised stand-up collar"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "sleeves",
+   "type"
+  ],
+  "other": "",
+  "saved": true
+ }
+}

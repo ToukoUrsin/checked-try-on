@@ -181,3 +181,4 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .after{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
 
 .listing{display:grid;gap:6px;font-size:15px;color:var(--ink)}.listing>span{font-weight:600}.listing small{color:var(--ink-2);font-weight:400;font-size:14px}.listing textarea{min-height:64px;border:1px solid var(--rule);border-radius:12px;padding:12px 14px;font:400 16px/1.4 var(--sans);background:var(--paper);color:var(--ink);resize:vertical}.listing textarea:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.inset{position:absolute;right:10px;bottom:10px;width:22%;min-width:64px;max-width:120px;background:#fff;border-radius:8px;padding:4px 4px 6px;box-shadow:0 2px 8px rgb(22 22 22/.18);display:grid;gap:4px;text-align:center}.plate .pic .inset img{width:100%;height:auto;aspect-ratio:316/480;object-fit:cover;border-radius:5px;display:block}.inset span{font:500 11px/1.1 var(--sans);color:var(--ink)}

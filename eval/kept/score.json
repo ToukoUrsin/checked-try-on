@@ -1,0 +1,159 @@
+{
+ "length_flags": 3,
+ "length_flags_both_labellers_said_unchanged": 3,
+ "n_pairs": 20,
+ "fields": [
+  "colour",
+  "pattern",
+  "collar",
+  "sleeves",
+  "type"
+ ],
+ "agreed_changes": 10,
+ "caught": 9,
+ "missed": 1,
+ "false_flags_on_agreed_unchanged": 0,
+ "agreed_unchanged_fields": 86,
+ "pairs_with_agreed_change": 8,
+ "pairs_caught": 7,
+ "pairs_all_unchanged": 9,
+ "pairs_all_unchanged_no_flag": 9,
+ "labeller_field_agreement": 96,
+ "labeller_fields_total": 100,
+ "rows": [
+  {
+   "pair": "A_colour",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "B_star",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "C_text",
+   "labellers_agree_changed": [
+    "pattern"
+   ],
+   "check_flagged": [
+    "pattern"
+   ]
+  },
+  {
+   "pair": "blue-beaded-vest",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "green-embroidered-dress",
+   "labellers_agree_changed": [
+    "collar",
+    "sleeves"
+   ],
+   "check_flagged": [
+    "collar",
+    "sleeves"
+   ]
+  },
+  {
+   "pair": "magenta-aba-dress",
+   "labellers_agree_changed": [
+    "sleeves"
+   ],
+   "check_flagged": [
+    "sleeves"
+   ]
+  },
+  {
+   "pair": "met_105336-in",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "met_105336-prep",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "met_81527-in",
+   "labellers_agree_changed": [
+    "colour"
+   ],
+   "check_flagged": []
+  },
+  {
+   "pair": "met_82122-in",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "met_82155-in",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "met_82155-prep",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "met_87018-in",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "met_87018-prep",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "orange-trench-sample",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "p02_g03",
+   "labellers_agree_changed": [],
+   "check_flagged": []
+  },
+  {
+   "pair": "p03_g05",
+   "labellers_agree_changed": [
+    "pattern"
+   ],
+   "check_flagged": [
+    "pattern"
+   ]
+  },
+  {
+   "pair": "p04_g14",
+   "labellers_agree_changed": [
+    "collar"
+   ],
+   "check_flagged": [
+    "collar"
+   ]
+  },
+  {
+   "pair": "p05_g21",
+   "labellers_agree_changed": [
+    "collar",
+    "pattern"
+   ],
+   "check_flagged": [
+    "collar",
+    "pattern"
+   ]
+  },
+  {
+   "pair": "p06_g13",
+   "labellers_agree_changed": [
+    "collar"
+   ],
+   "check_flagged": [
+    "collar"
+   ]
+  }
+ ]
+}

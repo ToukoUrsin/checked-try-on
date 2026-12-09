@@ -1,6 +1,6 @@
 # Checked Try-On
 
-Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: the colour, where the garment ends on the body and the sleeves, checked against the shop's listing. Built for blind and low-vision shoppers, who can't see a try-on picture.
+Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: the colour, where the garment ends on the body and the sleeves, checked against the shop's listing and against the shop's own product photo, so you hear when the try-on changed the garment. Built for blind and low-vision shoppers, who can't see a try-on picture.
 
 **Live:** https://hk-hackthefashion-global.fly.dev
 
@@ -29,6 +29,16 @@ python3 score_fp.py . > score.json && cd ../.. && python3 eval/make_numbers.py
 
 Secondary check on real Clothsy output (small, not the headline): on the 17 Clothsy try-ons we hold, the read-out matched two blind AI labellers (Claude agents, labelling alone) on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
 
+## Did the try-on keep the garment?
+
+A try-on can quietly change the garment: on our saved red dress Clothsy turned a flat shirt collar into a stand-up collar. A shopper who can't see the picture would never know. So the app also sends the shop's product photo and the try-on to the vision model together (`compare_prompt.json`) and says what changed: colour, print or surface, collar, sleeves, garment type.
+
+Checked on **20 real Clothsy try-ons** (5 in the app, 15 made on Clothsy's sample model photo, which we don't republish): two blind labellers (Claude agents, each alone, never shown the check's output) marked what changed. The check caught **9 of the 10 changes they both saw** and flagged nothing on the **9 try-ons they both called unchanged**. The one miss: an ivory gown rendered peach. The labellers agreed with each other on 96 of 100 field calls.
+
+The prompt also asks about length, but the app does not report it: all 3 length flags in this test were wrong (a garment on a mannequin or laid flat looks longer than on a person). We dropped it after seeing that, so treat "no false alarms" as measured on the same 20 pairs we tuned on. Labels, the check's raw output and the scorer: `eval/kept/` (`python3 eval/kept/score.py`).
+
+In the app: saved try-ons show the check saved with them; live try-ons are checked live; on **Read me any photo** you can add the shop's product photo and the check runs live on your two photos.
+
 ## What we tried first and dropped
 
 We first measured fit and colour with computer vision in the browser (MediaPipe pose + a clothes segmenter, CIEDE2000 colour). On held Clothsy try-ons it lost: the vision model reading the try-on got sleeves right far more often than our measurement, and in blind side-by-sides people did not prefer our colour-corrected try-ons over the raw ones. So the app no longer claims measured colour or fit. The code is still in `public/js/measure.js` and `eval/`; only the photo check (is the whole body in the frame?) is used.
@@ -39,7 +49,8 @@ We first measured fit and colour with computer vision in the browser (MediaPipe 
 2. `server.mjs` (Node 22, no dependencies) sends both images to the Clothsy try-on API and polls the job; starts run one at a time, with retries, a credit floor and per-visitor limits. Keys never reach the browser.
 3. The finished try-on goes to one vision-model call (`read_prompt.json`, the exact prompt that was tested) that returns garment, colour, length and sleeves from fixed word lists.
 4. The app checks the colour and the sleeves against the listing and says so when they differ ("the listing says red on white print, so the colour may be off"), then prints the slip line by line and reads it aloud (speechSynthesis + an aria-live region).
-5. **Read me any photo** does the same for any photo of a person in an outfit, such as a try-on from another shop.
+5. A second call compares the try-on with the shop's product photo (`compare_prompt.json`) and the slip adds a line: "Vs shop photo: changed the collar" with what each photo shows.
+6. **Read me any photo** does the same for any photo of a person in an outfit, such as a try-on from another shop; paste the listing and add the product photo to check against them. Black-and-white photos are detected in the browser and the colour is not guessed.
 
 ## What is real and what is synthetic
 
@@ -50,6 +61,7 @@ We first measured fit and colour with computer vision in the browser (MediaPipe 
 
 - The read-out is a model's reading of a picture, not a tape measure: 1 in 5 facts was wrong in the test.
 - Lengths are guesses when the feet are out of the picture; the app says so.
+- The shop-photo check does not judge length, and was tested on 20 try-ons with AI labellers, not people.
 - Live try-ons are paused: the demo's free Clothsy credits are used up. The 5 saved try-ons (made with Clothsy, read by the same read-out) and "Read me any photo" still work.
 - Anyone with a Clothsy API key can run live try-ons on their own credits: open a garment and use "Have a Clothsy API key?". The key stays in the page's memory, goes to the server only with that visitor's try-ons, and is never stored or logged.
 

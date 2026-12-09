@@ -29,5 +29,29 @@
   "sleeve_right": 15,
   "sleeve_n": 17
  },
+ "kept": {
+  "length_flags": 3,
+  "length_flags_both_labellers_said_unchanged": 3,
+  "n_pairs": 20,
+  "fields": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "agreed_changes": 10,
+  "caught": 9,
+  "missed": 1,
+  "false_flags_on_agreed_unchanged": 0,
+  "agreed_unchanged_fields": 86,
+  "pairs_with_agreed_change": 8,
+  "pairs_caught": 7,
+  "pairs_all_unchanged": 9,
+  "pairs_all_unchanged_no_flag": 9,
+  "labeller_field_agreement": 96,
+  "labeller_fields_total": 100
+ },
+ "home_kept": "Checked on 20 real Clothsy try-ons: it caught 9 of the 10 changes that two blind AI labellers both saw, and flagged nothing on the 9 try-ons they both called unchanged.",
  "home": "Tested on 60 fashion photos labelled by people: this read-out got 79% of lengths and sleeves right. A general AI photo description got 50%; in 27 of the 60 photos it never said where the garment ends."
 }

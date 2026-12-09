@@ -1,0 +1,182 @@
+{
+ "p02_g03": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "eyelet sleeveless V-neck mermaid dress kept; slightly shorter hem only"
+ },
+ "met_81527-in": {
+  "colour": true,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "ivory/cream silk became noticeably peach-blush; collar, puff long sleeves, embroidery kept"
+ },
+ "met_105336-prep": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "damask bustle dress; stand collar, long sleeves with lace cuffs, beading kept"
+ },
+ "met_87018-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "brocade robe a la francaise; square neck, elbow ruffle sleeves kept; hem out of frame"
+ },
+ "met_105336-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "damask bustle dress; lace high collar, long sleeves, beading kept"
+ },
+ "green-embroidered-dress": {
+  "colour": false,
+  "pattern": false,
+  "collar": true,
+  "sleeves": true,
+  "length": false,
+  "type": false,
+  "note": "elbow sleeves became long embroidered sleeves; round slit neck became square neck"
+ },
+ "met_87018-prep": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "brocade robe front; neckline, elbow ruffle sleeves and print kept"
+ },
+ "met_82122-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "regency print dress; scoop neck, long sleeves, ruched trim kept"
+ },
+ "magenta-aba-dress": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": true,
+  "length": false,
+  "type": false,
+  "note": "elbow sleeves became long sleeves; embroidery yoke and round neck kept"
+ },
+ "C_text": {
+  "colour": false,
+  "pattern": true,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "text print distorted: letters garbled, frame corner became a curve"
+ },
+ "B_star": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "starburst print kept; frame corners and bars slightly altered, shirt a bit shorter"
+ },
+ "p06_g13": {
+  "colour": false,
+  "pattern": false,
+  "collar": true,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "flat turn-down collar became a stand/roll collar"
+ },
+ "p04_g14": {
+  "colour": false,
+  "pattern": false,
+  "collar": true,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "flat shirt collar became a stand-up funnel collar"
+ },
+ "orange-trench-sample": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "belted trench kept; buttons now visible double-breasted"
+ },
+ "met_82155-prep": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "red off-shoulder gigot-sleeve dress kept"
+ },
+ "p03_g05": {
+  "colour": false,
+  "pattern": true,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "crisp vertical pintucks/pleats largely washed out into crinkled plain fabric"
+ },
+ "met_82155-in": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "red off-shoulder gigot-sleeve dress kept"
+ },
+ "blue-beaded-vest": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "beaded fringed vest kept; lining not visible when worn"
+ },
+ "p05_g21": {
+  "colour": false,
+  "pattern": true,
+  "collar": true,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "stand collar with tab became neckline with tie; textured motif appeared on front bands"
+ },
+ "A_colour": {
+  "colour": false,
+  "pattern": false,
+  "collar": false,
+  "sleeves": false,
+  "length": false,
+  "type": false,
+  "note": "colour swatch print kept, edge swatches wrapped out of view; frame altered"
+ }
+}
