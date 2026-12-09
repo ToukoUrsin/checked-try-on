@@ -15,10 +15,11 @@ n = {
 t = n['test']
 n['clothsy_tryons'] = json.load(open('eval/prov_check.json'))
 k = json.load(open('eval/kept/score.json')); k.pop('rows', None)
+a = k['app_two_runs']; r = k['app_runs']
+k['caught_pct'] = round(100 * a['caught'] / (a['caught'] + a['missed']))
 n['kept'] = k
-a = k['app_two_runs']
-n['home_kept'] = (f"Checked twice on {k['n_pairs']} real Clothsy try-ons: it caught {a['caught']} of the {a['caught'] + a['missed']} changes two blind AI labellers both saw, "
-                  f"with {a['false_flags']} false alarms in {a['unchanged_details']} unchanged details.")
+n['home_kept'] = (f"On {k['n_pairs']} real Clothsy try-ons, two blind AI labellers both saw {k['agreed_changes_per_run']} changes. In two separate runs the check caught "
+                  f"{r[0]['caught']} and {r[1]['caught']} of them ({k['caught_pct']}%), with {r[0]['false_flags']} false alarm in {r[0]['unchanged_details']} unchanged details each run.")
 n['home'] = (f"Tested on {t['n']} fashion photos labelled by people: this read-out got {round(t['ours_pct'])}% of lengths and sleeves right. "
              f"A general AI photo description got {round(t['generic_pct'])}%; in {t['generic_no_hem']} of the {t['n']} photos it never said where the garment ends.")
 json.dump(n, open('public/numbers.json', 'w'), indent=1); print(json.dumps(n, indent=1))

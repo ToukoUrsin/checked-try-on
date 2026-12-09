@@ -1,4 +1,4 @@
-Checked Try-On lets blind and low-vision shoppers hear a virtual try-on: the colour, where it ends on your body and the sleeves. It also checks the try-on against the shop's own photo and listing and says what changed. Run twice on 20 real Clothsy try-ons, it caught 17 of the 20 changes two blind AI labellers both saw, with 2 false alarms in 172 unchanged details. On 60 photos labelled by people it got 79% of lengths and sleeves right; a general AI photo description got 50%.
+Checked Try-On lets blind and low-vision shoppers hear a virtual try-on: the colour, where it ends on your body and the sleeves. It also checks the try-on against the shop's own photo and listing and says what changed. On 20 real Clothsy try-ons, two blind AI labellers both saw 10 changes; in two runs it caught 8 and 9 of them, with 1 false alarm in 86 unchanged details each run. On 60 photos labelled by people it got 79% of lengths and sleeves right; a general AI photo description got 50%.
 
 Live: https://hk-hackthefashion-global.fly.dev
 
