@@ -141,12 +141,20 @@ export function analyse({ personImg, tryonImg, productImg, garment = {} }) {
   let maskSource = 'clothes∩changed';
   if (!diff || nG < 0.25 * nClothes) { gm = clothes; maskSource = 'clothes'; }
   gm = components(dilate(erode(gm, w, h, 2), w, h, 2), w, h, 0.04);
+  // keep only garment pixels whose colour resembles the product photo's palette (drops trousers or a tank top
+  // that the try-on re-rendered next to the garment); skipped when it would remove most of the mask
+  const prod = productImg ? productColour(productImg) : null;
+  if (prod && prod.area > 200 && prod.palette && prod.palette.length) {
+    const cl = prod.palette.filter(p => p.share >= 0.05).map(p => p.c); const g2 = new Uint8Array(w * h); let n0 = 0, n1 = 0;
+    for (let i = 0; i < w * h; i++) if (gm[i]) { n0++; const L = tlab[i * 3], a = tlab[i * 3 + 1], b = tlab[i * 3 + 2];
+      for (const c of cl) { const dL = 0.6 * (L - c[0]), da = a - c[1], db = b - c[2]; if (dL * dL + da * da + db * db < 900) { g2[i] = 1; n1++; break; } } }
+    if (n1 >= 0.35 * n0) { gm = components(dilate(erode(g2, w, h, 1), w, h, 2), w, h, 0.04); maskSource += '∩productColour'; }
+  }
   // colour
   const core = erode(gm, w, h, 3); const tpx = sampleLab(traw, core);
-  const prod = productImg ? productColour(productImg) : null;
-  const tMed = medLab(tpx), tPal = kmeans(tpx);
+  const tOk = tpx.length > 200; const tMed = tOk ? medLab(tpx) : null, tPal = tOk ? kmeans(tpx) : [];
   let colour = null;
-  if (prod) {
+  if (prod && prod.area > 200 && prod.med && tOk && tMed) {
     const dE = deltaE00(prod.med, tMed); const pDE = paletteDE(prod.palette, tPal);
     // "solid": share of pixels whose palette cluster is within ΔE00 10 of the dominant colour (folds and shading count as the same colour)
     const fam = pal => pal.filter(p => deltaE00(p.c, pal[0].c) < 10).reduce((a, p) => a + p.share, 0);
@@ -178,25 +186,29 @@ export function analyse({ personImg, tryonImg, productImg, garment = {} }) {
       hem = { y: hemY, u: +u.toFixed(3), bin: b.i, text: touchesBottom ? 'past the bottom of the photo' : b.text, sure: feetIn && !touchesBottom && Math.min(kn[0].v, kn[1].v) > 0.2 };
       if (u > 1.0 && !feetIn) hem.sure = false;
     }
-    // sleeves: walk shoulder -> elbow -> wrist
+    // sleeves: walk shoulder -> elbow -> wrist (+ a little past the wrist onto the hand) and read the segmenter's
+    // class under each step: the sleeve ends where bare skin starts (a run of skin, not one stray pixel)
+    const cls = (x, y) => { let sk = 0, cl = 0; for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) { const xx = Math.min(w - 1, Math.max(0, x + dx)), yy = Math.min(h - 1, Math.max(0, y + dy)); const c = tcat[yy * w + xx]; if (c === 2) sk++; else if (c === 4 || gm[yy * w + xx]) cl++; } return sk >= 13 ? 'skin' : cl >= 9 ? 'cloth' : 'other'; };
     const arm = (s, e, wr) => { const pts = []; for (let k = 0; k <= 40; k++) { const t = k / 40; const a = t <= 0.5 ? s : e, b = t <= 0.5 ? e : wr, tt = t <= 0.5 ? t * 2 : (t - 0.5) * 2; pts.push([t, a.x + (b.x - a.x) * tt, a.y + (b.y - a.y) * tt]); }
-      // extend 15% past the wrist (hands)
       for (let k = 1; k <= 6; k++) { const t = 1 + k * 0.025; pts.push([t, wr.x + (wr.x - e.x) * (t - 1) * 2, wr.y + (wr.y - e.y) * (t - 1) * 2]); }
-      let end = 0, gap = 0; for (const [t, x, y] of pts) { const xi = Math.round(x), yi = Math.round(y); if (xi < 1 || yi < 1 || xi >= w - 1 || yi >= h - 1) break; let g = 0; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) g += gm[(yi + dy) * w + xi + dx]; if (g >= 5) { end = t; gap = 0; } else if (++gap > 2) break; }
-      return end; };
+      const seq = pts.filter(([t, x, y]) => x >= 1 && y >= 1 && x < w - 1 && y < h - 1).map(([t, x, y]) => [t, cls(Math.round(x), Math.round(y))]);
+      // skip the first 8% (shoulder seam / strap area), then find the first run of 3 skin steps
+      let lastCloth = 0, run = 0;
+      for (const [t, c] of seq) { if (t < 0.08) { if (c === 'cloth') lastCloth = t; continue; } if (c === 'skin') { if (++run >= 3) return lastCloth; } else { run = 0; if (c === 'cloth') lastCloth = t; } }
+      return seq.length && seq[seq.length - 1][0] >= 1 ? Math.max(lastCloth, 1.0) : lastCloth; };
     const L = arm(P(11), P(13), P(15)), R = arm(P(12), P(14), P(16));
     const armVis = [Math.min(P(13).v, P(15).v), Math.min(P(14).v, P(16).v)];
     const ends = [L, R].filter((_, i) => armVis[i] > 0.4); const sl = ends.length ? ends.reduce((a, b) => a + b, 0) / ends.length : null;
-    const sleeve = sl == null ? null : { t: +sl.toFixed(3), bin: bin(SLEEVE_BINS, sl).i, text: bin(SLEEVE_BINS, sl).text, sure: ends.length === 2 ? Math.abs(L - R) < 0.2 : true };
+    const sleeve = sl == null ? null : { t: +sl.toFixed(3), bin: bin(SLEEVE_BINS, sl).i, text: bin(SLEEVE_BINS, sl).text, sure: ends.length === 2 ? Math.abs(L - R) < 0.25 : true };
     fit = { ok: true, persons: n, hem, sleeve, feetIn, landmarks: { shY, hipY, kneeY, ankY } };
   }
   return { w, h, colour, fit, maskSource, garmentArea: core.reduce((a, b) => a + b, 0), ms: Math.round(performance.now() - t0), _gm: gm, _tid: tid };
 }
 
 // ---- colour correction inside the garment mask (only when analyse() said 'corrected') ----
-export function correctedCanvas(result) {
+export function correctedCanvas(result, force = false) {
   const { w, h, _gm: gm, _tid: tid, colour } = result; const out = new ImageData(new Uint8ClampedArray(tid.data), w, h);
-  if (!colour || colour.status !== 'corrected') return out;
+  if (!colour || (colour.status !== 'corrected' && !force)) return out;
   // feathered alpha: box blur of the mask, radius 3
   const al = new Float32Array(w * h); const r = 3;
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, n = 0; for (let dy = -r; dy <= r; dy++) { const yy = y + dy; if (yy < 0 || yy >= h) continue; for (let dx = -r; dx <= r; dx++) { const xx = x + dx; if (xx < 0 || xx >= w) continue; s += gm[yy * w + xx]; n++; } } al[y * w + x] = s / n; }

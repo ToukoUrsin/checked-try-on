@@ -1,0 +1,482 @@
+{
+ "t001": {
+  "hem": "waist or hips",
+  "sleeve": "long"
+ },
+ "t002": {
+  "hem": "ankle or floor",
+  "sleeve": "short"
+ },
+ "t003": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t004": {
+  "hem": "thigh",
+  "sleeve": "sleeveless"
+ },
+ "t005": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t006": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t007": {
+  "hem": "ankle or floor",
+  "sleeve": "short"
+ },
+ "t008": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t009": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t010": {
+  "hem": "ankle or floor",
+  "sleeve": "sleeveless"
+ },
+ "t011": {
+  "hem": "knee",
+  "sleeve": "long"
+ },
+ "t012": {
+  "hem": "not stated",
+  "sleeve": "long"
+ },
+ "t013": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t014": {
+  "hem": "knee",
+  "sleeve": "not stated"
+ },
+ "t015": {
+  "hem": "waist or hips",
+  "sleeve": "short"
+ },
+ "t016": {
+  "hem": "not stated",
+  "sleeve": "long"
+ },
+ "t017": {
+  "hem": "calf",
+  "sleeve": "short"
+ },
+ "t018": {
+  "hem": "waist or hips",
+  "sleeve": "short"
+ },
+ "t019": {
+  "hem": "thigh",
+  "sleeve": "three-quarter"
+ },
+ "t020": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t021": {
+  "hem": "thigh",
+  "sleeve": "three-quarter"
+ },
+ "t022": {
+  "hem": "knee",
+  "sleeve": "long"
+ },
+ "t023": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t024": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t025": {
+  "hem": "waist or hips",
+  "sleeve": "long"
+ },
+ "t026": {
+  "hem": "knee",
+  "sleeve": "three-quarter"
+ },
+ "t027": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t028": {
+  "hem": "thigh",
+  "sleeve": "three-quarter"
+ },
+ "t029": {
+  "hem": "waist or hips",
+  "sleeve": "short"
+ },
+ "t030": {
+  "hem": "knee",
+  "sleeve": "not stated"
+ },
+ "t031": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t032": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t033": {
+  "hem": "thigh",
+  "sleeve": "sleeveless"
+ },
+ "t034": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t035": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t036": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t037": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t038": {
+  "hem": "waist or hips",
+  "sleeve": "short"
+ },
+ "t039": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t040": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t041": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t042": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t043": {
+  "hem": "not stated",
+  "sleeve": "long"
+ },
+ "t044": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t045": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t046": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t047": {
+  "hem": "not stated",
+  "sleeve": "elbow"
+ },
+ "t048": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t049": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t050": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t051": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t052": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t053": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t054": {
+  "hem": "waist or hips",
+  "sleeve": "sleeveless"
+ },
+ "t055": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t056": {
+  "hem": "knee",
+  "sleeve": "long"
+ },
+ "t057": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t058": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t059": {
+  "hem": "knee",
+  "sleeve": "not stated"
+ },
+ "t060": {
+  "hem": "waist or hips",
+  "sleeve": "short"
+ },
+ "t061": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t062": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t063": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t064": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t065": {
+  "hem": "not stated",
+  "sleeve": "long"
+ },
+ "t066": {
+  "hem": "thigh",
+  "sleeve": "sleeveless"
+ },
+ "t067": {
+  "hem": "knee",
+  "sleeve": "not stated"
+ },
+ "t068": {
+  "hem": "waist or hips",
+  "sleeve": "short"
+ },
+ "t069": {
+  "hem": "ankle or floor",
+  "sleeve": "short"
+ },
+ "t070": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t071": {
+  "hem": "not stated",
+  "sleeve": "long"
+ },
+ "t072": {
+  "hem": "ankle or floor",
+  "sleeve": "three-quarter"
+ },
+ "t073": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t074": {
+  "hem": "knee",
+  "sleeve": "long"
+ },
+ "t075": {
+  "hem": "thigh",
+  "sleeve": "three-quarter"
+ },
+ "t076": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t077": {
+  "hem": "knee",
+  "sleeve": "long"
+ },
+ "t078": {
+  "hem": "not stated",
+  "sleeve": "long"
+ },
+ "t079": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t080": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t081": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t082": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t083": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t084": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t085": {
+  "hem": "ankle or floor",
+  "sleeve": "short"
+ },
+ "t086": {
+  "hem": "waist or hips",
+  "sleeve": "long"
+ },
+ "t087": {
+  "hem": "thigh",
+  "sleeve": "sleeveless"
+ },
+ "t088": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t089": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t090": {
+  "hem": "thigh",
+  "sleeve": "sleeveless"
+ },
+ "t091": {
+  "hem": "ankle or floor",
+  "sleeve": "three-quarter"
+ },
+ "t092": {
+  "hem": "thigh",
+  "sleeve": "three-quarter"
+ },
+ "t093": {
+  "hem": "knee",
+  "sleeve": "long"
+ },
+ "t094": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t095": {
+  "hem": "ankle or floor",
+  "sleeve": "short"
+ },
+ "t096": {
+  "hem": "not stated",
+  "sleeve": "long"
+ },
+ "t097": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t098": {
+  "hem": "not stated",
+  "sleeve": "short"
+ },
+ "t099": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t100": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t101": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t102": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t103": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t104": {
+  "hem": "thigh",
+  "sleeve": "long"
+ },
+ "t105": {
+  "hem": "thigh",
+  "sleeve": "three-quarter"
+ },
+ "t106": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t107": {
+  "hem": "thigh",
+  "sleeve": "sleeveless"
+ },
+ "t108": {
+  "hem": "not stated",
+  "sleeve": "not stated"
+ },
+ "t109": {
+  "hem": "not stated",
+  "sleeve": "elbow"
+ },
+ "t110": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t111": {
+  "hem": "waist or hips",
+  "sleeve": "long"
+ },
+ "t112": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t113": {
+  "hem": "calf",
+  "sleeve": "long"
+ },
+ "t114": {
+  "hem": "ankle or floor",
+  "sleeve": "long"
+ },
+ "t115": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t116": {
+  "hem": "waist or hips",
+  "sleeve": "long"
+ },
+ "t117": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t118": {
+  "hem": "knee",
+  "sleeve": "short"
+ },
+ "t119": {
+  "hem": "thigh",
+  "sleeve": "short"
+ },
+ "t120": {
+  "hem": "knee",
+  "sleeve": "long"
+ }
+}

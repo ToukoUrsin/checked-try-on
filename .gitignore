@@ -3,3 +3,6 @@ node_modules
 /tmp
 __pycache__
 eval/out*
+eval/prov
+eval/fp/img/
+eval/fp/out/

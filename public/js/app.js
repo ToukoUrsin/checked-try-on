@@ -20,12 +20,12 @@ const ICON = {
 };
 
 // ---------- data ----------
-const DATA = Promise.all([getJSON('/catalogue/garments.json', []), getJSON('/catalogue/people.json', []), getJSON('/catalogue/checks.json', {}), getJSON('/numbers.json', null), getJSON('/catalogue/tryons/index.json', [])])
-  .then(([g, p, checks, numbers, saved]) => ({ G: Object.fromEntries(g.map(x => [x.id, x])), garments: g, P: Object.fromEntries(p.map(x => [x.id, x])), people: p, checks, numbers, saved: new Set(saved) }));
+const DATA = Promise.all([getJSON('/catalogue/garments.json', []), getJSON('/catalogue/people.json', []), getJSON('/catalogue/checks.json', {}), getJSON('/numbers.json', null), getJSON('/catalogue/tryons/index.json', []), getJSON('/catalogue/readings.json', {})])
+  .then(([g, p, checks, numbers, saved, readings]) => ({ G: Object.fromEntries(g.map(x => [x.id, x])), garments: g, P: Object.fromEntries(p.map(x => [x.id, x])), people: p, checks, numbers, saved: new Set(saved), readings }));
 const modelLabel = p => p.short || (p.description || '').split(' — ')[0];
 const credit = g => esc(g.object_date ? g.object_date + ' · ' : '') + 'Smithsonian NMAAHC · <a href="' + esc(g.source_url) + '" target="_blank" rel="noopener">CC0</a>';
 
-// ---------- measuring models: loaded lazily, never block the first screen ----------
+// ---------- photo check for the try-on upload: loaded lazily, never blocks the first screen ----------
 let modelsP = null;
 const models = () => modelsP ||= import('/js/measure.js').then(async m => { await m.initModels('/'); return m; });
 
@@ -36,34 +36,43 @@ function speak(text) { sayBox.textContent = ''; setTimeout(() => sayBox.textCont
 // ---------- status pill ----------
 async function status() { const s = await getJSON('/api/status', null); if (!s) return null; liveEl.hidden = false; liveEl.dataset.on = s.live ? '1' : '0'; liveEl.innerHTML = s.live ? 'Live<span class="long"> try-ons on</span>' : '<span class="long">Live try-ons </span>paused'; return s; }
 
-// ---------- slip ----------
-function lineHTML(key, label, icon, value, note = '', extra = '', cls = '') {
-  return '<li class="line ' + cls + '" data-k="' + key + '"><span class="ic">' + ICON[icon] + '</span><span class="k">' + esc(label) + '</span><span class="v">' + value + '</span>' + (note ? '<span class="n">' + note + '</span>' : '') + extra + '</li>';
+// ---------- read-out ----------
+// sleeve classes, coarse: the listing gives one word, the read-out one of seven phrases
+const SLV_CLASS = { 'sleeveless': 0, 'short sleeves': 1, 'short sleeves that end just above your elbow': 1, 'sleeves that end at your elbow': 2, 'three-quarter sleeves that end on your forearm': 3, 'long sleeves that reach your wrist': 4, 'long sleeves that run over your hands': 4 };
+const LIST_CLASS = { none: 0, short: 1, elbow: 2, 'three-quarter': 3, long: 4 };
+const LIST_WORDS = { none: 'no sleeves', short: 'short sleeves', elbow: 'elbow-length sleeves', 'three-quarter': 'three-quarter sleeves', long: 'long sleeves' };
+function sleeveVsListing(rd, g) {
+  if (!g || !rd.sleeve || !(g.sleeve in LIST_CLASS)) return null;
+  const a = SLV_CLASS[rd.sleeve], b = LIST_CLASS[g.sleeve];
+  return { agree: a === b || (a > 0 && b > 0 && Math.abs(a - b) === 1), listing: LIST_WORDS[g.sleeve] };
 }
-function colourLine(c) {
-  if (!c) return lineHTML('colour', 'Colour', 'unsure', 'I could not find the garment to check its colour.', '', '', 'flag');
-  const sw = '<span class="sw"><span><i style="background:' + c.productHex + '"></i>Product photo: ' + esc(c.productName) + '</span><span><i style="background:' + c.tryonHex + '"></i>Try-on: ' + esc(c.tryonName) + '</span></span>';
-  const n = 'colour difference ΔE00 ' + c.deltaE.toFixed(1) + (c.status === 'match' ? ' · under 3 is a match' : ' before adjusting');
-  if (c.status === 'match') return lineHTML('colour', 'Colour', 'ok', 'Matches the product photo: ' + esc(c.productName), n, sw);
-  if (c.status === 'corrected') return lineHTML('colour', 'Colour', 'ok', 'Adjusted to the product photo: ' + esc(c.productName), n + ' · came out ' + esc(c.drift.join(', ') || 'off'), sw);
-  return lineHTML('colour', 'Colour', 'flag', 'May not be true to the product: it came out ' + esc(c.drift.join(' and ') || 'different') + '. The product is ' + esc(c.productName) + '.', 'colour difference ΔE00 ' + c.deltaE.toFixed(1) + ' · mixed colours, so not adjusted', sw, 'flag');
+function lineHTML(key, label, icon, value, note = '', cls = '') {
+  return '<li class="line ' + cls + '" data-k="' + key + '"><span class="ic">' + ICON[icon] + '</span><span class="k">' + esc(label) + '</span><span class="v">' + value + '</span>' + (note ? '<span class="n">' + note + '</span>' : '') + '</li>';
 }
-function hemLine(f) {
-  if (!f || !f.ok || !f.hem) return lineHTML('hem', 'Length', 'unsure', 'I can\'t measure where it ends on this photo.', '', '', 'flag');
-  if (!f.hem.sure) return lineHTML('hem', 'Length', 'unsure', 'I can\'t tell exactly where it ends: ' + (f.feetIn ? 'the knee is hidden' : 'the feet are out of the frame') + '.', '', '', 'flag');
-  return lineHTML('hem', 'Length', 'ok', 'Ends ' + esc(f.hem.text), 'measured: ' + along(f.hem.u, 'hip', 'knee', 'ankle'));
+const waitLines = () => lineHTML('colour', 'Colour', 'wait', 'Waiting for the picture', '', 'wait') + lineHTML('hem', 'Length', 'wait', 'Waiting for the picture', '', 'wait') + lineHTML('sleeve', 'Sleeves', 'wait', 'Waiting for the picture', '', 'wait');
+function readLines(rd, g, cropped = false) {
+  const out = [];
+  out.push(rd.colour ? lineHTML('colour', 'Colour', 'ok', esc(cap(rd.colour)), g && g.colour_name ? 'the listing says ' + esc(g.colour_name) : '') : lineHTML('colour', 'Colour', 'unsure', 'I could not tell the colour.', '', 'flag'));
+  out.push(!rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'unsure', 'Ends ' + esc(rd.hem) + '?', 'the feet are out of the picture, so this is a guess', 'flag') : lineHTML('hem', 'Length', 'ok', 'Ends ' + esc(rd.hem), 'where the lower edge sits on this body'));
+  const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
+  if (!rd.sleeve) out.push(lineHTML('sleeve', 'Sleeves', 'unsure', 'I can\'t see the sleeves well enough.', '', 'flag'));
+  else if (c && !c.agree) out.push(lineHTML('sleeve', 'Sleeves', 'flag', cap(esc(rd.sleeve)), 'the listing says ' + c.listing + ', so the try-on may have changed them', 'flag'));
+  else out.push(lineHTML('sleeve', 'Sleeves', 'ok', cap(esc(rd.sleeve)), c ? 'matches the listing' : ''));
+  return out;
 }
-function sleeveLine(f) {
-  if (!f || !f.ok || !f.sleeve) return lineHTML('sleeve', 'Sleeves', 'unsure', 'I can\'t see the arms well enough to measure.', '', '', 'flag');
-  if (!f.sleeve.sure) return lineHTML('sleeve', 'Sleeves', 'unsure', 'The two sleeves measure differently in this photo.', '', '', 'flag');
-  return lineHTML('sleeve', 'Sleeves', 'ok', cap(esc(f.sleeve.text)), 'measured: ' + along(f.sleeve.t * 2, 'shoulder', 'elbow', 'wrist'));
+function readText(rd, g, extra = '', cropped = false) {
+  const s = [];
+  s.push(cap([rd.colour, rd.garment].filter(Boolean).join(' ') || 'Garment') + '.');
+  s.push(!rd.hem ? 'I can\'t tell where it ends in this picture.' : cropped ? 'The feet are out of the picture, so the length is a guess: it may end ' + rd.hem + '.' : 'It ends ' + rd.hem + '.');
+  const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
+  if (rd.sleeve) s.push(cap(rd.sleeve) + (c ? (c.agree ? ', as the listing says.' : '. But the listing says ' + c.listing + ', so the try-on may have changed them.') : '.'));
+  return s.join(' ') + (extra ? ' ' + extra : '');
 }
-function along(u, a, b, c) { if (u < 0) return 'above the ' + a; if (u <= 1) return Math.round(u * 100) + '% of the way from ' + a + ' to ' + b; if (u <= 2) return Math.round((u - 1) * 100) + '% of the way from ' + b + ' to ' + c; return 'past the ' + c; }
-function slipHTML(g, opts = {}) {
-  const head = '<h2>' + esc(g.title) + '</h2><p class="meta">' + credit(g) + '</p>';
-  return '<section class="slip" aria-label="Check results">' + head + '<div class="say row">' + (canSpeak ? '<button class="btn ghost" type="button" data-speak disabled>' + ICON.speak + 'Read it to me</button>' : '') + '</div>' +
+function slipHTML(head, opts = {}) {
+  return '<section class="slip" aria-label="Read-out">' + head + '<div class="say row">' + (canSpeak ? '<button class="btn ghost" type="button" data-speak disabled>' + ICON.speak + 'Read it to me</button>' : '') + '</div>' +
     '<ul class="lines">' + (opts.lines || '') + '</ul><p class="total">' + (opts.total || '') + '</p>' + (opts.next ? '<div class="next">' + opts.next + '</div>' : '') + '</section>';
 }
+const garmentHead = g => '<h2>' + esc(g.title) + '</h2><p class="meta">' + credit(g) + '</p>';
 async function printLines(slip, htmls) {
   const ul = qs('.lines', slip);
   for (const h of htmls) {
@@ -73,26 +82,22 @@ async function printLines(slip, htmls) {
     if (!reduce) await sleep(260);
   }
 }
-// body staff: shoulder/hip/knee/ankle ticks + measured hem line, placed from the pose landmarks
-function staffHTML(r) {
-  const f = r.fit; if (!f || !f.ok) return '';
-  const L = f.landmarks, pc = y => (100 * y / r.h).toFixed(2) + '%';
-  const ticks = [['shoulder', L.shY], ['hip', L.hipY], ['knee', L.kneeY], ['ankle', L.ankY]].map(([n, y]) => '<span class="tk" style="top:' + pc(y) + '"><span>' + n + '</span></span>').join('');
-  const hem = f.hem && f.hem.sure ? '<span class="hm" style="top:' + pc(f.hem.y) + '"><span>hem</span></span>' : '';
-  return '<div class="staff" aria-hidden="true"><span class="rail" style="top:' + pc(L.shY) + ';bottom:' + (100 - 100 * L.ankY / r.h).toFixed(2) + '%"></span>' + ticks + hem + '</div>';
-}
 function wireSpeak(root, text) { const b = qs('[data-speak]', root); if (!b) return; b.disabled = false; b.onclick = () => speak(text); }
+async function readPhoto(body) {
+  const r = await fetch('/api/read', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The reader did not answer. Try again in a minute.'); return j;
+}
 
 // ---------- screens ----------
 async function home() {
-  const D = await DATA; const ex = D.checks.example; const g = ex && D.G[ex.garment]; const p = ex && D.P[ex.person];
-  const proof = D.numbers && D.numbers.home ? '<p class="proof">' + D.numbers.home + '</p>' : '';
-  view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Know the colour and the length before you buy.</h1>' +
-    '<p class="lede">Every virtual try-on here comes back checked. Its colour is measured against the product photo, and the hem and sleeves are measured on the body. You can hear the result read aloud.</p>' +
-    '<div class="row"><a class="btn primary" href="#/pick">Try on a garment' + ICON.arrow + '</a></div>' + proof + '</div>' +
-    (ex ? '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="AI-generated try-on: ' + esc(g.title) + ' on an AI-generated model." fetchpriority="high"><span class="tag">AI-generated try-on</span>' + staffHTML(ex) + '</div>' +
-      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(g, { total: '<span>saved try-on, made with Clothsy in ' + ex.latency.toFixed(1) + ' s</span><span>checked in ' + (ex.ms / 1000).toFixed(1) + ' s</span>' }) + '</div>' : '') + '</div>';
-  if (ex) { const slip = qs('.slip', view); await printLines(slip, [colourLine(ex.colour), hemLine(ex.fit), sleeveLine(ex.fit)]); wireSpeak(view, ex.text); }
+  const D = await DATA; const ex = D.checks.example; const g = ex && D.G[ex.garment]; const p = ex && D.P[ex.person]; const rd = ex && D.readings[ex.person + '_' + ex.garment];
+  const proof = D.numbers && D.numbers.home ? '<p class="proof">' + esc(D.numbers.home) + ' <a href="https://github.com/ToukoUrsin/checked-try-on#the-number">How it was tested</a></p>' : '';
+  view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Hear how it fits before you buy.</h1>' +
+    '<p class="lede">Try a garment on with Clothsy, then hear the try-on read aloud: the colour, where it ends on the body and the sleeves, checked against the shop\'s listing. Made for shoppers who can\'t see the picture.</p>' +
+    '<div class="row"><a class="btn primary" href="#/pick">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/read">Read me any photo</a></div>' + proof + '</div>' +
+    (ex && rd ? '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="AI-generated try-on: ' + esc(g.title) + ' on an AI-generated model." fetchpriority="high"><span class="tag">AI-generated try-on</span></div>' +
+      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(garmentHead(g), { total: '<span>saved try-on, made with Clothsy in ' + D.numbers.example.latency_s.toFixed(1) + ' s</span><span>read-out saved with it</span>' }) + '</div>' : '') + '</div>';
+  if (ex && rd) { const slip = qs('.slip', view); await printLines(slip, readLines(rd, g)); wireSpeak(view, readText(rd, g, 'This is a saved try-on.')); }
 }
 
 async function pick() {
@@ -104,7 +109,7 @@ async function pick() {
 let myPhoto = null; // {url, check}, kept in memory only
 async function who(gid) {
   const D = await DATA; const g = D.G[gid]; if (!g) return notFound();
-  const st = status(); models(); // start loading the measuring models while the visitor chooses
+  const st = status(); models(); // start loading the photo check while the visitor chooses
   view.innerHTML = '<a class="back" href="#/pick">' + ICON.back + 'All garments</a>' +
     '<div class="chosen"><img src="/catalogue/thumbs/' + g.id + '.jpg" alt=""><div><b>' + esc(g.title) + '</b><small>' + credit(g) + '</small></div></div>' +
     '<div class="head" style="margin-top:22px"><h1 tabindex="-1">Who should wear it?</h1></div>' +
@@ -131,7 +136,7 @@ async function who(gid) {
     } catch (e) { note.textContent = 'That file could not be read as a photo. Try a JPEG or PNG.'; note.classList.add('bad'); }
   };
   go.onclick = () => { if (go.disabled) return; go.disabled = true; location.hash = '/r/' + g.id + '/me'; };
-  st.then(s => { if (s && !s.live) { drawModels(false); qs('.upload', view).innerHTML = '<p class="note">Live try-ons are paused right now, so your own photo cannot be tried on today. The models marked Ready still work.</p>'; } });
+  st.then(s => { if (s && !s.live) { drawModels(false); qs('.upload', view).innerHTML = '<p class="note">Live try-ons are paused right now, so your own photo cannot be tried on today. The models marked Ready still work, and <a href="#/read">Read me any photo</a> works with your own picture.</p>'; } });
 }
 async function shrink(file) {
   const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
@@ -144,38 +149,28 @@ async function result(gid, pid) {
   const my = ++nav; const D = await DATA; const g = D.G[gid]; const p = pid === 'me' ? null : D.P[pid];
   if (!g || (pid !== 'me' && !p)) return notFound();
   if (pid === 'me' && !myPhoto) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Back</a><div class="head"><h1 tabindex="-1">Choose your photo again</h1><p>Your photo is kept only while this page is open, so it is gone after a reload.</p></div><a class="btn primary" href="#/who/' + g.id + '">Choose a photo</a>'; return; }
-  const personUrl = p ? '/catalogue/people/' + p.id + '.jpg' : myPhoto.url;
   view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="result"><h1 tabindex="-1">' + esc(cap(g.garment_type)) + (p ? ' on an AI-generated model' : ' on you') + '</h1>' +
     '<div class="pair"><figure class="plate"><div class="pic"><div class="wait-art" role="status"><div><b>0 s</b><span class="w">Sending to Clothsy…</span></div></div></div><figcaption>' + (p ? 'Model: AI-generated (' + esc(modelLabel(p)) + ').' : 'Your photo is used only for this try-on.') + '</figcaption></figure>' +
-    slipHTML(g, { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: lineHTML('colour', 'Colour', 'wait', 'Waiting for the try-on', '', '', 'wait') + lineHTML('hem', 'Length', 'wait', 'Waiting for the try-on', '', '', 'wait') + lineHTML('sleeve', 'Sleeves', 'wait', 'Waiting for the try-on', '', '', 'wait') }) + '</div>' +
-    '</div>';
+    slipHTML(garmentHead(g), { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: waitLines() }) + '</div></div>';
   const pic = qs('.pic', view), slip = qs('.slip', view), clock = qs('.wait-art b', view), w = qs('.wait-art .w', view);
   const t0 = performance.now(); const tick = setInterval(() => { if (my !== nav) return clearInterval(tick); clock.textContent = Math.round((performance.now() - t0) / 1000) + ' s'; }, 500);
   sayBox.textContent = 'Making the try-on. This usually takes about 20 seconds.';
   let res;
   try { res = await tryon(g, p, my, s => { w.textContent = s; }); }
-  catch (e) { clearInterval(tick); if (my !== nav) return; qs('.wait-art', view).innerHTML = '<div>' + esc(e.message) + '</div>'; await printLines(slip, [lineHTML('colour', 'Colour', 'unsure', 'Not checked', ''), lineHTML('hem', 'Length', 'unsure', 'Not measured', ''), lineHTML('sleeve', 'Sleeves', 'unsure', 'Not measured', '')]); speak(e.message); return; }
+  catch (e) { clearInterval(tick); if (my !== nav) return; qs('.wait-art', view).innerHTML = '<div>' + esc(e.message) + '</div>'; await printLines(slip, [lineHTML('colour', 'Colour', 'unsure', 'Not read', ''), lineHTML('hem', 'Length', 'unsure', 'Not read', ''), lineHTML('sleeve', 'Sleeves', 'unsure', 'Not read', '')]); speak(e.message); return; }
   clearInterval(tick); if (my !== nav) return;
-  w.textContent = 'Checking colour and fit…';
   try {
-    const [m, pi, ti, gi] = await Promise.all([models(), loadImg(personUrl), loadImg(res.url), loadImg('/catalogue/' + g.file)]);
-    if (my !== nav) return;
-    const r = m.analyse({ personImg: pi, tryonImg: ti, productImg: gi, garment: g }); const text = m.describe(r, g) + (res.saved ? ' This is a saved try-on.' : '');
-    pic.parentElement.style.setProperty('--ar', r.w + '/' + r.h);
+    const ti = await loadImg(res.url); if (my !== nav) return;
+    pic.parentElement.style.setProperty('--ar', ti.naturalWidth + '/' + ti.naturalHeight);
     ti.alt = 'AI-generated try-on of the ' + g.garment_type + (p ? ' on an AI-generated model.' : ' on you.');
-    pic.innerHTML = ''; pic.append(ti); pic.insertAdjacentHTML('beforeend', '<span class="tag">AI-generated try-on</span>' + staffHTML(r));
-    if (r.colour && r.colour.status === 'corrected') {
-      const cv = document.createElement('canvas'); cv.width = r.w; cv.height = r.h; cv.getContext('2d').putImageData(m.correctedCanvas(r), 0, 0); cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', 'Try-on with the colour adjusted to match the product photo.');
-      const tag = qs('.tag', pic); const sw = document.createElement('div'); sw.className = 'switch'; sw.setAttribute('role', 'group'); sw.setAttribute('aria-label', 'Image shown');
-      sw.innerHTML = '<button type="button" aria-pressed="true" data-v="adj">Colour adjusted</button><button type="button" aria-pressed="false" data-v="raw">As generated</button>';
-      const show = v => { (v === 'adj' ? ti : cv).replaceWith(v === 'adj' ? cv : ti); tag.textContent = v === 'adj' ? 'AI-generated try-on · colour adjusted' : 'AI-generated try-on'; sw.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v))); };
-      sw.onclick = e => { const b = e.target.closest('button'); if (b) show(b.dataset.v); };
-      pic.parentElement.append(sw); show('adj');
-    }
-    qs('.total', slip).innerHTML = '<span>' + (res.saved ? 'saved try-on, made earlier with Clothsy' : 'live try-on by Clothsy in ' + res.latency.toFixed(1) + ' s') + '</span><span>checked in your browser in ' + (r.ms / 1000).toFixed(1) + ' s</span>';
-    await printLines(slip, [colourLine(r.colour), hemLine(r.fit), sleeveLine(r.fit)]);
-    wireSpeak(view, text); sayBox.textContent = text;
-  } catch (e) { if (my !== nav) return; await printLines(slip, [lineHTML('colour', 'Colour', 'flag', 'The check could not run in this browser: ' + esc(e.message), '', '', 'flag')]); }
+    pic.innerHTML = ''; pic.append(ti); pic.insertAdjacentHTML('beforeend', '<span class="tag">AI-generated try-on' + (res.saved ? ' · saved' : '') + '</span>');
+    const t1 = performance.now(); sayBox.textContent = 'Reading the try-on…';
+    const saved = res.saved && p ? D.readings[p.id + '_' + g.id] : null;
+    const rd = saved || await readPhoto(res.job ? { job: res.job } : { saved: p.id + '_' + g.id }); if (my !== nav) return;
+    qs('.total', slip).innerHTML = '<span>' + (res.saved ? 'saved try-on, made earlier with Clothsy' : 'live try-on by Clothsy in ' + res.latency.toFixed(1) + ' s') + '</span><span>' + (saved ? 'read-out saved with it' : rd.cached ? 'read earlier (same picture)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s') + '</span>';
+    await printLines(slip, readLines(rd, g));
+    const text = readText(rd, g, res.saved ? 'This is a saved try-on.' : ''); wireSpeak(view, text); sayBox.textContent = text;
+  } catch (e) { if (my !== nav) return; await printLines(slip, [lineHTML('colour', 'Colour', 'flag', esc(e.message), '', 'flag')]); }
 }
 async function tryon(g, p, my, onState) {
   const body = p ? { garment: g.id, model: p.id } : { garment: g.id, photo: myPhoto.url, consent: true };
@@ -189,20 +184,45 @@ async function tryon(g, p, my, onState) {
     if (s.status === 'queued') onState(s.position > 1 ? 'In the queue: ' + (s.position - 1) + ' ahead of you' : 'Next in the queue');
     else if (s.status === 'uploading') onState('Sending to Clothsy…');
     else if (s.status === 'pending') onState('Clothsy is making the try-on…');
-    else if (s.status === 'success') return { url: s.url, saved: false, latency: s.latency };
+    else if (s.status === 'success') return { url: s.url, saved: false, latency: s.latency, job: j.job };
     else if (s.status === 'failed') throw new Error('The try-on failed (' + (s.error || 'unknown') + '). No credit was used. Try another photo or garment.');
   }
+}
+
+// any photo of a person in an outfit (a try-on from another shop, or a photo of you): read it aloud
+async function readAny() {
+  const my = ++nav;
+  view.innerHTML = '<a class="back" href="#/">' + ICON.back + 'Home</a><div class="head"><h1 tabindex="-1">Read me a photo</h1><p>Any photo of a person in an outfit: a try-on from another shop, or a photo of you. I\'ll say the colour, where the garment ends and the sleeves.</p></div>' +
+    '<div class="upload" style="max-width:520px"><div class="file"><span class="btn ghost">' + ICON.camera + 'Choose or take a photo</span><input type="file" accept="image/jpeg,image/png" aria-label="Choose or take a photo of a person in an outfit"></div>' +
+    '<label class="check"><input type="checkbox" id="consent"> <span>I may use this photo, and anyone in it is me or agreed to it and is 18 or over. It is sent to an AI model to be read and is not kept by this site.</span></label>' +
+    '<button class="btn primary" type="button" id="go" disabled>Read it' + ICON.arrow + '</button><p class="err" role="alert" hidden></p></div><div class="out"></div>';
+  const inp = qs('input[type=file]', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view), out = qs('.out', view);
+  let url = null; const upd = () => go.disabled = !(url && consent.checked); consent.onchange = upd;
+  let cropped = false; models();
+  inp.onchange = async () => { const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; try { url = await shrink(f); } catch { url = null; err.textContent = 'That file could not be read as a photo. Try a JPEG or PNG.'; err.hidden = false; } upd();
+    if (url) try { const m = await models(); const c = m.checkPersonPhoto(await loadImg(url)); cropped = c.ok && c.issues.some(x => /feet/.test(x)); } catch { cropped = false; } };
+  go.onclick = async () => {
+    if (go.disabled) return; go.disabled = true; err.hidden = true; const mine = nav;
+    out.innerHTML = '<div class="pair" style="margin-top:28px"><figure class="plate"><div class="pic"><img alt="The photo you chose."></div></figure>' + slipHTML('<h2>Your photo</h2>', { lines: waitLines() }) + '</div>';
+    const im = qs('img', out); im.src = url; im.onload = () => qs('.plate', out).style.setProperty('--ar', im.naturalWidth + '/' + im.naturalHeight);
+    sayBox.textContent = 'Reading the photo…';
+    try { const t1 = performance.now(); const rd = await readPhoto({ photo: url, consent: true }); if (mine !== nav) return;
+      const slip = qs('.slip', out); qs('.total', slip).innerHTML = '<span>' + (rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s') + '</span><span>not checked against a listing</span>';
+      await printLines(slip, readLines(rd, null, cropped)); const text = readText(rd, null, '', cropped); wireSpeak(out, text); sayBox.textContent = text; }
+    catch (e) { if (mine !== nav) return; err.textContent = e.message; err.hidden = false; out.innerHTML = ''; speak(e.message); }
+    upd();
+  };
 }
 function notFound() { view.innerHTML = '<div class="head"><h1 tabindex="-1">Nothing here</h1><p>That page does not exist.</p></div><a class="btn primary" href="#/">Home</a>'; }
 
 // ---------- router ----------
-const TITLES = { '': 'Checked Try-On', pick: 'Pick a garment · Checked Try-On', who: 'Who should wear it? · Checked Try-On', r: 'Your checked try-on · Checked Try-On' };
+const TITLES = { '': 'Checked Try-On', pick: 'Pick a garment · Checked Try-On', who: 'Who should wear it? · Checked Try-On', r: 'Your try-on, read aloud · Checked Try-On', read: 'Read me a photo · Checked Try-On' };
 async function route() {
   if (canSpeak) speechSynthesis.cancel();
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean); nav++;
   document.title = TITLES[parts[0] || ''] || TITLES[''];
   const first = !route.ran; route.ran = true;
-  if (!parts.length) await home(); else if (parts[0] === 'pick') await pick(); else if (parts[0] === 'who') await who(parts[1]); else if (parts[0] === 'r') await result(parts[1], parts[2]); else notFound();
+  if (!parts.length) await home(); else if (parts[0] === 'pick') await pick(); else if (parts[0] === 'who') await who(parts[1]); else if (parts[0] === 'r') await result(parts[1], parts[2]); else if (parts[0] === 'read') await readAny(); else notFound();
   if (!first) { window.scrollTo(0, 0); const h = qs('h1', view); if (h) h.focus({ preventScroll: true }); }
 }
 addEventListener('hashchange', route); route();

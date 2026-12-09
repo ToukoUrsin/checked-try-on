@@ -1,11 +1,15 @@
-// Checked Try-On server: static files + a thin, rate-limited proxy to the Clothsy AI try-on API.
-// The Clothsy key stays here (env CLOTHSY_API_KEY); the browser never sees it.
+// Checked Try-On server: static files, a thin rate-limited proxy to the Clothsy AI try-on API, and the read-out
+// (one vision-model call through an OpenAI-compatible relay, prompt in read_prompt.json).
+// Keys stay here (env CLOTHSY_API_KEY, RELAY_TOKEN); the browser never sees them.
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 const PORT = +process.env.PORT || 8080; const ROOT = path.resolve('public');
 const KEY = process.env.CLOTHSY_API_KEY || ''; const API = 'https://api.clothsyai.fabricvton.com/api/v1';
 const FLOOR = +(process.env.CREDIT_FLOOR || 5);          // never spend below this many credits
 const PER_IP_DAY = +(process.env.PER_IP_DAY || 4);       // live try-ons per visitor per day
 const DAY_CAP = +(process.env.DAY_CAP || 25);            // live try-ons per day in total
+const RELAY = 'https://hk-llm-relay.fly.dev/v1/chat/completions'; const RELAY_TOKEN = process.env.RELAY_TOKEN || '';
+const READ = JSON.parse(fs.readFileSync(path.resolve('read_prompt.json'), 'utf8'));   // the exact prompt the test in eval/fp scored
+const READ_PER_IP_DAY = +(process.env.READ_PER_IP_DAY || 20), READ_DAY_CAP = +(process.env.READ_DAY_CAP || 300);
 const TMP = '/tmp/checked'; fs.mkdirSync(TMP, { recursive: true });
 const GARMENTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/garments.json'), 'utf8'));
 const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/people.json'), 'utf8'));
@@ -23,6 +27,20 @@ async function imageId(buf, name) { const h = crypto.createHash('sha256').update
 const jobs = new Map(); const queue = []; let busy = false;
 const day = () => new Date().toISOString().slice(0, 10); const ipCount = new Map(); let dayCount = { d: day(), n: 0 };
 function bump(ip) { if (dayCount.d !== day()) { dayCount = { d: day(), n: 0 }; ipCount.clear(); } dayCount.n++; ipCount.set(ip, (ipCount.get(ip) || 0) + 1); }
+const readIp = new Map(); let readDay = { d: day(), n: 0 };
+function readAllowed(ip) { if (readDay.d !== day()) { readDay = { d: day(), n: 0 }; readIp.clear(); } return readDay.n < READ_DAY_CAP && (readIp.get(ip) || 0) < READ_PER_IP_DAY; }
+function readBump(ip) { readDay.n++; readIp.set(ip, (readIp.get(ip) || 0) + 1); }
+const readCache = new Map(); // sha -> reading
+async function readOut(buf) {
+  const h = crypto.createHash('sha256').update(buf).digest('hex'); if (readCache.has(h)) return { ...readCache.get(h), cached: true };
+  const t0 = Date.now(); let r, tries = 0;
+  const bodyJ = { model: READ.model, messages: [{ role: 'user', content: [{ type: 'text', text: READ.prompt }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + buf.toString('base64') } }] }], max_tokens: READ.max_tokens, response_format: { type: 'json_object' } };
+  while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 2000 * tries)); }
+  if (!r.ok) throw new Error('reader ' + r.status);
+  let j = {}; try { j = JSON.parse((await r.json()).choices[0].message.content); } catch { }
+  const out = { garment: String(j.garment || '').slice(0, 60), colour: String(j.colour || '').slice(0, 40), hem: READ.hem.includes(j.hem) ? j.hem : null, sleeve: READ.sleeve.includes(j.sleeve) ? j.sleeve : null, ms: Date.now() - t0 };
+  readCache.set(h, out); if (readCache.size > 500) readCache.delete(readCache.keys().next().value); return out;
+}
 function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < DAY_CAP && (ipCount.get(ip) || 0) < PER_IP_DAY; }
 async function pump() {
   if (busy || !queue.length) return; busy = true; const job = queue.shift();
@@ -76,6 +94,20 @@ http.createServer(async (req, res) => {
       const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, garment: fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))), garmentId: g.id, title: g.title, cacheAs };
       jobs.set(id, job); queue.push(job); pump();
       return send(res, 202, { job: id, position: queue.length });
+    }
+    if (p === '/api/read' && req.method === 'POST') {
+      const j = JSON.parse((await body(req)).toString()); let buf;
+      if (j.saved) { const id = String(j.saved); if (!/^p\d+_g\d+$/.test(id)) return send(res, 400, { error: 'Unknown try-on.' });
+        const f = [path.join(ROOT, 'catalogue/tryons', id + '.jpg'), path.join(TMP, 'saved', id + '.jpg')].find(x => fs.existsSync(x)); if (!f) return send(res, 404, { error: 'That try-on is not saved.' }); buf = fs.readFileSync(f); }
+      else if (j.job) { const jb = jobs.get(String(j.job)); const f = jb && jb.status === 'success' && path.join(TMP, jb.id + '.jpg'); if (!f || !fs.existsSync(f)) return send(res, 404, { error: 'That try-on is no longer here. Make it again.' }); buf = fs.readFileSync(f); }
+      else { if (j.consent !== true) return send(res, 400, { error: 'Please confirm you may use this photo and any person in it is you or agreed, and 18 or over.' });
+        const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(j.photo || ''); if (!m) return send(res, 400, { error: 'Please send a JPEG or PNG photo.' });
+        buf = Buffer.from(m[2], 'base64'); if (buf.length > 4e6) return send(res, 400, { error: 'The photo must be under 4 MB.' }); }
+      const ip = ipOf(req);
+      if (!RELAY_TOKEN) return send(res, 503, { error: 'Reading is switched off on this server.' });
+      if (!readAllowed(ip)) return send(res, 429, { error: 'This demo reads ' + READ_PER_IP_DAY + ' photos per visitor per day. Saved results still work.' });
+      readBump(ip);
+      try { return send(res, 200, await readOut(buf)); } catch (e) { return send(res, 502, { error: 'The reader did not answer. Try again in a minute.' }); }
     }
     if (p.startsWith('/api/job/')) { const j = jobs.get(p.slice(9)); if (!j) return send(res, 404, { error: 'Unknown job.' }); return send(res, 200, { status: j.status, url: j.url, latency: j.latency, error: j.error, position: j.status === 'queued' ? queue.indexOf(j) + 1 : 0 }); }
     if (p.startsWith('/api/result/') || p.startsWith('/api/saved/')) { const f = p.startsWith('/api/result/') ? path.join(TMP, path.basename(p)) : path.join(TMP, 'saved', path.basename(p)); if (!fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': 'image/jpeg', 'cache-control': 'private, max-age=3600' }); return fs.createReadStream(f).pipe(res); }

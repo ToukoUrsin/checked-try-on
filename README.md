@@ -1,38 +1,61 @@
 # Checked Try-On
 
-Every Clothsy virtual try-on comes back checked: its colour measured against the product photo, and where the hem and sleeves land measured on the body, shown as a short slip and read aloud for blind and low-vision shoppers.
+Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: the colour, where the garment ends on the body and the sleeves, checked against the shop's listing. Built for blind and low-vision shoppers, who can't see a try-on picture.
 
 **Live:** https://hk-hackthefashion-global.fly.dev
 
 ## The number
 
-_Pending: the baseline test (measured checks vs. the cheapest alternative on 30 real try-ons) is being run. Results and the command to reproduce them will be here._
+On 60 fashion photos whose garment length and sleeve length were labelled by people (Fashionpedia val2020, not by us), the read-out got **79.2%** of length and sleeve facts right. The cheapest alternative a blind shopper has today, a general AI photo description from the same model ("describe the outfit so I can decide whether to buy it"), got **50%**: **+29.2 points, 95% CI [20, 39.2]** (paired bootstrap).
+
+| | read-out | general description |
+|---|---|---|
+| length right | 78.3% | 40% |
+| sleeves right | 80% | 60% |
+| never said where it ends | 0 of 60 | 27 of 60 |
+
+Most of the gap is that the general description often leaves the length out; when it does state a length it is right 24/33, close to the read-out's 47/60.
+
+How it was scored: both texts per photo were shuffled with the source hidden and coded by two independent coders into length and sleeve classes (`eval/fp/EXTRACTOR.md`); a fact counts only if it is stated and matches the human label. Pre-set mapping from Fashionpedia attributes in `eval/fp/score_fp.py`.
+
+Reproduce (needs an OpenAI-compatible endpoint; the images are fetched from Fashionpedia's public bucket):
+
+```
+cd eval/fp && python3 sel.py && python3 ext.py            # pick 60 photos (seeded), fetch them into img/
+OPENAI_API_KEY=... python3 arms.py cases.json img arms.json   # both read-outs
+# code texts.json with EXTRACTOR.md (two coders) -> coder1.json, coder2.json
+python3 score_fp.py . > score.json && cd ../.. && python3 eval/make_numbers.py
+```
+
+Secondary check on real Clothsy output (small, not the headline): on the 17 Clothsy try-ons we hold, the read-out matched two blind labellers on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
+
+## What we tried first and dropped
+
+We first measured fit and colour with computer vision in the browser (MediaPipe pose + a clothes segmenter, CIEDE2000 colour). On held Clothsy try-ons it lost: the vision model reading the try-on got sleeves right far more often than our measurement, and in blind side-by-sides people did not prefer our colour-corrected try-ons over the raw ones. So the app no longer claims measured colour or fit. The code is still in `public/js/measure.js` and `eval/`; only the photo check (is the whole body in the frame?) is used.
 
 ## How it works
 
-1. The visitor picks a garment (40 CC0 garments from the Smithsonian National Museum of African American History and Culture) and a person: their own full-length photo (18+, consent) or one of 8 labelled AI-generated people.
-2. `server.mjs` (Node 22, no dependencies) uploads both images to the Clothsy try-on API and polls the job. Starts run one at a time (parallel starts fail), with retries on 5xx, a credit floor and per-visitor limits. The API key never reaches the browser.
-3. In the browser, `public/js/measure.js` runs MediaPipe pose landmarks and a clothes segmenter on the try-on:
-   - **Colour:** garment mask = clothes ∩ pixels that changed from the person photo. Median Lab colour and a k-means palette are compared with the product photo using CIEDE2000. Under 3 = matches. A solid garment that drifted is adjusted inside the feathered mask and labelled "colour adjusted"; a patterned one is flagged, never silently changed.
-   - **Length:** the hem row inside the hip band is placed on a body scale (0 hip, 1 knee, 2 ankle) and read as plain words ("ends just above your knee"). If the feet or knees are not in the frame, it says it can't tell.
-   - **Sleeves:** walk the garment mask from shoulder through elbow to wrist.
-4. The slip is printed line by line and can be read aloud (speechSynthesis plus an aria-live region).
+1. Pick one of 40 CC0 garments (Smithsonian National Museum of African American History and Culture) and a person: one of 8 labelled AI-generated people, or your own full-length photo (18+, consent).
+2. `server.mjs` (Node 22, no dependencies) sends both images to the Clothsy try-on API and polls the job; starts run one at a time, with retries, a credit floor and per-visitor limits. Keys never reach the browser.
+3. The finished try-on goes to one vision-model call (`read_prompt.json`, the exact prompt that was tested) that returns garment, colour, length and sleeves from fixed word lists.
+4. The app checks the sleeves against the listing and says so when they differ ("the listing says long sleeves, so the try-on may have changed them"), then prints the slip line by line and reads it aloud (speechSynthesis + an aria-live region).
+5. **Read me any photo** does the same for any photo of a person in an outfit, such as a try-on from another shop.
 
 ## What is real and what is synthetic
 
-- Real: every try-on is a real Clothsy API result; garments are real museum photos (CC0); all measurements are computed on the shown image.
-- Synthetic: the 8 model people are AI-generated (FLUX.1-schnell, Apache-2.0) and labelled as such. Saved try-ons are labelled "saved", never shown as live.
+- Real: try-ons are real Clothsy API results; garments are real museum photos (CC0); the test photos and labels are real (Fashionpedia).
+- Synthetic: the 8 model people are AI-generated (FLUX.1-schnell) and labelled. Saved try-ons are labelled "saved", never shown as live.
 
 ## Limits
 
-- Needs a full-length photo for length; it says so instead of guessing.
-- Colour adjustment only for solid garments; patterns are flagged.
-- Live try-ons are capped per visitor and per day to keep the demo's credits for judges.
+- The read-out is a model's reading of a picture, not a tape measure: 1 in 5 facts was wrong in the test.
+- Lengths are guesses when the feet are out of the picture; the app says so.
+- Live try-ons are paused when the demo's Clothsy credits run low; saved try-ons and "Read me any photo" still work.
 
 ## Run it
 
 ```
-CLOTHSY_API_KEY=... node server.mjs   # http://localhost:8080
+CLOTHSY_API_KEY=... RELAY_TOKEN=... node server.mjs   # http://localhost:8080
 ```
 
-Built by Touko Ursin with AI agents (Claude). MIT licence. Fonts: IBM Plex (OFL). MediaPipe Tasks Vision (Apache-2.0).
+Built by Touko Ursin with AI agents (Claude). MIT licence. Fonts: IBM Plex (OFL). MediaPipe Tasks Vision (Apache-2.0). Fashionpedia annotations CC BY 4.0.

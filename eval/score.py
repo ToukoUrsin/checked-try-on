@@ -7,7 +7,8 @@ H = {t: i for i, t in enumerate(HEM)}; S = {t: i for i, t in enumerate(SLV)}
 res = {r['id']: r for r in json.load(open(sys.argv[1]))}; llm = json.load(open(sys.argv[2]))
 labs = [json.load(open(p)) for p in sys.argv[3:]]
 def truth(cid, key):
-    v = [l.get(cid, {}).get(key) for l in labs]; v = [x for x in v if x is not None]
+    M = H if key == 'hem' else S
+    v = [M.get(l.get(cid, {}).get(key)) for l in labs]; v = [x for x in v if x is not None]
     if len(v) >= 2 and v[0] == v[1]: return v[0]
     if len(v) >= 3:
         for x in set(v):
