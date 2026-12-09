@@ -5,19 +5,19 @@ Live: https://hk-hackthefashion-global.fly.dev
 Track: Fashion for Everyone.
 
 How it uses the Clothsy API
-1. Pick a garment (40 museum pieces, CC0) and a model (AI-generated) or your own photo.
+1. Pick a garment (40 museum pieces, CC0) and an AI-generated model or your own photo.
 2. The server sends both photos to the Clothsy try-on API and polls the job.
 3. A vision model reads the try-on: colour, where the hem lands, sleeve length.
 4. A second call compares the try-on with the shop's product photo: colour, print, collar, sleeves, type. Anything Clothsy changed is said aloud.
-5. Each fact is also checked against the listing. "Read it to me": the browser speaks it.
+5. Each fact is checked against the listing, then spoken by the browser.
 
-Test it yourself: "Read me any photo" checks any try-on live, against the listing and product photo if you add them.
+Test it yourself: "Read me any photo" checks any try-on live. For shops: a two-line button for a product page that reads the try-on and checks it (demo: /demo-shop.html).
 
-Clothsy team: our free credits are used up, so live try-ons are paused and the 5 saved ones are labelled saved. Paste your own Clothsy key to run live ones (kept in page memory).
+Clothsy team: our free credits ran out, so live try-ons are paused; the 5 saved ones are labelled. Paste your own Clothsy key to run live ones (kept in page memory).
 
 Real vs made: try-ons are real Clothsy output. The 79% test uses Fashionpedia val2020 human labels (CC BY 4.0). The 20-try-on labels come from AI agents, not people. Scripts, labels and numbers are in the repo. Model photos are AI-generated and labelled. Music made for the video.
 
-Limits: hem length is the weak spot, and the photo check doesn't judge length. When the feet are cut off, it says the length is a guess.
+Limits: hem length is the weak spot; the photo check skips length. If the feet are cut off, it says the length is a guess.
 
 New build, started 8 Dec 2026.
 Video: VIDEO_URL

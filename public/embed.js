@@ -25,7 +25,7 @@
     return s.join(' ');
   }
   for (const box of document.querySelectorAll('[data-hear-tryon]')) {
-    box.innerHTML = '<button type="button" style="font:600 16px/1.2 system-ui,sans-serif;padding:12px 20px;border-radius:999px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer">Hear this try-on</button><p aria-live="polite" style="font:15px/1.5 system-ui,sans-serif;margin:10px 0 0;max-width:46ch"></p><small style="font:12px/1.4 system-ui,sans-serif;opacity:.75">Read aloud and checked against the product photo by Checked Try-On</small>';
+    box.innerHTML = '<button type="button" style="font-family:inherit;font-weight:600;font-size:16px;line-height:1.2;padding:12px 20px;border-radius:999px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer">Hear this try-on</button><p aria-live="polite" style="font-family:inherit;font-size:15px;line-height:1.5;margin:10px 0 0;max-width:46ch"></p><small style="font-family:inherit;font-size:12px;line-height:1.4;opacity:.75">Read aloud and checked against the product photo by Checked Try-On</small>';
     const btn = box.querySelector('button'), out = box.querySelector('p');
     btn.onclick = async () => {
       if (speechSynthesis.speaking) { speechSynthesis.cancel(); btn.textContent = 'Hear this try-on'; return; }

@@ -43,6 +43,17 @@ In the app: saved try-ons show the check saved with them; live try-ons are check
 
 We first measured fit and colour with computer vision in the browser (MediaPipe pose + a clothes segmenter, CIEDE2000 colour). On held Clothsy try-ons it lost: the vision model reading the try-on got sleeves right far more often than our measurement, and in blind side-by-sides people did not prefer our colour-corrected try-ons over the raw ones. So the app no longer claims measured colour or fit. The code is still in `public/js/measure.js` and `eval/`; only the photo check (is the whole body in the frame?) is used.
 
+## For shops
+
+`#/shops` lists every saved Clothsy try-on checked against the shop's own product photo (4 of the 5 changed something). A shop can put the same check on its product page, next to its Try It On button:
+
+```html
+<script src="https://hk-hackthefashion-global.fly.dev/embed.js" defer></script>
+<div data-hear-tryon="#tryon-img" data-product="#product-img"></div>
+```
+
+The button reads the try-on aloud and says what it changed from the product photo. Both images must be readable by the page (same site, or served with CORS). Demo: [/demo-shop.html](https://hk-hackthefashion-global.fly.dev/demo-shop.html) (a stand-in product page, not a real shop).
+
 ## How it works
 
 1. Pick one of 40 CC0 garments (Smithsonian National Museum of African American History and Culture) and a person: one of 8 labelled AI-generated people, or your own full-length photo (18+, consent).
