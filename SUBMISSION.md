@@ -1,4 +1,4 @@
-Checked Try-On lets blind and low-vision shoppers hear a virtual try-on: the colour, where it ends on your body and the sleeves. It also checks the try-on against the shop's own photo and listing and says what changed. On 20 real Clothsy try-ons, two blind AI labellers both saw 10 changes; in two runs it caught 8 and 9 of them, with 1 false alarm in 86 unchanged details each run. On 60 photos labelled by people it got 79% of lengths and sleeves right; a general AI photo description got 50%.
+Checked Try-On lets blind and low-vision shoppers hear a virtual try-on: the colour, where it ends on your body and the sleeves. It also checks the try-on against the shop's own photo and listing and says what changed. On 20 real Clothsy try-ons, two independent AI labellers both marked 10 changes; in two runs it caught 8 and 9 of them, with 1 false alarm in 86 unchanged details each run. On 60 photos labelled by people it got 79% of lengths and sleeves right; a general AI photo description got 50%.
 
 Live: https://hk-hackthefashion-global.fly.dev
 
@@ -13,9 +13,9 @@ How it uses the Clothsy API
 
 Test it yourself: "Read me any photo" checks any try-on live, against the listing and product photo if you add them.
 
-Clothsy team: our free credits are used up, so live try-ons are paused and the 5 saved ones are labelled saved. Paste your own Clothsy key to run live ones (kept in page memory only).
+Clothsy team: our free credits are used up, so live try-ons are paused and the 5 saved ones are labelled saved. Paste your own Clothsy key to run live ones (kept in page memory).
 
-Real vs made: try-ons are real Clothsy output. The 79% test uses Fashionpedia val2020 human labels (CC BY 4.0). The 20-try-on labels come from AI agents, not people. Scripts, labels and numbers are in the repo. Model photos are AI-generated and labelled. The music was made for the video.
+Real vs made: try-ons are real Clothsy output. The 79% test uses Fashionpedia val2020 human labels (CC BY 4.0). The 20-try-on labels come from AI agents, not people. Scripts, labels and numbers are in the repo. Model photos are AI-generated and labelled. Music made for the video.
 
 Limits: hem length is the weak spot, and the photo check doesn't judge length. When the feet are cut off, it says the length is a guess.
 

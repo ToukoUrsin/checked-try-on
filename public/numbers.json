@@ -71,6 +71,6 @@
   "labeller_details_total": 100,
   "caught_pct": 85
  },
- "home_kept": "On 20 real Clothsy try-ons, two blind AI labellers both saw 10 changes. In two separate runs the check caught 8 and 9 of them (85%), with 1 false alarm in 86 unchanged details each run.",
+ "home_kept": "On 20 real Clothsy try-ons, two independent AI labellers (Claude agents) both marked 10 changes. In two separate runs the check caught 8 and 9 of them (85%), with 1 false alarm in 86 unchanged details each run.",
  "home": "Tested on 60 fashion photos labelled by people: this read-out got 79% of lengths and sleeves right. A general AI photo description got 50%; in 27 of the 60 photos it never said where the garment ends."
 }

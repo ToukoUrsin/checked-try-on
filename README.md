@@ -27,13 +27,13 @@ OPENAI_API_KEY=... python3 arms.py cases.json img arms.json   # both read-outs
 python3 score_fp.py . > score.json && cd ../.. && python3 eval/make_numbers.py
 ```
 
-Secondary check on real Clothsy output (small, not the headline): on the 17 Clothsy try-ons we hold, the read-out matched two blind AI labellers (Claude agents, labelling alone) on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
+Secondary check on real Clothsy output (small, not the headline): on the 17 Clothsy try-ons we hold, the read-out matched two independent AI labellers (Claude agents, labelling alone) on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
 
 ## Did the try-on keep the garment?
 
 A try-on can quietly change the garment: on our saved red dress Clothsy turned a flat shirt collar into a stand-up collar. A shopper who can't see the picture would never know. So the app also sends the shop's product photo and the try-on to the vision model together (`compare_prompt.json`) and says what changed: colour, print or surface, collar, sleeves, garment type.
 
-Checked on **20 real Clothsy try-ons** (5 in the app, 15 made on Clothsy's sample model photo, which we don't republish). Two blind labellers (Claude agents, each alone, never shown the check's output) marked which details changed; they agreed on 96 of 100 calls and both saw 10 changes. The app takes two looks at each pair and reports a detail if either look says it changed. In two separate runs over all 20 pairs it caught **8 and 9 of the 10** changes (85%), with **1 false alarm in 86** details both labellers called unchanged, each run. Misses: an ivory gown rendered peach, a garbled text print.
+Checked on **20 real Clothsy try-ons** (5 in the app, 15 made on Clothsy's sample model photo, which we don't republish). Two independent labellers (Claude agents, each alone, never shown the check's output) marked which details changed; they agreed on 96 of 100 calls and both saw 10 changes. The app takes two looks at each pair and reports a detail if either look says it changed. In two separate runs over all 20 pairs it caught **8 and 9 of the 10** changes (85%), with **1 false alarm in 86** details both labellers called unchanged, each run. Misses: an ivory gown rendered peach, a garbled text print.
 
 What we changed after looking at results, so these numbers are measured on the pairs we tuned on: the prompt also asks about length, but the app does not report it (11 of 11 length flags over 4 passes were wrong: a garment on a mannequin or laid flat looks longer than on a person); one look alone caught 32 of 40, so the app takes two; temperature 0 was worse (`passes_temp0.json`). Labels, raw answers and the scorer: `eval/kept/` (`python3 eval/kept/score.py`).
 

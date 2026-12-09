@@ -120,7 +120,8 @@ export function checkPersonPhoto(img) {
   const top = lm[0].y, feet = Math.max(lm[27].y, lm[28].y, lm[29]?.y ?? 0, lm[30]?.y ?? 0);
   const issues = [];
   if (top < 0.03) issues.push('your head is cut off at the top');
-  if (feet > 0.985 || Math.min(v(27), v(28)) < 0.4) issues.push('your feet are out of the frame');
+  // a long hem can hide the ankles; the heel and toe points still show the feet are in the frame
+  if (feet > 0.985 || Math.min(Math.max(v(27), v(29), v(31)), Math.max(v(28), v(30), v(32))) < 0.4) issues.push('your feet are out of the frame');
   if (Math.min(v(11), v(12)) < 0.5) issues.push('your shoulders are hidden');
   const full = issues.length === 0;
   return { ok: true, full, issues, say: full ? 'Good photo: your whole body is in the frame.' : 'I can try this on, but ' + issues.join(' and ') + ', so I can\'t tell where a hem lands. Step back so your head and feet are both in the frame.' };

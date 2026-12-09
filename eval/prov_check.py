@@ -1,4 +1,4 @@
-# Secondary check (not the gate): the shipped read-out on the 17 Clothsy try-ons we hold, against two blind labellers.
+# Secondary check (not the gate): the shipped read-out on the 17 Clothsy try-ons we hold, against two independent AI labellers.
 # Most of these use Clothsy's own sample person, so the images are not in the repo; numbers only.
 import json
 HC = {'above your waist (cropped)':'waist or hips','at your hips':'waist or hips','at the top of your thighs':'thigh','at mid-thigh':'thigh','just above your knee':'knee','at your knee':'knee','just below your knee':'knee','at mid-calf':'calf','at your lower calf':'calf','at your ankle':'ankle or floor','to the floor':'ankle or floor'}
