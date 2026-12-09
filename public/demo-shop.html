@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo product page · Checked Try-On</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Plex;src:url(/fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(/fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+*{box-sizing:border-box}body{margin:0;font:17px/1.5 Plex,system-ui,sans-serif;color:#15171a;background:#fff}
+.demo{background:#15171a;color:#fff;padding:10px 20px;font-size:14px}.demo a{color:#fff}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 60px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+@media (max-width:760px){main{grid-template-columns:1fr}}
+figure{margin:0}figure img{width:100%;height:auto;display:block;background:#f2f2f2;border-radius:6px}figcaption{font-size:13px;color:#5b5f66;margin-top:6px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px}.meta{color:#5b5f66;font-size:14px;margin:0 0 20px}
+.tryon{display:inline-block;font:600 16px/1.2 Plex,system-ui,sans-serif;padding:13px 22px;border-radius:999px;background:#15171a;color:#fff;border:0;opacity:.45;margin-bottom:6px}
+.note{font-size:13px;color:#5b5f66;margin:0 0 22px}
+.hear{border-top:1px solid #e3e3e3;padding-top:20px}
+</style>
+</head>
+<body>
+<div class="demo">Demo product page, not a real shop. It shows the Checked Try-On button next to where a Clothsy "Try It On" button sits. <a href="/#/shops">Back to Checked Try-On</a></div>
+<main>
+  <div class="pics">
+    <figure><img id="product-img" src="/catalogue/garments/g14.jpg" alt="Product photo: ivory fit-and-flare dress with raglan sleeves."><figcaption>Product photo · Smithsonian NMAAHC, CC0</figcaption></figure>
+    <figure><img id="tryon-img" src="/catalogue/tryons/p04_g14.jpg" alt="AI-generated try-on of the dress on an AI-generated model."><figcaption>Try-on: saved Clothsy output on an AI-generated model</figcaption></figure>
+  </div>
+  <div>
+    <h1>Ivory fit-and-flare dress with raglan sleeves</h1>
+    <p class="meta">1950s · museum piece used as a stand-in product</p>
+    <button class="tryon" type="button" disabled>Try It On</button>
+    <p class="note">The shop's Clothsy button goes here. Live try-ons are paused in this demo, so the try-on on the left is a saved one.</p>
+    <div class="hear" data-hear-tryon="#tryon-img" data-product="#product-img"></div>
+  </div>
+</main>
+<script src="/embed.js" defer></script>
+</body>
+</html>

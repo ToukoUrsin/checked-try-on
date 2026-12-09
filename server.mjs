@@ -90,13 +90,15 @@ async function pump() {
 }
 setInterval(() => { const now = Date.now(); for (const [id, j] of jobs) if (now - j.created > 3600e3) { jobs.delete(id); fs.rm(path.join(TMP, id + '.jpg'), () => { }); } }, 600e3);
 
-const send = (res, code, obj) => { res.writeHead(code, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(obj)); };
+// the read and compare APIs answer any origin, so a shop's own product page can use /embed.js (no cookies, same per-visitor limits)
+const send = (res, code, obj) => { res.writeHead(code, { 'content-type': 'application/json', 'cache-control': 'no-store', 'access-control-allow-origin': '*' }); res.end(JSON.stringify(obj)); };
 async function body(req, max = 6e6) { const ch = []; let n = 0; for await (const c of req) { n += c.length; if (n > max) throw new Error('too large'); ch.push(c); } return Buffer.concat(ch); }
 function ipOf(req) { return (req.headers['fly-client-ip'] || req.socket.remoteAddress || '').toString(); }
 
 http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x'); const p = url.pathname;
+    if (req.method === 'OPTIONS' && (p === '/api/read' || p === '/api/compare')) { res.writeHead(204, { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' }); return res.end(); }
     if (p === '/api/status') { const c = await getCredits(); return send(res, 200, { live: !!KEY && c != null && c > FLOOR && allowed(ipOf(req)), queue: queue.length + (busy ? 1 : 0) }); }
     if (p === '/api/tryon' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); const g = G[j.garment]; if (!g) return send(res, 400, { error: 'Unknown garment.' });
