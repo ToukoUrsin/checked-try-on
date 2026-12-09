@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><script type="module">
+import { initModels, checkPersonPhoto } from '/public/js/measure.js';
+const load = s => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = s; });
+await initModels('/public/'); const out = {};
+for (const f of new URLSearchParams(location.search).get('f').split(',')) { const c = checkPersonPhoto(await load(f)); out[f] = c.ok ? (c.full ? 'person-full' : 'person-cropped') : c.code; }
+window.__r = out; window.__done = true;
+</script>

@@ -38,7 +38,8 @@ async function readOut(buf) {
   while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 2000 * tries)); }
   if (!r.ok) throw new Error('reader ' + r.status);
   let j = {}; try { j = JSON.parse((await r.json()).choices[0].message.content); } catch { }
-  const out = { garment: String(j.garment || '').slice(0, 60), colour: String(j.colour || '').slice(0, 40), hem: READ.hem.includes(j.hem) ? j.hem : null, sleeve: READ.sleeve.includes(j.sleeve) ? j.sleeve : null, ms: Date.now() - t0 };
+  const clean = v => { const s = String(v || '').trim(); return /^(unknown|not visible|none|n\/a|unclear|no garment|-)$/i.test(s) ? '' : s; };
+  const out = { garment: clean(j.garment).slice(0, 60), colour: clean(j.colour).slice(0, 40), hem: READ.hem.includes(j.hem) ? j.hem : null, sleeve: READ.sleeve.includes(j.sleeve) ? j.sleeve : null, ms: Date.now() - t0 };
   readCache.set(h, out); if (readCache.size > 500) readCache.delete(readCache.keys().next().value); return out;
 }
 function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < DAY_CAP && (ipCount.get(ip) || 0) < PER_IP_DAY; }

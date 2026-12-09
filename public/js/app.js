@@ -12,6 +12,7 @@ const ICON = {
   ok: '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path class="draw" d="M6.5 11.3l3.1 3.1 6-6.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   flag: '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 2.5l9 16H2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path class="draw" d="M11 8.5v5M11 15.8v.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
   unsure: '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><path class="draw" d="M7 11h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  read: '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><circle class="dot" cx="11" cy="11" r="3.2" fill="currentColor"/></svg>',
   wait: '<svg class="spin" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9" fill="none" stroke="currentColor" stroke-opacity=".2" stroke-width="2"/><path d="M11 2a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   speak: '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3l4-3.5v12l-4-3.5H3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 7a4 4 0 0 1 0 6M15.5 4.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>',
   back: '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -31,7 +32,15 @@ const models = () => modelsP ||= import('/js/measure.js').then(async m => { awai
 
 // ---------- speech ----------
 const canSpeak = 'speechSynthesis' in window;
-function speak(text) { sayBox.textContent = ''; setTimeout(() => sayBox.textContent = text, 60); if (!canSpeak) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.rate = 0.98; speechSynthesis.speak(u); }
+function speak(text, onend) { sayBox.textContent = ''; setTimeout(() => sayBox.textContent = text, 60); if (!canSpeak) { onend && onend(); return null; } speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.rate = 0.98; if (onend) { u.onend = onend; u.onerror = onend; } speechSynthesis.speak(u); return u; }
+const LABEL_SPEAK = ICON.speak + 'Read it to me', LABEL_STOP = ICON.speak + 'Stop reading';
+function speakButton(b, text, before) {
+  b.disabled = false;
+  b.onclick = () => { if (b.getAttribute('aria-pressed') === 'true') { speechSynthesis.cancel(); return; }
+    const idle = b.dataset.idle || b.innerHTML; b.dataset.idle = idle; before && before();
+    b.setAttribute('aria-pressed', 'true'); b.innerHTML = LABEL_STOP;
+    speak(text, () => { b.setAttribute('aria-pressed', 'false'); b.innerHTML = idle; }); };
+}
 
 // ---------- status pill ----------
 async function status() { const s = await getJSON('/api/status', null); if (!s) return null; liveEl.hidden = false; liveEl.dataset.on = s.live ? '1' : '0'; liveEl.innerHTML = s.live ? 'Live<span class="long"> try-ons on</span>' : '<span class="long">Live try-ons </span>paused'; return s; }
@@ -52,17 +61,17 @@ function lineHTML(key, label, icon, value, note = '', cls = '') {
 const waitLines = () => lineHTML('colour', 'Colour', 'wait', 'Waiting for the picture', '', 'wait') + lineHTML('hem', 'Length', 'wait', 'Waiting for the picture', '', 'wait') + lineHTML('sleeve', 'Sleeves', 'wait', 'Waiting for the picture', '', 'wait');
 function readLines(rd, g, cropped = false) {
   const out = [];
-  out.push(rd.colour ? lineHTML('colour', 'Colour', 'ok', esc(cap(rd.colour)), g && g.colour_name ? 'the listing says ' + esc(g.colour_name) : '') : lineHTML('colour', 'Colour', 'unsure', 'I could not tell the colour.', '', 'flag'));
-  out.push(!rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'unsure', 'Ends ' + esc(rd.hem) + '?', 'the feet are out of the picture, so this is a guess', 'flag') : lineHTML('hem', 'Length', 'ok', 'Ends ' + esc(rd.hem), 'where the lower edge sits on this body'));
+  out.push(rd.colour ? lineHTML('colour', 'Colour', 'read', esc(cap(rd.colour)), g && g.colour_name ? 'read from the picture · listing: ' + esc(g.colour_name) : 'read from the picture') : lineHTML('colour', 'Colour', 'unsure', 'I could not tell the colour.', '', 'flag'));
+  out.push(!rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'unsure', 'Ends ' + esc(rd.hem) + '?', 'the feet are out of the picture, so this is a guess', 'flag') : lineHTML('hem', 'Length', 'read', 'Ends ' + esc(rd.hem), 'read from the picture'));
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
   if (!rd.sleeve) out.push(lineHTML('sleeve', 'Sleeves', 'unsure', 'I can\'t see the sleeves well enough.', '', 'flag'));
   else if (c && !c.agree) out.push(lineHTML('sleeve', 'Sleeves', 'flag', cap(esc(rd.sleeve)), 'the listing says ' + c.listing + ', so the try-on may have changed them', 'flag'));
-  else out.push(lineHTML('sleeve', 'Sleeves', 'ok', cap(esc(rd.sleeve)), c ? 'matches the listing' : ''));
+  else out.push(c ? lineHTML('sleeve', 'Sleeves', 'ok', cap(esc(rd.sleeve)), 'checked: matches the listing') : lineHTML('sleeve', 'Sleeves', 'read', cap(esc(rd.sleeve)), 'read from the picture'));
   return out;
 }
 function readText(rd, g, extra = '', cropped = false) {
   const s = [];
-  s.push(cap([rd.colour, rd.garment].filter(Boolean).join(' ') || 'Garment') + '.');
+  const what = [rd.colour, rd.garment].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.');
   s.push(!rd.hem ? 'I can\'t tell where it ends in this picture.' : cropped ? 'The feet are out of the picture, so the length is a guess: it may end ' + rd.hem + '.' : 'It ends ' + rd.hem + '.');
   const c = rd.sleeve ? sleeveVsListing(rd, g) : null;
   if (rd.sleeve) s.push(cap(rd.sleeve) + (c ? (c.agree ? ', as the listing says.' : '. But the listing says ' + c.listing + ', so the try-on may have changed them.') : '.'));
@@ -82,7 +91,7 @@ async function printLines(slip, htmls) {
     if (!reduce) await sleep(260);
   }
 }
-function wireSpeak(root, text) { const b = qs('[data-speak]', root); if (!b) return; b.disabled = false; b.onclick = () => speak(text); }
+function wireSpeak(root, text) { const b = qs('[data-speak]', root); if (b) speakButton(b, text); }
 async function readPhoto(body) {
   const r = await fetch('/api/read', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
   const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The reader did not answer. Try again in a minute.'); return j;
@@ -92,12 +101,16 @@ async function readPhoto(body) {
 async function home() {
   const D = await DATA; const ex = D.checks.example; const g = ex && D.G[ex.garment]; const p = ex && D.P[ex.person]; const rd = ex && D.readings[ex.person + '_' + ex.garment];
   const proof = D.numbers && D.numbers.home ? '<p class="proof">' + esc(D.numbers.home) + ' <a href="https://github.com/ToukoUrsin/checked-try-on#the-number">How it was tested</a></p>' : '';
-  view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Hear how it fits before you buy.</h1>' +
+  view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Hear how it fits <span class="a">before you buy.</span></h1>' +
     '<p class="lede">Try a garment on with Clothsy, then hear the try-on read aloud: the colour, where it ends on the body and the sleeves, checked against the shop\'s listing. Made for shoppers who can\'t see the picture.</p>' +
-    '<div class="row"><a class="btn primary" href="#/pick">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/read">Read me any photo</a></div>' + proof + '</div>' +
+    (ex && rd ? '<div class="row"><button class="btn primary big" type="button" id="hear" aria-pressed="false">' + ICON.speak + 'Hear the example</button></div>' : '') +
+    '<div class="row second"><a class="btn ghost" href="#/pick">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/read">Read me any photo</a></div>' + proof + '</div>' +
     (ex && rd ? '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="AI-generated try-on: ' + esc(g.title) + ' on an AI-generated model." fetchpriority="high"><span class="tag">AI-generated try-on</span></div>' +
       '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(garmentHead(g), { total: '<span>saved try-on, made with Clothsy in ' + D.numbers.example.latency_s.toFixed(1) + ' s</span><span>read-out saved with it</span>' }) + '</div>' : '') + '</div>';
-  if (ex && rd) { const slip = qs('.slip', view); await printLines(slip, readLines(rd, g)); wireSpeak(view, readText(rd, g, 'This is a saved try-on.')); }
+  if (ex && rd) { const slip = qs('.slip', view); const lines = readLines(rd, g), text = readText(rd, g, 'This is a saved try-on.');
+    await printLines(slip, lines); wireSpeak(slip, text);
+    // the big button: read it aloud and print the slip again as it is spoken
+    speakButton(qs('#hear', view), text, () => { qs('.lines', slip).innerHTML = ''; printLines(slip, lines); }); }
 }
 
 async function pick() {
@@ -136,7 +149,10 @@ async function who(gid) {
     } catch (e) { note.textContent = 'That file could not be read as a photo. Try a JPEG or PNG.'; note.classList.add('bad'); }
   };
   go.onclick = () => { if (go.disabled) return; go.disabled = true; location.hash = '/r/' + g.id + '/me'; };
-  st.then(s => { if (s && !s.live) { drawModels(false); qs('.upload', view).innerHTML = '<p class="note">Live try-ons are paused right now, so your own photo cannot be tried on today. The models marked Ready still work, and <a href="#/read">Read me any photo</a> works with your own picture.</p>'; } });
+  st.then(s => { if (s && !s.live) { const ready = D.people.filter(p => D.saved.has(p.id + '_' + g.id)); const ul = qs('.models', view);
+      if (ready.length) { ul.classList.add('few'); ul.innerHTML = ready.map(p => '<li><a href="#/r/' + g.id + '/' + p.id + '" aria-label="' + esc(modelLabel(p)) + ', saved try-on"><img loading="lazy" src="/catalogue/thumbs/' + p.id + '.jpg" alt=""><span><em class="ready">Ready</em><br>' + esc(modelLabel(p)) + '</span></a></li>').join(''); ul.insertAdjacentHTML('afterend', '<p class="more">' + (D.people.length - ready.length) + ' more models come back when live try-ons resume.</p>'); }
+      else { ul.outerHTML = '<p class="more">No saved try-on of this garment yet, and live try-ons are paused. <a href="#/r/g13/p06">See a saved one</a>.</p>'; }
+      qs('.choices .sub', view).textContent = 'These people are not real; they were made with an image model for this demo.'; qs('.upload', view).innerHTML = '<p class="note">Live try-ons are paused right now, so your own photo can\'t be tried on today. You can still hear any photo of an outfit read aloud.</p><a class="btn ghost" href="#/read">Read me any photo</a>'; } });
 }
 async function shrink(file) {
   const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
@@ -149,6 +165,7 @@ async function result(gid, pid) {
   const my = ++nav; const D = await DATA; const g = D.G[gid]; const p = pid === 'me' ? null : D.P[pid];
   if (!g || (pid !== 'me' && !p)) return notFound();
   if (pid === 'me' && !myPhoto) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Back</a><div class="head"><h1 tabindex="-1">Choose your photo again</h1><p>Your photo is kept only while this page is open, so it is gone after a reload.</p></div><a class="btn primary" href="#/who/' + g.id + '">Choose a photo</a>'; return; }
+  if (!(p && D.saved.has(p.id + '_' + g.id))) { const s = await status(); if (my !== nav) return; if (s && !s.live) { view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="head"><h1 tabindex="-1">Live try-ons are paused</h1></div><div class="stop"><p>This try-on isn\'t saved, and the demo\'s live try-ons are paused right now, so nothing was sent.</p><div class="row"><a class="btn primary" href="#/who/' + g.id + '">See the saved ones</a><a class="btn ghost" href="#/read">Read me any photo</a></div></div>'; return; } }
   view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="result"><h1 tabindex="-1">' + esc(cap(g.garment_type)) + (p ? ' on an AI-generated model' : ' on you') + '</h1>' +
     '<div class="pair"><figure class="plate"><div class="pic"><div class="wait-art" role="status"><div><b>0 s</b><span class="w">Sending to Clothsy…</span></div></div></div><figcaption>' + (p ? 'Model: AI-generated (' + esc(modelLabel(p)) + ').' : 'Your photo is used only for this try-on.') + '</figcaption></figure>' +
     slipHTML(garmentHead(g), { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: waitLines() }) + '</div></div>';
@@ -191,29 +208,43 @@ async function tryon(g, p, my, onState) {
 
 // any photo of a person in an outfit (a try-on from another shop, or a photo of you): read it aloud
 async function readAny() {
-  const my = ++nav;
   view.innerHTML = '<a class="back" href="#/">' + ICON.back + 'Home</a><div class="head"><h1 tabindex="-1">Read me a photo</h1><p>Any photo of a person in an outfit: a try-on from another shop, or a photo of you. I\'ll say the colour, where the garment ends and the sleeves.</p></div>' +
-    '<div class="upload" style="max-width:520px"><div class="file"><span class="btn ghost">' + ICON.camera + 'Choose or take a photo</span><input type="file" accept="image/jpeg,image/png" aria-label="Choose or take a photo of a person in an outfit"></div>' +
+    '<div class="upload" style="max-width:560px"><div class="file"><span class="btn ghost">' + ICON.camera + '<span class="fl">Choose or take a photo</span></span><input type="file" accept="image/jpeg,image/png" aria-label="Choose or take a photo of a person in an outfit"></div>' +
+    '<div class="picked" hidden><img alt=""><span></span></div><p class="note" role="status" hidden></p>' +
     '<label class="check"><input type="checkbox" id="consent"> <span>I may use this photo, and anyone in it is me or agreed to it and is 18 or over. It is sent to an AI model to be read and is not kept by this site.</span></label>' +
-    '<button class="btn primary" type="button" id="go" disabled>Read it' + ICON.arrow + '</button><p class="err" role="alert" hidden></p></div><div class="out"></div>';
-  const inp = qs('input[type=file]', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view), out = qs('.out', view);
-  let url = null; const upd = () => go.disabled = !(url && consent.checked); consent.onchange = upd;
-  let cropped = false; models();
-  inp.onchange = async () => { const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; try { url = await shrink(f); } catch { url = null; err.textContent = 'That file could not be read as a photo. Try a JPEG or PNG.'; err.hidden = false; } upd();
-    if (url) try { const m = await models(); const c = m.checkPersonPhoto(await loadImg(url)); cropped = c.ok && c.issues.some(x => /feet/.test(x)); } catch { cropped = false; } };
-  go.onclick = async () => {
-    if (go.disabled) return; go.disabled = true; err.hidden = true; const mine = nav;
-    out.innerHTML = '<div class="pair" style="margin-top:28px"><figure class="plate"><div class="pic"><img alt="The photo you chose."></div></figure>' + slipHTML('<h2>Your photo</h2>', { lines: waitLines() }) + '</div>';
-    const im = qs('img', out); im.src = url; im.onload = () => qs('.plate', out).style.setProperty('--ar', im.naturalWidth + '/' + im.naturalHeight);
-    sayBox.textContent = 'Reading the photo…';
-    try { const t1 = performance.now(); const rd = await readPhoto({ photo: url, consent: true }); if (mine !== nav) return;
-      const slip = qs('.slip', out); qs('.total', slip).innerHTML = '<span>' + (rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s') + '</span><span>not checked against a listing</span>';
-      await printLines(slip, readLines(rd, null, cropped)); const text = readText(rd, null, '', cropped); wireSpeak(out, text); sayBox.textContent = text; }
-    catch (e) { if (mine !== nav) return; err.textContent = e.message; err.hidden = false; out.innerHTML = ''; speak(e.message); }
+    '<button class="btn primary" type="button" id="go" disabled>Read it' + ICON.arrow + '</button><p class="err" role="alert" hidden></p></div><div class="out" aria-live="off"></div>';
+  const inp = qs('input[type=file]', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view), out = qs('.out', view), picked = qs('.picked', view), note = qs('.note', view);
+  let url = null, cropped = false, okPerson = false, busy = false; models();
+  const upd = () => go.disabled = busy || !(url && okPerson && consent.checked); consent.onchange = upd;
+  const fail = m => { err.textContent = m; err.hidden = false; };
+  inp.onchange = async () => {
+    const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; note.hidden = true; out.innerHTML = ''; window.speechSynthesis && speechSynthesis.cancel(); okPerson = false; url = null; upd();
+    try { url = await shrink(f); } catch { picked.hidden = true; return fail('That file could not be read as a photo. Try a JPEG or PNG.'); }
+    picked.hidden = false; qs('img', picked).src = url; qs('span', picked).textContent = f.name; qs('.fl', view).textContent = 'Choose another photo';
+    note.hidden = false; note.className = 'note'; note.textContent = 'Looking for a person…';
+    try { const m = await models(); const c = m.checkPersonPhoto(await loadImg(url));
+      if (!c.ok && c.code === 'NO_PERSON') { note.hidden = true; return fail('I could not find a person in this photo. Choose a photo of someone wearing the outfit.'); }
+      okPerson = true; cropped = c.issues ? c.issues.some(x => /feet/.test(x)) : false;
+      note.textContent = c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? 'The feet are out of the picture, so the length will be a guess.' : 'A person in full view. Ready.';
+    } catch { okPerson = true; note.hidden = true; }
     upd();
   };
+  go.onclick = async () => {
+    if (go.disabled) return; busy = true; upd(); err.hidden = true; const mine = nav;
+    go.innerHTML = ICON.wait + 'Reading your photo…'; out.setAttribute('aria-busy', 'true');
+    out.innerHTML = '<div class="pair"><figure class="plate"><div class="pic"><img alt="The photo you chose."></div></figure>' + slipHTML('<h2 tabindex="-1">Your photo</h2>', { lines: waitLines() }) + '</div>';
+    const im = qs('img', out); im.onload = () => qs('.plate', out).style.setProperty('--ar', im.naturalWidth + '/' + im.naturalHeight); im.src = url;
+    qs('.slip', out).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    try { const t1 = performance.now(); const rd = await readPhoto({ photo: url, consent: true }); if (mine !== nav) return;
+      const slip = qs('.slip', out); qs('.total', slip).innerHTML = '<span>' + (rd.cached ? 'read earlier (same photo)' : 'read in ' + ((performance.now() - t1) / 1000).toFixed(1) + ' s') + '</span><span>no listing to check against</span>';
+      if (!rd.colour && !rd.hem && !rd.sleeve) { out.innerHTML = ''; fail('I could not read an outfit in this photo. Try a clearer photo of one person.'); }
+      else { await printLines(slip, readLines(rd, null, cropped)); const text = readText(rd, null, '', cropped); wireSpeak(out, text); sayBox.textContent = text; qs('h2', slip).focus({ preventScroll: true }); } }
+    catch (e) { if (mine !== nav) return; out.innerHTML = ''; fail(e.message); speak(e.message); }
+    out.removeAttribute('aria-busy'); go.innerHTML = 'Read it' + ICON.arrow; busy = false; upd();
+  };
 }
-function notFound() { view.innerHTML = '<div class="head"><h1 tabindex="-1">Nothing here</h1><p>That page does not exist.</p></div><a class="btn primary" href="#/">Home</a>'; }
+
+function notFound() { document.title = 'Not found · Checked Try-On'; view.innerHTML = '<div class="head"><h1 tabindex="-1">Nothing here</h1><p>That page does not exist.</p></div><a class="btn primary" href="#/">Home</a>'; }
 
 // ---------- router ----------
 const TITLES = { '': 'Checked Try-On', pick: 'Pick a garment · Checked Try-On', who: 'Who should wear it? · Checked Try-On', r: 'Your try-on, read aloud · Checked Try-On', read: 'Read me a photo · Checked Try-On' };

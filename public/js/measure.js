@@ -112,6 +112,9 @@ export function productColour(productImg) {
 export function checkPersonPhoto(img) {
   const c = toCanvas(img); const { n, lm } = landmarks(c);
   if (n === 0) return { ok: false, code: 'NO_PERSON', say: 'I could not find a person in this photo.' };
+  // a garment on a mannequin or a flat lay can fool the pose model: a person shows some skin or hair
+  { const cm = categoryMask(c); let s = 0; for (let i = 0; i < cm.d.length; i++) { const v = cm.d[i]; if (v === 1 || v === 2 || v === 3) s++; }
+    if (s / cm.d.length < 0.004) return { ok: false, code: 'NO_PERSON', say: 'I could not find a person in this photo.' }; }
   if (n > 1) return { ok: false, code: 'MANY', say: 'There is more than one person in this photo. Use a photo of just you.' };
   const v = i => lm[i].visibility ?? 1;
   const top = lm[0].y, feet = Math.max(lm[27].y, lm[28].y, lm[29]?.y ?? 0, lm[30]?.y ?? 0);
