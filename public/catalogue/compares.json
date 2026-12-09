@@ -15,8 +15,8 @@
   "changed": [
    {
     "field": "pattern",
-    "shop": "vertical pintuck pleats",
-    "tryon": "irregular crumpled texture"
+    "shop": "vertical pintucks and pleats",
+    "tryon": "vertical pintucks with crumpled texture"
    }
   ],
   "kept": [
@@ -25,7 +25,7 @@
    "sleeves",
    "type"
   ],
-  "other": "",
+  "other": "The try-on adds irregular raised appliqué-like details.",
   "saved": true
  },
  "p04_g14": {
@@ -42,15 +42,15 @@
    "sleeves",
    "type"
   ],
-  "other": "The shop photo shows a back pleat; the try-on shows a gather",
+  "other": "Back pleats and seams are not visible on the front.",
   "saved": true
  },
  "p05_g21": {
   "changed": [
    {
     "field": "pattern",
-    "shop": "subtle solid wool texture",
-    "tryon": "contrasting mottled front panels"
+    "shop": "solid finely textured fabric",
+    "tryon": "decorative mottled front panels"
    },
    {
     "field": "collar",
@@ -63,7 +63,7 @@
    "sleeves",
    "type"
   ],
-  "other": "Mottled decorative front panels appear in try-on.",
+  "other": "Try-on adds patterned front panels",
   "saved": true
  },
  "p06_g13": {
@@ -71,7 +71,7 @@
    {
     "field": "collar",
     "shop": "wide flat turn-down collar",
-    "tryon": "raised stand-up collar"
+    "tryon": "raised rounded stand collar"
    }
   ],
   "kept": [
@@ -80,7 +80,7 @@
    "sleeves",
    "type"
   ],
-  "other": "",
+  "other": "Curved side seam details are less pronounced",
   "saved": true
  }
 }

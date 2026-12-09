@@ -16,8 +16,9 @@ t = n['test']
 n['clothsy_tryons'] = json.load(open('eval/prov_check.json'))
 k = json.load(open('eval/kept/score.json')); k.pop('rows', None)
 n['kept'] = k
-n['home_kept'] = (f"Checked on {k['n_pairs']} real Clothsy try-ons: it caught {k['caught']} of the {k['agreed_changes']} changes that two blind AI labellers both saw, "
-                  f"and flagged nothing on the {k['pairs_all_unchanged']} try-ons they both called unchanged.")
+a = k['app_two_runs']
+n['home_kept'] = (f"Checked twice on {k['n_pairs']} real Clothsy try-ons: it caught {a['caught']} of the {a['caught'] + a['missed']} changes two blind AI labellers both saw, "
+                  f"with {a['false_flags']} false alarms in {a['unchanged_details']} unchanged details.")
 n['home'] = (f"Tested on {t['n']} fashion photos labelled by people: this read-out got {round(t['ours_pct'])}% of lengths and sleeves right. "
              f"A general AI photo description got {round(t['generic_pct'])}%; in {t['generic_no_hem']} of the {t['n']} photos it never said where the garment ends.")
 json.dump(n, open('public/numbers.json', 'w'), indent=1); print(json.dumps(n, indent=1))

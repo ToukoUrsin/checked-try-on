@@ -88,13 +88,13 @@ const FW = { colour: 'colour', pattern: 'print or surface', collar: 'collar', sl
 const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
 function keptLine(c) {
   if (!c) return lineHTML('kept', 'Vs shop photo', 'unsure', 'I could not compare it with the shop photo.', '', 'flag');
-  if (!c.changed.length) return lineHTML('kept', 'Vs shop photo', 'ok', 'Nothing changed', 'colour, print, collar, sleeves and length match the shop photo' + (c.other ? ' · ' + esc(c.other) : ''));
-  return lineHTML('kept', 'Vs shop photo', 'flag', 'Changed the ' + esc(andList(c.changed.map(x => FW[x.field] || x.field))), c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · ') + (c.other ? ' · ' + esc(c.other) : ''), 'flag');
+  if (!c.changed.length) return lineHTML('kept', 'Vs shop photo', 'ok', 'Nothing changed', 'colour, print, collar and sleeves match the shop photo');
+  return lineHTML('kept', 'Vs shop photo', 'flag', 'Changed the ' + esc(andList(c.changed.map(x => FW[x.field] || x.field))), c.changed.map(x => esc(FW[x.field] || x.field) + ': shop photo ' + esc(x.shop.toLowerCase()) + ', try-on ' + esc(x.tryon.toLowerCase())).join(' · '), 'flag');
 }
 function keptText(c, mine = false) {
   if (!c) return '';
   const src = mine ? 'the product photo' : 'the shop photo', it = mine ? 'your photo' : 'the try-on';
-  if (!c.changed.length) return 'It matches ' + src + ': same colour, print, collar, sleeves and length.';
+  if (!c.changed.length) return 'It matches ' + src + ': same colour, print, collar and sleeves.';
   return 'Compared with ' + src + ', ' + (mine ? 'the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + (c.changed.length > 1 ? ' are' : ' is') + ' different. ' : it + ' changed the ' + andList(c.changed.map(x => FW[x.field] || x.field)) + '. ') + c.changed.map(x => cap(FW[x.field] || x.field) + ': ' + x.shop.toLowerCase().replace(/\.$/, '') + ' in ' + src + ', ' + x.tryon.toLowerCase().replace(/\.$/, '') + ' in ' + it + '.').join(' ');
 }
 async function comparePhoto(body) {

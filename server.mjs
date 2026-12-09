@@ -52,16 +52,17 @@ async function readOut(buf) {
 const cmpCache = new Map();
 async function compareOut(prod, tryon) {
   const h = crypto.createHash('sha256').update(prod).update(tryon).digest('hex'); if (cmpCache.has(h)) return { ...cmpCache.get(h), cached: true };
-  const t0 = Date.now(); let r, tries = 0; const img = b => ({ type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + b.toString('base64') } });
-  const bodyJ = { model: CMP.model, messages: [{ role: 'user', content: [{ type: 'text', text: CMP.prompt }, img(prod), img(tryon)] }], max_tokens: CMP.max_tokens, response_format: { type: 'json_object' } };
-  while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 3 || (r.status < 500 && r.status !== 429)) break; await new Promise(ok => setTimeout(ok, (r.status === 429 ? 8000 : 2000) * tries)); }
-  if (!r.ok) throw new Error('compare ' + r.status);
-  let j = {}; try { j = JSON.parse((await r.json()).choices[0].message.content); } catch { }
+  const t0 = Date.now(); const img = b => ({ type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + b.toString('base64') } });
+  const bodyJ = JSON.stringify({ model: CMP.model, messages: [{ role: 'user', content: [{ type: 'text', text: CMP.prompt }, img(prod), img(tryon)] }], max_tokens: CMP.max_tokens, response_format: { type: 'json_object' } });
+  const once = async () => { let r, tries = 0; while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: bodyJ }); if (r.ok || tries++ >= 3 || (r.status < 500 && r.status !== 429)) break; await new Promise(ok => setTimeout(ok, (r.status === 429 ? 8000 : 2000) * tries)); }
+    if (!r.ok) throw new Error('compare ' + r.status); try { return JSON.parse((await r.json()).choices[0].message.content); } catch { return null; } };
+  // two looks at the same pair; a field counts as changed if either look is sure it changed (one look misses about 1 in 10)
+  const looks = (await Promise.allSettled([once(), once()])).filter(x => x.status === 'fulfilled' && x.value).map(x => x.value); if (!looks.length) throw new Error('compare failed');
   const s = v => String(v || '').replace(/[<>]/g, '').trim().slice(0, 60);
   const changed = [], kept = [];
-  for (const f of CMP.fields) { const x = j[f]; if (!x || typeof x !== 'object') continue; if (x.same === false && s(x.shop) && !/not visible/i.test(x.shop)) changed.push({ field: f, shop: s(x.shop), tryon: s(x.tryon) }); else kept.push(f); }
-  let other = s(j.other).slice(0, 120); if (/consistent|unchanged|no (clear |other )?change|^none\.?$|same/i.test(other)) other = '';
-  const out = { changed, kept, other, ms: Date.now() - t0 };
+  for (const f of CMP.fields) { const x = looks.map(j => j[f]).find(x => x && typeof x === 'object' && x.same === false && s(x.shop) && !/not visible/i.test(x.shop)); if (x) changed.push({ field: f, shop: s(x.shop), tryon: s(x.tryon) }); else kept.push(f); }
+  let other = s(looks.map(j => j.other).find(o => o && !/consistent|unchanged|no (clear |other )?change|^none\.?$|same/i.test(o))).slice(0, 120);
+  const out = { changed, kept, other, looks: looks.length, ms: Date.now() - t0 };
   cmpCache.set(h, out); if (cmpCache.size > 300) cmpCache.delete(cmpCache.keys().next().value); return out;
 }
 function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < DAY_CAP && (ipCount.get(ip) || 0) < PER_IP_DAY; }

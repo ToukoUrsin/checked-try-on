@@ -1,4 +1,4 @@
-Checked Try-On lets blind and low-vision shoppers hear a virtual try-on: the colour, where it ends on your body and the sleeves. It also checks the try-on against the shop's own photo and listing and says what changed. On 20 real Clothsy try-ons it caught 9 of the 10 changes two blind AI labellers both saw, with no false alarm on the 9 unchanged ones. On 60 photos labelled by people it got 79% of lengths and sleeves right; a general AI photo description got 50%.
+Checked Try-On lets blind and low-vision shoppers hear a virtual try-on: the colour, where it ends on your body and the sleeves. It also checks the try-on against the shop's own photo and listing and says what changed. Run twice on 20 real Clothsy try-ons, it caught 17 of the 20 changes two blind AI labellers both saw, with 2 false alarms in 172 unchanged details. On 60 photos labelled by people it got 79% of lengths and sleeves right; a general AI photo description got 50%.
 
 Live: https://hk-hackthefashion-global.fly.dev
 
@@ -8,7 +8,7 @@ How it uses the Clothsy API
 1. Pick a garment (40 museum pieces, CC0) and a model (AI-generated) or your own photo.
 2. The server sends both photos to the Clothsy try-on API and polls the job.
 3. A vision model reads the try-on: colour, where the hem lands, sleeve length.
-4. A second call compares the try-on with the shop's product photo: colour, print, collar, sleeves, type. Anything Clothsy changed is said aloud, e.g. "changed the collar".
+4. A second call compares the try-on with the shop's product photo: colour, print, collar, sleeves, type. Anything Clothsy changed is said aloud.
 5. Each fact is also checked against the listing. "Read it to me": the browser speaks it.
 
 Test it yourself: "Read me any photo" checks any try-on live, against the listing and product photo if you add them.
