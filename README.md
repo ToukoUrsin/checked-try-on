@@ -77,6 +77,10 @@ The limit rule was fixed before measuring: the smallest of 5, 8, 10, 12 with at 
 
 What this test cannot show: there was no real colour change to catch. On synthetic changes (the try-on garment's hue turned in CIELAB, lightness and chroma kept) it caught 15/43 at 20 degrees, 26/43 at 40 and 30/43 at 60; on colourful garments (shop chroma at least 15) 12/17, 17/17 and 17/17. Black, white and grey barely change when the hue turns. The 21 retries share garments and people with the 30 first try-ons, so they are not an independent held-out set.
 
+### Real colour changes, colour-only labels (eval4/)
+
+Protocol eval4/PROTOCOL5.md, written before labelling. All 60 Clothsy try-ons we hold whose inputs we can identify (eval2 30 + 8 distinct retries, 5 catalogue, 17 others), shown to two blind AI labellers (Claude) with one question: would a shopper call the try-on a different colour from the shop photo? Both said "different" on 2. The frozen check (measure.js, limit 10) caught 1 (an ivory dress that came out peach-pink, CIEDE2000 12.0) and missed 1 (a tan print with a burgundy grid that came out brick red; main colour 2.6 apart). It said "differs" on 4 others (both labellers did not say different) and refused 16. Two real changes give no usable catch rate; eval4/caught/ has both pictures. Re-run: `node eval4/measure5.mjs && node eval4/score5.mjs`.
+
 ### Shape notes: not checked, and why
 
 The AI's notes on print, collar, sleeves and type against the shop photo are shown as "Described by AI, not checked". We asked the same prompt and model 5 fresh times on each of the 51 try-ons and scored 5 voting rules. None reached 10% false alarms:

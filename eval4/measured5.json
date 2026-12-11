@@ -1,0 +1,2263 @@
+{
+ "what": "measured colour check on every eval4 pair",
+ "made_by": "eval4/measure5.mjs",
+ "sameDE": 10,
+ "code_sha256": {
+  "public/js/measure.js": "bb957a44e5f9ac672bfdd351ed4e85477472728da5f1b4d47f75672eaab233f7",
+  "public/js/iscc-nbs.json": "7d118c8b84725ee4b304e5a1c9ed4732d3ad4850a4164ce6f8d97e2dde5b12d1",
+  "eval3/lib.mjs": "0b58ecbbb198778d452c3e75a89a69db96f551dbd10c754bce78468f3e71e327",
+  "eval3/decode.py": "6d17d45d32469c884c67e0e5393d0a236d0f638de9f3fd60658200e2dcb0800e"
+ },
+ "rows": {
+  "4822d097ff1fef09a44867e8f07c161c5ecc58ccce95a6a5afcac70a23e5b3ed": {
+   "n": 1,
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g01_A.jpg",
+   "verdict": "same",
+   "dE": 2.82,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "black",
+    "lab": [
+     16.2,
+     0.2,
+     -1
+    ],
+    "share": 0.9504,
+    "rgb": [
+     40,
+     40,
+     42
+    ]
+   },
+   "tryon": {
+    "name": "purplish black",
+    "lab": [
+     13,
+     1.4,
+     -1.8
+    ],
+    "share": 0.9057,
+    "rgb": [
+     34,
+     33,
+     36
+    ]
+   }
+  },
+  "9d9f7f6b4dcaa5333ce639018e70ef454194300d1d67e7e043e7507a437f09cf": {
+   "n": 2,
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g17_A.jpg",
+   "verdict": "same",
+   "dE": 5.52,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "vivid greenish blue",
+    "lab": [
+     53.4,
+     -14,
+     -17.7
+    ],
+    "share": 1,
+    "rgb": [
+     73,
+     136,
+     157
+    ]
+   },
+   "tryon": {
+    "name": "vivid greenish blue",
+    "lab": [
+     49.1,
+     -19.7,
+     -22
+    ],
+    "share": 0.9078,
+    "rgb": [
+     5,
+     128,
+     153
+    ]
+   }
+  },
+  "8c7b3fc5628c82a9c8c98dd02389cbf4e7ee7c3414897c5e21b66685d2fdb08f": {
+   "n": 3,
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g26_A.jpg",
+   "verdict": "differs",
+   "dE": 13.35,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "brownish pink",
+    "lab": [
+     69.7,
+     3.8,
+     16.8
+    ],
+    "share": 0.9636,
+    "rgb": [
+     189,
+     167,
+     140
+    ]
+   },
+   "tryon": {
+    "name": "yellowish white",
+    "lab": [
+     88.4,
+     1.7,
+     15.1
+    ],
+    "share": 1,
+    "rgb": [
+     237,
+     220,
+     194
+    ]
+   }
+  },
+  "0ba2ff1d1c6229e54de1b29f2ec3a32b2d64daff284384549368746b6121dc07": {
+   "n": 4,
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g34_A.jpg",
+   "verdict": "same",
+   "dE": 3.64,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "brilliant greenish blue",
+    "lab": [
+     59.6,
+     -18,
+     -19.2
+    ],
+    "share": 0.8611,
+    "rgb": [
+     73,
+     154,
+     177
+    ]
+   },
+   "tryon": {
+    "name": "brilliant greenish blue",
+    "lab": [
+     59.9,
+     -25.2,
+     -21.6
+    ],
+    "share": 0.8077,
+    "rgb": [
+     21,
+     158,
+     181
+    ]
+   }
+  },
+  "f8d02bd9eed695e2386c9e5b68b45d170a9f26154aef3bdd683684d2f6a826bb": {
+   "n": 5,
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g04_A.jpg",
+   "verdict": "same",
+   "dE": 3.95,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "brilliant purplish blue",
+    "lab": [
+     53.6,
+     3.4,
+     -30.1
+    ],
+    "share": 0.9643,
+    "rgb": [
+     100,
+     129,
+     180
+    ]
+   },
+   "tryon": {
+    "name": "brilliant blue",
+    "lab": [
+     55.6,
+     3.9,
+     -38.3
+    ],
+    "share": 0.9611,
+    "rgb": [
+     90,
+     134,
+     199
+    ]
+   }
+  },
+  "4eada0be4a6a4205ac2aefbdb2255c900fc092c403f4ce0660aa7bb5310d9c07": {
+   "n": 6,
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g18_A.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "pale yellowish pink",
+    "lab": [
+     85.4,
+     3.7,
+     13.2
+    ],
+    "share": 0.96,
+    "rgb": [
+     231,
+     210,
+     189
+    ]
+   }
+  },
+  "a33df43418050a8dda6eab19f7416c4f85f2bbac28199acf3068c1dc453cc6d4": {
+   "n": 7,
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g27_A.jpg",
+   "verdict": "same",
+   "dE": 4.23,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "strong greenish yellow",
+    "lab": [
+     77.5,
+     -12.4,
+     66
+    ],
+    "share": 0.7759,
+    "rgb": [
+     204,
+     195,
+     58
+    ]
+   },
+   "tryon": {
+    "name": "brilliant greenish yellow",
+    "lab": [
+     83.3,
+     -10.1,
+     63.2
+    ],
+    "share": 0.6253,
+    "rgb": [
+     224,
+     210,
+     82
+    ]
+   }
+  },
+  "5c6cb08be6edd0c63eb8e9e9dd7aebc8ea4795690d17f70daca810483e4fb4c8": {
+   "n": 8,
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g35_A.jpg",
+   "verdict": "same",
+   "dE": 7.86,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "brownish pink",
+    "lab": [
+     77,
+     6.9,
+     20.2
+    ],
+    "share": 1,
+    "rgb": [
+     217,
+     185,
+     153
+    ]
+   },
+   "tryon": {
+    "name": "pale yellowish pink",
+    "lab": [
+     87.8,
+     7.9,
+     16.4
+    ],
+    "share": 0.8924,
+    "rgb": [
+     247,
+     214,
+     190
+    ]
+   }
+  },
+  "9d903b69fc3d15a33cfc3a16038b148edb93b28fa161c1f560ed5910646a2ed8": {
+   "n": 9,
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g08_A.jpg",
+   "verdict": "same",
+   "dE": 4.95,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "strong red",
+    "lab": [
+     50.6,
+     50.6,
+     15.6
+    ],
+    "share": 1,
+    "rgb": [
+     202,
+     78,
+     96
+    ]
+   },
+   "tryon": {
+    "name": "strong red",
+    "lab": [
+     53.2,
+     58.1,
+     24.5
+    ],
+    "share": 1,
+    "rgb": [
+     222,
+     74,
+     88
+    ]
+   }
+  },
+  "938f97cddc8cb8794467b50cd9178bdf04d5395012eedbc503666d813247791e": {
+   "n": 10,
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g19_A.jpg",
+   "verdict": "same",
+   "dE": 4.36,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "deep purplish blue",
+    "lab": [
+     24.3,
+     11.6,
+     -24.1
+    ],
+    "share": 0.9779,
+    "rgb": [
+     54,
+     54,
+     94
+    ]
+   },
+   "tryon": {
+    "name": "deep purplish blue",
+    "lab": [
+     18.6,
+     14.4,
+     -25.5
+    ],
+    "share": 0.9446,
+    "rgb": [
+     44,
+     40,
+     82
+    ]
+   }
+  },
+  "f753b7fde0c93aebacbda6badda4319a762000c911391e58a14e6af80fc5cb6b": {
+   "n": 11,
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g28_A.jpg",
+   "verdict": "same",
+   "dE": 4.66,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "black",
+    "lab": [
+     18.9,
+     0,
+     0
+    ],
+    "share": 0.992,
+    "rgb": [
+     46,
+     46,
+     46
+    ]
+   },
+   "tryon": {
+    "name": "black",
+    "lab": [
+     11.9,
+     -0.1,
+     0
+    ],
+    "share": 1,
+    "rgb": [
+     31,
+     31,
+     31
+    ]
+   }
+  },
+  "70e9c77370b35c71fcb3286e3d23b99a3383af5b0149638ca148061619395931": {
+   "n": 12,
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g36_A.jpg",
+   "verdict": "same",
+   "dE": 1.86,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "light grayish brown",
+    "lab": [
+     60.1,
+     3.8,
+     11.2
+    ],
+    "share": 0.9659,
+    "rgb": [
+     159,
+     142,
+     125
+    ]
+   },
+   "tryon": {
+    "name": "light grayish yellowish brown",
+    "lab": [
+     61.1,
+     5.2,
+     12.1
+    ],
+    "share": 0.8236,
+    "rgb": [
+     165,
+     144,
+     126
+    ]
+   }
+  },
+  "f98978b12cb629a3fe9fdee04b27ab21261aac59a2b290acc5f9e0991e7311f1": {
+   "n": 13,
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g09_A.jpg",
+   "verdict": "same",
+   "dE": 8.34,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark gray",
+    "lab": [
+     42.7,
+     0.1,
+     -0.3
+    ],
+    "share": 1,
+    "rgb": [
+     101,
+     101,
+     101
+    ]
+   },
+   "tryon": {
+    "name": "dark gray",
+    "lab": [
+     32.9,
+     -0.2,
+     0.2
+    ],
+    "share": 1,
+    "rgb": [
+     77,
+     78,
+     77
+    ]
+   }
+  },
+  "dce771045ef1a83ca6d3bdafd776781cab0188781adbc6a90944325c2f56393f": {
+   "n": 14,
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g20_A.jpg",
+   "verdict": "same",
+   "dE": 1.54,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "black",
+    "lab": [
+     8.8,
+     0.6,
+     -1.3
+    ],
+    "share": 1,
+    "rgb": [
+     25,
+     25,
+     27
+    ]
+   },
+   "tryon": {
+    "name": "purplish black",
+    "lab": [
+     7.5,
+     1.4,
+     -2.2
+    ],
+    "share": 0.8424,
+    "rgb": [
+     23,
+     22,
+     25
+    ]
+   }
+  },
+  "15a0d026bcdd10d69d27cad3347c831f985377ea8d428f50b444c11ba7fa309a": {
+   "n": 15,
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g29_A.jpg",
+   "verdict": "same",
+   "dE": 9.41,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "yellowish gray",
+    "lab": [
+     77.5,
+     1.6,
+     16.5
+    ],
+    "share": 0.9375,
+    "rgb": [
+     207,
+     190,
+     161
+    ]
+   },
+   "tryon": {
+    "name": "yellowish white",
+    "lab": [
+     90.5,
+     0.9,
+     10.3
+    ],
+    "share": 0.9781,
+    "rgb": [
+     238,
+     226,
+     208
+    ]
+   }
+  },
+  "86272e5c06eb6143ee5e399e6ee56f4348013e9b7f8a2350d1b0f5b05db11bdc": {
+   "n": 16,
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g37_A.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "tryon_no_dominant",
+   "reason": "No single main colour: light grayish yellowish brown 59%, brownish gray 41%.",
+   "shop": {
+    "name": "light olive gray",
+    "lab": [
+     59.8,
+     0.9,
+     9.9
+    ],
+    "share": 1,
+    "rgb": [
+     153,
+     143,
+     127
+    ]
+   },
+   "tryon": {
+    "refused": "no_dominant",
+    "reason": "No single main colour: light grayish yellowish brown 59%, brownish gray 41%."
+   }
+  },
+  "dbe5b4eb87671dd67ca50405e053a64c01c1897440c893bf8f59275d6a068545": {
+   "n": 17,
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g10_A.jpg",
+   "verdict": "same",
+   "dE": 3.32,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "pale purple",
+    "lab": [
+     60.1,
+     9,
+     -6.6
+    ],
+    "share": 0.9811,
+    "rgb": [
+     156,
+     140,
+     157
+    ]
+   },
+   "tryon": {
+    "name": "pale reddish purple",
+    "lab": [
+     59.8,
+     12.5,
+     -5.4
+    ],
+    "share": 0.8406,
+    "rgb": [
+     162,
+     137,
+     154
+    ]
+   }
+  },
+  "18dbf6d9fab8e1df0d5a2e602c51280e7a5e0bec540127d612651e524e54d94f": {
+   "n": 18,
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g22_A.jpg",
+   "verdict": "same",
+   "dE": 4.51,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "grayish purple",
+    "lab": [
+     45.4,
+     8,
+     0.5
+    ],
+    "share": 1,
+    "rgb": [
+     121,
+     103,
+     107
+    ]
+   },
+   "tryon": {
+    "name": "grayish reddish purple",
+    "lab": [
+     47.4,
+     12.5,
+     1.9
+    ],
+    "share": 0.9376,
+    "rgb": [
+     134,
+     105,
+     110
+    ]
+   }
+  },
+  "bc6b47142ba56090712023af78dd7062eeb25fbe8e3058cf5bd66d829486ae7d": {
+   "n": 19,
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g30_A.jpg",
+   "verdict": "same",
+   "dE": 7.35,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "pale purplish blue",
+    "lab": [
+     58,
+     0.8,
+     -13.6
+    ],
+    "share": 0.977,
+    "rgb": [
+     128,
+     140,
+     163
+    ]
+   },
+   "tryon": {
+    "name": "pale blue",
+    "lab": [
+     65.8,
+     -1.3,
+     -15.9
+    ],
+    "share": 0.8072,
+    "rgb": [
+     141,
+     162,
+     188
+    ]
+   }
+  },
+  "e59bdefd0afc53619324c5061ef07dc1f9fd7247413793084cb2f09e5153d9fa": {
+   "n": 20,
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g38_A.jpg",
+   "verdict": "same",
+   "dE": 9.2,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark gray",
+    "lab": [
+     40.3,
+     0.3,
+     -0.6
+    ],
+    "share": 1,
+    "rgb": [
+     95,
+     95,
+     96
+    ]
+   },
+   "tryon": {
+    "name": "dark gray",
+    "lab": [
+     29.2,
+     0.5,
+     -2
+    ],
+    "share": 1,
+    "rgb": [
+     68,
+     69,
+     72
+    ]
+   }
+  },
+  "ae94b1613e6bf9675ac2a5742e857b735155f31728818a5394026dfdea426d4a": {
+   "n": 21,
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g11_A.jpg",
+   "verdict": "same",
+   "dE": 7.26,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark reddish orange",
+    "lab": [
+     37.6,
+     36.8,
+     27.4
+    ],
+    "share": 0.6086,
+    "rgb": [
+     150,
+     60,
+     46
+    ]
+   },
+   "tryon": {
+    "name": "deep reddish orange",
+    "lab": [
+     44,
+     49.9,
+     35
+    ],
+    "share": 0.6883,
+    "rgb": [
+     186,
+     60,
+     49
+    ]
+   }
+  },
+  "bdbe91f8372767389d5ff36388b1296f3f59c24ec7c6ef3a3c9b4588b119ec8d": {
+   "n": 22,
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g23_A.jpg",
+   "verdict": "same",
+   "dE": 7.23,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "very pale violet",
+    "lab": [
+     71.8,
+     5.7,
+     -9.8
+    ],
+    "share": 0.8427,
+    "rgb": [
+     178,
+     173,
+     194
+    ]
+   },
+   "tryon": {
+    "name": "very pale purple",
+    "lab": [
+     79.6,
+     9.2,
+     -7.4
+    ],
+    "share": 0.8265,
+    "rgb": [
+     209,
+     192,
+     211
+    ]
+   }
+  },
+  "3b31b59b3d98c980bbaf83a2da3ca63e67edb15813e55a71195bffed8373662b": {
+   "n": 23,
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g31_A.jpg",
+   "verdict": "same",
+   "dE": 2.37,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "black",
+    "lab": [
+     6.2,
+     0.9,
+     -0.1
+    ],
+    "share": 0.9653,
+    "rgb": [
+     21,
+     19,
+     20
+    ]
+   },
+   "tryon": {
+    "name": "purplish black",
+    "lab": [
+     9.5,
+     1.5,
+     -1
+    ],
+    "share": 0.9749,
+    "rgb": [
+     28,
+     26,
+     28
+    ]
+   }
+  },
+  "214f8133dbaed29b2aee0806db681d8031789b0c548d623a5dffb86ecda45175": {
+   "n": 24,
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g39_A.jpg",
+   "verdict": "same",
+   "dE": 2.56,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "moderate reddish brown",
+    "lab": [
+     29.7,
+     25.1,
+     14.7
+    ],
+    "share": 0.644,
+    "rgb": [
+     111,
+     53,
+     48
+    ]
+   },
+   "tryon": {
+    "name": "dark red",
+    "lab": [
+     29.5,
+     30.1,
+     18.3
+    ],
+    "share": 0.611,
+    "rgb": [
+     117,
+     48,
+     43
+    ]
+   }
+  },
+  "f4f6a48211cd6e4e32bbaf6245bb95d5714dbf148b2df82f4e4244654d073fb3": {
+   "n": 25,
+   "set": "eval2_A",
+   "source": "eval2/out/p07_g12_A.jpg",
+   "verdict": "same",
+   "dE": 9.23,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark grayish blue",
+    "lab": [
+     27.9,
+     1.7,
+     -4
+    ],
+    "share": 0.8538,
+    "rgb": [
+     66,
+     65,
+     72
+    ]
+   },
+   "tryon": {
+    "name": "blackish purple",
+    "lab": [
+     16.1,
+     4.5,
+     -7.2
+    ],
+    "share": 0.6222,
+    "rgb": [
+     42,
+     38,
+     50
+    ]
+   }
+  },
+  "7659ae605cb5216587255d991e905febfde0601b93c6a4dbe7e2c58ce36f96ff": {
+   "n": 26,
+   "set": "eval2_A",
+   "source": "eval2/out/p07_g24_A.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "pinkish white",
+    "lab": [
+     89.7,
+     -0.5,
+     3.2
+    ],
+    "share": 0.8418,
+    "rgb": [
+     227,
+     225,
+     219
+    ]
+   }
+  },
+  "5d806843f85a79dba00e5115aa92e79f1bf919bd56cfd3979ecabad9d893ab8d": {
+   "n": 27,
+   "set": "eval2_A",
+   "source": "eval2/out/p07_g32_A.jpg",
+   "verdict": "same",
+   "dE": 6.25,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "vivid red",
+    "lab": [
+     41.7,
+     58.9,
+     29.7
+    ],
+    "share": 0.9894,
+    "rgb": [
+     188,
+     37,
+     53
+    ]
+   },
+   "tryon": {
+    "name": "strong red",
+    "lab": [
+     47.6,
+     66.9,
+     36.8
+    ],
+    "share": 0.9961,
+    "rgb": [
+     218,
+     38,
+     56
+    ]
+   }
+  },
+  "7d42fb9155cfd4f50bb208c3d508a934432126f4fba64a468b148a6c1fb853d0": {
+   "n": 28,
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g16_A.jpg",
+   "verdict": "differs",
+   "dE": 10.12,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "yellowish gray",
+    "lab": [
+     75.3,
+     -1.3,
+     14.6
+    ],
+    "share": 0.5913,
+    "rgb": [
+     194,
+     185,
+     159
+    ]
+   },
+   "tryon": {
+    "name": "pinkish white",
+    "lab": [
+     86.1,
+     0,
+     4.9
+    ],
+    "share": 0.5384,
+    "rgb": [
+     220,
+     215,
+     206
+    ]
+   }
+  },
+  "f2c34302dbc8343e0692a043ee3dc67a90fed4018da28f4f6dc35cce3f959d8b": {
+   "n": 29,
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g25_A.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "white",
+    "lab": [
+     93.2,
+     -0.3,
+     3.2
+    ],
+    "share": 0.8842,
+    "rgb": [
+     237,
+     235,
+     229
+    ]
+   }
+  },
+  "fdb0abf4c74fc4e3df5c62a934d88dec440590d0342a90e840c870bbae0e15d5": {
+   "n": 30,
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g33_A.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "pinkish white",
+    "lab": [
+     93.9,
+     1.2,
+     1.4
+    ],
+    "share": 0.9869,
+    "rgb": [
+     241,
+     237,
+     235
+    ]
+   }
+  },
+  "7921e6bc39a068f4bb36e84edb2c007738a014738f649c495b9c0bf51b9c2969": {
+   "n": 31,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p02_g18_B2.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "pale yellowish pink",
+    "lab": [
+     85.1,
+     3.7,
+     13.3
+    ],
+    "share": 0.9674,
+    "rgb": [
+     230,
+     209,
+     188
+    ]
+   }
+  },
+  "dafd6a9d397f0e477bc74b33e16f8c6839dccb96c81f2409fb34345d09f14604": {
+   "n": 32,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p02_g27_C.jpg",
+   "verdict": "same",
+   "dE": 4.24,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "strong greenish yellow",
+    "lab": [
+     77.5,
+     -12.4,
+     66
+    ],
+    "share": 0.7759,
+    "rgb": [
+     204,
+     195,
+     58
+    ]
+   },
+   "tryon": {
+    "name": "brilliant greenish yellow",
+    "lab": [
+     83.3,
+     -10,
+     63.4
+    ],
+    "share": 0.621,
+    "rgb": [
+     225,
+     210,
+     81
+    ]
+   }
+  },
+  "0b3dcd259dc083c8fddd5661147b0deef8d4378663585ae0571f27389bb2f693": {
+   "n": 33,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p04_g20_B2.jpg",
+   "verdict": "same",
+   "dE": 1.56,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "black",
+    "lab": [
+     8.8,
+     0.6,
+     -1.3
+    ],
+    "share": 1,
+    "rgb": [
+     25,
+     25,
+     27
+    ]
+   },
+   "tryon": {
+    "name": "purplish black",
+    "lab": [
+     7.8,
+     1.6,
+     -1.9
+    ],
+    "share": 0.8588,
+    "rgb": [
+     24,
+     23,
+     26
+    ]
+   }
+  },
+  "34499884ea8f409f4cd5edb24c55f61c365ef1719342e1b12fc3dc2f94bfb392": {
+   "n": 34,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p04_g37_B2.jpg",
+   "verdict": "same",
+   "dE": 5.55,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "light olive gray",
+    "lab": [
+     59.8,
+     0.9,
+     9.9
+    ],
+    "share": 1,
+    "rgb": [
+     153,
+     143,
+     127
+    ]
+   },
+   "tryon": {
+    "name": "light brownish gray",
+    "lab": [
+     62.9,
+     3.5,
+     6.1
+    ],
+    "share": 0.6698,
+    "rgb": [
+     163,
+     150,
+     142
+    ]
+   }
+  },
+  "a03cf9969556700a92465a601094c72a55648cc063047c300b82857b2cfbd34c": {
+   "n": 35,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p05_g22_C.jpg",
+   "verdict": "same",
+   "dE": 4.68,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "grayish purple",
+    "lab": [
+     45.4,
+     8,
+     0.5
+    ],
+    "share": 1,
+    "rgb": [
+     121,
+     103,
+     107
+    ]
+   },
+   "tryon": {
+    "name": "grayish reddish purple",
+    "lab": [
+     47.7,
+     12.6,
+     1.9
+    ],
+    "share": 0.9379,
+    "rgb": [
+     135,
+     106,
+     110
+    ]
+   }
+  },
+  "2570630c8f7145a8f174374b9fdbceb976d0dc7a0d9b4958b148a1114a2f7100": {
+   "n": 36,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p05_g38_B2.jpg",
+   "verdict": "same",
+   "dE": 9.55,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark gray",
+    "lab": [
+     40.3,
+     0.3,
+     -0.6
+    ],
+    "share": 1,
+    "rgb": [
+     95,
+     95,
+     96
+    ]
+   },
+   "tryon": {
+    "name": "dark gray",
+    "lab": [
+     28.8,
+     0.5,
+     -2.1
+    ],
+    "share": 1,
+    "rgb": [
+     67,
+     68,
+     71
+    ]
+   }
+  },
+  "1cf4022c122e0991cd5dfd4ce69e3714b3302d7108bc956366a0dfdf6451be60": {
+   "n": 37,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p07_g12_B2.jpg",
+   "verdict": "same",
+   "dE": 9.34,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark grayish blue",
+    "lab": [
+     27.9,
+     1.7,
+     -4
+    ],
+    "share": 0.8538,
+    "rgb": [
+     66,
+     65,
+     72
+    ]
+   },
+   "tryon": {
+    "name": "blackish purple",
+    "lab": [
+     16,
+     4.6,
+     -7.1
+    ],
+    "share": 0.6203,
+    "rgb": [
+     41,
+     38,
+     50
+    ]
+   }
+  },
+  "6936e0481549bdf71be0b9a38c5e017ba701d47f0fd91d7e317426ec6bc0ca24": {
+   "n": 38,
+   "set": "eval2_B2C",
+   "source": "eval2/out/p07_g32_B2.jpg",
+   "verdict": "same",
+   "dE": 7.19,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "vivid red",
+    "lab": [
+     41.7,
+     58.9,
+     29.7
+    ],
+    "share": 0.9894,
+    "rgb": [
+     188,
+     37,
+     53
+    ]
+   },
+   "tryon": {
+    "name": "strong red",
+    "lab": [
+     48.6,
+     67.7,
+     37.1
+    ],
+    "share": 0.9563,
+    "rgb": [
+     222,
+     39,
+     57
+    ]
+   }
+  },
+  "00d006adadef4dde027328d31a417dd2e969d4b1deb5c083a8da28d14c777cb2": {
+   "n": 39,
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p02_g03.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_no_dominant",
+   "reason": "No single main colour: moderate reddish brown 51%, light grayish brown 49%.",
+   "shop": {
+    "refused": "no_dominant",
+    "reason": "No single main colour: moderate reddish brown 51%, light grayish brown 49%."
+   },
+   "tryon": {
+    "refused": "no_dominant",
+    "reason": "No single main colour: light grayish red 52%, moderate reddish brown 48%."
+   },
+   "app_photo": {
+    "photo": "public/catalogue/listing/g03/1.jpg",
+    "verdict": "refused",
+    "dE": null,
+    "threshold": 10,
+    "code": "shop_no_dominant",
+    "reason": "No single main colour: moderate reddish brown 51%, light grayish brown 49%.",
+    "shop": {
+     "refused": "no_dominant",
+     "reason": "No single main colour: moderate reddish brown 51%, light grayish brown 49%."
+    },
+    "tryon": {
+     "refused": "no_dominant",
+     "reason": "No single main colour: light grayish red 52%, moderate reddish brown 48%."
+    }
+   }
+  },
+  "9c9b8ff892c7d648e5e22ba4fca0f66d4c7477c6b0e7d3f5cacb1b6b8fdcafbf": {
+   "n": 40,
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p03_g05.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "yellowish white",
+    "lab": [
+     89.8,
+     1.6,
+     17.2
+    ],
+    "share": 0.9778,
+    "rgb": [
+     242,
+     224,
+     193
+    ]
+   },
+   "app_photo": {
+    "photo": "public/catalogue/listing/g05/2.jpg",
+    "verdict": "refused",
+    "dE": null,
+    "threshold": 10,
+    "code": "shop_shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "shop": {
+     "refused": "shop_small",
+     "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+    },
+    "tryon": {
+     "name": "yellowish white",
+     "lab": [
+      89.8,
+      1.6,
+      17.2
+     ],
+     "share": 0.9778,
+     "rgb": [
+      242,
+      224,
+      193
+     ]
+    }
+   }
+  },
+  "8e98638d6ad6b6686812055fb95afe5bdc3e06533357c130dfe45a6813786bf6": {
+   "n": 41,
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p04_g14.jpg",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "brownish pink",
+    "lab": [
+     79.4,
+     3.1,
+     14.5
+    ],
+    "share": 0.9316,
+    "rgb": [
+     213,
+     194,
+     170
+    ]
+   },
+   "app_photo": {
+    "photo": "public/catalogue/listing/g14/2.jpg",
+    "verdict": "refused",
+    "dE": null,
+    "threshold": 10,
+    "code": "shop_shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "shop": {
+     "refused": "shop_small",
+     "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+    },
+    "tryon": {
+     "name": "brownish pink",
+     "lab": [
+      79.4,
+      3.1,
+      14.5
+     ],
+     "share": 0.9316,
+     "rgb": [
+      213,
+      194,
+      170
+     ]
+    }
+   }
+  },
+  "34b287efdc56292a16d92df16bd523961ab4794ae3da79fa62ec60f708d9e28f": {
+   "n": 42,
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p05_g21.jpg",
+   "verdict": "same",
+   "dE": 9.26,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark gray",
+    "lab": [
+     39.5,
+     0.3,
+     0.2
+    ],
+    "share": 0.9296,
+    "rgb": [
+     93,
+     93,
+     93
+    ]
+   },
+   "tryon": {
+    "name": "dark gray",
+    "lab": [
+     28.2,
+     0.4,
+     -1.5
+    ],
+    "share": 0.9614,
+    "rgb": [
+     66,
+     66,
+     69
+    ]
+   },
+   "app_photo": {
+    "photo": "public/catalogue/listing/g21/1.jpg",
+    "verdict": "same",
+    "dE": 9.25,
+    "threshold": 10,
+    "code": null,
+    "reason": null,
+    "shop": {
+     "name": "dark gray",
+     "lab": [
+      39.4,
+      0.3,
+      0.2
+     ],
+     "share": 0.9293,
+     "rgb": [
+      93,
+      93,
+      93
+     ]
+    },
+    "tryon": {
+     "name": "dark gray",
+     "lab": [
+      28.2,
+      0.4,
+      -1.5
+     ],
+     "share": 0.9614,
+     "rgb": [
+      66,
+      66,
+      69
+     ]
+    }
+   }
+  },
+  "05ceb03079b009f8f1b78bd61ec64b682a727499ee3b570e88a5a9d0994c0559": {
+   "n": 43,
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p06_g13.jpg",
+   "verdict": "same",
+   "dE": 1.77,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "deep red",
+    "lab": [
+     24.4,
+     46.7,
+     20.4
+    ],
+    "share": 1,
+    "rgb": [
+     121,
+     2,
+     30
+    ]
+   },
+   "tryon": {
+    "name": "deep red",
+    "lab": [
+     23.6,
+     44.9,
+     17.1
+    ],
+    "share": 0.9918,
+    "rgb": [
+     116,
+     5,
+     33
+    ]
+   },
+   "app_photo": {
+    "photo": "public/catalogue/listing/g13/2.jpg",
+    "verdict": "same",
+    "dE": 1.78,
+    "threshold": 10,
+    "code": null,
+    "reason": null,
+    "shop": {
+     "name": "deep red",
+     "lab": [
+      24.4,
+      46.7,
+      20.4
+     ],
+     "share": 1,
+     "rgb": [
+      121,
+      2,
+      30
+     ]
+    },
+    "tryon": {
+     "name": "deep red",
+     "lab": [
+      23.6,
+      44.9,
+      17.1
+     ],
+     "share": 0.9918,
+     "rgb": [
+      116,
+      5,
+      33
+     ]
+    }
+   }
+  },
+  "2e741be884714870487deb4965dcad2fcd4e49278a99c83838650cb2727d48dc": {
+   "n": 44,
+   "set": "other",
+   "source": "cache test-card-tee 434e5d2051db36a5eb88",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "tryon_no_dominant",
+   "reason": "No single main colour: pinkish white 56%, blackish blue 40%.",
+   "shop": {
+    "name": "white",
+    "lab": [
+     93.3,
+     -1.9,
+     2.1
+    ],
+    "share": 0.6103,
+    "rgb": [
+     234,
+     237,
+     232
+    ]
+   },
+   "tryon": {
+    "refused": "no_dominant",
+    "reason": "No single main colour: pinkish white 56%, blackish blue 40%."
+   }
+  },
+  "e457443826ad43f025838219c494f0f6c9a0fb4175ebe841162777f5a439a258": {
+   "n": 45,
+   "set": "other",
+   "source": "cache test-card-tee 63977f3bfd4856d50c59",
+   "verdict": "same",
+   "dE": 5.25,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "white",
+    "lab": [
+     94.9,
+     -1.1,
+     2.2
+    ],
+    "share": 0.8871,
+    "rgb": [
+     240,
+     241,
+     236
+    ]
+   },
+   "tryon": {
+    "name": "pinkish white",
+    "lab": [
+     89.4,
+     1.4,
+     0.8
+    ],
+    "share": 0.6576,
+    "rgb": [
+     228,
+     224,
+     223
+    ]
+   }
+  },
+  "584570273716497965b61671ad84a9113be580119fc77a61a31306387e8c8fdf": {
+   "n": 46,
+   "set": "other",
+   "source": "cache test-card-tee 7e4b3f1b0adc24c8e42d",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "tryon_no_dominant",
+   "reason": "No single main colour: pinkish white 57%, bluish black 39%, light grayish reddish brown 4%.",
+   "shop": {
+    "name": "white",
+    "lab": [
+     96.3,
+     -0.9,
+     1.6
+    ],
+    "share": 0.6575,
+    "rgb": [
+     244,
+     245,
+     241
+    ]
+   },
+   "tryon": {
+    "refused": "no_dominant",
+    "reason": "No single main colour: pinkish white 57%, bluish black 39%, light grayish reddish brown 4%."
+   }
+  },
+  "1f070765916a7b3539d98909859858162a00bbad5273f7b88f21961b84ad03b8": {
+   "n": 47,
+   "set": "other",
+   "source": "cache true-colour 0c91d91e03e73c866035",
+   "verdict": "same",
+   "dE": 2.81,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "deep red",
+    "lab": [
+     33.6,
+     53,
+     15.5
+    ],
+    "share": 0.7677,
+    "rgb": [
+     154,
+     23,
+     58
+    ]
+   },
+   "tryon": {
+    "name": "deep red",
+    "lab": [
+     31.4,
+     50.7,
+     18.8
+    ],
+    "share": 0.7818,
+    "rgb": [
+     146,
+     20,
+     48
+    ]
+   }
+  },
+  "80beb71217909129da9f9f0bd7a46ee6c26c40cbebcf7e56c904acb8474de5f4": {
+   "n": 48,
+   "set": "other",
+   "source": "cache true-colour 1a0e251b52a40e0a1973",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "tryon_no_dominant",
+   "reason": "No single main colour: pinkish white 39%, bluish black 34%, light blue 23%, dark red 4%.",
+   "shop": {
+    "name": "brilliant blue",
+    "lab": [
+     58.2,
+     -10.9,
+     -25.4
+    ],
+    "share": 0.6109,
+    "rgb": [
+     80,
+     148,
+     184
+    ]
+   },
+   "tryon": {
+    "refused": "no_dominant",
+    "reason": "No single main colour: pinkish white 39%, bluish black 34%, light blue 23%, dark red 4%."
+   }
+  },
+  "77feab7a307b009ab1430f0885a7ecc9b7d14b4535bc3fa5160f87e4fdb29194": {
+   "n": 49,
+   "set": "other",
+   "source": "cache true-colour f9023988f777558daff9",
+   "verdict": "same",
+   "dE": 4.05,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "dark grayish green",
+    "lab": [
+     32,
+     -10.8,
+     5.5
+    ],
+    "share": 0.6482,
+    "rgb": [
+     60,
+     80,
+     66
+    ]
+   },
+   "tryon": {
+    "name": "dark olive green",
+    "lab": [
+     27.9,
+     -8.8,
+     7.5
+    ],
+    "share": 0.5911,
+    "rgb": [
+     56,
+     69,
+     54
+    ]
+   }
+  },
+  "388c4b6905026a372d6261a91495fbaa4cd99a277838d971afe97ff8751aaf8f": {
+   "n": 50,
+   "set": "other",
+   "source": "cache upgrade-spike 5aba048808fbd1d0967e",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "pale yellowish pink",
+    "lab": [
+     81.6,
+     3.8,
+     15.6
+    ],
+    "share": 0.9784,
+    "rgb": [
+     222,
+     200,
+     174
+    ]
+   }
+  },
+  "08a508b41808dec5f3b50b7716aa42ac3da56bc04e6996fe45e7641ce802886a": {
+   "n": 51,
+   "set": "other",
+   "source": "cache upgrade-spike 5fe86ec04ed62c4efd25",
+   "verdict": "same",
+   "dE": 2.26,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "deep red",
+    "lab": [
+     24.1,
+     46.3,
+     20.8
+    ],
+    "share": 0.9925,
+    "rgb": [
+     120,
+     2,
+     29
+    ]
+   },
+   "tryon": {
+    "name": "deep red",
+    "lab": [
+     26.1,
+     48.1,
+     24.3
+    ],
+    "share": 0.9658,
+    "rgb": [
+     128,
+     4,
+     28
+    ]
+   }
+  },
+  "6bfda3bb7af130db167239c0093ca2c04ef96cb4ffb33052f238e5cc4a0c190d": {
+   "n": 52,
+   "set": "other",
+   "source": "cache upgrade-spike 78aaaab5819dd8a2907d",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "pale orange yellow",
+    "lab": [
+     89.4,
+     2.8,
+     17.9
+    ],
+    "share": 1,
+    "rgb": [
+     244,
+     222,
+     191
+    ]
+   }
+  },
+  "8a71ef94be54328800cfe4e2d3cdba63f292d941354467f564a6caab9c490076": {
+   "n": 53,
+   "set": "other",
+   "source": "cache wear-the-archive 32ca408d870f594ee6cd",
+   "verdict": "differs",
+   "dE": 11.96,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "light gray",
+    "lab": [
+     73.7,
+     -1.1,
+     4.3
+    ],
+    "share": 0.9714,
+    "rgb": [
+     183,
+     181,
+     173
+    ]
+   },
+   "tryon": {
+    "name": "pale yellowish pink",
+    "lab": [
+     87,
+     4,
+     9.3
+    ],
+    "share": 0.9721,
+    "rgb": [
+     233,
+     215,
+     201
+    ]
+   }
+  },
+  "79308e3168b324844d232af491f2f787fd517b8f0389e49a3e4cd89712be8f89": {
+   "n": 54,
+   "set": "other",
+   "source": "cache wear-the-archive 583e55d95da1bca4ca9f",
+   "verdict": "same",
+   "dE": 5.43,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "deep reddish orange",
+    "lab": [
+     41.7,
+     51.7,
+     36.8
+    ],
+    "share": 0.885,
+    "rgb": [
+     181,
+     50,
+     41
+    ]
+   },
+   "tryon": {
+    "name": "deep reddish orange",
+    "lab": [
+     35.4,
+     53.1,
+     38.8
+    ],
+    "share": 0.9804,
+    "rgb": [
+     163,
+     28,
+     23
+    ]
+   }
+  },
+  "543eda8fd6fef153a3885461052044d18f893482f5e15cdc6a46f0d627a6236b": {
+   "n": 55,
+   "set": "other",
+   "source": "cache wear-the-archive 5fc48f6b36ade11d993d",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_no_dominant",
+   "reason": "No single main colour: dark grayish olive 39%, grayish green 26%, strong yellowish brown 21%, light gray 14%.",
+   "shop": {
+    "refused": "no_dominant",
+    "reason": "No single main colour: dark grayish olive 39%, grayish green 26%, strong yellowish brown 21%, light gray 14%."
+   },
+   "tryon": {
+    "name": "medium gray",
+    "lab": [
+     60.4,
+     -0.2,
+     2.9
+    ],
+    "share": 0.6528,
+    "rgb": [
+     148,
+     145,
+     141
+    ]
+   }
+  },
+  "9ef2782a98df3c5766f711ecf8b4987856ff004da5def3601dd68f43c845f98a": {
+   "n": 56,
+   "set": "other",
+   "source": "cache wear-the-archive 88a8a87f7b32e55c0c43",
+   "verdict": "refused",
+   "dE": null,
+   "threshold": 10,
+   "code": "shop_shop_small",
+   "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop": {
+    "refused": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in)."
+   },
+   "tryon": {
+    "name": "light grayish yellowish brown",
+    "lab": [
+     63.6,
+     -0.6,
+     14.8
+    ],
+    "share": 0.6761,
+    "rgb": [
+     164,
+     153,
+     128
+    ]
+   }
+  },
+  "ea84215f0bc31a4d478801018147557ccc254f769f57bf78fd025ec9d10f6a98": {
+   "n": 57,
+   "set": "other",
+   "source": "cache wear-the-archive 93025bf5447c9fa3ca80",
+   "verdict": "same",
+   "dE": 4.5,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "brownish black",
+    "lab": [
+     8.4,
+     4.1,
+     2.6
+    ],
+    "share": 0.7209,
+    "rgb": [
+     31,
+     22,
+     21
+    ]
+   },
+   "tryon": {
+    "name": "blackish red",
+    "lab": [
+     9.1,
+     8.3,
+     3.8
+    ],
+    "share": 0.9268,
+    "rgb": [
+     38,
+     21,
+     21
+    ]
+   }
+  },
+  "2ebd70567f8dbc472d96ed510cb37175c96d939cc34d9f1a228cee6e3f1e16d7": {
+   "n": 58,
+   "set": "other",
+   "source": "cache wear-the-archive 95a7cd77e80c9b86d403",
+   "verdict": "same",
+   "dE": 5.05,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "deep reddish orange",
+    "lab": [
+     41.7,
+     51.7,
+     36.7
+    ],
+    "share": 0.8846,
+    "rgb": [
+     181,
+     50,
+     41
+    ]
+   },
+   "tryon": {
+    "name": "deep reddish orange",
+    "lab": [
+     35.9,
+     53,
+     39.1
+    ],
+    "share": 0.973,
+    "rgb": [
+     165,
+     29,
+     24
+    ]
+   }
+  },
+  "432c322a48bf61e91735500109010983c83c07942dac9f861f0a7628d1a645d3": {
+   "n": 59,
+   "set": "other",
+   "source": "cache wear-the-archive a02381e623ac6c846277",
+   "verdict": "differs",
+   "dE": 27.87,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "olive gray",
+    "lab": [
+     31.4,
+     -1,
+     5.7
+    ],
+    "share": 0.6576,
+    "rgb": [
+     76,
+     74,
+     65
+    ]
+   },
+   "tryon": {
+    "name": "medium gray",
+    "lab": [
+     60.4,
+     -0.2,
+     3
+    ],
+    "share": 0.6603,
+    "rgb": [
+     147,
+     145,
+     140
+    ]
+   }
+  },
+  "1e9daf97c3fbd28909d66c3a2cf224db61b729670b19dcf75ce6f3f532bf0c38": {
+   "n": 60,
+   "set": "other",
+   "source": "cache wear-the-archive ff83d1988482947bb9d2",
+   "verdict": "differs",
+   "dE": 10.48,
+   "threshold": 10,
+   "code": null,
+   "reason": null,
+   "shop": {
+    "name": "brownish black",
+    "lab": [
+     8.4,
+     4,
+     2.5
+    ],
+    "share": 0.7186,
+    "rgb": [
+     31,
+     22,
+     21
+    ]
+   },
+   "tryon": {
+    "name": "dark reddish brown",
+    "lab": [
+     14,
+     14.5,
+     7.5
+    ],
+    "share": 0.6241,
+    "rgb": [
+     57,
+     27,
+     26
+    ]
+   }
+  }
+ }
+}
