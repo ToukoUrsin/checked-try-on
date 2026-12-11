@@ -1,12 +1,22 @@
 # Checked Try-On
 
-Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: the colour, where the garment ends on the body and the sleeves, checked against the shop's listing and against the shop's own product photo, so you hear when the try-on may differ from the garment. Built for blind and low-vision shoppers, who can't see a try-on picture.
+Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: the colour, where the garment ends on the body and the sleeves. The colour is measured from the pixels and compared with the shop's own product photo; the rest is read by AI and said so. Built for blind and low-vision shoppers, who can't see a try-on picture.
 
 **Live:** https://hk-hackthefashion-global.fly.dev
 
 **Video:** https://youtu.be/zmj3BE3un3w
 
 Why: Sofia Gallo, who is legally blind, asked her sister what colour three "lilac" sweaters really were (one "a white-ish purple", one "closer to light pink") and wrote: "if a website calls something 'lilac,' I have to take them at their word" ("Is This Sweater Purple or Lilac?", Equal Entry, 2019). A try-on picture is one more thing she would have to take on trust.
+
+## What is measured and what is AI
+
+| | how | shown as |
+|---|---|---|
+| colour of the try-on, and same or different from the shop photo | measured in the browser, no AI (`public/js/measure.js`) | "Measured", tick or flag |
+| colour words and print, length, sleeves, garment | vision model (`read_prompt.json`, `colour_prompt.json`) | "read by AI" |
+| print, collar, sleeves, type against the shop photo | vision model (`compare_prompt.json`) | "Described by AI, not checked", no tick or flag |
+
+How the colour is measured: Clothsy leaves the rest of the picture almost untouched, so where the try-on differs from the person's photo is the garment. Its main colour is measured in CIELAB (weighted k-means) and named with the nearest ISCC-NBS colour name. The shop photo's garment is what is left after removing the background connected to the border. The two main colours are compared by CIEDE2000; under 10 counts as the same colour. It refuses, saying why, when the pictures don't line up, the garment can't be separated from the shop photo's background, or there is no single main colour.
 
 ## The number
 
@@ -31,81 +41,105 @@ OPENAI_API_KEY=... python3 arms.py cases.json img arms.json   # both read-outs
 python3 score_fp.py . > score.json && cd ../.. && python3 eval/make_numbers.py
 ```
 
-Secondary check on real Clothsy output (small, not the headline): on an earlier set of 17 Clothsy try-ons (not the same set as the 20 below), the read-out matched two AI labellers (Claude agents, each working alone) on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
+Secondary check on real Clothsy output (small, not the headline): on an earlier set of 17 Clothsy try-ons (not the same set as the 20 pairs of the earlier check below), the read-out matched two AI labellers (Claude agents, each working alone) on sleeves 15/17 and on length 5/9. Most of those try-ons cut the person off at the shins, where the length is a guess; the app now says so when the feet are out of the picture.
 
 ## Colour and print
 
-The first read gave one colour word ("black floral dress" for a black dress with pink flowers; "white shirt" for a lilac blouse with navy dots). A second call in parallel (`colour_prompt.json`) now names the base colour and the print with its colours ("black with pink and white flowers"). Test (`eval2/COLOURTEST_PROTOCOL.md`, written before labelling): all 35 saved Clothsy try-ons, the old and the new spoken description shown as X and Y in random order to two labellers (Claude agents, each alone, blind to which is which). Colour and print graded right by both: **34 of 35 new, 15 of 35 old** (per labeller: new 34 and 34, old 18 and 15). The one miss: a crinkled cream dress read as "textured floral motifs". Labels: `eval2/colourtest_*.json`.
+The AI colour read (`colour_prompt.json`) names the base colour and the print with its colours ("black with pink and white flowers"). In `eval3` (protocol `eval3/PROTOCOL4.md`) two fresh labellers (Claude agents, each alone) graded three descriptions of each of the 35 saved try-ons in random order, blind to where each came from. Right by both: **AI colour read 33 of 35, measured ISCC-NBS name 25 of 35, first AI read 19 of 35** (without the 4 development items: 29, 22, 17 of 31). The measured name is worse, so the AI's colour words stay the spoken colour and the measured colour is said after them.
 
 ## Did the try-on keep the garment?
 
-A try-on can quietly change the garment: on our saved red dress Clothsy turned a flat shirt collar into a stand-up collar. A shopper who can't see the picture would never know. So the app also sends the shop's product photo and the try-on to the vision model together (`compare_prompt.json`) and says what may differ: colour, print or surface, collar, sleeves, garment type.
+A try-on can quietly change the garment: on our saved red dress Clothsy turned a flat shirt collar into a stand-up collar. A shopper who can't see the picture would never know.
 
-### Held-out test: 30 garments never tried before (eval2/)
+### Clothsy on 30 garments never tried before (eval2/)
 
-Written down before the first try-on (`eval2/PROTOCOL.md`, cases in `eval2/cases.json`, commit 256e636): 30 catalogue garments never sent to Clothsy before, one AI-generated model each, every museum photo of each garment. Two fresh labellers (Claude agents, each alone, never shown the method, the arm or the check's output; `eval2/LABELLER2.md`) marked colour, print, collar, sleeves and type as same or changed on every image, shuffled under random ids. A second, close-look pass by two more labellers (`eval2/LABELLER3.md`, crops of collar, sleeve and fabric) is reported beside it.
+Written down before the first try-on (`eval2/PROTOCOL.md`, cases in `eval2/cases.json`, commit 256e636). Two labellers (Claude agents, each alone, blind to the method; `eval2/LABELLER2.md`) marked colour, print, collar, sleeves and type as same or changed. Clothsy kept all five in **26 of 30** first try-ons (a close-look pass by two more labellers: 27 of 30), **17.1 s median** per try-on (26.0 s p90, 51 calls). A second Clothsy call with the shop's next photo fixed 0 of the 3 real changes it retried, so it is off (`REPAIR=1` turns it on) and a try-on costs one credit. Scores: `python3 eval2/score.py`.
 
-| | result |
-|---|---|
-| Clothsy kept all five details | **26 of 30** (close-look pass: 27 of 30) |
-| Clothsy time per try-on | **17.1 s median**, 26.0 s p90 (51 calls) |
-| check found a change both labellers saw | 3 of 4 |
-| check flagged a try-on both labellers called unchanged | 10 of 26 |
-| a second Clothsy call with the shop's next photo and the changed detail named in the title | fixed 0 of the 3 real changes it retried; on 8 flagged cases it and a plain re-send of the same request came out clean in the same 8 |
-| labellers agreed on | 98.8% of details |
+### The colour check (eval3/)
 
-What we did with it: the retry is off (`REPAIR=1` turns it back on), so a try-on costs one credit; and because 10 of 26 unchanged try-ons were flagged, the app says "the collar may differ" with both descriptions, never "the try-on changed the collar". Scores: `python3 eval2/score.py` (`eval2/scores.json`, `eval2/scores3.json` for the close-look pass); every image is in `public/catalogue/tryons/` and `eval2/`.
+On all 51 labelled eval2 try-ons (30 first try-ons, 21 retries of the same garments). No image had a colour change marked by both labellers, so every "differs" is a false alarm. Wilson 95% intervals.
 
-### Earlier test, on the pairs the check was written on
+| limit (CIEDE2000) | 30 first try-ons (limit chosen here) | 21 retries | all 51 |
+|---|---|---|---|
+| 5 | 12/25 = 48% (30-66.5%) | 7/18 = 38.9% (20.3-61.4%) | 19/43 = 44.2% |
+| 8 | 6/25 = 24% (11.5-43.4%) | 3/18 = 16.7% (5.8-39.2%) | 9/43 = 20.9% |
+| **10 (used)** | **2/25 = 8% (2.2-25%)** | **0/18 = 0% (0-17.6%)** | **2/43 = 4.7% (1.3-15.5%)** |
+| 12 | 1/25 = 4% (0.7-19.5%) | 0/18 = 0% (0-17.6%) | 1/43 = 2.3% |
 
-Checked on **20 real Clothsy try-ons** (5 in the app, 15 made on Clothsy's sample model photo, which we don't republish). Two AI labellers (Claude agents, each working alone, never shown the check's output) marked which details changed; they agreed on 96 of 100 calls and both saw 10 changes. The app takes two looks at each pair and reports a detail if either look says it changed. In two separate runs over all 20 pairs it caught **8 and 9 of the 10** changes (85%), with **1 false alarm in 86** details both labellers called unchanged, each run. Misses: an ivory gown rendered peach, a garbled text print.
+The limit rule was fixed before measuring: the smallest of 5, 8, 10, 12 with at most 10% false alarms on the measured first try-ons. Refused, with no colour claim: **8 of 51** (15.7%, 8.2-28%); 7 because the shop photo's garment could not be cut from its background (mostly pale on pale), 1 with no single main colour. Measuring one try-on took a median 105 ms (Node, one CPU core).
 
-What we changed after looking at results, so these numbers are measured on the pairs we tuned on: the prompt also asks about length, but the app does not report it (11 of 11 length flags over 4 passes were wrong: a garment on a mannequin or laid flat looks longer than on a person); one look alone caught 32 of 40, so the app takes two; temperature 0 was worse (`passes_temp0.json`). Labels, raw answers and the scorer: `eval/kept/` (`python3 eval/kept/score.py`).
+What this test cannot show: there was no real colour change to catch. On synthetic changes (the try-on garment's hue turned in CIELAB, lightness and chroma kept) it caught 15/43 at 20 degrees, 26/43 at 40 and 30/43 at 60; on colourful garments (shop chroma at least 15) 12/17, 17/17 and 17/17. Black, white and grey barely change when the hue turns. The 21 retries share garments and people with the 30 first try-ons, so they are not an independent held-out set.
 
-In the app: saved try-ons show the check saved with them; live try-ons are checked live; on **Read me any photo** you can add the shop's product photo and the check runs live on your two photos.
+### Shape notes: not checked, and why
+
+The AI's notes on print, collar, sleeves and type against the shop photo are shown as "Described by AI, not checked". We asked the same prompt and model 5 fresh times on each of the 51 try-ons and scored 5 voting rules. None reached 10% false alarms:
+
+| rule | first try-ons: caught / false alarms | retries: caught / false alarms |
+|---|---|---|
+| either of 2 looks (the app) | 3/4 / 8/26 = 30.8% | 1/3 / 14/18 = 77.8% |
+| both of 2 looks | 1/4 / 4/26 = 15.4% | 0/3 / 8/18 = 44.4% |
+| 2 of 3, 3 of 5, 4 of 5 | 1-2 of 4 / 15.4-23.1% | 1/3 / 50-77.8% |
+
+The wrong notes repeat on every look (a sleeveless garment read as cap sleeves, a coarse weave read as a print), so voting trades catches for false alarms. Lowering them needs a different question or picture, not more votes.
+
+An earlier version of this check scored 17 of 20 changes with 2 false alarms on 20 pairs, but those were the pairs its prompt was written on (`eval/kept/`); the tests above replace it.
 
 ## What we tried first and dropped
 
-We first measured fit and colour with computer vision in the browser (MediaPipe pose + a clothes segmenter, CIEDE2000 colour). On held Clothsy try-ons it lost: the vision model reading the try-on got sleeves right far more often than our measurement, and in blind side-by-sides people did not prefer our colour-corrected try-ons over the raw ones. So the app no longer claims measured colour or fit. The code is still in `public/js/measure.js` and `eval/`; only the photo check (is the whole body in the frame?) is used.
+Our first browser measurement (MediaPipe pose and a clothes segmenter) got sleeves right less often than the vision model, and in blind side-by-sides people did not prefer our colour-corrected try-ons. The colour measurement now in the app is a different method: it uses the person's own photo to find the garment, which only works because Clothsy leaves the rest of the picture alone. MediaPipe is still used for the photo check (is the whole body in the frame?).
 
 ## For shops
 
-`#/shops` lists every saved Clothsy try-on (35) with what the check said against the shop's own product photo. A shop can put the same check on its product page, next to its Try It On button:
+`#/shops` lists every saved Clothsy try-on (35) with the AI's notes against the shop's product photo, marked not checked, and how far to trust each line. A shop can put the same read-out on its product page, next to its Try It On button:
 
 ```html
 <script src="https://hk-hackthefashion-global.fly.dev/embed.js" defer></script>
 <div data-hear-tryon="#tryon-img" data-product="#product-img"></div>
 ```
 
-The button reads the try-on aloud and says what may differ from the product photo. Both images must be readable by the page (same site, or served with CORS). Demo: [/demo-shop.html](https://hk-hackthefashion-global.fly.dev/demo-shop.html) (a stand-in product page, not a real shop).
+Both images must be readable by the page (same site, or served with CORS). Demo: [/demo-shop.html](https://hk-hackthefashion-global.fly.dev/demo-shop.html) (a stand-in product page, not a real shop).
 
 ## How it works
 
 1. Pick one of 40 CC0 garments (Smithsonian National Museum of African American History and Culture) and a person: one of 8 labelled AI-generated people, or your own full-length photo (18+, consent).
-2. `server.mjs` (Node 22, no dependencies) picks the shop photo to send (a front view of the whole garment, `picker_prompt.json`), sends both images to the Clothsy try-on API and polls the job; starts run one at a time, with retries, a credit floor and per-visitor limits. Keys never reach the browser.
-3. The finished try-on goes to one vision-model call (`read_prompt.json`, the exact prompt that was tested) that returns garment, colour, length and sleeves from fixed word lists.
-4. The app checks the colour and the sleeves against the listing and says so when they differ ("the listing says red on white print, so the colour may be off"), then prints the slip line by line and reads it aloud (speechSynthesis + an aria-live region).
-5. A second call compares the try-on with the shop's product photo (`compare_prompt.json`) and the slip adds a line: "Vs shop photo: the collar may differ" with what each photo shows.
-6. **Read me any photo** does the same for any photo of a person in an outfit, such as a try-on from another shop; paste the listing and add the product photo to check against them. Black-and-white photos are detected in the browser and the colour is not guessed.
+2. `server.mjs` (Node 22, no dependencies) picks the shop photo to send (a front view of the whole garment, `picker_prompt.json`), sends both images to the Clothsy try-on API (POST /images, POST /tryons, then GET /tryons/{id} until done); one job per try-on, starts one at a time, with retries, a credit floor and per-visitor limits. Keys never reach the browser. When a network has used its live try-ons for the day, the app says so.
+3. The browser measures the try-on's colour against the person photo and the shop photo (`public/js/measure.js`).
+4. The finished try-on goes to the vision model (`read_prompt.json`, `colour_prompt.json`) for colour words, print, garment, length and sleeves; length and sleeves are checked against the listing.
+5. A second call describes the try-on against the shop photo (`compare_prompt.json`, two looks); the notes are shown, not flagged.
+6. The slip is printed line by line and read aloud (speechSynthesis + an aria-live region). **Read me any photo** does the same for any photo of a person in an outfit; with no before-photo it cannot measure the garment's colour, so it gives the AI's colour words. Black-and-white photos are detected and the colour is not guessed.
 
 ## What is real and what is synthetic
 
-- Real: try-ons are real Clothsy API results; garments are real museum photos (CC0); the test photos and labels are real (Fashionpedia).
-- Synthetic: the 8 model people are AI-generated (FLUX.1-schnell) and labelled. Saved try-ons are labelled "saved", never shown as live.
+- Real: try-ons are real Clothsy API results; garments are real museum photos (CC0); the Fashionpedia test photos and labels are real.
+- Synthetic: the 8 model people are AI-generated (FLUX.1-schnell) and labelled. Saved try-ons are labelled "saved", never shown as live. The hue-turn catches above are synthetic. The try-on labellers are AI agents.
 
 ## Limits
 
-- The read-out is a model's reading of a picture, not a tape measure: 1 in 5 facts was wrong in the test.
+- The colour check has not met a real colour change; one main colour is a poor summary of a print.
+- The read-out is a model's reading of a picture, not a tape measure: 1 in 5 length and sleeve facts was wrong in the test.
 - Lengths are guesses when the feet are out of the picture; the app says so.
-- The shop-photo check does not judge length, over-warns (10 of 26 unchanged try-ons flagged on new garments) and was labelled by AI agents, not people.
 - No blind or low-vision shopper has used it yet.
-- Live try-ons run on the hackathon's Clothsy credits, with a daily cap; if they run low, the 35 saved try-ons and "Read me any photo" still work.
-- Anyone with a Clothsy API key can run live try-ons on their own credits: open a garment and use "Have a Clothsy API key?". The key stays in the page's memory, goes to the server only with that visitor's try-ons, and is never stored or logged.
+- Live try-ons run on the hackathon's Clothsy credits, with a daily cap; if they run low, the 35 saved try-ons and "Read me any photo" still work. Anyone with a Clothsy API key can run live try-ons on their own credits ("Have a Clothsy API key?"); the key stays in the page's memory, goes to the server only with that visitor's try-ons, and is never stored or logged.
 
 ## Run it
 
 ```
 CLOTHSY_API_KEY=... RELAY_TOKEN=... node server.mjs   # http://localhost:8080
 ```
+
+## Re-run eval3 (measured colour)
+
+Needs Node 22 and Python 3 with Pillow (only to decode JPEGs; every measuring step runs in `public/js/measure.js`).
+
+```
+node eval3/test_measure.mjs                                           # unit tests on synthetic images
+node eval3/run_agreement.mjs <eval2 dir> /tmp/agreement_rows.json      # (a) colour check on the 51 try-ons
+node eval3/score_agreement.mjs /tmp/agreement_rows.json eval3/agreement_scores.json
+node eval3/make_colourtest.mjs <eval2 dir> eval3/colourtest3          # (b) blind folder; two labellers grade it with eval3/LABELLER4.md
+node eval3/score_colourtest.mjs eval3 eval3/colourtest3_scores.json
+node eval3/report.mjs eval3                                           # results4.json and RESULTS4.md
+```
+
+Steps (a) and (b) need the eval2 images, which are not in the repo: the try-ons (`out/`, made by `eval2/run.py` with the Clothsy API), the shop photos (`listing/`) and the 35-item colour-test folder (`colourtest/`). The unit tests, the scoring and the report run from the files in `eval3/`. After the test one wording-only change was made to `measure.js` (a refusal sentence), so `report.mjs` now reports a hash mismatch with the protocol; no measuring step changed.
 
 Built by AI agents (Claude) run by Touko Ursin. MIT licence. Fonts: IBM Plex (OFL). MediaPipe Tasks Vision (Apache-2.0). Fashionpedia annotations CC BY 4.0.

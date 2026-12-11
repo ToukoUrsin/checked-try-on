@@ -12,59 +12,64 @@ A virtual try-on is one more picture she has to take on trust. And a try-on can 
 
 ## What it does
 
-Checked Try-On lets you hear a Clothsy try-on.
+Checked Try-On lets you hear a Clothsy try-on, and says which parts were measured and which were read by AI.
 
 1. Pick a garment (40 dresses, coats and blouses from the Smithsonian's open collection, CC0) and a model, or your own photo.
 2. Clothsy puts the garment on the person, live. The screen shows how many seconds it takes.
 3. The try-on is read aloud: the colour and print ("black with pink and white flowers"), where the hem ends on your body ("just above your knee"), and the sleeves.
-4. It compares the try-on with the shop's own product photo (colour, print, collar, sleeves, garment type) and says what may differ, in the shop photo's words next to the try-on's: "Collar: wide flat turn-down collar in the shop photo, raised rounded stand collar in the try-on."
-5. Each fact is checked against the listing title, then spoken by the browser.
+4. The try-on's colour is measured against the shop's product photo: "The try-on keeps the shop photo's colour", "The colour in the try-on differs", or why it could not tell.
+5. The AI's notes on print, collar, sleeves and type against the shop photo are read in both photos' words, marked "Described by AI, not checked".
 
 The read-out is plain text a screen reader can repeat line by line, and a "Read it to me" button speaks it for people without one.
 
+## What is measured and what is AI
+
+**Measured, no AI, same answer every time: the colour.** Clothsy changes the garment and leaves the rest of the picture almost untouched, so the try-on minus the person's photo is the garment. The browser measures its main colour in CIELAB, names it with the ISCC-NBS colour names, and compares it by CIEDE2000 with the garment in the shop photo (cut from its plain background). A difference under 10 counts as the same colour; that limit was chosen on the 30 first try-ons by a rule written down before the test. When it cannot isolate the garment (the pictures don't line up, a pale garment on a pale shop background, no single main colour) it says why and makes no colour claim. Measuring one try-on took a median 105 ms in the test (one CPU core).
+
+**Read by AI, and labelled so:** colour words and print, length, sleeves, garment. The AI's colour words are spoken first because they beat the measured name in a blind test (below); the measured colour follows.
+
+**Described by AI, not checked:** the shape notes against the shop photo. No ticks or flags, because asking the AI more times did not bring its false alarms down (below).
+
 ## How it uses the Clothsy API
 
-The server uploads the person and the garment photo (POST /images), starts a try-on (POST /tryons with the listing title and consent), and polls GET /tryons/{id} until it is done. It picks which shop photo to send: a front view of the whole garment, not a back or a detail shot. The finished image is read by a vision model and compared with the shop photo in two independent looks. No key pasting is needed to try it.
+The server uploads the person and the garment photo (POST /images), starts a try-on (POST /tryons with the listing title and consent), and polls GET /tryons/{id} until it is done. It sends a front view of the whole garment, not a back or detail shot. One Clothsy job per try-on: Back and Forward do not start a second. When a network has used its live try-ons for the day the app says so; the 35 saved try-ons still work. No key pasting needed.
 
-## Tested on garments it had never seen
+## What the tests showed
 
-We wrote the test before running it (eval2/PROTOCOL.md, committed before the first try-on): 30 garments that had never been through Clothsy, one try-on each, then two labellers who never saw how the images were made marked colour, print, collar, sleeves and type as same or changed.
+Each test was written down before it ran (eval2/PROTOCOL.md, eval3/PROTOCOL4.md). Labellers are AI agents (Claude), each alone and blind to the method.
 
-- Clothsy kept all five details in 26 of 30 try-ons. A second, closer pass by two more labellers found 27 of 30.
-- Clothsy took 17.1 seconds per try-on (median of 51 calls), 26 seconds at the 90th percentile.
-- Our check found 3 of the 4 changes both labellers agreed on. It also flagged 10 of the 26 try-ons they judged unchanged.
+- **Clothsy:** on 30 garments it had never seen, it kept colour, print, collar, sleeves and type in 26 of 30 try-ons. Median 17.1 seconds per try-on (51 calls).
+- **Colour check:** 51 labelled try-ons (30 first try-ons, 21 retries of the same garments). None changed colour, so every "differs" is a false alarm. It measured 43 and wrongly called 2 different (2 of 25 first try-ons, 0 of 18 retries). It refused 8 of 51, mostly pale garments it could not cut from a pale shop background.
+- **What that cannot show:** with no real colour change in the set, catches are known only from synthetic ones. Turning the garment's hue 40 degrees, it caught 17 of 17 colourful garments but 26 of 43 overall (black, white and grey barely change). The 21 retries share garments and people with the 30 first try-ons, so they are not independent.
+- **Colour names:** on the 35 saved try-ons, two labellers graded three descriptions in random order. Right by both: AI colour words 33 of 35, measured ISCC-NBS name 25 of 35, our first AI read 19 of 35. The measured name is worse, so the AI's words stay the spoken colour.
+- **Shape notes:** five fresh AI looks at each of the 51 try-ons, five voting rules; none reached 10% false alarms. The app's rule described a difference on 8 of 26 unchanged first try-ons and 14 of 18 unchanged retries. Requiring two looks to agree cut that to 4 of 26 but caught 1 of 4 real changes instead of 3 of 4. The wrong notes repeat on every look, so voting cannot remove them.
+- **Length and sleeves:** on 60 Fashionpedia photos labelled by people (val2020, CC BY 4.0), the read-out got 79% right; a general AI photo description got 50%.
 
-Colour and print, the details in 1L's story, now have their own read. On all 35 saved try-ons, two labellers who did not know which description was which judged the colour and print right in 34 of 35 with the new read, against 15 of 35 with the single colour word we had before.
+## What we changed because of the tests
 
-The read-out was tested separately on 60 Fashionpedia photos with human attribute labels: it got 79% of hem lengths and sleeve lengths right, where a general AI photo description got 50% (it never said where the garment ends in 27 of the 60).
-
-## What we changed because of the test
-
-We expected a second Clothsy call to fix what the first one changed: send the shop's next photo and name the changed detail in the request. On these 30 garments it fixed none of the 3 real changes it was asked to fix. On 8 flagged try-ons we also simply sent the same request again: the retry and the plain re-send came out clean in the same 8 of 8, because those flags were false alarms to begin with. So the retry is off; each shopper's try-on costs one credit, not two.
-
-The check's false alarms changed its words. It no longer says "the try-on changed the collar". It says "the collar may differ" and gives both descriptions, so the shopper can decide. An earlier version of the check looked better (17 of 20 changes caught across two runs, 2 false alarms) but that test used the same 20 pairs the check was written on; the 30 new garments are the honest number.
+A second Clothsy call with the shop's next photo fixed none of the 3 real changes it was asked to fix, so it is off and each try-on costs one credit. The shape notes used to be warnings ("the collar may differ"); after the vote test they are descriptions with no flag, and only the measured colour gets a tick or a flag.
 
 ## For shops
 
-A shop adds two lines to a product page and gets a "Hear this try-on" button that reads the try-on and compares it with its own product photo. Demo: /demo-shop.html. The "For shops" page lists every saved try-on with what the check said.
+A shop adds two lines to a product page and gets a "Hear this try-on" button that reads the try-on against its own product photo. Demo: /demo-shop.html. The "For shops" page lists every saved try-on with the AI's notes, marked not checked, and how far to trust each line.
 
 ## Real vs made
 
 - Every try-on is real Clothsy output. 35 are saved in the catalogue so the demo works even if live try-ons are busy.
 - The models are AI-generated people, labelled as such on every screen. Garment photos are Smithsonian NMAAHC, CC0.
-- The try-on labellers are AI agents (Claude), each working alone and blind to the method. The 79% test uses human labels (Fashionpedia val2020, CC BY 4.0).
-- All scripts, labels, images and numbers are in the repo (eval/, eval2/, public/numbers.json).
+- Scripts, labels and numbers are in the repo (eval/, eval2/, eval3/, public/numbers.json); the colour test runs the same measure.js file as the app.
 
 ## Limits
 
-- Hem length is the weakest read: a dress form makes garments look longer, so the photo check skips length and the read-out says when the feet are cut off.
-- The print read can invent a motif on a textured solid fabric (1 of 35 in the test: crinkled cream read as "textured floral motifs").
+- One main colour is a poor summary of a print, and the colour check has not yet met a real colour change.
+- The measured colour needs the person's photo from before the try-on, so "Read me any photo" gives only the AI's colour words.
+- Hem length is the weakest read; the read-out says when the feet are cut off.
 - No blind shopper has used it yet. That is the next step, not a claim.
 
 ## What's next
 
 Run it with visually impaired shoppers, starting with the questions from the Sheffield study: which colour, where it ends, and whether the picture is the garment that will arrive.
 
-Track: Fashion for Everyone. Code: https://github.com/ToukoUrsin/checked-try-on (the held-out test is in eval2/).
+Track: Fashion for Everyone. Code: https://github.com/ToukoUrsin/checked-try-on (the tests are in eval2/ and eval3/).
 
 Built by AI agents (Claude) run by Touko Ursin.
