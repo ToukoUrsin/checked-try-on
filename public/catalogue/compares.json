@@ -9,7 +9,8 @@
    "type"
   ],
   "other": "",
-  "saved": true
+  "saved": true,
+  "photo": "listing/g03/1.jpg"
  },
  "p03_g05": {
   "changed": [
@@ -26,7 +27,8 @@
    "type"
   ],
   "other": "The try-on adds irregular raised appliqué-like details.",
-  "saved": true
+  "saved": true,
+  "photo": "listing/g05/2.jpg"
  },
  "p04_g14": {
   "changed": [
@@ -43,7 +45,8 @@
    "type"
   ],
   "other": "Back pleats and seams are not visible on the front.",
-  "saved": true
+  "saved": true,
+  "photo": "listing/g14/2.jpg"
  },
  "p05_g21": {
   "changed": [
@@ -64,7 +67,8 @@
    "type"
   ],
   "other": "Try-on adds patterned front panels",
-  "saved": true
+  "saved": true,
+  "photo": "listing/g21/1.jpg"
  },
  "p06_g13": {
   "changed": [
@@ -81,6 +85,616 @@
    "type"
   ],
   "other": "Curved side seam details are less pronounced",
-  "saved": true
+  "saved": true,
+  "photo": "listing/g13/2.jpg"
+ },
+ "p01_g01": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g01/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p02_g04": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g04/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": [
+    "collar"
+   ]
+  }
+ },
+ "p03_g08": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "short stand collar with V notch",
+    "tryon": "high stand collar"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g08/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p04_g09": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g09/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": [
+    "collar"
+   ]
+  }
+ },
+ "p05_g10": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g10/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p06_g11": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g11/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p07_g12": {
+  "changed": [
+   {
+    "field": "sleeves",
+    "shop": "Sleeveless with wide shoulders",
+    "tryon": "Short cap sleeves"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g12/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p08_g16": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g16/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p01_g17": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g17/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p02_g18": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "solid coarse woven texture",
+    "tryon": "raised geometric lines"
+   }
+  ],
+  "kept": [
+   "colour",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g18/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p03_g19": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g19/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p04_g20": {
+  "changed": [
+   {
+    "field": "colour",
+    "shop": "black with dark maroon lining",
+    "tryon": "black"
+   }
+  ],
+  "kept": [
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g20/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p05_g22": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "Flecked woven fabric",
+    "tryon": "Raised textured fabric"
+   },
+   {
+    "field": "sleeves",
+    "shop": "Long sleeves",
+    "tryon": "Three-quarter sleeves"
+   }
+  ],
+  "kept": [
+   "colour",
+   "collar",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g22/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p06_g23": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g23/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p07_g24": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g24/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": [
+    "colour"
+   ]
+  }
+ },
+ "p08_g25": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g25/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p01_g26": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g26/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p02_g27": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "Button-down pointed shirt collar",
+    "tryon": "Open pointed shirt collar"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g27/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p03_g28": {
+  "changed": [
+   {
+    "field": "sleeves",
+    "shop": "long sleeves",
+    "tryon": "three-quarter sleeves"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g28/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p04_g29": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g29/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p05_g30": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "solid textured woven fabric",
+    "tryon": "subtle floral patterned fabric"
+   },
+   {
+    "field": "collar",
+    "shop": "round collarless neckline",
+    "tryon": "wide V-shaped neckline"
+   }
+  ],
+  "kept": [
+   "colour",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g30/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p06_g31": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g31/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [
+    "pattern"
+   ],
+   "either": [
+    "pattern"
+   ]
+  }
+ },
+ "p07_g32": {
+  "changed": [
+   {
+    "field": "collar",
+    "shop": "ruffled flat shirt collar",
+    "tryon": "open V-shaped ruffled neckline"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g32/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [
+    "collar"
+   ],
+   "either": [
+    "collar"
+   ]
+  }
+ },
+ "p08_g33": {
+  "changed": [
+   {
+    "field": "sleeves",
+    "shop": "Puffed three-quarter sleeves",
+    "tryon": "Puffed elbow-length sleeves"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g33/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [
+    "pattern"
+   ],
+   "either": [
+    "pattern"
+   ]
+  }
+ },
+ "p01_g34": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g34/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p02_g35": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g35/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p03_g36": {
+  "changed": [
+   {
+    "field": "type",
+    "shop": "two-button suit blazer",
+    "tryon": "single-button blazer"
+   }
+  ],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves"
+  ],
+  "saved": true,
+  "photo": "listing/g36/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p04_g37": {
+  "changed": [
+   {
+    "field": "colour",
+    "shop": "warm taupe beige",
+    "tryon": "cool gray taupe"
+   },
+   {
+    "field": "pattern",
+    "shop": "solid fine-textured fabric",
+    "tryon": "solid smooth fabric"
+   }
+  ],
+  "kept": [
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g37/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
+ },
+ "p05_g38": {
+  "changed": [
+   {
+    "field": "pattern",
+    "shop": "fine vertical pinstripes",
+    "tryon": "subtle horizontal ribbed texture"
+   }
+  ],
+  "kept": [
+   "colour",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g38/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [
+    "pattern"
+   ],
+   "either": [
+    "pattern"
+   ]
+  }
+ },
+ "p06_g39": {
+  "changed": [],
+  "kept": [
+   "colour",
+   "pattern",
+   "collar",
+   "sleeves",
+   "type"
+  ],
+  "saved": true,
+  "photo": "listing/g39/1.jpg",
+  "eval2": true,
+  "labels": {
+   "agreed": [],
+   "either": []
+  }
  }
 }

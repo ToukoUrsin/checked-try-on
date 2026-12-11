@@ -1,7 +1,7 @@
 [
  {
   "id": "g01",
-  "file": "garments/g01.jpg",
+  "file": "listing/g01/1.jpg",
   "title": "Black floral print silk day dress, short sleeves",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.946",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_946_002",
@@ -13,11 +13,25 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem): 43 in. (109.2 cm)",
   "view": "back",
-  "record_title": "Black silk dress with pink and blue flowers"
+  "record_title": "Black silk dress with pink and blue flowers",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_946_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_946_002"
+  ],
+  "file_old": "garments/g01.jpg"
  },
  {
   "id": "g02",
-  "file": "garments/g02.jpg",
+  "file": "listing/g02/1.jpg",
   "title": "Orange sleeveless shift dress with mock collar",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.368",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_368_002",
@@ -29,11 +43,25 @@
   "sleeve": "none",
   "length_hint": "Length (shoulder to hem): 37 3/4 in. (95.9 cm)",
   "view": "back",
-  "record_title": "Orange dress with corded pocket and collar"
+  "record_title": "Orange dress with corded pocket and collar",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_368_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_368_002"
+  ],
+  "file_old": "garments/g02.jpg"
  },
  {
   "id": "g03",
-  "file": "garments/g03.jpg",
+  "file": "listing/g03/1.jpg",
   "title": "Red and white eyelet maxi dress",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.380",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_001",
@@ -45,11 +73,31 @@
   "sleeve": "none",
   "length_hint": null,
   "view": "front",
-  "record_title": "Red and white eyelet dress"
+  "record_title": "Red and white eyelet dress",
+  "photos": 4,
+  "pick": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_003",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_004"
+  ],
+  "file_old": "garments/g03.jpg"
  },
  {
   "id": "g04",
-  "file": "garments/g04.jpg",
+  "file": "listing/g04/1.jpg",
   "title": "Blue floral print collared dress, short sleeves",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.881",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_881_001",
@@ -61,11 +109,25 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem): 44 3/4 in. (113.7 cm)",
   "view": "front",
-  "record_title": "Blue and pink short sleeve printed dress with collar"
+  "record_title": "Blue and pink short sleeve printed dress with collar",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_881_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_881_002"
+  ],
+  "file_old": "garments/g04.jpg"
  },
  {
   "id": "g05",
-  "file": "garments/g05.jpg",
+  "file": "listing/g05/1.jpg",
   "title": "Cream pintucked silk day dress",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.204",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_002",
@@ -77,11 +139,28 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem): 43 1/2 in. (110.5 cm)",
   "view": "back",
-  "record_title": "Cream silk dress with pintucks"
+  "record_title": "Cream silk dress with pintucks",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_003"
+  ],
+  "file_old": "garments/g05.jpg"
  },
  {
   "id": "g06",
-  "file": "garments/g06.jpg",
+  "file": "listing/g06/2.jpg",
   "title": "Blue denim A-line midi skirt",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.56.2",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_56_2_001",
@@ -93,11 +172,25 @@
   "sleeve": "none",
   "length_hint": null,
   "view": "three-quarter on form",
-  "record_title": "Denim skirt designed by Arthur McGee"
+  "record_title": "Denim skirt designed by Arthur McGee",
+  "photos": 2,
+  "pick": [
+   2,
+   1
+  ],
+  "views": [
+   "back",
+   "front"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_56_2_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_56_2_002"
+  ],
+  "file_old": "garments/g06.jpg"
  },
  {
   "id": "g07",
-  "file": "garments/g07.jpg",
+  "file": "listing/g07/1.jpg",
   "title": "Turquoise satin sleeveless gown with embroidered bodice",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.633",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_633_001",
@@ -109,11 +202,28 @@
   "sleeve": "none",
   "length_hint": null,
   "view": "front",
-  "record_title": "Turquoise sleeveless dress with flower embroidery"
+  "record_title": "Turquoise sleeveless dress with flower embroidery",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_633_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_633_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_633_003"
+  ],
+  "file_old": "garments/g07.jpg"
  },
  {
   "id": "g08",
-  "file": "garments/g08.jpg",
+  "file": "listing/g08/1.jpg",
   "title": "Red floral sleeveless qipao dress",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.685",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_002",
@@ -125,11 +235,28 @@
   "sleeve": "none",
   "length_hint": "Length (shoulder to hem): 44 1/2 in. (113 cm)",
   "view": "back",
-  "record_title": "Red floral sleeveless qipao"
+  "record_title": "Red floral sleeveless qipao",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_003"
+  ],
+  "file_old": "garments/g08.jpg"
  },
  {
   "id": "g09",
-  "file": "garments/g09.jpg",
+  "file": "listing/g09/1.jpg",
   "title": "Grey pinstripe shift dress",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.67.1",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_001",
@@ -141,11 +268,31 @@
   "sleeve": "elbow",
   "length_hint": null,
   "view": "front",
-  "record_title": "Grey pinstriped dress designed by Arthur McGee"
+  "record_title": "Grey pinstriped dress designed by Arthur McGee",
+  "photos": 4,
+  "pick": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "views": [
+   "front",
+   "back",
+   "side",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_003",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_004"
+  ],
+  "file_old": "garments/g09.jpg"
  },
  {
   "id": "g10",
-  "file": "garments/g10.jpg",
+  "file": "listing/g10/1.jpg",
   "title": "Lilac knit sheath dress, short sleeves",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.816",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_816_002",
@@ -157,11 +304,25 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem): 39 in. (99.1 cm)",
   "view": "back",
-  "record_title": "Short sleeve purple knit dress"
+  "record_title": "Short sleeve purple knit dress",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_816_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_816_002"
+  ],
+  "file_old": "garments/g10.jpg"
  },
  {
   "id": "g11",
-  "file": "garments/g11.jpg",
+  "file": "listing/g11/1.jpg",
   "title": "Red floral print dress with bishop sleeves",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.381",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_001",
@@ -173,11 +334,31 @@
   "sleeve": "long",
   "length_hint": null,
   "view": "front",
-  "record_title": "Red floral dress with bishop sleeves"
+  "record_title": "Red floral dress with bishop sleeves",
+  "photos": 4,
+  "pick": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_003",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_004"
+  ],
+  "file_old": "garments/g11.jpg"
  },
  {
   "id": "g12",
-  "file": "garments/g12.jpg",
+  "file": "listing/g12/1.jpg",
   "title": "Black A-line dress with pink and white chevron stripes",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.695",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_002",
@@ -189,11 +370,28 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem ): 44 1/2 in. (113 cm)",
   "view": "back",
-  "record_title": "Black A-line dress with pink and white stripes"
+  "record_title": "Black A-line dress with pink and white stripes",
+  "photos": 3,
+  "pick": [
+   1,
+   3,
+   2
+  ],
+  "views": [
+   "front",
+   "back",
+   "front"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_003"
+  ],
+  "file_old": "garments/g12.jpg"
  },
  {
   "id": "g13",
-  "file": "garments/g13.jpg",
+  "file": "listing/g13/1.jpg",
   "title": "Red wool collared shirt dress",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.814",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_002",
@@ -205,11 +403,28 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem): 38 1/2 in. (97.8 cm)",
   "view": "back",
-  "record_title": "Red collared dress with pink lining"
+  "record_title": "Red collared dress with pink lining",
+  "photos": 3,
+  "pick": [
+   1,
+   3,
+   2
+  ],
+  "views": [
+   "front",
+   "back",
+   "front"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_003"
+  ],
+  "file_old": "garments/g13.jpg"
  },
  {
   "id": "g14",
-  "file": "garments/g14.jpg",
+  "file": "listing/g14/1.jpg",
   "title": "Ivory fit-and-flare dress with raglan sleeves",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.819",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_819_002",
@@ -221,11 +436,25 @@
   "sleeve": "three-quarter",
   "length_hint": "Length (collar to hem): 48 1/2 in. (123.2 cm)",
   "view": "back",
-  "record_title": "Cream fit n flair dress with raglan sleeves"
+  "record_title": "Cream fit n flair dress with raglan sleeves",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_819_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_819_002"
+  ],
+  "file_old": "garments/g14.jpg"
  },
  {
   "id": "g15",
-  "file": "garments/g15.jpg",
+  "file": "listing/g15/1.jpg",
   "title": "Pink and black floral tent dress",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.701",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_701_001",
@@ -237,11 +466,28 @@
   "sleeve": "long",
   "length_hint": "Length (shoulder to hem): 43 in. (106.7 cm)",
   "view": "front",
-  "record_title": "Pink and black floral tent dress"
+  "record_title": "Pink and black floral tent dress",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_701_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_701_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_701_003"
+  ],
+  "file_old": "garments/g15.jpg"
  },
  {
   "id": "g16",
-  "file": "garments/g16.jpg",
+  "file": "listing/g16/1.jpg",
   "title": "Cream eyelet dress with black flocked print",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.691",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_001",
@@ -253,11 +499,28 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem): 44 in. (111.8 cm)",
   "view": "front",
-  "record_title": "Cotton eyelet dress with black flocking"
+  "record_title": "Cotton eyelet dress with black flocking",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_003"
+  ],
+  "file_old": "garments/g16.jpg"
  },
  {
   "id": "g17",
-  "file": "garments/g17.jpg",
+  "file": "listing/g17/1.jpg",
   "title": "Turquoise blue satin ankle-length skirt",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.632",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_001",
@@ -269,11 +532,28 @@
   "sleeve": "none",
   "length_hint": null,
   "view": "front",
-  "record_title": "Blue ankle length skirt with slit"
+  "record_title": "Blue ankle length skirt with slit",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_003"
+  ],
+  "file_old": "garments/g17.jpg"
  },
  {
   "id": "g18",
-  "file": "garments/g18.jpg",
+  "file": "listing/g18/1.jpg",
   "title": "Cream pleated pencil skirt",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.922",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_922_001",
@@ -285,11 +565,25 @@
   "sleeve": "none",
   "length_hint": "Length (waist to hem): 22 3/4 in. (57.8 cm)",
   "view": "front",
-  "record_title": "Cream pencil skirt with pleats"
+  "record_title": "Cream pencil skirt with pleats",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_922_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_922_002"
+  ],
+  "file_old": "garments/g18.jpg"
  },
  {
   "id": "g19",
-  "file": "garments/g19.jpg",
+  "file": "listing/g19/1.jpg",
   "title": "Navy maxi skirt with red waistband",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.74",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_001",
@@ -301,11 +595,28 @@
   "sleeve": "none",
   "length_hint": null,
   "view": "front",
-  "record_title": "Dark blue maxi skirt designed by Arthur McGee"
+  "record_title": "Dark blue maxi skirt designed by Arthur McGee",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_003"
+  ],
+  "file_old": "garments/g19.jpg"
  },
  {
   "id": "g20",
-  "file": "garments/g20.jpg",
+  "file": "listing/g20/1.jpg",
   "title": "Black gathered satin wrap midi skirt",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.832",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_001",
@@ -317,11 +628,28 @@
   "sleeve": "none",
   "length_hint": "Length (waist to hem): 42 1/2 in. (108 cm)",
   "view": "front",
-  "record_title": "Black gathered satin wrap skirt"
+  "record_title": "Black gathered satin wrap skirt",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_003"
+  ],
+  "file_old": "garments/g20.jpg"
  },
  {
   "id": "g21",
-  "file": "garments/g21.jpg",
+  "file": "listing/g21/1.jpg",
   "title": "Dark grey wool swing coat",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.66",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_001",
@@ -333,11 +661,31 @@
   "sleeve": "long",
   "length_hint": null,
   "view": "front",
-  "record_title": "Dark grey swing coat designed by Arthur McGee"
+  "record_title": "Dark grey swing coat designed by Arthur McGee",
+  "photos": 4,
+  "pick": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_003",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_004"
+  ],
+  "file_old": "garments/g21.jpg"
  },
  {
   "id": "g22",
-  "file": "garments/g22.jpg",
+  "file": "listing/g22/1.jpg",
   "title": "Lavender tweed swing coat",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.52.1",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_001",
@@ -349,11 +697,31 @@
   "sleeve": "long",
   "length_hint": null,
   "view": "front",
-  "record_title": "Lavender tweed swing coat designed by Arthur McGee"
+  "record_title": "Lavender tweed swing coat designed by Arthur McGee",
+  "photos": 4,
+  "pick": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_003",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_004"
+  ],
+  "file_old": "garments/g22.jpg"
  },
  {
   "id": "g23",
-  "file": "garments/g23.jpg",
+  "file": "listing/g23/1.jpg",
   "title": "Lilac polka dot blouse with scarf collar",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.847",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_847_001",
@@ -365,11 +733,25 @@
   "sleeve": "short",
   "length_hint": "Length (shoulder to hem): 22 in. (55.9 cm)",
   "view": "front",
-  "record_title": "Purple polka dot blouse with scarf collar"
+  "record_title": "Purple polka dot blouse with scarf collar",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_847_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_847_002"
+  ],
+  "file_old": "garments/g23.jpg"
  },
  {
   "id": "g24",
-  "file": "garments/g24.jpg",
+  "file": "listing/g24/1.jpg",
   "title": "Ivory blouse with lace trim, long sleeves",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.225",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_225_001",
@@ -381,11 +763,25 @@
   "sleeve": "long",
   "length_hint": "Length (collar to hem): 21 1/2 in. (54.6 cm)",
   "view": "front",
-  "record_title": "Pale green blouse with lace trim"
+  "record_title": "Pale green blouse with lace trim",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_225_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_225_002"
+  ],
+  "file_old": "garments/g24.jpg"
  },
  {
   "id": "g25",
-  "file": "garments/g25.jpg",
+  "file": "listing/g25/1.jpg",
   "title": "Cream and silver double-breasted jacket",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.654",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_654_001",
@@ -397,11 +793,25 @@
   "sleeve": "long",
   "length_hint": null,
   "view": "front",
-  "record_title": "Cream and silver double breasted jacket"
+  "record_title": "Cream and silver double breasted jacket",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_654_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_654_002"
+  ],
+  "file_old": "garments/g25.jpg"
  },
  {
   "id": "g26",
-  "file": "garments/g26.jpg",
+  "file": "listing/g26/1.jpg",
   "title": "Peach floral brocade evening jacket",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.658",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_658_001",
@@ -413,11 +823,25 @@
   "sleeve": "long",
   "length_hint": null,
   "view": "front",
-  "record_title": "Floral peach brocade evening jacket"
+  "record_title": "Floral peach brocade evening jacket",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_658_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_658_002"
+  ],
+  "file_old": "garments/g26.jpg"
  },
  {
   "id": "g27",
-  "file": "garments/g27.jpg",
+  "file": "listing/g27/1.jpg",
   "title": "Yellow blouse with green and blue stripes",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.855",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_855_001",
@@ -429,11 +853,25 @@
   "sleeve": "long",
   "length_hint": "Length (collar to hem): 25 in. (63.5 cm)",
   "view": "front",
-  "record_title": "Yellow blouse with green and blue vertical stripes"
+  "record_title": "Yellow blouse with green and blue vertical stripes",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_855_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_855_002"
+  ],
+  "file_old": "garments/g27.jpg"
  },
  {
   "id": "g28",
-  "file": "garments/g28.jpg",
+  "file": "listing/g28/1.jpg",
   "title": "Black silk taffeta blouse",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.665",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_665_001",
@@ -445,11 +883,25 @@
   "sleeve": "long",
   "length_hint": "Length (collar to waist): 21 3/4 in  (55.2 cm)",
   "view": "front",
-  "record_title": "Black silk taffeta blouse with back drawstring"
+  "record_title": "Black silk taffeta blouse with back drawstring",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_665_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_665_002"
+  ],
+  "file_old": "garments/g28.jpg"
  },
  {
   "id": "g29",
-  "file": "garments/g29.jpg",
+  "file": "listing/g29/1.jpg",
   "title": "White lace blouse with pintucks",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.831",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_831_001",
@@ -461,11 +913,25 @@
   "sleeve": "elbow",
   "length_hint": "Length (shoulder to hem): 23 1/2 in. (59.7 cm)",
   "view": "front",
-  "record_title": "White cotton lace blouse with pintucks and embroidery"
+  "record_title": "White cotton lace blouse with pintucks and embroidery",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_831_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_831_002"
+  ],
+  "file_old": "garments/g29.jpg"
  },
  {
   "id": "g30",
-  "file": "garments/g30.jpg",
+  "file": "listing/g30/1.jpg",
   "title": "Sky blue wool tweed cropped jacket",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.265ab",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_002",
@@ -477,11 +943,28 @@
   "sleeve": "three-quarter",
   "length_hint": "Length (a: collar to hem): 19 1/2 in. (49.5 cm)",
   "view": "back",
-  "record_title": "Blue wool tweed jacket and skirt"
+  "record_title": "Blue wool tweed jacket and skirt",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_003"
+  ],
+  "file_old": "garments/g30.jpg"
  },
  {
   "id": "g31",
-  "file": "garments/g31.jpg",
+  "file": "listing/g31/1.jpg",
   "title": "Black quilted velvet jacket",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.906",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_906_002",
@@ -493,11 +976,25 @@
   "sleeve": "long",
   "length_hint": "Length (collar to hem): 26 3/4 in. (67.9 cm)",
   "view": "back",
-  "record_title": "Black velvet quilted jacket with gold trim by Jay Smith"
+  "record_title": "Black velvet quilted jacket with gold trim by Jay Smith",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_906_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_906_002"
+  ],
+  "file_old": "garments/g31.jpg"
  },
  {
   "id": "g32",
-  "file": "garments/g32.jpg",
+  "file": "listing/g32/1.jpg",
   "title": "Red ruffle-front blouse",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.854",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_002",
@@ -509,11 +1006,28 @@
   "sleeve": "long",
   "length_hint": "Length (shoulder to hem): 26 1/4 in. (66.7 cm)",
   "view": "back",
-  "record_title": "Red blouse with ruffles"
+  "record_title": "Red blouse with ruffles",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_003"
+  ],
+  "file_old": "garments/g32.jpg"
  },
  {
   "id": "g33",
-  "file": "garments/g33.jpg",
+  "file": "listing/g33/1.jpg",
   "title": "White puff-sleeve peplum blouse",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.842",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_002",
@@ -525,11 +1039,28 @@
   "sleeve": "short",
   "length_hint": "Length (collar to hem): 27 in. (68.6 cm)",
   "view": "back",
-  "record_title": "Quilted white blouse with beaded embellishment"
+  "record_title": "Quilted white blouse with beaded embellishment",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_003"
+  ],
+  "file_old": "garments/g33.jpg"
  },
  {
   "id": "g34",
-  "file": "garments/g34.jpg",
+  "file": "listing/g34/1.jpg",
   "title": "Turquoise embroidered tunic top",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.910ab",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910a_002",
@@ -541,11 +1072,25 @@
   "sleeve": "elbow",
   "length_hint": "Length (a: shoulder to hem): 28 in. (71.1 cm)",
   "view": "back",
-  "record_title": "Blue tunic with floral embroidery and matching belt?"
+  "record_title": "Blue tunic with floral embroidery and matching belt?",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910a_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910a_002"
+  ],
+  "file_old": "garments/g34.jpg"
  },
  {
   "id": "g35",
-  "file": "garments/g35.jpg",
+  "file": "listing/g35/1.jpg",
   "title": "Pink brocade jacket with frog closures",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.656",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_001",
@@ -557,11 +1102,28 @@
   "sleeve": "three-quarter",
   "length_hint": null,
   "view": "front",
-  "record_title": "Pink and silver brocade jacket with frog closures"
+  "record_title": "Pink and silver brocade jacket with frog closures",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_003"
+  ],
+  "file_old": "garments/g35.jpg"
  },
  {
   "id": "g36",
-  "file": "garments/g36.jpg",
+  "file": "listing/g36/1.jpg",
   "title": "Beige single-breasted blazer",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.689",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_002",
@@ -573,11 +1135,28 @@
   "sleeve": "long",
   "length_hint": "Length (center back neck to hem): 32 3/4 in. (83.2 cm)",
   "view": "back",
-  "record_title": "Beige single breasted jacket by Jeffrey Banks"
+  "record_title": "Beige single breasted jacket by Jeffrey Banks",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_003"
+  ],
+  "file_old": "garments/g36.jpg"
  },
  {
   "id": "g37",
-  "file": "garments/g37.jpg",
+  "file": "listing/g37/1.jpg",
   "title": "Taupe double-breasted jacket",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.693",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_002",
@@ -589,11 +1168,28 @@
   "sleeve": "long",
   "length_hint": "Length: (shoulder to hem): 28 in. (71.1 cm)",
   "view": "back",
-  "record_title": "Double breasted taupe suit jacket"
+  "record_title": "Double breasted taupe suit jacket",
+  "photos": 3,
+  "pick": [
+   1,
+   2,
+   3
+  ],
+  "views": [
+   "front",
+   "back",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_003"
+  ],
+  "file_old": "garments/g37.jpg"
  },
  {
   "id": "g38",
-  "file": "garments/g38.jpg",
+  "file": "listing/g38/1.jpg",
   "title": "Grey pinstripe kimono-sleeve jacket",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.67.2",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_001",
@@ -605,11 +1201,31 @@
   "sleeve": "long",
   "length_hint": null,
   "view": "front",
-  "record_title": "Grey pinstriped jacket designed by Arthur McGee"
+  "record_title": "Grey pinstriped jacket designed by Arthur McGee",
+  "photos": 4,
+  "pick": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "views": [
+   "front",
+   "back",
+   "side",
+   "detail"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_002",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_003",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_004"
+  ],
+  "file_old": "garments/g38.jpg"
  },
  {
   "id": "g39",
-  "file": "garments/g39.jpg",
+  "file": "listing/g39/1.jpg",
   "title": "Red geometric print blazer",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2024.60.6",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2024_60_6_001",
@@ -621,11 +1237,25 @@
   "sleeve": "long",
   "length_hint": "Length (collar to hem): 34 1/16 in. (86.5 cm)",
   "view": "front",
-  "record_title": "Red suit jacket worn by Melvin Van Peebles"
+  "record_title": "Red suit jacket worn by Melvin Van Peebles",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2024_60_6_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2024_60_6_002"
+  ],
+  "file_old": "garments/g39.jpg"
  },
  {
   "id": "g40",
-  "file": "garments/g40.jpg",
+  "file": "listing/g40/1.jpg",
   "title": "Black cropped bolero jacket",
   "source_url": "https://nmaahc.si.edu/object/nmaahc_2007.3.883ab",
   "image_url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_883a_002",
@@ -637,6 +1267,20 @@
   "sleeve": "long",
   "length_hint": "Length (a: shoulder to hem): 16 in. (20 cm)",
   "view": "back",
-  "record_title": "Black cropped jacket and white blouse"
+  "record_title": "Black cropped jacket and white blouse",
+  "photos": 2,
+  "pick": [
+   1,
+   2
+  ],
+  "views": [
+   "front",
+   "back"
+  ],
+  "listing_urls": [
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_883a_001",
+   "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_883a_002"
+  ],
+  "file_old": "garments/g40.jpg"
  }
 ]

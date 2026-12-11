@@ -4,23 +4,23 @@
   "source": "Fashionpedia val2020 (human attribute labels, CC BY 4.0 annotations)",
   "model": "gpt-6-luna",
   "ours_pct": 79.2,
-  "generic_pct": 50.0,
+  "generic_pct": 50,
   "diff_pp": 29.2,
   "ci95_pp": [
-   20.0,
+   20,
    39.2
   ],
   "hem_ours_pct": 78.3,
-  "hem_generic_pct": 40.0,
-  "sleeve_ours_pct": 80.0,
-  "sleeve_generic_pct": 60.0,
+  "hem_generic_pct": 40,
+  "sleeve_ours_pct": 80,
+  "sleeve_generic_pct": 60,
   "generic_no_hem": 27,
   "generic_no_sleeve": 14,
   "ours_hem_right": "47/60",
   "generic_hem_right_when_stated": "24/33"
  },
  "example": {
-  "latency_s": 17.0
+  "latency_s": 17
  },
  "clothsy_tryons": {
   "n": 17,
@@ -69,8 +69,58 @@
   "length_flags_labellers_both_unchanged": 11,
   "labeller_detail_agreement": 96,
   "labeller_details_total": 100,
-  "caught_pct": 85
+  "caught_pct": 85,
+  "note": "tuning set: the check prompt was written on these 20 pairs"
  },
- "home_kept": "On 20 real Clothsy try-ons, two AI labellers (Claude agents, each working alone) both marked 10 changes. In two separate runs the check caught 8 and 9 of them (85%), with 1 false alarm in 86 unchanged details each run.",
- "home": "Tested on 60 fashion photos labelled by people: this read-out got 79% of lengths and sleeves right. A general AI photo description got 50%; in 27 of the 60 photos it never said where the garment ends."
+ "home_kept": "On 30 garments it had never seen, Clothsy kept the colour, print, collar, sleeves and type in 26 of 30 try-ons (judged by two labellers who never saw how each was made; median 17.1 s a try-on). The shop-photo check found 3 of the 4 changes and also flagged 10 of the 26 unchanged ones, so it says \"may differ\", not \"changed\".",
+ "home": "Tested on 60 fashion photos labelled by people: this read-out got 79% of lengths and sleeves right. A general AI photo description got 50%; in 27 of the 60 photos it never said where the garment ends.",
+ "eval2": {
+  "n_cases": 30,
+  "held_out": "garments never tried before; cases fixed in commit 256e636 before the first try-on",
+  "labellers": "two fresh AI labellers (Claude), blind to method and arm; plus a close-look pass by two more",
+  "clothsy_kept_all": 26,
+  "clothsy_kept_all_closelook": 27,
+  "store_default_changed": 4,
+  "pipeline_changed": 4,
+  "diff_ci95_pp": [
+   0,
+   0
+  ],
+  "checker": {
+   "flagged": 13,
+   "caught": 3,
+   "agreed_changes": 4,
+   "false_flags": 10,
+   "unchanged": 26
+  },
+  "retry": {
+   "retried": 13,
+   "repair_clean": 8,
+   "reroll_clean": 8,
+   "of": 8,
+   "decision": "retry off: it fixed no more than sending the same request again"
+  },
+  "clothsy_latency_s": {
+   "calls": 51,
+   "median": 17.1,
+   "p90": 26
+  },
+  "labeller_detail_agreement_pct": 98.8
+ },
+ "colour_test": {
+  "n": 35,
+  "items": "all 35 saved Clothsy try-ons",
+  "labellers": "two AI labellers (Claude), blind to which description came from which read",
+  "old_right_both": 15,
+  "new_right_both": 34,
+  "old_right_per_labeller": [
+   18,
+   15
+  ],
+  "new_right_per_labeller": [
+   34,
+   34
+  ],
+  "protocol": "eval2/COLOURTEST_PROTOCOL.md"
+ }
 }

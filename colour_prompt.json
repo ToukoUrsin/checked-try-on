@@ -1,0 +1,5 @@
+{
+ "model": "gpt-6-luna",
+ "max_tokens": 200,
+ "prompt": "You are describing a photo of a person wearing a garment for a blind shopper. Look only at the main garment on the main person. Answer in strict JSON with keys: \"colour\" (its main base colour, one plain colour name such as black, navy, lilac, cream, burgundy), \"print\" (null if the fabric is one solid colour; otherwise the print or surface pattern in 2-6 words that name its colours, e.g. \"navy polka dots\", \"pink and blue flowers\", \"white pinstripes\", \"black flocked flowers\"), \"say\" (one short phrase of at most 8 words a blind shopper hears first, base colour then print, e.g. \"lilac with navy polka dots\", \"solid burgundy\")."
+}

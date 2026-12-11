@@ -1,0 +1,5 @@
+{
+ "model": "gpt-6-luna",
+ "max_tokens": 600,
+ "prompt": "These are a shop's product photos of ONE garment, numbered in order starting at 1. A virtual try-on AI will copy the garment from ONE photo onto a person. For each photo answer in strict JSON: {\"photos\":[{\"n\":1,\"view\":\"front|back|side|detail|other\",\"whole\":true|false,\"on_person\":true|false,\"note\":\"<=8 words\"}, ...]}. view: which side of the garment faces the camera (front = the side with the main opening, buttons, collar front or neckline). whole: the entire garment is visible, nothing cut off. on_person: a real person wears it (a mannequin or dress form is not a person)."
+}

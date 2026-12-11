@@ -3,30 +3,280 @@
   "garment": "short-sleeved dress",
   "colour": "cream",
   "hem": "just above your knee",
-  "sleeve": "short sleeves"
+  "sleeve": "short sleeves",
+  "print": "cream textured floral motifs",
+  "say": "cream with textured floral motifs"
  },
  "p06_g13": {
   "garment": "short-sleeve dress",
   "colour": "burgundy",
   "hem": "just above your knee",
-  "sleeve": "short sleeves"
+  "sleeve": "short sleeves",
+  "print": "",
+  "say": "solid burgundy"
  },
  "p02_g03": {
   "garment": "sleeveless maxi dress",
-  "colour": "beige",
+  "colour": "cream",
   "hem": "at your ankle",
-  "sleeve": "sleeveless"
+  "sleeve": "sleeveless",
+  "print": "burgundy floral pattern",
+  "say": "cream with burgundy floral pattern"
  },
  "p04_g14": {
   "garment": "long-sleeved midi dress",
-  "colour": "beige",
+  "colour": "cream",
   "hem": "at mid-calf",
-  "sleeve": "three-quarter sleeves that end on your forearm"
+  "sleeve": "three-quarter sleeves that end on your forearm",
+  "print": "",
+  "say": "solid cream"
  },
  "p05_g21": {
   "garment": "long coat",
-  "colour": "grey",
+  "colour": "charcoal",
   "hem": "at your ankle",
-  "sleeve": "long sleeves that reach your wrist"
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "charcoal textured floral pattern",
+  "say": "charcoal with a textured floral pattern"
+ },
+ "p01_g01": {
+  "garment": "floral dress",
+  "colour": "black",
+  "hem": "just above your knee",
+  "sleeve": "short sleeves",
+  "print": "pink and white flowers",
+  "say": "black with pink and white flowers"
+ },
+ "p03_g08": {
+  "garment": "sleeveless dress",
+  "colour": "pink",
+  "hem": "at mid-calf",
+  "sleeve": "sleeveless",
+  "print": "pale pink flowers",
+  "say": "pink with pale pink flowers"
+ },
+ "p04_g09": {
+  "garment": "gray knee-length dress",
+  "colour": "charcoal",
+  "hem": "just below your knee",
+  "sleeve": "short sleeves",
+  "print": "subtle charcoal pinstripes",
+  "say": "charcoal with subtle pinstripes"
+ },
+ "p02_g04": {
+  "garment": "shirt dress",
+  "colour": "blue",
+  "hem": "just above your knee",
+  "sleeve": "short sleeves",
+  "print": "pink and white geometric motifs",
+  "say": "blue with pink and white geometric motifs"
+ },
+ "p06_g11": {
+  "garment": "hooded robe",
+  "colour": "red",
+  "hem": "at your ankle",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "red and cream flowers",
+  "say": "red with red and cream flowers"
+ },
+ "p07_g12": {
+  "garment": "patterned dress",
+  "colour": "navy",
+  "hem": "at mid-calf",
+  "sleeve": "short sleeves",
+  "print": "pink and white chevron stripes",
+  "say": "navy with pink and white chevron stripes"
+ },
+ "p08_g16": {
+  "garment": "patterned short-sleeve dress",
+  "colour": "cream",
+  "hem": "just above your knee",
+  "sleeve": "short sleeves",
+  "print": "black geometric shapes",
+  "say": "cream with black geometric shapes"
+ },
+ "p05_g10": {
+  "garment": "belted dress",
+  "colour": "lilac",
+  "hem": "just above your knee",
+  "sleeve": "short sleeves",
+  "print": "",
+  "say": "solid lilac"
+ },
+ "p02_g18": {
+  "garment": "wrap midi skirt",
+  "colour": "cream",
+  "hem": "at mid-calf",
+  "sleeve": "sleeveless",
+  "print": "cream raised geometric lines",
+  "say": "cream with raised geometric lines"
+ },
+ "p01_g17": {
+  "garment": "long skirt",
+  "colour": "turquoise",
+  "hem": "at your ankle",
+  "sleeve": "sleeveless",
+  "print": "",
+  "say": "solid turquoise"
+ },
+ "p04_g20": {
+  "garment": "tank top",
+  "colour": "black",
+  "hem": "at your hips",
+  "sleeve": "sleeveless",
+  "print": "",
+  "say": "solid black"
+ },
+ "p03_g19": {
+  "garment": "floor-length skirt",
+  "colour": "navy",
+  "hem": "to the floor",
+  "sleeve": "sleeveless",
+  "print": "",
+  "say": "solid navy"
+ },
+ "p05_g22": {
+  "garment": "long coat",
+  "colour": "mauve",
+  "hem": "at your lower calf",
+  "sleeve": "three-quarter sleeves that end on your forearm",
+  "print": "mauve textured weave",
+  "say": "mauve with a textured weave"
+ },
+ "p07_g24": {
+  "garment": "collared blouse",
+  "colour": "cream",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "",
+  "say": "solid cream"
+ },
+ "p06_g23": {
+  "garment": "button-front shirt",
+  "colour": "lilac",
+  "hem": "at your hips",
+  "sleeve": "short sleeves",
+  "print": "dark purple polka dots",
+  "say": "lilac with dark purple polka dots"
+ },
+ "p08_g25": {
+  "garment": "embroidered jacket",
+  "colour": "cream",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "gray floral embroidery",
+  "say": "cream with grey floral embroidery"
+ },
+ "p01_g26": {
+  "garment": "brocade jacket",
+  "colour": "cream",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "peach and gold floral brocade",
+  "say": "cream with peach and gold floral brocade"
+ },
+ "p02_g27": {
+  "garment": "striped button-up blouse",
+  "colour": "yellow",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "dark green vertical stripes",
+  "say": "yellow with dark green vertical stripes"
+ },
+ "p03_g28": {
+  "garment": "zip-front jacket",
+  "colour": "black",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "",
+  "say": "solid black"
+ },
+ "p05_g30": {
+  "garment": "button-front jacket",
+  "colour": "blue",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "",
+  "say": "solid blue"
+ },
+ "p06_g31": {
+  "garment": "quilted bomber jacket",
+  "colour": "black",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "black vertical ribbing",
+  "say": "black with black vertical ribbing"
+ },
+ "p04_g29": {
+  "garment": "embroidered tunic top",
+  "colour": "cream",
+  "hem": "at your hips",
+  "sleeve": "three-quarter sleeves that end on your forearm",
+  "print": "black embroidered patterns",
+  "say": "cream with black embroidered patterns"
+ },
+ "p07_g32": {
+  "garment": "ruffled button-up blouse",
+  "colour": "red",
+  "hem": "at your hips",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "",
+  "say": "solid red"
+ },
+ "p03_g36": {
+  "garment": "tailored blazer",
+  "colour": "taupe",
+  "hem": "at the top of your thighs",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "",
+  "say": "solid taupe"
+ },
+ "p01_g34": {
+  "garment": "embroidered tunic top",
+  "colour": "turquoise",
+  "hem": "at your hips",
+  "sleeve": "three-quarter sleeves that end on your forearm",
+  "print": "multicolored floral embroidery",
+  "say": "turquoise with multicolored floral embroidery"
+ },
+ "p08_g33": {
+  "garment": "embroidered peplum top",
+  "colour": "cream",
+  "hem": "at your hips",
+  "sleeve": "sleeves that end at your elbow",
+  "print": "cream and gold flowers",
+  "say": "cream with cream and gold flowers"
+ },
+ "p02_g35": {
+  "garment": "decorative jacket",
+  "colour": "peach",
+  "hem": "at your hips",
+  "sleeve": "three-quarter sleeves that end on your forearm",
+  "print": "cream palm leaves",
+  "say": "peach with cream palm leaves"
+ },
+ "p06_g39": {
+  "garment": "patterned long jacket",
+  "colour": "tan",
+  "hem": "at the top of your thighs",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "burgundy geometric lattice",
+  "say": "tan with burgundy geometric lattice"
+ },
+ "p04_g37": {
+  "garment": "double-breasted blazer",
+  "colour": "taupe",
+  "hem": "at the top of your thighs",
+  "sleeve": "long sleeves that reach your wrist",
+  "print": "",
+  "say": "solid taupe"
+ },
+ "p05_g38": {
+  "garment": "open-front cardigan",
+  "colour": "charcoal",
+  "hem": "at the top of your thighs",
+  "sleeve": "three-quarter sleeves that end on your forearm",
+  "print": "subtle charcoal ribbed texture",
+  "say": "charcoal with subtle ribbed texture"
  }
 }
