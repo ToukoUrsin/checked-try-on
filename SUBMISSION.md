@@ -17,11 +17,11 @@ Checked Try-On lets you hear a Clothsy try-on, and says which parts were measure
 1. Pick a garment (40 dresses, coats and blouses from the Smithsonian's open collection, CC0) and a model, or your own photo.
 2. Clothsy puts the garment on the person, live. The screen shows how many seconds it takes.
 3. The try-on is read aloud: the colour and print ("black with pink and white flowers"), where the hem ends on your body ("just above your knee"), and the sleeves.
-4. One colour name is said, the AI's. If it disagrees with the listing ("navy", but the listing says black), that is flagged and said.
-5. The try-on's colour is measured against the shop's product photo: "The try-on shows the same colour as the shop photo (measured)." or "The colour in the try-on differs from the shop photo (measured).", or why it could not tell. The measured name and numbers are under "How it was measured", with the pixels it measured drawn small.
+4. One colour name is said, the AI's. If it disagrees with the listing ("navy", but the listing says black), that is flagged and said. Colours are matched by family: teal is not navy and lilac is not pink, but cream and ivory, or burgundy and dark red, are the same.
+5. The try-on's colour is measured against the shop's product photo: "The try-on's colour matches the shop photo (measured)." or "The try-on's colour differs from the shop photo (measured).", or why it could not tell. When the AI's word clashes with the listing but the measurement matches, it says so once: "so the AI's colour word may be off." The measured name and numbers are under "How it was measured", with the pixels it measured drawn small.
 6. The AI's notes on print, collar, sleeves and type against the shop photo are read in both photos' words, marked "Described by AI, not checked".
 
-The read-out is plain text a screen reader can repeat line by line, and a "Read it to me" button speaks it for people without one.
+The read-out is plain text a screen reader can repeat line by line, and a "Read it to me" button speaks it for people without one. Spoken, it is short and ordered by what matters, with the "read by AI" caveat said once at the end. On skirts, trousers and shorts it says nothing about sleeves.
 
 ## What is measured and what is AI
 
@@ -54,7 +54,7 @@ A second Clothsy call with the shop's next photo fixed none of the 3 real change
 
 ## For shops
 
-A shop adds two lines to a product page and gets a "Hear this try-on" button that reads the try-on against its own product photo and, if it points the button at its product title, against its own words. Demo: /demo-shop.html (a saved Clothsy try-on of a lilac knit dress). The "For shops" page lists every saved try-on with the AI's notes, marked not checked, and how far to trust each line.
+A shop adds two lines to a product page and gets a "Hear this try-on" button that reads the try-on against its own product photo and, if it points the button at its product title, against its own words. Demo: /demo-shop.html (a saved Clothsy try-on of a lilac knit dress). The "For shops" page leads with the measured colour check for each saved try-on: the same colour as the shop photo on 25 of 35, different on 1 (which two AI labellers marked unchanged, so not a proven catch), not measured on 9 with the reason. The AI's shape notes are collapsed under each, marked not checked, next to the labellers' verdict.
 
 ## Real vs made
 
@@ -68,6 +68,7 @@ A shop adds two lines to a product page and gets a "Hear this try-on" button tha
 - The measured colour needs the person's photo from before the try-on, so "Read me any photo" gives the AI's colour words and the AI's comparison with the product photo, said as the AI's.
 - Hem length is the weakest read; the read-out says when the feet are cut off.
 - No blind shopper has used it yet. That is the next step, not a claim.
+- Photos are not kept, but the photo-check model (MediaPipe, served from our site) sends Google its usage logs (no photos).
 
 ## What's next
 

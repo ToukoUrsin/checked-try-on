@@ -722,5 +722,30 @@
   "ai_people": 8,
   "saved_tryons": 35,
   "source": "counted from public/catalogue (garments.json, people.json, tryons/)"
+ },
+ "shops_colour": {
+  "what": "the measured colour check on the saved catalogue try-ons (For shops page)",
+  "source": "public/catalogue/measured.json (eval3/catalogue_colour.mjs)",
+  "n": 35,
+  "same": 25,
+  "differs": 1,
+  "refused": 9,
+  "refusal_codes": {
+   "shop_shop_small": 6,
+   "shop_no_dominant": 2,
+   "tryon_no_dominant": 1
+  },
+  "threshold": 10,
+  "differs_ids": [
+   "p01_g26"
+  ],
+  "note": "a \"differs\" is not known to be a catch: see the labels in compares.json (two AI labellers; some try-ons have none)",
+  "labelled": 30,
+  "labelled_colour_change_both": 0,
+  "labelled_colour_change_either": 1,
+  "shape_notes": {
+   "described": 16,
+   "of": 35
+  }
  }
 }

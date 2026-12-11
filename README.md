@@ -12,12 +12,16 @@ Why: Sofia Gallo, who is legally blind, asked her sister what colour three "lila
 
 | | how | shown as |
 |---|---|---|
-| same or different colour from the shop photo | measured in the browser, no AI (`public/js/measure.js`) | "The try-on shows the same colour as the shop photo (measured)." or "The colour in the try-on differs from the shop photo (measured).", tick or flag; the measured name and numbers only under "How it was measured" |
-| colour words and print, length, sleeves, garment | vision model (`read_prompt.json`, `colour_prompt.json`) | "read by AI"; the one colour name said; flagged when it disagrees with the listing |
+| same or different colour from the shop photo | measured in the browser, no AI (`public/js/measure.js`) | "The try-on's colour matches the shop photo (measured)." or "The try-on's colour differs from the shop photo (measured).", tick or flag; the measured name and numbers only under "How it was measured", with "very dark" or "very light" when the measured colour is near black or white |
+| colour words and print, length, sleeves, garment | vision model (`read_prompt.json`, `colour_prompt.json`) | "read by AI"; the one colour name said; flagged when it disagrees with the listing. When the AI's word clashes with the listing but the measured check matches the shop photo, it says so once: "Colour: navy, but the listing says black. The try-on's colour matches the shop photo (measured), so the AI's colour word may be off." |
 | colour against the product photo when there is no photo from before the try-on (**Read me any photo**, shop button without it) | vision model (`compare_prompt.json`, colour field) | flag "The AI's comparison says the colour differs", said as the AI's, not a measurement; it said so wrongly on 1 of 44 unchanged try-ons (`eval2/checker2/results3.json`) |
 | print, collar, sleeves, type against the shop photo | vision model (`compare_prompt.json`) | "Described by AI, not checked", no tick or flag |
 
 How the colour is measured: Clothsy leaves the rest of the picture almost untouched, so where the try-on differs from the person's photo is the garment. Its main colour is measured in CIELAB (weighted k-means) and named with the nearest ISCC-NBS colour name. The shop photo's garment is what is left after removing the background connected to the border. The two main colours are compared by CIEDE2000; under 10 counts as the same colour. It refuses, saying why, when the pictures don't line up, the garment can't be separated from the shop photo's background, or there is no single main colour.
+
+Listing colours are matched by colour family (`public/js/listing.js`, no AI): a lighting shift inside a family still matches (cream and ivory, burgundy and dark red, lilac and light purple, charcoal and black), a neighbouring family does not (teal and navy, lilac and pink, black and navy), and dark against light is a clash (navy and sky blue). A print listing on a garment of another colour is a colour mismatch; a print listing on a plain garment of the right colour is a print mismatch. Unit tests: `node test/test_listing.mjs` (52 listing-vs-read pairs from the catalogue's titles and saved AI reads, each both ways round, plus all 35 saved reads against their listings).
+
+The spoken read-out is ordered by what matters: garment, colour and any clash with the listing, the measured check, length, sleeves, then once at the end what was read by AI and the AI's shape notes, not checked. On skirts, trousers and shorts nothing is said about sleeves, and the AI's sleeve and collar notes are dropped: the sleeves in the picture are the model's own top.
 
 Same pictures, same answer: nothing in the measurement is random (the k-means starts are fixed), and the app always measures the same full-size shop photo, on a first visit and on a return. Under "How it was measured" each slip shows the measured ISCC-NBS name, the CIELAB numbers, the CIEDE2000 difference, a fingerprint of each picture measured, and the two garment masks: the pixels Clothsy changed (the garment we measured) and the garment cut from the shop photo.
 
@@ -93,7 +97,7 @@ Our first browser measurement (MediaPipe pose and a clothes segmenter) got sleev
 
 ## For shops
 
-`#/shops` lists every saved Clothsy try-on (35) with the AI's notes against the shop's product photo, marked not checked, and how far to trust each line. A shop can put the same read-out on its product page, next to its Try It On button:
+`#/shops` lists every saved Clothsy try-on (35) with its measured colour check against the shop's product photo as the headline: the same colour on 25, different on 1 (the peach brocade jacket, CIEDE2000 13.3, which two AI labellers marked unchanged, so it is not a proven catch), not measured on 9, each with the reason (`public/catalogue/measured.json`, made by `node eval3/catalogue_colour.mjs` with the same `measure.js`; the browser gives the same 35 results). The AI's notes on print, collar and sleeves sit collapsed under each, marked not checked, beside what two AI labellers decided on the held-out test. A shop can put the same read-out on its product page, next to its Try It On button:
 
 ```html
 <script src="https://hk-hackthefashion-global.fly.dev/embed.js" defer></script>
@@ -121,6 +125,7 @@ Both images must be readable by the page (same site, or served with CORS). `data
 - The colour check has not met a real colour change; one main colour is a poor summary of a print.
 - The read-out is a model's reading of a picture, not a tape measure: 1 in 5 length and sleeve facts was wrong in the test.
 - Lengths are guesses when the feet are out of the picture; the app says so.
+- On skirts the AI can read the model's own top for the length (the saved black midi skirt is read as ending at the hips, and flagged against the listing).
 - No blind or low-vision shopper has used it yet.
 - Live try-ons run on the hackathon's Clothsy credits, with a daily cap; if they run low, the 35 saved try-ons and "Read me any photo" still work. Anyone with a Clothsy API key can run live try-ons on their own credits ("Have a Clothsy API key?"); the key stays in the page's memory, goes to the server only with that visitor's try-ons, and is never stored or logged.
 
@@ -142,6 +147,8 @@ node eval3/make_colourtest.mjs       # (b) measured descriptions and blind key -
 node eval3/score_colourtest.mjs eval3 eval3/colourtest3_scores.json
 node eval3/report.mjs                # results4.json and RESULTS4.md, with the check against the first run
 node eval3/numbers4.mjs              # the eval3 numbers in public/numbers.json
+node eval3/catalogue_colour.mjs      # the colour check on the 35 saved try-ons -> public/catalogue/measured.json, numbers.json shops_colour
+node test/test_listing.mjs           # listing colour, length and sleeve matching and the spoken read-out
 ```
 
 `measure.js` changed after the test (a refusal sentence, and a fingerprint of the input pictures plus the garment masks in each result; no measuring step). The re-run of 2026-12-11 with the new file is recorded in an addendum to `eval3/PROTOCOL4.md` (sha256); every row of (a) equals the first run (`eval3/agreement_rows_run1.json`) except the time taken, and the measured descriptions graded in (b) came out byte-identical. The 35 downscaled images of the blind colour-name folder are not in the repo; they are only needed to grade (b) again.
@@ -153,5 +160,7 @@ The AI comparison test (protocol `eval2/checker2/PROTOCOL3.md`, 5 looks on each 
 - **People:** the garment length and sleeve labels of the 60 Fashionpedia photos (Fashionpedia's own annotators, not us).
 - **AI labellers (Claude agents, each working alone, blind to the method), not people:** coding the two texts per Fashionpedia photo into length and sleeve classes (`eval/fp/EXTRACTOR.md`); the 17-try-on secondary check; the 20 pairs of the earlier check (`eval/kept/`); the eval2 same/changed labels for colour, print, collar, sleeves and type on the 51 Clothsy try-ons (`eval2/LABELLER2.md`, `eval2/labels/`) and the close-look pass (`eval2/LABELLER3.md`); the blind colour-name grades of eval3 (`eval3/LABELLER4.md`).
 - No person who is blind or has low vision has labelled or tested anything yet.
+
+Privacy: photos are not kept. On the photo pages the pose model (MediaPipe Tasks Vision, served from this site) runs in the browser; MediaPipe itself sends Google usage logs (which model ran, timings, device type; no photos) to odml.pa.googleapis.com, and we found no documented option to switch that off.
 
 Built by AI agents (Claude) run by Touko Ursin. MIT licence. Fonts: IBM Plex (OFL). MediaPipe Tasks Vision (Apache-2.0). Fashionpedia annotations CC BY 4.0.

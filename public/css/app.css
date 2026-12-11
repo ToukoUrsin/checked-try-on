@@ -194,6 +194,9 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .snip{max-width:760px;overflow-x:auto;background:#15171a;color:#f2f2f2;border-radius:10px;padding:14px 16px;font:13px/1.5 ui-monospace,Menlo,monospace;margin:10px 0 18px;white-space:pre}
 .sh + .sub{color:var(--ink-2);max-width:62ch;margin:0}
 .shoplist small{color:var(--ink-2)}
+.shoplist li{background:#fff;border-radius:12px}.shoplist a{background:none}
+.shoplist em{display:inline-flex;align-items:center;gap:6px}.shoplist em svg{flex:none;width:18px;height:18px}.shoplist em.m-flag{color:#8a5a00}.shoplist em.m-unsure{color:var(--ink-2)}
+.shoplist .notes{padding:0 12px 10px 12px;font-size:14px;color:var(--ink-2)}.shoplist .notes summary{cursor:pointer;padding:10px 0;color:var(--ink);list-style:none}.shoplist .notes summary::-webkit-details-marker{display:none}.shoplist .notes summary::before{content:"\25B8";display:inline-block;width:1.2em}.shoplist .notes[open] summary::before{content:"\25BE"}.shoplist .notes p{margin:4px 0;line-height:1.45}
 
 /* second try */
 .firsttry{display:flex;gap:12px;align-items:center;margin-top:10px}.firsttry img{width:72px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px;box-shadow:0 1px 4px rgb(22 22 22/.18)}.firsttry span{font:500 14px/1.3 var(--sans);color:var(--ink-2)}
