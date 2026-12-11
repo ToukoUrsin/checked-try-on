@@ -1,3 +1,7 @@
+**Live:** https://hk-hackthefashion-global.fly.dev
+
+**Video:** https://youtu.be/zmj3BE3un3w
+
 ## "I have to take them at their word"
 
 Sofia Gallo is legally blind. She went looking for a lilac sweater, searched three brands she likes for "lilac", and found one on each. Then she asked her sister what colour each really was. One was "a white-ish purple, even lighter than lilac". Another was "closer to light pink". In her words: "if a website calls something 'lilac,' I have to take them at their word." (Sofia Gallo, "Is This Sweater Purple or Lilac?", Equal Entry, 2019.)

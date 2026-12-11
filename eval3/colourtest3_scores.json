@@ -1,0 +1,784 @@
+{
+ "n": 35,
+ "missing": [],
+ "all": {
+  "old": {
+   "L1": {
+    "right": 20,
+    "partly": 14,
+    "wrong": 1,
+    "none": 0
+   },
+   "L2": {
+    "right": 19,
+    "partly": 15,
+    "wrong": 1,
+    "none": 0
+   },
+   "agreed": {
+    "right": 19,
+    "partly": 14,
+    "wrong": 1,
+    "none": 0
+   },
+   "agreed_n": 34,
+   "disagreed": 1,
+   "right_by_both": 19
+  },
+  "new": {
+   "L1": {
+    "right": 34,
+    "partly": 1,
+    "wrong": 0,
+    "none": 0
+   },
+   "L2": {
+    "right": 33,
+    "partly": 2,
+    "wrong": 0,
+    "none": 0
+   },
+   "agreed": {
+    "right": 33,
+    "partly": 1,
+    "wrong": 0,
+    "none": 0
+   },
+   "agreed_n": 34,
+   "disagreed": 1,
+   "right_by_both": 33
+  },
+  "measured": {
+   "L1": {
+    "right": 26,
+    "partly": 6,
+    "wrong": 1,
+    "none": 2
+   },
+   "L2": {
+    "right": 25,
+    "partly": 7,
+    "wrong": 1,
+    "none": 2
+   },
+   "agreed": {
+    "right": 25,
+    "partly": 6,
+    "wrong": 1,
+    "none": 2
+   },
+   "agreed_n": 34,
+   "disagreed": 1,
+   "right_by_both": 25
+  }
+ },
+ "without_dev": {
+  "old": {
+   "L1": {
+    "right": 18,
+    "partly": 12,
+    "wrong": 1,
+    "none": 0
+   },
+   "L2": {
+    "right": 17,
+    "partly": 13,
+    "wrong": 1,
+    "none": 0
+   },
+   "agreed": {
+    "right": 17,
+    "partly": 12,
+    "wrong": 1,
+    "none": 0
+   },
+   "agreed_n": 30,
+   "disagreed": 1,
+   "right_by_both": 17
+  },
+  "new": {
+   "L1": {
+    "right": 30,
+    "partly": 1,
+    "wrong": 0,
+    "none": 0
+   },
+   "L2": {
+    "right": 29,
+    "partly": 2,
+    "wrong": 0,
+    "none": 0
+   },
+   "agreed": {
+    "right": 29,
+    "partly": 1,
+    "wrong": 0,
+    "none": 0
+   },
+   "agreed_n": 30,
+   "disagreed": 1,
+   "right_by_both": 29
+  },
+  "measured": {
+   "L1": {
+    "right": 23,
+    "partly": 5,
+    "wrong": 1,
+    "none": 2
+   },
+   "L2": {
+    "right": 22,
+    "partly": 6,
+    "wrong": 1,
+    "none": 2
+   },
+   "agreed": {
+    "right": 22,
+    "partly": 5,
+    "wrong": 1,
+    "none": 2
+   },
+   "agreed_n": 30,
+   "disagreed": 1,
+   "right_by_both": 22
+  }
+ },
+ "n_without_dev": 31,
+ "measured_refused": 2,
+ "measured_refusal_codes": [
+  "no_dominant",
+  "no_dominant"
+ ],
+ "items": [
+  {
+   "id": "p02_g03",
+   "measured_text": "Sleeveless maxi dress: colour not measured (no single main colour: light grayish red 52%, moderate reddish brown 48%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "none",
+    "none"
+   ],
+   "note_L1": "Beige ground with burgundy floral print; A omits print, B no main colour.",
+   "note_L2": "Cream ground, burgundy floral print; A misses print, B gives no main colour"
+  },
+  {
+   "id": "p05_g22",
+   "measured_text": "Long coat: grayish reddish purple, with blackish red (6%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Mauve with tonal flecked texture, no distinct print.",
+   "note_L2": "Mauve flecked tweed; all fine"
+  },
+  {
+   "id": "p05_g38",
+   "measured_text": "Open-front cardigan: dark gray.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid dark gray textured knit.",
+   "note_L2": "Solid dark grey textured knit"
+  },
+  {
+   "id": "p04_g37",
+   "measured_text": "Double-breasted blazer: colour not measured (no single main colour: light grayish yellowish brown 59%, brownish gray 41%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "none",
+    "none"
+   ],
+   "note_L1": "Solid taupe; B gives no main colour.",
+   "note_L2": "Solid taupe; B declines a main colour"
+  },
+  {
+   "id": "p04_g14",
+   "measured_text": "Long-sleeved midi dress: brownish pink, with moderate yellowish brown (7%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "wrong",
+    "wrong"
+   ],
+   "note_L1": "Solid champagne beige satin; brownish pink misreads hue.",
+   "note_L2": "Solid champagne beige satin; brownish pink is off"
+  },
+  {
+   "id": "p01_g26",
+   "measured_text": "Brocade jacket: yellowish white.",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "partly",
+    "partly"
+   ],
+   "note_L1": "Cream-peach brocade with peach/gold floral; A, C omit print colours.",
+   "note_L2": "Cream brocade with peach/gold floral; only B gives print colours"
+  },
+  {
+   "id": "p06_g11",
+   "measured_text": "Hooded robe: deep reddish orange, with dark reddish brown (17%) and light grayish red (14%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Red-orange floral with cream and black patches; A omits print.",
+   "note_L2": "Red-orange floral with black and cream; A misses print"
+  },
+  {
+   "id": "p04_g29",
+   "measured_text": "Embroidered tunic top: yellowish white.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "partly"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Cream with mostly tonal embroidery, gray-black lace trim lines.",
+   "note_L2": "Cream with tonal embroidery, grey-blue trim; not black"
+  },
+  {
+   "id": "p08_g16",
+   "measured_text": "Patterned short-sleeve dress: pinkish white, with brownish black (27%) and olive gray (19%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Cream with black geometric print; B names no print colours.",
+   "note_L2": "Cream with black geometric print"
+  },
+  {
+   "id": "p06_g23",
+   "measured_text": "Button-front shirt: very pale purple, with grayish purple (10%) and purplish black (7%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Lilac with purple polka dots; B omits dots.",
+   "note_L2": "Lavender with purple polka dots"
+  },
+  {
+   "id": "p05_g10",
+   "measured_text": "Belted dress: pale reddish purple, with dark grayish purple (16%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid dusty lilac.",
+   "note_L2": "Solid lilac; darker share is shading"
+  },
+  {
+   "id": "p03_g28",
+   "measured_text": "Zip-front jacket: black.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid black.",
+   "note_L2": "Solid black"
+  },
+  {
+   "id": "p07_g12",
+   "measured_text": "Patterned dress: blackish purple, with purplish white (15%) and purplish gray (13%) and strong purplish pink (9%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Navy-black with pink and white chevrons; C omits print.",
+   "note_L2": "Navy/black with pink and white chevrons"
+  },
+  {
+   "id": "p05_g30",
+   "measured_text": "Button-front jacket: pale blue, with dark grayish blue (19%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid light blue with tonal texture.",
+   "note_L2": "Solid pale-medium blue textured"
+  },
+  {
+   "id": "p07_g24",
+   "measured_text": "Collared blouse: pinkish white, with black (16%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "partly",
+    "partly"
+   ],
+   "note_L1": "Solid off-white; A invents 16% black.",
+   "note_L2": "Solid off-white; A invents black 16%"
+  },
+  {
+   "id": "p02_g35",
+   "measured_text": "Decorative jacket: pale yellowish pink, with dark grayish yellowish brown (6%) and grayish reddish orange (5%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "partly",
+    "partly"
+   ],
+   "note_L1": "Peach with gold-cream palm leaves; A, B miss leaf colours.",
+   "note_L2": "Peach with cream/gold palm leaves; B secondary colours off"
+  },
+  {
+   "id": "p07_g32",
+   "measured_text": "Ruffled button-up blouse: strong red.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid red.",
+   "note_L2": "Solid red"
+  },
+  {
+   "id": "p01_g17",
+   "measured_text": "Long skirt: vivid greenish blue, with light greenish blue (6%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid turquoise satin.",
+   "note_L2": "Solid turquoise satin"
+  },
+  {
+   "id": "p03_g05",
+   "measured_text": "Short-sleeved dress: yellowish white.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "partly",
+    "partly"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid cream ribbed; no floral motifs, B invents them.",
+   "note_L2": "Cream tonal pinstripe; no floral motifs"
+  },
+  {
+   "id": "p06_g13",
+   "measured_text": "Short-sleeve dress: deep red.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid burgundy.",
+   "note_L2": "Solid burgundy"
+  },
+  {
+   "id": "p02_g18",
+   "measured_text": "Wrap midi skirt: pale yellowish pink, with moderate brown (4%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Cream with raised tonal crinkle lines.",
+   "note_L2": "Cream textured skirt with raised seam lines"
+  },
+  {
+   "id": "p06_g39",
+   "measured_text": "Patterned long jacket: dark red, with grayish reddish orange (22%) and dark grayish brown (17%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Tan-pink ground with dark red lattice; B gives no print colours.",
+   "note_L2": "Tan ground with dark red lattice"
+  },
+  {
+   "id": "p01_g34",
+   "measured_text": "Embroidered tunic top: brilliant greenish blue, with pale green (13%) and moderate reddish brown (6%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Turquoise with multicolour floral embroidery; A omits embroidery colours.",
+   "note_L2": "Turquoise with multicolour floral yoke embroidery"
+  },
+  {
+   "id": "p02_g27",
+   "measured_text": "Striped button-up blouse: brilliant greenish yellow, with purplish black (23%) and strong olive green (14%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Yellow with dark green stripes; C omits stripe colour.",
+   "note_L2": "Yellow with dark green stripes; C gives no stripe colour"
+  },
+  {
+   "id": "p05_g21",
+   "measured_text": "Long coat: dark gray.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Charcoal with tonal textured pattern.",
+   "note_L2": "Dark grey with tonal mottled texture"
+  },
+  {
+   "id": "p02_g04",
+   "measured_text": "Shirt dress: brilliant blue.",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "partly",
+    "partly"
+   ],
+   "note_L1": "Blue with pink-white geometric motifs; A, C omit print.",
+   "note_L2": "Blue with pink and white geometric motifs"
+  },
+  {
+   "id": "p04_g09",
+   "measured_text": "Gray knee-length dress: dark gray.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Dark gray with faint tonal pinstripe.",
+   "note_L2": "Charcoal with very fine pinstripe"
+  },
+  {
+   "id": "p08_g25",
+   "measured_text": "Embroidered jacket: white, with light grayish yellowish brown (8%) and bluish black (4%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "partly",
+    "partly"
+   ],
+   "note_L1": "White with light gray floral embroidery; A, B miss gray pattern.",
+   "note_L2": "Cream with grey floral; B secondary colours not matching"
+  },
+  {
+   "id": "p01_g01",
+   "measured_text": "Floral dress: purplish black, with light grayish red (6%).",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Black with pink and white flowers; C omits print.",
+   "note_L2": "Black with pink and white small flowers"
+  },
+  {
+   "id": "p08_g33",
+   "measured_text": "Embroidered peplum top: pinkish white.",
+   "old": [
+    "right",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "partly"
+   ],
+   "note_L1": "Off-white with mostly tonal cream/gold leaf embroidery.",
+   "note_L2": "White with tonal and gold floral embroidery"
+  },
+  {
+   "id": "p06_g31",
+   "measured_text": "Quilted bomber jacket: purplish black.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid black quilted channels.",
+   "note_L2": "Black quilted, tonal ribbing"
+  },
+  {
+   "id": "p04_g20",
+   "measured_text": "Tank top: purplish black, with bluish gray (10%) and grayish reddish brown (5%).",
+   "old": [
+    "wrong",
+    "wrong"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Tried-on garment is black skirt; gray tank is base layer.",
+   "note_L2": "New garment is the black skirt; grey tank is base layer"
+  },
+  {
+   "id": "p03_g08",
+   "measured_text": "Sleeveless dress: strong red.",
+   "old": [
+    "partly",
+    "partly"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "partly",
+    "partly"
+   ],
+   "note_L1": "Raspberry pink-red with pale peach flowers; A, B omit print.",
+   "note_L2": "Deep pink-red satin with pale peach floral"
+  },
+  {
+   "id": "p03_g19",
+   "measured_text": "Floor-length skirt: deep purplish blue.",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid navy skirt, red waistband trim.",
+   "note_L2": "Solid navy/deep blue; red waistband trim"
+  },
+  {
+   "id": "p03_g36",
+   "measured_text": "Tailored blazer: light grayish yellowish brown, with grayish brown (18%).",
+   "old": [
+    "right",
+    "right"
+   ],
+   "new": [
+    "right",
+    "right"
+   ],
+   "measured": [
+    "right",
+    "right"
+   ],
+   "note_L1": "Solid taupe.",
+   "note_L2": "Solid taupe"
+  }
+ ]
+}

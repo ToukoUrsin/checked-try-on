@@ -1,242 +1,322 @@
-// Checked Try-On core: garment colour check + fit landmarks measured on a Clothsy try-on.
-// Runs fully in the browser (MediaPipe Tasks Vision, CPU delegate). The same file runs the eval harness.
-import { rgb2lab, lab2rgb, deltaE00, colourName, labToHex } from './colour.js';
+// Checked Try-On colour measurement. Pure functions, no dependencies, no DOM: the browser and the
+// eval (Node) run this same file. An image is {width, height, data} with RGBA bytes, like ImageData.
+//
+// Try-on: Clothsy keeps the rest of the picture almost pixel-identical, so the garment is where the
+// try-on differs from the person photo. Shop photo: the background is the colour region connected to
+// the border. Colour: CIELAB (D65), CIEDE2000, weighted k-means, nearest ISCC-NBS centroid name.
+// Every refusal carries a plain reason.
 
-let pose = null, seg = null;
-export async function initModels(base = '/') {
-  if (pose) return;
-  const mp = await import(base + 'vendor/mp/vision_bundle.mjs');
-  const fs = await mp.FilesetResolver.forVisionTasks(base + 'vendor/mp');
-  pose = await mp.PoseLandmarker.createFromOptions(fs, { baseOptions: { modelAssetPath: base + 'models/pose_landmarker_full.task', delegate: 'CPU' }, runningMode: 'IMAGE', numPoses: 2, minPoseDetectionConfidence: 0.5 });
-  seg = await mp.ImageSegmenter.createFromOptions(fs, { baseOptions: { modelAssetPath: base + 'models/selfie_multiclass_256x256.tflite', delegate: 'CPU' }, runningMode: 'IMAGE', outputCategoryMask: true, outputConfidenceMasks: false });
-}
+export const PARAMS = Object.freeze({
+  diffThreshold: 60,      // |dR|+|dG|+|dB| (0-765) above this: the pixel changed
+  medianSize: 9,          // majority (binary median) filter window on the changed-pixel map
+  maxOutsideMedian: 12,   // median difference outside the garment above this: the pictures don't line up
+  maxAspectDiff: 0.03,    // person photo and try-on must have the same shape within 3%
+  minMaskShare: 0.03,     // garment under 3% of the picture: too small to measure
+  maxMaskShare: 0.6,      // over 60%: most of the picture changed, not just the garment
+  erode: 2,               // pixels trimmed off every mask edge before sampling colour
+  skinHueTol: 15,         // try-on garment pixels that are skin-like and within 15 degrees of hue and 15 chroma of the skin are dropped
+  skinChromaTol: 15,      //   (lightness is left free: legs in the shade of a skirt are darker than the face)
+  skinMinPixels: 500,     // skin-like pixels needed outside the garment to estimate the skin colour
+  skinMaxDrop: 0.5,       // if skin removal would drop more than half the garment, keep it all (garment is skin-coloured)
+  shopMaxSide: 400,       // shop photo is measured at this size
+  bgDE: 12,               // background: within this CIEDE2000 of a border colour, connected to the border
+  minBorderFit: 0.8,      // share of the border the background colours must explain
+  minShopShare: 0.05, maxShopShare: 0.9,
+  k: 4,                   // at most 4 colours
+  mergeDE: 10,            // colours closer than this (CIEDE2000, lightness weight 1/2) are one colour in light and shade
+  minColourShare: 0.04,   // colours under 4% of the garment are not reported
+  dominantShare: 0.5,     // the main colour must cover at least half of the garment ...
+  dominantRatio: 1.5,     // ... and 1.5 times the next colour, or there is no single main colour
+  maxSamples: 60000,
+  sameDE: 10,             // try-on vs shop photo: under this counts as the same colour, allowing for different lighting (set by the eval3 test)
+});
 
-export function toCanvas(img, w, h) {
-  w = w || img.naturalWidth || img.width; h = h || img.naturalHeight || img.height;
-  const c = (typeof OffscreenCanvas !== 'undefined') ? new OffscreenCanvas(w, h) : Object.assign(document.createElement('canvas'), { width: w, height: h });
-  const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, w, h); return c;
+// ---------- colour science ----------
+const LIN = new Float64Array(256);
+for (let i = 0; i < 256; i++) { const c = i / 255; LIN[i] = c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }
+const Xn = 0.95047, Yn = 1.0, Zn = 1.08883, EPS = 216 / 24389, KAP = 24389 / 27;
+const fLab = t => t > EPS ? Math.cbrt(t) : (KAP * t + 16) / 116;
+export function srgbToLab(r, g, b) {
+  const R = LIN[r], G = LIN[g], B = LIN[b];
+  const fx = fLab((0.4124564 * R + 0.3575761 * G + 0.1804375 * B) / Xn);
+  const fy = fLab((0.2126729 * R + 0.7151522 * G + 0.0721750 * B) / Yn);
+  const fz = fLab((0.0193339 * R + 0.1191920 * G + 0.9503041 * B) / Zn);
+  return [116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)];
 }
-const pixels = c => c.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, c.width, c.height);
-
-function categoryMask(canvas) {
-  const r = seg.segment(canvas); const m = r.categoryMask;
-  const out = { w: m.width, h: m.height, d: new Uint8Array(m.getAsUint8Array()) }; r.close(); return out;
+export function labToSrgb(L, a, b) {
+  const fy = (L + 16) / 116, fx = fy + a / 500, fz = fy - b / 200;
+  const inv = t => { const t3 = t * t * t; return t3 > EPS ? t3 : (116 * t - 16) / KAP; };
+  const X = inv(fx) * Xn, Y = (L > KAP * EPS ? fy * fy * fy : L / KAP) * Yn, Z = inv(fz) * Zn;
+  const g = c => { const v = c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055; return Math.max(0, Math.min(255, Math.round(v * 255))); };
+  return [g(3.2404542 * X - 1.5371385 * Y - 0.4985314 * Z), g(-0.9692660 * X + 1.8760108 * Y + 0.0415560 * Z), g(0.0556434 * X - 0.2040259 * Y + 1.0572252 * Z)];
 }
-// 0 background, 1 hair, 2 body skin, 3 face skin, 4 clothes, 5 others
-function resizeNearest(m, w, h) {
-  if (m.w === w && m.h === h) return m.d;
-  const o = new Uint8Array(w * h);
-  for (let y = 0; y < h; y++) { const sy = Math.min(m.h - 1, Math.floor(y * m.h / h)); for (let x = 0; x < w; x++) o[y * w + x] = m.d[sy * m.w + Math.min(m.w - 1, Math.floor(x * m.w / w))]; }
-  return o;
-}
-// MediaPipe's pose graph assumes a square input ("NORM_RECT without IMAGE_DIMENSIONS"): on a tall photo the
-// landmarks drift. Pad to a square (top-left anchored), detect, then map back to the original's normalised coords.
-function landmarks(canvas) {
-  const w = canvas.width, h = canvas.height, S = Math.max(w, h);
-  const sq = (typeof OffscreenCanvas !== 'undefined') ? new OffscreenCanvas(S, S) : Object.assign(document.createElement('canvas'), { width: S, height: S });
-  const x = sq.getContext('2d'); x.fillStyle = '#808080'; x.fillRect(0, 0, S, S); x.drawImage(canvas, 0, 0);
-  const r = pose.detect(sq);
-  const map = lms => lms.map(p => ({ ...p, x: p.x * S / w, y: p.y * S / h }));
-  return { n: r.landmarks.length, lm: r.landmarks[0] ? map(r.landmarks[0]) : null };
-}
-function boxBlurLab(id) { // returns Float32Array L,a,b per pixel after 3x3 blur
-  const { width: w, height: h, data } = id; const lab = new Float32Array(w * h * 3);
-  const tmp = new Float32Array(w * h * 3);
-  for (let i = 0; i < w * h; i++) { const [L, a, b] = rgb2lab(data[i * 4], data[i * 4 + 1], data[i * 4 + 2]); tmp[i * 3] = L; tmp[i * 3 + 1] = a; tmp[i * 3 + 2] = b; }
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-    let s0 = 0, s1 = 0, s2 = 0, n = 0;
-    for (let dy = -1; dy <= 1; dy++) { const yy = y + dy; if (yy < 0 || yy >= h) continue; for (let dx = -1; dx <= 1; dx++) { const xx = x + dx; if (xx < 0 || xx >= w) continue; const j = (yy * w + xx) * 3; s0 += tmp[j]; s1 += tmp[j + 1]; s2 += tmp[j + 2]; n++; } }
-    const i = (y * w + x) * 3; lab[i] = s0 / n; lab[i + 1] = s1 / n; lab[i + 2] = s2 / n;
-  }
-  return { lab, raw: tmp };
-}
-function components(mask, w, h, minFrac) { // keep connected components >= minFrac of total mask area
-  const lab = new Int32Array(w * h).fill(-1); const sizes = []; let total = 0;
-  for (let i = 0; i < w * h; i++) if (mask[i]) total++;
-  const st = new Int32Array(w * h);
-  for (let i = 0; i < w * h; i++) {
-    if (!mask[i] || lab[i] >= 0) continue; const id = sizes.length; let sp = 0, n = 0; st[sp++] = i; lab[i] = id;
-    while (sp) { const p = st[--sp]; n++; const x = p % w, y = (p / w) | 0;
-      if (x > 0 && mask[p - 1] && lab[p - 1] < 0) { lab[p - 1] = id; st[sp++] = p - 1; }
-      if (x < w - 1 && mask[p + 1] && lab[p + 1] < 0) { lab[p + 1] = id; st[sp++] = p + 1; }
-      if (y > 0 && mask[p - w] && lab[p - w] < 0) { lab[p - w] = id; st[sp++] = p - w; }
-      if (y < h - 1 && mask[p + w] && lab[p + w] < 0) { lab[p + w] = id; st[sp++] = p + w; } }
-    sizes.push(n);
-  }
-  const keep = sizes.map(s => s >= minFrac * total); const o = new Uint8Array(w * h);
-  for (let i = 0; i < w * h; i++) if (lab[i] >= 0 && keep[lab[i]]) o[i] = 1; return o;
-}
-function erode(m, w, h, r) { let cur = m; for (let k = 0; k < r; k++) { const o = new Uint8Array(w * h); for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; o[i] = cur[i] && cur[i - 1] && cur[i + 1] && cur[i - w] && cur[i + w] ? 1 : 0; } cur = o; } return cur; }
-function dilate(m, w, h, r) { let cur = m; for (let k = 0; k < r; k++) { const o = new Uint8Array(w * h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; o[i] = cur[i] || (x > 0 && cur[i - 1]) || (x < w - 1 && cur[i + 1]) || (y > 0 && cur[i - w]) || (y < h - 1 && cur[i + w]) ? 1 : 0; } cur = o; } return cur; }
-
-function sampleLab(raw, mask, cap = 30000) {
-  const idx = []; for (let i = 0; i < mask.length; i++) if (mask[i]) idx.push(i);
-  const step = Math.max(1, Math.floor(idx.length / cap)); const out = [];
-  for (let k = 0; k < idx.length; k += step) { const i = idx[k] * 3; out.push([raw[i], raw[i + 1], raw[i + 2]]); }
-  return out;
-}
-const median = a => { const s = Float64Array.from(a).sort(); return s.length ? s[s.length >> 1] : NaN; };
-const medLab = px => [median(px.map(p => p[0])), median(px.map(p => p[1])), median(px.map(p => p[2]))];
-function kmeans(px, k = 4, it = 12) {
-  if (px.length < k) return [{ c: medLab(px), share: 1 }];
-  let cs = [px[0]]; // deterministic k-means++ (farthest point)
-  while (cs.length < k) { let best = 0, bi = 0; for (let i = 0; i < px.length; i += 7) { let d = 1e9; for (const c of cs) d = Math.min(d, (px[i][0] - c[0]) ** 2 + (px[i][1] - c[1]) ** 2 + (px[i][2] - c[2]) ** 2); if (d > best) { best = d; bi = i; } } cs.push(px[bi]); }
-  let as = new Int32Array(px.length);
-  for (let t = 0; t < it; t++) {
-    for (let i = 0; i < px.length; i++) { let bd = 1e9, b = 0; for (let j = 0; j < k; j++) { const c = cs[j]; const d = (px[i][0] - c[0]) ** 2 + (px[i][1] - c[1]) ** 2 + (px[i][2] - c[2]) ** 2; if (d < bd) { bd = d; b = j; } } as[i] = b; }
-    cs = cs.map((c, j) => { let s0 = 0, s1 = 0, s2 = 0, n = 0; for (let i = 0; i < px.length; i++) if (as[i] === j) { s0 += px[i][0]; s1 += px[i][1]; s2 += px[i][2]; n++; } return n ? [s0 / n, s1 / n, s2 / n] : c; });
-  }
-  const cnt = new Array(k).fill(0); for (const a of as) cnt[a]++;
-  return cs.map((c, j) => ({ c, share: cnt[j] / px.length })).sort((a, b) => b.share - a.share);
-}
-function paletteDE(pP, pT) { // weighted mean of nearest-match CIEDE2000 from product palette into try-on palette
-  let s = 0, w = 0; for (const p of pP) { if (p.share < 0.05) continue; let d = 1e9; for (const t of pT) if (t.share >= 0.05) d = Math.min(d, deltaE00(p.c, t.c)); s += p.share * d; w += p.share; } return s / w;
+export const hexToRgb = h => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+export const labToHex = lab => '#' + labToSrgb(lab[0], lab[1], lab[2]).map(v => v.toString(16).padStart(2, '0')).join('');
+const RAD = Math.PI / 180;
+// CIEDE2000 (Sharma, Wu, Dalal 2005). kL > 1 weighs lightness less (used for light/shade tolerance).
+export function deltaE2000(l1, l2, kL = 1) {
+  const L1 = l1[0], a1 = l1[1], b1 = l1[2], L2 = l2[0], a2 = l2[1], b2 = l2[2];
+  const Cb = (Math.hypot(a1, b1) + Math.hypot(a2, b2)) / 2, Cb7 = Math.pow(Cb, 7);
+  const G = 0.5 * (1 - Math.sqrt(Cb7 / (Cb7 + 6103515625)));
+  const a1p = (1 + G) * a1, a2p = (1 + G) * a2, C1p = Math.hypot(a1p, b1), C2p = Math.hypot(a2p, b2);
+  const h1p = (b1 === 0 && a1p === 0) ? 0 : (Math.atan2(b1, a1p) / RAD + 360) % 360;
+  const h2p = (b2 === 0 && a2p === 0) ? 0 : (Math.atan2(b2, a2p) / RAD + 360) % 360;
+  const dLp = L2 - L1, dCp = C2p - C1p;
+  let dhp = 0; if (C1p * C2p !== 0) { dhp = h2p - h1p; if (dhp > 180) dhp -= 360; else if (dhp < -180) dhp += 360; }
+  const dHp = 2 * Math.sqrt(C1p * C2p) * Math.sin(dhp * RAD / 2);
+  const Lbp = (L1 + L2) / 2, Cbp = (C1p + C2p) / 2;
+  let hbp = h1p + h2p;
+  if (C1p * C2p !== 0) hbp = Math.abs(h1p - h2p) > 180 ? (h1p + h2p < 360 ? (h1p + h2p + 360) / 2 : (h1p + h2p - 360) / 2) : (h1p + h2p) / 2;
+  const T = 1 - 0.17 * Math.cos((hbp - 30) * RAD) + 0.24 * Math.cos(2 * hbp * RAD) + 0.32 * Math.cos((3 * hbp + 6) * RAD) - 0.20 * Math.cos((4 * hbp - 63) * RAD);
+  const dTh = 30 * Math.exp(-Math.pow((hbp - 275) / 25, 2)), Cbp7 = Math.pow(Cbp, 7);
+  const Rc = 2 * Math.sqrt(Cbp7 / (Cbp7 + 6103515625));
+  const Sl = 1 + 0.015 * (Lbp - 50) * (Lbp - 50) / Math.sqrt(20 + (Lbp - 50) * (Lbp - 50));
+  const Sc = 1 + 0.045 * Cbp, Sh = 1 + 0.015 * Cbp * T, Rt = -Math.sin(2 * dTh * RAD) * Rc;
+  const x = dLp / (kL * Sl), y = dCp / Sc, z = dHp / Sh;
+  return Math.sqrt(x * x + y * y + z * z + Rt * y * z);
 }
 
-// ---- product photo garment mask (plain studio / museum background) ----
-export function productColour(productImg) {
-  const sc = Math.min(1, 640 / Math.max(productImg.naturalWidth || productImg.width, productImg.naturalHeight || productImg.height));
-  const c = toCanvas(productImg, Math.round((productImg.naturalWidth || productImg.width) * sc), Math.round((productImg.naturalHeight || productImg.height) * sc));
-  const id = pixels(c), w = c.width, h = c.height; const { lab, raw } = boxBlurLab(id);
-  const bw = Math.max(3, Math.round(Math.min(w, h) * 0.03)); const border = [];
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (x < bw || y < bw || x >= w - bw || y >= h - bw) border.push([lab[(y * w + x) * 3], lab[(y * w + x) * 3 + 1], lab[(y * w + x) * 3 + 2]]);
-  const bg = medLab(border);
-  let m = new Uint8Array(w * h);
-  for (let i = 0; i < w * h; i++) { const dL = lab[i * 3] - bg[0], da = lab[i * 3 + 1] - bg[1], db = lab[i * 3 + 2] - bg[2]; m[i] = Math.sqrt(dL * dL + da * da + db * db) > 14 ? 1 : 0; }
-  m = components(m, w, h, 0.25); m = erode(m, w, h, 3);
-  const px = sampleLab(raw, m); const pal = kmeans(px);
-  return { med: medLab(px), palette: pal, area: px.length, bg, mask: m, w, h };
-}
-
-// ---- photo check before spending a credit ----
-export function checkPersonPhoto(img) {
-  const c = toCanvas(img); const { n, lm } = landmarks(c);
-  if (n === 0) return { ok: false, code: 'NO_PERSON', say: 'I could not find a person in this photo.' };
-  // a garment on a mannequin or a flat lay can fool the pose model: a person shows some skin or hair
-  { const cm = categoryMask(c); let s = 0; for (let i = 0; i < cm.d.length; i++) { const v = cm.d[i]; if (v === 1 || v === 2 || v === 3) s++; }
-    if (s / cm.d.length < 0.004) return { ok: false, code: 'NO_PERSON', say: 'I could not find a person in this photo.' }; }
-  if (n > 1) return { ok: false, code: 'MANY', say: 'There is more than one person in this photo. Use a photo of just you.' };
-  const v = i => lm[i].visibility ?? 1;
-  const top = lm[0].y, feet = Math.max(lm[27].y, lm[28].y, lm[29]?.y ?? 0, lm[30]?.y ?? 0);
-  const issues = [];
-  if (top < 0.03) issues.push('your head is cut off at the top');
-  // a long hem can hide the ankles; the heel and toe points still show the feet are in the frame
-  if (feet > 0.985 || Math.min(Math.max(v(27), v(29), v(31)), Math.max(v(28), v(30), v(32))) < 0.4) issues.push('your feet are out of the frame');
-  if (Math.min(v(11), v(12)) < 0.5) issues.push('your shoulders are hidden');
-  // sitting: the thighs run sideways, so a hem can't be placed on the body
-  { const hy = (lm[23].y + lm[24].y) / 2, ky = (lm[25].y + lm[26].y) / 2, sy = (lm[11].y + lm[12].y) / 2; if (Math.min(v(25), v(26)) > 0.5 && hy > sy && ky - hy < 0.35 * (hy - sy)) issues.push('you seem to be sitting'); }
-  const full = issues.length === 0;
-  return { ok: true, full, issues, say: full ? 'Good photo: your whole body is in the frame.' : 'I can try this on, but ' + issues.join(' and ') + ', so I can\'t tell where a hem lands. Step back so your head and feet are both in the frame.' };
-}
-
-const HEM_BINS = [[-9, -0.25, 'above your waist (cropped)'], [-0.25, 0.08, 'at your hips'], [0.08, 0.33, 'at the top of your thighs'], [0.33, 0.66, 'at mid-thigh'], [0.66, 0.9, 'just above your knee'], [0.9, 1.1, 'at your knee'], [1.1, 1.33, 'just below your knee'], [1.33, 1.66, 'at mid-calf'], [1.66, 1.9, 'at your lower calf'], [1.9, 2.12, 'at your ankle'], [2.12, 9, 'to the floor']];
-const SLEEVE_BINS = [[-1, 0.08, 'sleeveless'], [0.08, 0.3, 'short sleeves'], [0.3, 0.46, 'short sleeves that end just above your elbow'], [0.46, 0.6, 'sleeves that end at your elbow'], [0.6, 0.86, 'three-quarter sleeves that end on your forearm'], [0.86, 1.04, 'long sleeves that reach your wrist'], [1.04, 9, 'long sleeves that run over your hands']];
-const bin = (B, u) => { for (let i = 0; i < B.length; i++) if (u >= B[i][0] && u < B[i][1]) return { i, text: B[i][2] }; return { i: -1, text: '' }; };
-export const HEM_LABELS = HEM_BINS.map(b => b[2]); export const SLEEVE_LABELS = SLEEVE_BINS.map(b => b[2]);
-
-// ---- main: analyse a try-on ----
-export function analyse({ personImg, tryonImg, productImg, garment = {} }) {
-  const t0 = performance.now();
-  const tc = toCanvas(tryonImg); const w = tc.width, h = tc.height; const tid = pixels(tc);
-  const tcat = resizeNearest(categoryMask(tc), w, h);
-  const { lab: tlab, raw: traw } = boxBlurLab(tid);
-  let diff = null;
-  if (personImg) { const pc = toCanvas(personImg, w, h); const { lab: plab } = boxBlurLab(pixels(pc)); diff = new Uint8Array(w * h); for (let i = 0; i < w * h; i++) { const dL = tlab[i * 3] - plab[i * 3], da = tlab[i * 3 + 1] - plab[i * 3 + 1], db = tlab[i * 3 + 2] - plab[i * 3 + 2]; diff[i] = (dL * dL + da * da + db * db) > 100 ? 1 : 0; } }
-  let clothes = new Uint8Array(w * h); let nClothes = 0; for (let i = 0; i < w * h; i++) if (tcat[i] === 4) { clothes[i] = 1; nClothes++; }
-  let gm = new Uint8Array(w * h), nG = 0; if (diff) for (let i = 0; i < w * h; i++) if (clothes[i] && diff[i]) { gm[i] = 1; nG++; }
-  let maskSource = 'clothes∩changed';
-  if (!diff || nG < 0.25 * nClothes) { gm = clothes; maskSource = 'clothes'; }
-  gm = components(dilate(erode(gm, w, h, 2), w, h, 2), w, h, 0.04);
-  // keep only garment pixels whose colour resembles the product photo's palette (drops trousers or a tank top
-  // that the try-on re-rendered next to the garment); skipped when it would remove most of the mask
-  const prod = productImg ? productColour(productImg) : null;
-  if (prod && prod.area > 200 && prod.palette && prod.palette.length) {
-    const cl = prod.palette.filter(p => p.share >= 0.05).map(p => p.c); const g2 = new Uint8Array(w * h); let n0 = 0, n1 = 0;
-    for (let i = 0; i < w * h; i++) if (gm[i]) { n0++; const L = tlab[i * 3], a = tlab[i * 3 + 1], b = tlab[i * 3 + 2];
-      for (const c of cl) { const dL = 0.6 * (L - c[0]), da = a - c[1], db = b - c[2]; if (dL * dL + da * da + db * db < 900) { g2[i] = 1; n1++; break; } } }
-    if (n1 >= 0.35 * n0) { gm = components(dilate(erode(g2, w, h, 1), w, h, 2), w, h, 0.04); maskSource += '∩productColour'; }
-  }
-  // colour
-  const core = erode(gm, w, h, 3); const tpx = sampleLab(traw, core);
-  const tOk = tpx.length > 200; const tMed = tOk ? medLab(tpx) : null, tPal = tOk ? kmeans(tpx) : [];
-  let colour = null;
-  if (prod && prod.area > 200 && prod.med && tOk && tMed) {
-    const dE = deltaE00(prod.med, tMed); const pDE = paletteDE(prod.palette, tPal);
-    // "solid": share of pixels whose palette cluster is within ΔE00 10 of the dominant colour (folds and shading count as the same colour)
-    const fam = pal => pal.filter(p => deltaE00(p.c, pal[0].c) < 10).reduce((a, p) => a + p.share, 0);
-    const solid = fam(prod.palette) >= 0.75 && fam(tPal) >= 0.7;
-    const dL = tMed[0] - prod.med[0], dC = Math.hypot(tMed[1], tMed[2]) - Math.hypot(prod.med[1], prod.med[2]);
-    let dh = (Math.atan2(tMed[2], tMed[1]) - Math.atan2(prod.med[2], prod.med[1])) * 180 / Math.PI; if (dh > 180) dh -= 360; if (dh < -180) dh += 360;
-    const drift = [];
-    if (Math.abs(dL) >= 3) drift.push(dL > 0 ? 'lighter' : 'darker');
-    if (Math.abs(dC) >= 3) drift.push(dC > 0 ? 'more saturated' : 'duller');
-    if (Math.abs(dh) >= 8 && Math.hypot(prod.med[1], prod.med[2]) > 8) drift.push(dh > 0 ? 'warmer' : 'cooler');
-    let status = dE < 3 ? 'match' : (solid ? 'corrected' : 'flag');
-    colour = { status, deltaE: +dE.toFixed(2), paletteDeltaE: +pDE.toFixed(2), productName: colourName(prod.med), tryonName: colourName(tMed), productHex: labToHex(prod.med), tryonHex: labToHex(tMed), drift, solid, productShare: +fam(prod.palette).toFixed(2), tryonShare: +fam(tPal).toFixed(2), shift: [prod.med[0] - tMed[0], prod.med[1] - tMed[1], prod.med[2] - tMed[2]] };
-  }
-  // fit
-  const { n, lm } = landmarks(tc); let fit = { ok: false, reason: 'no person found on the try-on' };
-  if (lm) {
-    const P = i => ({ x: lm[i].x * w, y: lm[i].y * h, v: lm[i].visibility ?? 1 });
-    const sh = [P(11), P(12)], hp = [P(23), P(24)], kn = [P(25), P(26)], an = [P(27), P(28)];
-    const shY = (sh[0].y + sh[1].y) / 2, hipY = (hp[0].y + hp[1].y) / 2, kneeY = (kn[0].y + kn[1].y) / 2, ankY = (an[0].y + an[1].y) / 2;
-    const feetIn = Math.max(an[0].y, an[1].y) < h * 0.985 && Math.min(an[0].v, an[1].v) > 0.3;
-    // hem: per column lowest garment row in the hip band
-    const hw = Math.abs(hp[0].x - hp[1].x); const x0 = Math.max(0, Math.round(Math.min(hp[0].x, hp[1].x) - 0.6 * hw)), x1 = Math.min(w - 1, Math.round(Math.max(hp[0].x, hp[1].x) + 0.6 * hw));
-    const lows = []; for (let x = x0; x <= x1; x++) { let ly = -1; for (let y = h - 1; y >= Math.round(shY); y--) if (gm[y * w + x]) { ly = y; break; } if (ly > 0) lows.push(ly); }
-    lows.sort((a, b) => a - b); const hemY = lows.length ? lows[Math.floor(lows.length * 0.75)] : null;
-    let hem = null;
-    if (hemY != null) {
-      let u; if (hemY <= hipY) u = (hemY - hipY) / (hipY - shY); else if (hemY <= kneeY) u = (hemY - hipY) / (kneeY - hipY); else u = 1 + (hemY - kneeY) / (ankY - kneeY);
-      const touchesBottom = hemY >= h * 0.985; const b = bin(HEM_BINS, u);
-      hem = { y: hemY, u: +u.toFixed(3), bin: b.i, text: touchesBottom ? 'past the bottom of the photo' : b.text, sure: feetIn && !touchesBottom && Math.min(kn[0].v, kn[1].v) > 0.2 };
-      if (u > 1.0 && !feetIn) hem.sure = false;
+// ---------- images ----------
+// Resize RGBA by area averaging (down) or bilinear sampling (up). Same code in the browser and the eval.
+export function resize(img, w, h) {
+  const { width: W, height: H, data: s } = img; if (W === w && H === h) return img;
+  const out = new Uint8ClampedArray(w * h * 4), sx = W / w, sy = H / h;
+  if (sx >= 1 && sy >= 1) {
+    for (let y = 0; y < h; y++) {
+      const y0 = y * sy, y1 = y0 + sy;
+      for (let x = 0; x < w; x++) {
+        const x0 = x * sx, x1 = x0 + sx; let r = 0, g = 0, b = 0, a = 0, wt = 0;
+        for (let yy = Math.floor(y0); yy < Math.min(H, Math.ceil(y1)); yy++) {
+          const wy = Math.min(yy + 1, y1) - Math.max(yy, y0);
+          for (let xx = Math.floor(x0); xx < Math.min(W, Math.ceil(x1)); xx++) {
+            const ww = wy * (Math.min(xx + 1, x1) - Math.max(xx, x0)), i = (yy * W + xx) * 4;
+            r += s[i] * ww; g += s[i + 1] * ww; b += s[i + 2] * ww; a += s[i + 3] * ww; wt += ww;
+          }
+        }
+        const o = (y * w + x) * 4; out[o] = r / wt; out[o + 1] = g / wt; out[o + 2] = b / wt; out[o + 3] = a / wt;
+      }
     }
-    // sleeves: walk shoulder -> elbow -> wrist (+ a little past the wrist onto the hand) and read the segmenter's
-    // class under each step: the sleeve ends where bare skin starts (a run of skin, not one stray pixel)
-    const cls = (x, y) => { let sk = 0, cl = 0; for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) { const xx = Math.min(w - 1, Math.max(0, x + dx)), yy = Math.min(h - 1, Math.max(0, y + dy)); const c = tcat[yy * w + xx]; if (c === 2) sk++; else if (c === 4 || gm[yy * w + xx]) cl++; } return sk >= 13 ? 'skin' : cl >= 9 ? 'cloth' : 'other'; };
-    const arm = (s, e, wr) => { const pts = []; for (let k = 0; k <= 40; k++) { const t = k / 40; const a = t <= 0.5 ? s : e, b = t <= 0.5 ? e : wr, tt = t <= 0.5 ? t * 2 : (t - 0.5) * 2; pts.push([t, a.x + (b.x - a.x) * tt, a.y + (b.y - a.y) * tt]); }
-      for (let k = 1; k <= 6; k++) { const t = 1 + k * 0.025; pts.push([t, wr.x + (wr.x - e.x) * (t - 1) * 2, wr.y + (wr.y - e.y) * (t - 1) * 2]); }
-      const seq = pts.filter(([t, x, y]) => x >= 1 && y >= 1 && x < w - 1 && y < h - 1).map(([t, x, y]) => [t, cls(Math.round(x), Math.round(y))]);
-      // skip the first 8% (shoulder seam / strap area), then find the first run of 3 skin steps
-      let lastCloth = 0, run = 0;
-      for (const [t, c] of seq) { if (t < 0.08) { if (c === 'cloth') lastCloth = t; continue; } if (c === 'skin') { if (++run >= 3) return lastCloth; } else { run = 0; if (c === 'cloth') lastCloth = t; } }
-      return seq.length && seq[seq.length - 1][0] >= 1 ? Math.max(lastCloth, 1.0) : lastCloth; };
-    const L = arm(P(11), P(13), P(15)), R = arm(P(12), P(14), P(16));
-    const armVis = [Math.min(P(13).v, P(15).v), Math.min(P(14).v, P(16).v)];
-    const ends = [L, R].filter((_, i) => armVis[i] > 0.4); const sl = ends.length ? ends.reduce((a, b) => a + b, 0) / ends.length : null;
-    const sleeve = sl == null ? null : { t: +sl.toFixed(3), bin: bin(SLEEVE_BINS, sl).i, text: bin(SLEEVE_BINS, sl).text, sure: ends.length === 2 ? Math.abs(L - R) < 0.25 : true };
-    fit = { ok: true, persons: n, hem, sleeve, feetIn, landmarks: { shY, hipY, kneeY, ankY } };
+  } else {
+    for (let y = 0; y < h; y++) {
+      const fy = Math.max(0, Math.min(H - 1, (y + 0.5) * sy - 0.5)), y0 = Math.floor(fy), y1 = Math.min(H - 1, y0 + 1), ty = fy - y0;
+      for (let x = 0; x < w; x++) {
+        const fx = Math.max(0, Math.min(W - 1, (x + 0.5) * sx - 0.5)), x0 = Math.floor(fx), x1 = Math.min(W - 1, x0 + 1), tx = fx - x0, o = (y * w + x) * 4;
+        for (let c = 0; c < 4; c++) {
+          const top = s[(y0 * W + x0) * 4 + c] * (1 - tx) + s[(y0 * W + x1) * 4 + c] * tx, bot = s[(y1 * W + x0) * 4 + c] * (1 - tx) + s[(y1 * W + x1) * 4 + c] * tx;
+          out[o + c] = top * (1 - ty) + bot * ty;
+        }
+      }
+    }
   }
-  return { w, h, colour, fit, maskSource, garmentArea: core.reduce((a, b) => a + b, 0), ms: Math.round(performance.now() - t0), _gm: gm, _tid: tid };
+  return { width: w, height: h, data: out };
 }
-
-// ---- colour correction inside the garment mask (only when analyse() said 'corrected') ----
-export function correctedCanvas(result, force = false) {
-  const { w, h, _gm: gm, _tid: tid, colour } = result; const out = new ImageData(new Uint8ClampedArray(tid.data), w, h);
-  if (!colour || (colour.status !== 'corrected' && !force)) return out;
-  // feathered alpha: box blur of the mask, radius 3
-  const al = new Float32Array(w * h); const r = 3;
-  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, n = 0; for (let dy = -r; dy <= r; dy++) { const yy = y + dy; if (yy < 0 || yy >= h) continue; for (let dx = -r; dx <= r; dx++) { const xx = x + dx; if (xx < 0 || xx >= w) continue; s += gm[yy * w + xx]; n++; } } al[y * w + x] = s / n; }
-  const [sL, sa, sb] = colour.shift;
-  for (let i = 0; i < w * h; i++) { const a = al[i]; if (a <= 0) continue; const d = out.data; const [L, A, B] = rgb2lab(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]); const [R, G, Bl] = lab2rgb(L + 0.5 * sL * a, A + sa * a, B + sb * a); d[i * 4] = R; d[i * 4 + 1] = G; d[i * 4 + 2] = Bl; }
+// binary median (majority) filter with an n x n window, via an integral image
+export function majority(m, w, h, n) {
+  const r = n >> 1, I = new Int32Array((w + 1) * (h + 1));
+  for (let y = 0; y < h; y++) { let row = 0; for (let x = 0; x < w; x++) { row += m[y * w + x]; I[(y + 1) * (w + 1) + x + 1] = I[y * (w + 1) + x + 1] + row; } }
+  const out = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) {
+    const ya = Math.max(0, y - r), yb = Math.min(h, y + r + 1);
+    for (let x = 0; x < w; x++) {
+      const xa = Math.max(0, x - r), xb = Math.min(w, x + r + 1);
+      const s = I[yb * (w + 1) + xb] - I[ya * (w + 1) + xb] - I[yb * (w + 1) + xa] + I[ya * (w + 1) + xa];
+      out[y * w + x] = 2 * s > (yb - ya) * (xb - xa) ? 1 : 0;
+    }
+  }
   return out;
 }
-
-// ---- words ----
-export function describe(result, garment = {}) {
-  const c = result.colour, f = result.fit; const type = garment.garment_type || 'garment'; const s = [];
-  const name = c ? c.productName : null;
-  s.push((name ? cap(name) + ' ' : '') + type + '.');
-  if (c) {
-    if (c.status === 'match') s.push('Colour checked: the try-on matches the product photo.');
-    else if (c.status === 'corrected') s.push('Colour checked: the try-on came out ' + (c.drift.length ? c.drift.join(' and ') : 'a little off') + ', so I adjusted it to the product photo.');
-    else s.push('Colour warning: this try-on may not show the true colour' + (c.drift.length ? ' (it came out ' + c.drift.join(' and ') + ')' : '') + '. The product photo is ' + c.productName + '.');
+export function erode(m, w, h, r) {
+  let cur = m;
+  for (let k = 0; k < r; k++) {
+    const o = new Uint8Array(w * h);
+    for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const i = y * w + x; o[i] = cur[i] & cur[i - 1] & cur[i + 1] & cur[i - w] & cur[i + w]; }
+    cur = o;
   }
-  if (f.ok) {
-    if (f.hem) s.push(f.hem.sure ? 'On you it ends ' + f.hem.text + '.' : 'I can\'t tell exactly where it ends: ' + (f.feetIn ? 'the knee is hidden' : 'your feet are out of the frame') + '.');
-    if (f.sleeve) s.push(f.sleeve.sure ? cap(f.sleeve.text) + '.' : 'I\'m not sure about the sleeves in this photo.');
-  } else s.push('I can\'t measure the fit on this try-on.');
-  return s.join(' ');
+  return cur;
 }
-const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const share = (m) => { let n = 0; for (let i = 0; i < m.length; i++) n += m[i]; return n / m.length; };
+
+// ---------- try-on garment mask ----------
+// person and tryon: RGBA images. The person photo is resized to the try-on's size first.
+export function tryonMask(person, tryon, P = PARAMS) {
+  const w = tryon.width, h = tryon.height;
+  if (Math.abs(person.width / person.height - w / h) > P.maxAspectDiff * (w / h))
+    return { ok: false, code: 'misaligned', reason: 'The try-on and the person photo do not line up (different shapes), so I can\'t find the garment by comparing them.' };
+  const p = resize(person, w, h), a = p.data, b = tryon.data, N = w * h;
+  const d = new Uint16Array(N), raw = new Uint8Array(N);
+  for (let i = 0, j = 0; i < N; i++, j += 4) { const v = Math.abs(a[j] - b[j]) + Math.abs(a[j + 1] - b[j + 1]) + Math.abs(a[j + 2] - b[j + 2]); d[i] = v; raw[i] = v > P.diffThreshold ? 1 : 0; }
+  const mask = majority(raw, w, h, P.medianSize);
+  const hist = new Uint32Array(766); let nOut = 0;
+  for (let i = 0; i < N; i++) if (!mask[i]) { hist[d[i]]++; nOut++; }
+  let acc = 0, med = 0; for (let v = 0; v < 766; v++) { acc += hist[v]; if (acc * 2 >= nOut) { med = v; break; } }
+  const sh = share(mask), base = { w, h, mask, share: sh, outsideMedian: med, person: p };
+  if (med > P.maxOutsideMedian) return { ...base, ok: false, code: 'misaligned', reason: 'The try-on and the person photo do not line up (the picture outside the garment changed too: median difference ' + med + ' of 765), so I can\'t find the garment by comparing them.' };
+  if (sh < P.minMaskShare) return { ...base, ok: false, code: 'mask_small', reason: 'Too little of the picture changed (' + Math.round(sh * 100) + '%) to find the garment.' };
+  if (sh > P.maxMaskShare) return { ...base, ok: false, code: 'mask_large', reason: 'Too much of the picture changed (' + Math.round(sh * 100) + '%): the pictures may not line up, so I can\'t tell the garment from the rest.' };
+  return { ...base, ok: true };
+}
+
+// ---------- skin ----------
+// skin-like in CIELAB: warm hue, moderate chroma. Light, medium and dark skin all pass; grey walls and black clothes do not.
+export function isSkinLab(L, a, b) { const C = Math.hypot(a, b), hue = Math.atan2(b, a) / RAD; return L > 12 && L < 92 && C > 8 && C < 50 && hue > 15 && hue < 85; }
+// skin colour estimated from person-photo pixels outside the garment mask (face, arms, legs that did not change)
+export function skinColour(person, mask, P = PARAMS) {
+  const d = person.data, N = person.width * person.height, Ls = [], As = [], Bs = [];
+  const step = Math.max(1, Math.floor(N / 200000));
+  for (let i = 0; i < N; i += step) { if (mask[i]) continue; const lab = srgbToLab(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]); if (isSkinLab(lab[0], lab[1], lab[2])) { Ls.push(lab[0]); As.push(lab[1]); Bs.push(lab[2]); } }
+  if (Ls.length * step < P.skinMinPixels) return null;
+  const med = v => { v.sort((x, y) => x - y); return v[v.length >> 1]; };
+  const lab = [med(Ls), med(As), med(Bs)];
+  return { lab, hue: Math.atan2(lab[2], lab[1]) / RAD, chroma: Math.hypot(lab[1], lab[2]), pixels: Ls.length * step };
+}
+export function isSkinLike(lab, skin, P = PARAMS) {
+  if (!isSkinLab(lab[0], lab[1], lab[2])) return false;
+  const hue = Math.atan2(lab[2], lab[1]) / RAD, C = Math.hypot(lab[1], lab[2]);
+  return Math.abs(hue - skin.hue) <= P.skinHueTol && Math.abs(C - skin.chroma) <= P.skinChromaTol;
+}
+
+// ---------- shop photo garment mask ----------
+export function shopMask(shop, P = PARAMS) {
+  const k = Math.min(1, P.shopMaxSide / Math.max(shop.width, shop.height));
+  const img = k < 1 ? resize(shop, Math.round(shop.width * k), Math.round(shop.height * k)) : shop;
+  const w = img.width, h = img.height, N = w * h, d = img.data, lab = new Float32Array(N * 3);
+  for (let i = 0; i < N; i++) { const c = srgbToLab(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]); lab[i * 3] = c[0]; lab[i * 3 + 1] = c[1]; lab[i * 3 + 2] = c[2]; }
+  const at = i => [lab[i * 3], lab[i * 3 + 1], lab[i * 3 + 2]];
+  const border = []; const bw = 3;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (x < bw || y < bw || x >= w - bw || y >= h - bw) border.push(i2(x, y));
+  function i2(x, y) { return y * w + x; }
+  const bc = kmeans(binLab(border.map(at)), 3).filter(c => c.share >= 0.05).map(c => c.lab);
+  const near = i => { const c = at(i); for (const b of bc) if (deltaE2000(c, b) <= P.bgDE) return true; return false; };
+  let fit = 0; for (const i of border) if (near(i)) fit++; fit /= border.length;
+  if (fit < P.minBorderFit) return { ok: false, code: 'shop_background', reason: 'The shop photo\'s background is not plain, so I can\'t separate the garment from it.', img, w, h, borderFit: fit };
+  const bg = new Uint8Array(N), q = new Int32Array(N); let qh = 0, qt = 0;
+  for (const i of border) if (!bg[i] && near(i)) { bg[i] = 1; q[qt++] = i; }
+  while (qh < qt) { const i = q[qh++], x = i % w, y = (i - x) / w;
+    for (const j of [x > 0 ? i - 1 : -1, x < w - 1 ? i + 1 : -1, y > 0 ? i - w : -1, y < h - 1 ? i + w : -1]) if (j >= 0 && !bg[j] && near(j)) { bg[j] = 1; q[qt++] = j; } }
+  // garment: the largest connected region that is not background
+  const lbl = new Int32Array(N); let best = 0, bestN = 0, cur = 0;
+  for (let s = 0; s < N; s++) { if (bg[s] || lbl[s]) continue; cur++; let n = 0; qh = qt = 0; q[qt++] = s; lbl[s] = cur;
+    while (qh < qt) { const i = q[qh++], x = i % w, y = (i - x) / w; n++;
+      for (const j of [x > 0 ? i - 1 : -1, x < w - 1 ? i + 1 : -1, y > 0 ? i - w : -1, y < h - 1 ? i + w : -1]) if (j >= 0 && !bg[j] && !lbl[j]) { lbl[j] = cur; q[qt++] = j; } }
+    if (n > bestN) { bestN = n; best = cur; } }
+  const mask = new Uint8Array(N); for (let i = 0; i < N; i++) mask[i] = lbl[i] === best ? 1 : 0;
+  const sh = bestN / N, base = { img, w, h, mask, share: sh, borderFit: fit, background: bc };
+  if (sh < P.minShopShare) return { ...base, ok: false, code: 'shop_small', reason: 'I can\'t separate the garment from the background in the shop photo (it blends in).' };
+  if (sh > P.maxShopShare) return { ...base, ok: false, code: 'shop_large', reason: 'I can\'t separate the garment from the background in the shop photo (the garment seems to fill it).' };
+  return { ...base, ok: true };
+}
+
+// ---------- colours ----------
+// quantise Lab samples into 2-unit bins: weighted points for k-means (weight = pixel count)
+export function binLab(labs) {
+  const m = new Map();
+  for (const c of labs) { const key = Math.round(c[0] / 2) + ',' + Math.round(c[1] / 2) + ',' + Math.round(c[2] / 2); const e = m.get(key); if (e) { e[0] += c[0]; e[1] += c[1]; e[2] += c[2]; e[3]++; } else m.set(key, [c[0], c[1], c[2], 1]); }
+  return [...m.values()].map(e => ({ lab: [e[0] / e[3], e[1] / e[3], e[2] / e[3]], w: e[3] }));
+}
+// weighted k-means in Lab (Euclidean assignment), deterministic farthest-point start from the heaviest bin
+export function kmeans(pts, k, iters = 25) {
+  if (!pts.length) return [];
+  const total = pts.reduce((s, p) => s + p.w, 0);
+  let heavy = pts[0]; for (const p of pts) if (p.w > heavy.w) heavy = p;
+  const C = [heavy.lab.slice()], dist2 = (a, b) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2;
+  while (C.length < Math.min(k, pts.length)) { let bp = null, bd = -1; for (const p of pts) { let m = Infinity; for (const c of C) m = Math.min(m, dist2(p.lab, c)); const s = m * p.w; if (s > bd) { bd = s; bp = p; } } if (bd <= 0) break; C.push(bp.lab.slice()); }
+  const asg = new Int32Array(pts.length);
+  for (let it = 0; it < iters; it++) {
+    let moved = false;
+    for (let i = 0; i < pts.length; i++) { let bi = 0, bd = Infinity; for (let c = 0; c < C.length; c++) { const v = dist2(pts[i].lab, C[c]); if (v < bd) { bd = v; bi = c; } } if (asg[i] !== bi || it === 0) { moved = moved || asg[i] !== bi; asg[i] = bi; } }
+    const S = C.map(() => [0, 0, 0, 0]);
+    for (let i = 0; i < pts.length; i++) { const s = S[asg[i]], p = pts[i]; s[0] += p.lab[0] * p.w; s[1] += p.lab[1] * p.w; s[2] += p.lab[2] * p.w; s[3] += p.w; }
+    for (let c = 0; c < C.length; c++) if (S[c][3]) C[c] = [S[c][0] / S[c][3], S[c][1] / S[c][3], S[c][2] / S[c][3]];
+    if (!moved && it > 0) break;
+  }
+  const W = C.map(() => 0); for (let i = 0; i < pts.length; i++) W[asg[i]] += pts[i].w;
+  return C.map((lab, c) => ({ lab, share: W[c] / total })).filter(c => c.share > 0).sort((a, b) => b.share - a.share);
+}
+// colours of the masked pixels: k-means, then light and shade of one colour merged, tiny colours dropped
+export function palette(img, mask, P = PARAMS) {
+  const d = img.data, N = img.width * img.height; let n = 0; for (let i = 0; i < N; i++) n += mask[i];
+  if (!n) return { colours: [], pixels: 0 };
+  const step = Math.max(1, Math.ceil(n / P.maxSamples)), labs = []; let seen = 0;
+  for (let i = 0; i < N; i++) if (mask[i]) { if (seen++ % step === 0) labs.push(srgbToLab(d[i * 4], d[i * 4 + 1], d[i * 4 + 2])); }
+  let cl = kmeans(binLab(labs), P.k);
+  for (;;) { // merge the closest pair while closer than mergeDE (lightness weighed half: shade, not a new colour)
+    let bi = -1, bj = -1, bd = Infinity;
+    for (let i = 0; i < cl.length; i++) for (let j = i + 1; j < cl.length; j++) { const v = deltaE2000(cl[i].lab, cl[j].lab, 2); if (v < bd) { bd = v; bi = i; bj = j; } }
+    if (bi < 0 || bd >= P.mergeDE) break;
+    const a = cl[bi], b = cl[bj], s = a.share + b.share;
+    const m = { lab: [0, 1, 2].map(t => (a.lab[t] * a.share + b.lab[t] * b.share) / s), share: s };
+    cl = cl.filter((_, t) => t !== bi && t !== bj).concat([m]).sort((x, y) => y.share - x.share);
+  }
+  const kept = cl.filter(c => c.share >= P.minColourShare);
+  return { colours: kept.map(c => ({ lab: c.lab.map(v => +v.toFixed(2)), share: +c.share.toFixed(4), hex: labToHex(c.lab) })), pixels: n };
+}
+
+// ---------- names ----------
+// table: the parsed iscc-nbs.json. Returns a list ready for nearestName.
+export function prepareNames(table) { return table.names.map(([no, name, hex]) => ({ no, name, hex, lab: srgbToLab(...hexToRgb(hex)) })); }
+export function nearestName(lab, names) { let best = null, bd = Infinity; for (const c of names) { const v = deltaE2000(lab, c.lab); if (v < bd) { bd = v; best = c; } } return best ? { name: best.name, no: best.no, dE: +bd.toFixed(2) } : null; }
+
+// ---------- whole measurements ----------
+function finish(pal, names, P, extra) {
+  const cs = pal.colours.map(c => ({ ...c, name: names ? nearestName(c.lab, names).name : null }));
+  if (!cs.length) return { ok: false, code: 'no_colour', reason: 'I found no garment pixels to measure.', colours: cs, ...extra };
+  const top = cs[0], next = cs[1];
+  const dominant = top.share >= P.dominantShare && (!next || top.share >= P.dominantRatio * next.share);
+  const out = { colours: cs, main: dominant ? top : null, ...extra };
+  if (!dominant) return { ...out, ok: false, code: 'no_dominant', reason: 'No single main colour: ' + cs.map(c => c.name + ' ' + Math.round(c.share * 100) + '%').join(', ') + '.' };
+  return { ...out, ok: true };
+}
+export function measureTryon(person, tryon, names, P = PARAMS) {
+  const m = tryonMask(person, tryon, P);
+  const stats = { maskShare: m.share != null ? +m.share.toFixed(4) : null, outsideMedian: m.outsideMedian ?? null };
+  if (!m.ok) return { ok: false, code: m.code, reason: m.reason, ...stats };
+  let core = erode(m.mask, m.w, m.h, P.erode);
+  const skin = skinColour(m.person, m.mask, P); let skinDropped = 0, skinKept = false;
+  if (skin) {
+    const d = tryon.data, keep = new Uint8Array(core.length); let n = 0, k = 0;
+    for (let i = 0; i < core.length; i++) if (core[i]) { n++; const lab = srgbToLab(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]); if (!isSkinLike(lab, skin, P)) { keep[i] = 1; k++; } }
+    skinDropped = n ? 1 - k / n : 0;
+    if (skinDropped <= P.skinMaxDrop) core = keep; else skinKept = true;
+  }
+  const pal = palette(tryon, core, P);
+  return finish(pal, names, P, { ...stats, skin: skin ? skin.lab.map(v => +v.toFixed(1)) : null, skinDropped: +skinDropped.toFixed(4), skinKept, pixels: pal.pixels });
+}
+export function measureShop(shop, names, P = PARAMS) {
+  const m = shopMask(shop, P);
+  const stats = { shopShare: m.share != null ? +m.share.toFixed(4) : null, borderFit: +m.borderFit.toFixed(3) };
+  if (!m.ok) return { ok: false, code: m.code, reason: m.reason, ...stats };
+  const core = erode(m.mask, m.w, m.h, P.erode);
+  const pal = palette(m.img, core, P);
+  return finish(pal, names, P, { ...stats, pixels: pal.pixels });
+}
+// try-on vs shop photo
+export function compareMain(shopM, tryM, P = PARAMS) {
+  if (!shopM || !shopM.ok || !tryM || !tryM.ok) return { ok: false, code: (!shopM || !shopM.ok) ? 'shop_' + (shopM ? shopM.code : 'none') : 'tryon_' + (tryM ? tryM.code : 'none'), reason: (!shopM || !shopM.ok) ? (shopM ? shopM.reason : 'No shop photo.') : tryM ? tryM.reason : 'No try-on.' };
+  const dE = deltaE2000(shopM.main.lab, tryM.main.lab);
+  return { ok: true, dE: +dE.toFixed(2), same: dE < P.sameDE, threshold: P.sameDE };
+}
+
+// ---------- words ----------
+const r0 = v => Math.round(v) || 0;
+export const labWords = lab => 'CIELAB ' + r0(lab[0]) + ' ' + r0(lab[1]) + ' ' + r0(lab[2]);
+const pct = s => Math.round(s * 100) + '%';
+const lowerFirst = s => s && !/^I\b/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
+// the measured colours in words: "purplish black, with light grayish red (6%)"
+export function colourWords(m) {
+  if (!m || !m.ok) return null;
+  const others = m.colours.slice(1);
+  return m.main.name + (others.length ? ', with ' + others.map(c => c.name + ' (' + pct(c.share) + ')').join(' and ') : '');
+}
+const also = m => { const o = m.colours.slice(1); return o.length ? ' Also ' + o.map(c => c.name + ' (' + pct(c.share) + ')').join(' and ') + '.' : ''; };
+// "Measured from the shop photo: light purplish pink (ISCC-NBS), CIELAB 78 14 -6."
+export function describe(m, where = 'the photo') {
+  if (!m) return '';
+  if (!m.ok) return 'Colour of ' + where + ' not measured: ' + lowerFirst(m.reason);
+  return 'Measured from ' + where + ': ' + m.main.name + ' (ISCC-NBS), ' + labWords(m.main.lab) + '.' + also(m);
+}
+// "Same colour in the try-on: difference 2.1 (CIEDE2000; under 10 counts as the same here, ...)."
+export function describeCompare(cmp) {
+  if (!cmp) return '';
+  if (!cmp.ok) return 'Colour not compared: ' + lowerFirst(cmp.reason);
+  return (cmp.same ? 'Same colour in the try-on: difference ' : 'Colour differs in the try-on: difference ') + cmp.dE.toFixed(1) + ' (CIEDE2000; under ' + cmp.threshold + ' counts as the same here, as the shop photo and the try-on are lit differently).';
+}

@@ -84,7 +84,13 @@ async function compareOut(prod, tryon) {
 function garmentJob(g) { if (!g.pick || !g.pick.length) return { garment: fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))), photoNo: 1, verify: true };
   const f = n => fs.readFileSync(path.join(ROOT, 'catalogue/listing', g.id, n + '.jpg')); const a = g.pick[1] ? { buf: f(g.pick[1]), no: g.pick[1] } : null;
   return { garment: f(g.pick[0]), photoNo: g.pick[0], alt: a, verify: true }; }
-function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < dayCap() && (ipCount.get(ip) || 0) < PER_IP_DAY; }
+function allowed(ip) { return !limitReason(ip); }
+// why a live try-on on the demo key is refused today: 'day_cap' (all visitors), 'visitor_limit' (this visitor), or null
+function limitReason(ip) { if (dayCount.d !== day()) return null; if (dayCount.n >= dayCap()) return 'day_cap'; if ((ipCount.get(ip) || 0) >= PER_IP_DAY) return 'visitor_limit'; return null; }
+// a try-on already queued or running for the same person photo + garment (+ key): a second POST (Back/Forward, double tap) joins it instead of spending a second credit
+const inflight = new Map(); // dedupe key -> job
+const dedupeKey = (person, gid, k) => crypto.createHash('sha256').update(person).digest('hex') + ':' + gid + (k ? ':' + crypto.createHash('sha256').update(k).digest('hex').slice(0, 16) : '');
+function addJob(job) { jobs.set(job.id, job); if (job.dk) inflight.set(job.dk, job); queue.push(job); pump(); }
 // one Clothsy run: upload (ids reused for 20 h), start, poll; returns the image and Clothsy's own time
 async function runClothsy(job, garmentBuf, garmentName, title, k) {
   const pid = await imageId(job.person, 'person.jpg', k); const gid = await imageId(garmentBuf, garmentName, k);
@@ -130,7 +136,7 @@ async function pump() {
     if (job.cacheAs) { fs.mkdirSync(path.dirname(job.cacheAs), { recursive: true }); fs.writeFileSync(job.cacheAs, finalImg); }
     Object.assign(job, { status: 'success', url: '/api/result/' + job.id + '.jpg', latency: job.first.latency, clothsy_s: +(job.first.latency + (job.repair && job.repair.latency || 0)).toFixed(1), check_s: +(checkMs / 1000).toFixed(1), total_s: +((Date.now() - job.startedAt) / 1000).toFixed(1), check: finalCheck });
   } catch (e) { job.status = 'failed'; job.error = String(e.message || e).slice(0, 200); }
-  finally { job.person = job.garment = job.key = job.alt = null; busy = false; setTimeout(pump, 300); }
+  finally { if (job.dk && inflight.get(job.dk) === job) inflight.delete(job.dk); job.person = job.garment = job.key = job.alt = null; busy = false; setTimeout(pump, 300); }
 }
 setInterval(() => { const now = Date.now(); for (const [id, j] of jobs) if (now - j.created > 3600e3) { jobs.delete(id); fs.rm(path.join(TMP, id + '.jpg'), () => { }); } }, 600e3);
 
@@ -143,7 +149,7 @@ http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x'); const p = url.pathname;
     if (req.method === 'OPTIONS' && (p === '/api/read' || p === '/api/compare')) { res.writeHead(204, { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' }); return res.end(); }
-    if (p === '/api/status') { const c = await getCredits(); return send(res, 200, { live: !!KEY && c != null && c > floor() && allowed(ipOf(req)), queue: queue.length + (busy ? 1 : 0) }); }
+    if (p === '/api/status') { const c = await getCredits(); const why = !KEY || c == null || c <= floor() ? 'credits' : limitReason(ipOf(req)); return send(res, 200, { live: !why, ...(why ? { reason: why } : {}), queue: queue.length + (busy ? 1 : 0) }); }
     if (p === '/api/tryon' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); const g = G[j.garment]; if (!g) return send(res, 400, { error: 'Unknown garment.' });
       let person, cacheAs = null;
@@ -159,17 +165,21 @@ http.createServer(async (req, res) => {
         person = Buffer.from(m[2], 'base64'); if (person.length > 4e6) return send(res, 400, { error: 'The photo must be under 4 MB.' });
       }
       const ip = ipOf(req);
+      const dk = dedupeKey(person, g.id, j.apiKey != null ? String(j.apiKey).trim() : ''); const dup = inflight.get(dk);
+      if (dup && dup.status !== 'success' && dup.status !== 'failed') return send(res, 202, { job: dup.id, position: dup.status === 'queued' ? queue.indexOf(dup) + 1 : 0, joined: true });
       if (j.apiKey != null) { const uk = String(j.apiKey).trim(); if (!KEY_RE.test(uk)) return send(res, 400, { error: 'That does not look like a Clothsy API key.' });
-        if (!byoAllowed(ip)) return send(res, 429, { error: 'This demo runs 30 try-ons per visitor per day, even on your own key.' });
-        const kc = await creditsOf(uk); if (kc == null) return send(res, 401, { error: 'Clothsy did not accept that key.' }); if (kc < 1) return send(res, 402, { error: 'That Clothsy key has no credits left.' });
-        byoBump(ip); const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, key: uk, ...garmentJob(g), garmentId: g.id, title: g.title, cacheAs };
-        jobs.set(id, job); queue.push(job); pump(); return send(res, 202, { job: id, position: queue.length }); }
+        if (!byoAllowed(ip)) return send(res, 429, { error: 'This demo runs 30 try-ons per visitor per day, even on your own key.', reason: 'visitor_limit' });
+        const kc = await creditsOf(uk); if (kc == null) return send(res, 401, { error: 'Clothsy did not accept that key.' }); if (kc < 1) return send(res, 402, { error: 'That Clothsy key has no credits left.', reason: 'credits' });
+        byoBump(ip); const id = crypto.randomUUID(); const job = { id, dk, created: Date.now(), status: 'queued', person, key: uk, ...garmentJob(g), garmentId: g.id, title: g.title, cacheAs };
+        addJob(job); return send(res, 202, { job: id, position: queue.length }); }
       const c = await getCredits();
-      if (!KEY || c == null || c <= floor()) return send(res, 503, { error: 'Live try-ons are paused: the demo has used its try-on allowance. Saved results still work.', live: false });
-      if (!allowed(ip)) return send(res, 429, { error: 'This demo allows ' + PER_IP_DAY + ' live try-ons per visitor per day. Saved results still work.', live: false });
+      if (!KEY || c == null || c <= floor()) return send(res, 503, { error: 'Live try-ons are paused: the demo has used its try-on allowance. Saved results still work.', live: false, reason: 'credits' });
+      const why = limitReason(ip);
+      if (why === 'day_cap') return send(res, 429, { error: 'Live try-ons have reached today\'s limit for this demo. Saved results still work.', live: false, reason: 'day_cap' });
+      if (why) return send(res, 429, { error: 'This demo allows ' + PER_IP_DAY + ' live try-ons per visitor per day. Saved results still work.', live: false, reason: 'visitor_limit' });
       bump(ip);
-      const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, ...garmentJob(g), garmentId: g.id, title: g.title, cacheAs };
-      jobs.set(id, job); queue.push(job); pump();
+      const id = crypto.randomUUID(); const job = { id, dk, created: Date.now(), status: 'queued', person, ...garmentJob(g), garmentId: g.id, title: g.title, cacheAs };
+      addJob(job);
       return send(res, 202, { job: id, position: queue.length });
     }
     if (p === '/api/read' && req.method === 'POST') {
