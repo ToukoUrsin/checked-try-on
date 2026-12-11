@@ -33,3 +33,16 @@ Blind grading: a new folder (eval3/colourtest3) with the same downscaled item im
 Report per method: right / partly / wrong (/ none) for each labeller, and counts where both labellers agree; primary = items graded "right" by both. Also without the 4 development items.
 
 Whatever comes out is reported, including a null or negative result. Results: eval3/results4.json and RESULTS4.md.
+
+## Addendum, 2026-12-11: re-run after wording and determinism fixes
+
+Written after both tests. Changes to public/js/measure.js since the hash above, none to a measuring step:
+1. Wording: a refusal reason that starts with "I" is no longer lower-cased.
+2. Determinism: each result now carries a fingerprint of the pictures it measured (input) and the garment masks, so the app can show which pixels were measured. Same pictures, same answer: the app had measured a small thumbnail of the shop photo on a return visit and the full shop photo on the first, which gave slightly different numbers; it now always measures the same shop photo, and the measurement itself has nothing random in it (tested in eval3/test_measure.mjs).
+
+The 51 Clothsy outputs (eval2/out) and the 30 shop photos (eval2/listing/<g>/1.jpg) used by test (a) are now in the repo, byte for byte, so the test can be re-run from the repo alone. Re-run of tests (a) and (b) with these files, same scripts, same thresholds, same rules:
+
+bb957a44e5f9ac672bfdd351ed4e85477472728da5f1b4d47f75672eaab233f7  public/js/measure.js
+7d118c8b84725ee4b304e5a1c9ed4732d3ad4850a4164ce6f8d97e2dde5b12d1  public/js/iscc-nbs.json
+
+The first run's rows are kept in eval3/agreement_rows_run1.json; the re-run's in eval3/agreement_rows.json. report.mjs compares the two. The blind grades of test (b) are not redone: they apply only if the re-made measured descriptions and the blind key are byte-identical to the graded ones, which report.mjs checks.

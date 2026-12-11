@@ -1,8 +1,9 @@
 // Test (a) of PROTOCOL4.md: shop photo vs try-on main colour on the 51 labelled eval2 try-ons, plus the synthetic hue-rotation check.
-// node eval3/run_agreement.mjs <eval2 dir> <out json>
+// node eval3/run_agreement.mjs [eval2 dir, default: the repo's eval2] [out json, default: eval3/agreement_rows.json; the first run's rows are eval3/agreement_rows_run1.json]
+// The 51 Clothsy outputs (eval2/out) and the shop photos (eval2/listing/<g>/1.jpg) are in the repo, byte for byte as used.
 import fs from 'node:fs'; import path from 'node:path';
 import { M, NAMES, load, REPO } from './lib.mjs';
-const [EV2, OUT] = process.argv.slice(2);
+const EV2 = process.argv[2] || path.join(REPO, 'eval2'), OUT = process.argv[3] || path.join(REPO, 'eval3/agreement_rows.json');
 const mp = JSON.parse(fs.readFileSync(path.join(EV2, 'pack_map.json'), 'utf8'));
 const L = { L1: {}, L2: {} };
 for (const f of fs.readdirSync(path.join(EV2, 'labels'))) Object.assign(L[f.slice(0, 2)], JSON.parse(fs.readFileSync(path.join(EV2, 'labels', f), 'utf8')));

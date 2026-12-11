@@ -1,9 +1,16 @@
 {
  "protocol": "PROTOCOL4.md",
- "method_files_unchanged_since_protocol": true,
+ "method_files_unchanged_since_protocol": false,
  "hashes": {
-  "public/js/measure.js": "552e5720ea6d51291568f090b2fb75508f3a8d3b4583ba9444534b508d5eb1ab",
+  "public/js/measure.js": "bb957a44e5f9ac672bfdd351ed4e85477472728da5f1b4d47f75672eaab233f7",
   "public/js/iscc-nbs.json": "7d118c8b84725ee4b304e5a1c9ed4732d3ad4850a4164ce6f8d97e2dde5b12d1"
+ },
+ "rerun": {
+  "date": "2026-12-11",
+  "hashes_match_addendum": true,
+  "rows_equal_to_first_run_except_time": true,
+  "colourtest_descriptions_and_key_identical": true,
+  "first_run_ms_median": 105
  },
  "agreement": {
   "A": {
@@ -469,7 +476,7 @@
     }
    }
   },
-  "tryon_ms_median": 105,
+  "tryon_ms_median": 117,
   "rows": [
    {
     "id": "p04_g37_A",

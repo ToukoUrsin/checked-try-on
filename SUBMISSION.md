@@ -17,16 +17,19 @@ Checked Try-On lets you hear a Clothsy try-on, and says which parts were measure
 1. Pick a garment (40 dresses, coats and blouses from the Smithsonian's open collection, CC0) and a model, or your own photo.
 2. Clothsy puts the garment on the person, live. The screen shows how many seconds it takes.
 3. The try-on is read aloud: the colour and print ("black with pink and white flowers"), where the hem ends on your body ("just above your knee"), and the sleeves.
-4. The try-on's colour is measured against the shop's product photo: "The try-on keeps the shop photo's colour", "The colour in the try-on differs", or why it could not tell.
-5. The AI's notes on print, collar, sleeves and type against the shop photo are read in both photos' words, marked "Described by AI, not checked".
+4. One colour name is said, the AI's. If it disagrees with the listing ("navy", but the listing says black), that is flagged and said.
+5. The try-on's colour is measured against the shop's product photo: "The try-on shows the same colour as the shop photo (measured)." or "The colour in the try-on differs from the shop photo (measured).", or why it could not tell. The measured name and numbers are under "How it was measured", with the pixels it measured drawn small.
+6. The AI's notes on print, collar, sleeves and type against the shop photo are read in both photos' words, marked "Described by AI, not checked".
 
 The read-out is plain text a screen reader can repeat line by line, and a "Read it to me" button speaks it for people without one.
 
 ## What is measured and what is AI
 
-**Measured, no AI, same answer every time: the colour.** Clothsy changes the garment and leaves the rest of the picture almost untouched, so the try-on minus the person's photo is the garment. The browser measures its main colour in CIELAB, names it with the ISCC-NBS colour names, and compares it by CIEDE2000 with the garment in the shop photo (cut from its plain background). A difference under 10 counts as the same colour; that limit was chosen on the 30 first try-ons by a rule written down before the test. When it cannot isolate the garment (the pictures don't line up, a pale garment on a pale shop background, no single main colour) it says why and makes no colour claim. Measuring one try-on took a median 105 ms in the test (one CPU core).
+**Measured, no AI, same pictures, same answer: the colour check.** Clothsy changes the garment and leaves the rest of the picture almost untouched, so the try-on minus the person's photo is the garment. The browser measures its main colour in CIELAB, names it with the ISCC-NBS colour names, and compares it by CIEDE2000 with the garment in the shop photo (cut from its plain background). A difference under 10 counts as the same colour; that limit was chosen on the 30 first try-ons by a rule written down before the test. When it cannot isolate the garment (the pictures don't line up, a pale garment on a pale shop background, no single main colour) it says why and makes no colour claim. Measuring one try-on took a median 117 ms in the re-run of the test (one CPU core).
 
-**Read by AI, and labelled so:** colour words and print, length, sleeves, garment. The AI's colour words are spoken first because they beat the measured name in a blind test (below); the measured colour follows.
+**Read by AI, and labelled so:** colour words and print, length, sleeves, garment. The AI's colour words are the one colour name said, because they beat the measured name in a blind test (below).
+
+**The AI's comparison, said as such:** with no photo from before the try-on ("Read me any photo"), the colour cannot be measured, so when the AI's comparison with the product photo says the colour differs, that is flagged and said as the AI's, not a measurement. In our test it said so wrongly on 1 of 44 unchanged try-ons.
 
 **Described by AI, not checked:** the shape notes against the shop photo. No ticks or flags, because asking the AI more times did not bring its false alarms down (below).
 
@@ -36,12 +39,12 @@ The server uploads the person and the garment photo (POST /images), starts a try
 
 ## What the tests showed
 
-Each test was written down before it ran (eval2/PROTOCOL.md, eval3/PROTOCOL4.md). Labellers are AI agents (Claude), each alone and blind to the method.
+Each test was written down before it ran (eval2/PROTOCOL.md, eval3/PROTOCOL4.md). Labellers are AI agents (Claude), each alone and blind to the method, not people; only the Fashionpedia length and sleeve labels are by people.
 
 - **Clothsy:** on 30 garments it had never seen, it kept colour, print, collar, sleeves and type in 26 of 30 try-ons. Median 17.1 seconds per try-on (51 calls).
 - **Colour check:** 51 labelled try-ons (30 first try-ons, 21 retries of the same garments). None changed colour, so every "differs" is a false alarm. It measured 43 and wrongly called 2 different (2 of 25 first try-ons, 0 of 18 retries). It refused 8 of 51, mostly pale garments it could not cut from a pale shop background.
 - **What that cannot show:** with no real colour change in the set, catches are known only from synthetic ones. Turning the garment's hue 40 degrees, it caught 17 of 17 colourful garments but 26 of 43 overall (black, white and grey barely change). The 21 retries share garments and people with the 30 first try-ons, so they are not independent.
-- **Colour names:** on the 35 saved try-ons, two labellers graded three descriptions in random order. Right by both: AI colour words 33 of 35, measured ISCC-NBS name 25 of 35, our first AI read 19 of 35. The measured name is worse, so the AI's words stay the spoken colour.
+- **Colour names:** on the 35 saved try-ons, two labellers graded three descriptions in random order. Right by both: AI colour words 33 of 35, measured ISCC-NBS name 25 of 35, our first AI read 19 of 35. The measured name is worse, so the AI's words are the one colour name said.
 - **Shape notes:** five fresh AI looks at each of the 51 try-ons, five voting rules; none reached 10% false alarms. The app's rule described a difference on 8 of 26 unchanged first try-ons and 14 of 18 unchanged retries. Requiring two looks to agree cut that to 4 of 26 but caught 1 of 4 real changes instead of 3 of 4. The wrong notes repeat on every look, so voting cannot remove them.
 - **Length and sleeves:** on 60 Fashionpedia photos labelled by people (val2020, CC BY 4.0), the read-out got 79% right; a general AI photo description got 50%.
 
@@ -51,18 +54,18 @@ A second Clothsy call with the shop's next photo fixed none of the 3 real change
 
 ## For shops
 
-A shop adds two lines to a product page and gets a "Hear this try-on" button that reads the try-on against its own product photo. Demo: /demo-shop.html. The "For shops" page lists every saved try-on with the AI's notes, marked not checked, and how far to trust each line.
+A shop adds two lines to a product page and gets a "Hear this try-on" button that reads the try-on against its own product photo and, if it points the button at its product title, against its own words. Demo: /demo-shop.html (a saved Clothsy try-on of a lilac knit dress). The "For shops" page lists every saved try-on with the AI's notes, marked not checked, and how far to trust each line.
 
 ## Real vs made
 
 - Every try-on is real Clothsy output. 35 are saved in the catalogue so the demo works even if live try-ons are busy.
 - The models are AI-generated people, labelled as such on every screen. Garment photos are Smithsonian NMAAHC, CC0.
-- Scripts, labels and numbers are in the repo (eval/, eval2/, eval3/, public/numbers.json); the colour test runs the same measure.js file as the app.
+- Scripts, labels and numbers are in the repo (eval/, eval2/, eval3/, public/numbers.json); the colour test runs the same measure.js file as the app, and its inputs (the 51 Clothsy outputs and the shop photos) are in eval2/.
 
 ## Limits
 
 - One main colour is a poor summary of a print, and the colour check has not yet met a real colour change.
-- The measured colour needs the person's photo from before the try-on, so "Read me any photo" gives only the AI's colour words.
+- The measured colour needs the person's photo from before the try-on, so "Read me any photo" gives the AI's colour words and the AI's comparison with the product photo, said as the AI's.
 - Hem length is the weakest read; the read-out says when the feet are cut off.
 - No blind shopper has used it yet. That is the next step, not a claim.
 

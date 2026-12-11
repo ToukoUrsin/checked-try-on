@@ -1,5 +1,5 @@
 import json, sys, base64, os, requests, time
-CP=json.load(open(sys.argv[1])); TOK=os.environ['HK_RELAY_TOKEN_DEVPOST_HACKTHEFASHION_GLOBAL_26']
+CP=json.load(open(sys.argv[1])); TOK=os.environ['RELAY_TOKEN']
 out={}
 for p in sys.argv[3:]:
     b=base64.b64encode(open(p,'rb').read()).decode()

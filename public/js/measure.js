@@ -5,6 +5,11 @@
 // try-on differs from the person photo. Shop photo: the background is the colour region connected to
 // the border. Colour: CIELAB (D65), CIEDE2000, weighted k-means, nearest ISCC-NBS centroid name.
 // Every refusal carries a plain reason.
+//
+// Same pictures, same answer: nothing here is random. Each picture is measured at its own natural size
+// (the shop photo scaled to 400 px by a fixed area average), k-means starts from the heaviest colour bin and
+// then the farthest points, and ties go to the first in pixel order. The result carries a fingerprint of the
+// pixels it measured, so two runs can be checked to have had the same input.
 
 export const PARAMS = Object.freeze({
   diffThreshold: 60,      // |dR|+|dG|+|dB| (0-765) above this: the pixel changed
@@ -135,6 +140,11 @@ export function erode(m, w, h, r) {
   return cur;
 }
 const share = (m) => { let n = 0; for (let i = 0; i < m.length; i++) n += m[i]; return n / m.length; };
+// FNV-1a over the RGBA bytes: "832x1216 3f2a9c01". Same decoded pixels give the same fingerprint.
+export function fingerprint(img) {
+  const d = img.data; let h = 0x811c9dc5; for (let i = 0; i < d.length; i++) { h ^= d[i]; h = Math.imul(h, 16777619); }
+  return img.width + 'x' + img.height + ' ' + (h >>> 0).toString(16).padStart(8, '0');
+}
 
 // ---------- try-on garment mask ----------
 // person and tryon: RGBA images. The person photo is resized to the try-on's size first.
@@ -269,7 +279,7 @@ function finish(pal, names, P, extra) {
 export function measureTryon(person, tryon, names, P = PARAMS) {
   const m = tryonMask(person, tryon, P);
   const stats = { maskShare: m.share != null ? +m.share.toFixed(4) : null, outsideMedian: m.outsideMedian ?? null };
-  if (!m.ok) return { ok: false, code: m.code, reason: m.reason, ...stats };
+  if (!m.ok) { const r = { ok: false, code: m.code, reason: m.reason, ...stats }; if (m.mask) Object.defineProperty(r, 'masks', { value: { w: m.w, h: m.h, changed: m.mask, measured: null } }); return r; }
   let core = erode(m.mask, m.w, m.h, P.erode);
   const skin = skinColour(m.person, m.mask, P); let skinDropped = 0, skinKept = false;
   if (skin) {
@@ -279,15 +289,20 @@ export function measureTryon(person, tryon, names, P = PARAMS) {
     if (skinDropped <= P.skinMaxDrop) core = keep; else skinKept = true;
   }
   const pal = palette(tryon, core, P);
-  return finish(pal, names, P, { ...stats, skin: skin ? skin.lab.map(v => +v.toFixed(1)) : null, skinDropped: +skinDropped.toFixed(4), skinKept, pixels: pal.pixels });
+  const out = finish(pal, names, P, { ...stats, skin: skin ? skin.lab.map(v => +v.toFixed(1)) : null, skinDropped: +skinDropped.toFixed(4), skinKept, pixels: pal.pixels, input: { tryon: fingerprint(tryon), person: fingerprint(person) } });
+  // not enumerable: the masks are for drawing, not for JSON
+  Object.defineProperty(out, 'masks', { value: { w: m.w, h: m.h, changed: m.mask, measured: core } });
+  return out;
 }
 export function measureShop(shop, names, P = PARAMS) {
   const m = shopMask(shop, P);
   const stats = { shopShare: m.share != null ? +m.share.toFixed(4) : null, borderFit: +m.borderFit.toFixed(3) };
-  if (!m.ok) return { ok: false, code: m.code, reason: m.reason, ...stats };
+  if (!m.ok) { const r = { ok: false, code: m.code, reason: m.reason, ...stats }; if (m.mask) Object.defineProperty(r, 'masks', { value: { w: m.w, h: m.h, img: m.img, garment: m.mask, measured: null } }); return r; }
   const core = erode(m.mask, m.w, m.h, P.erode);
   const pal = palette(m.img, core, P);
-  return finish(pal, names, P, { ...stats, pixels: pal.pixels });
+  const out = finish(pal, names, P, { ...stats, pixels: pal.pixels, input: { shop: fingerprint(shop), work: m.w + 'x' + m.h } });
+  Object.defineProperty(out, 'masks', { value: { w: m.w, h: m.h, img: m.img, garment: m.mask, measured: core } });
+  return out;
 }
 // try-on vs shop photo
 export function compareMain(shopM, tryM, P = PARAMS) {

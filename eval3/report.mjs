@@ -1,18 +1,26 @@
-// Builds results4.json and RESULTS4.md from the scored files. node eval3/report.mjs <eval3 dir>
+// Builds results4.json and RESULTS4.md from the scored files. node eval3/report.mjs [eval3 dir] [re-made colourtest dir, default /tmp/colourtest3]
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 import { REPO } from './lib.mjs';
-const D = process.argv[2]; const rd = f => JSON.parse(fs.readFileSync(path.join(D, f), 'utf8'));
+const D = process.argv[2] || path.join(REPO, 'eval3'), CT = process.argv[3] || '/tmp/colourtest3'; const rd = f => JSON.parse(fs.readFileSync(path.join(D, f), 'utf8'));
 const ag = rd('agreement_scores.json'), ct = rd('colourtest3_scores.json');
 const sha = f => crypto.createHash('sha256').update(fs.readFileSync(path.join(REPO, f))).digest('hex');
 const hashes = { 'public/js/measure.js': sha('public/js/measure.js'), 'public/js/iscc-nbs.json': sha('public/js/iscc-nbs.json') };
-const proto = fs.readFileSync(path.join(D, 'PROTOCOL4.md'), 'utf8'); const frozen = Object.entries(hashes).every(([f, h]) => proto.includes(h + '  ' + f));
-const results = { protocol: 'PROTOCOL4.md', method_files_unchanged_since_protocol: frozen, hashes, agreement: ag, naming: ct };
+const proto = fs.readFileSync(path.join(D, 'PROTOCOL4.md'), 'utf8'), [main, addendum = ''] = proto.split(/\n## Addendum/);
+const frozen = Object.entries(hashes).every(([f, h]) => main.includes(h + '  ' + f)), rerunHash = Object.entries(hashes).every(([f, h]) => addendum.includes(h + '  ' + f));
+const addDate = (/^, (\d{4}-\d\d-\d\d)/.exec(addendum) || [])[1] || null;
+// the re-run against the first run: every row equal except the time it took
+const noMs = f => JSON.stringify(JSON.parse(fs.readFileSync(path.join(D, f), 'utf8')), (k, v) => k === 'tryon_ms' ? undefined : v);
+const rowsSame = fs.existsSync(path.join(D, 'agreement_rows_run1.json')) ? noMs('agreement_rows_run1.json') === noMs('agreement_rows.json') : null;
+const same = f => fs.existsSync(path.join(CT, f)) ? fs.readFileSync(path.join(CT, f)).equals(fs.readFileSync(path.join(D, f))) : null;
+const ctSame = same('colourtest3_measured.json') && same('colourtest3_key.json');
+const rerun = addendum ? { date: addDate, hashes_match_addendum: rerunHash, rows_equal_to_first_run_except_time: rowsSame, colourtest_descriptions_and_key_identical: ctSame, first_run_ms_median: (() => { const r = JSON.parse(fs.readFileSync(path.join(D, 'agreement_rows_run1.json'), 'utf8')).rows.map(x => x.tryon_ms).sort((a, b) => a - b); return r[r.length >> 1]; })() } : null;
+const results = { protocol: 'PROTOCOL4.md', method_files_unchanged_since_protocol: frozen, hashes, rerun, agreement: ag, naming: ct };
 fs.writeFileSync(path.join(D, 'results4.json'), JSON.stringify(results, null, 1));
 const P = x => x == null ? 'n/a' : (Math.round(x * 1000) / 10) + '%', CI = c => c[0] == null ? '' : ' (' + P(c[0]) + '-' + P(c[1]) + ')';
 const fa = (b, T) => { const x = b.by_T[T]; return x.false_alarms + '/' + b.measured + ' = ' + P(x.of_measured) + CI(x.ci95_measured); };
 const T = ag.chosen_T, rows = ag.rows;
 let md = '# Measured colour test (protocol 4), ' + new Date().toISOString().slice(0, 10) + '\n\n';
-md += 'Protocol: PROTOCOL4.md, written before anything beyond 4 development try-ons was measured. Method files unchanged since the protocol (sha256 match): ' + (frozen ? 'yes' : 'NO') + '. Scripts: run_agreement.mjs, score_agreement.mjs, make_colourtest.mjs, score_colourtest.mjs, report.mjs; unit tests: test_measure.mjs. Every step of the measurement runs in public/js/measure.js, the file the app runs in the browser; the eval only decodes the JPEGs with PIL.\n\n';
+md += 'Protocol: PROTOCOL4.md, written before anything beyond 4 development try-ons was measured. Method files unchanged since the protocol (sha256 match): ' + (frozen ? 'yes' : rerun && rerunHash ? 'no; re-run on ' + rerun.date + ' with the files recorded in the protocol\'s addendum (sha256 match), see the end' : 'NO') + '. Scripts: run_agreement.mjs, score_agreement.mjs, make_colourtest.mjs, score_colourtest.mjs, report.mjs; unit tests: test_measure.mjs. Every step of the measurement runs in public/js/measure.js, the file the app runs in the browser; the eval only decodes the JPEGs with PIL.\n\n';
 md += '## (a) Does the try-on keep the shop photo\'s colour? 51 labelled Clothsy try-ons\n\n';
 md += 'No try-on had a colour change marked by both labellers, so every "colour differs" here is a false alarm. dE = CIEDE2000 between the main colour measured on the shop photo and on the try-on.\n\n';
 md += '| threshold | A (30, selection set) | B2 + C (21, held out) | all 51 |\n|---|---|---|---|\n';
@@ -33,6 +41,12 @@ md += '\nWithout the 4 development items (' + ct.n_without_dev + '): right by bo
 md += 'Measured, not right: ' + ct.items.filter(x => x.measured.some(g => g !== 'right')).map(x => x.id + ' (' + x.measured.join('/') + '): "' + x.measured_text + '"').join('; ') + '.\n\n';
 md += '## What this means\n\n';
 md += '- As a same/different colour check, the measurement at ' + T + ' raised ' + ag.chosen.all.false_alarms + ' false alarm' + (ag.chosen.all.false_alarms === 1 ? '' : 's') + ' in ' + ag.all.measured + ' measured try-ons and refused ' + ag.all.refused + ' of 51, most of them pale garments on a pale shop background. There were no real colour changes in this set, so how many real changes it catches is only known from the synthetic hue turns above.\n';
-md += '- As a colour name, the ISCC-NBS name was graded right by both labellers on ' + ct.all.measured.right_by_both + ' of ' + ct.n + ', the AI colour read on ' + ct.all.new.right_by_both + ' and the first AI read on ' + ct.all.old.right_by_both + '. The measured name is the weaker describer; its strength is that it is the same every time and refuses instead of guessing.\n';
+md += '- As a colour name, the ISCC-NBS name was graded right by both labellers on ' + ct.all.measured.right_by_both + ' of ' + ct.n + ', the AI colour read on ' + ct.all.new.right_by_both + ' and the first AI read on ' + ct.all.old.right_by_both + '. The measured name is the weaker describer; its strength is same pictures, same answer, and it refuses instead of guessing.\n';
 md += '- Limits: the held-out B2 and C images are the same garments and people as the A images; no real colour change was available to test catches; the hue turn is synthetic; a single main colour is a poor summary of a print.\n';
+if (rerun) {
+  md += '\n## Re-run, ' + rerun.date + ', after wording and determinism fixes\n\n';
+  md += 'public/js/measure.js changed after the tests: a wording fix in one refusal reason, and each result now carries a fingerprint of its input pictures and the garment masks (protocol addendum). No measuring step changed. Re-run from the repo (eval2/out, eval2/listing) with sha256 ' + hashes['public/js/measure.js'].slice(0, 8) + '…' + hashes['public/js/measure.js'].slice(-5) + ' (matches the addendum: ' + (rerunHash ? 'yes' : 'NO') + ').\n\n';
+  md += '- Test (a): every row equal to the first run except the time taken: ' + (rowsSame ? 'yes' : rowsSame === false ? 'NO' : 'not checked') + '. The numbers above are the re-run\'s; the median time to measure one try-on was ' + rerun.first_run_ms_median + ' ms in the first run and ' + ag.tryon_ms_median + ' ms in the re-run (it depends on the machine\'s load).\n';
+  md += '- Test (b): the re-made measured descriptions and the blind key are byte-identical to the graded ones: ' + (ctSame ? 'yes' : ctSame === false ? 'NO' : 'not checked') + ', so the blind grades stand.\n';
+}
 fs.writeFileSync(path.join(D, 'RESULTS4.md'), md); console.log(md);

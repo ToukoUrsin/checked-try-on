@@ -47,6 +47,15 @@ r = M.measureShop(blend, NAMES); ok(!r.ok && r.code === 'shop_small', 'white gar
 const a = { ok: true, main: { lab: [50, 10, 10] } }, b = { ok: true, main: { lab: [50, 10, 12] } };
 ok(M.compareMain(a, b).same === true, 'small difference reads as same');
 ok(M.compareMain(a, { ok: false, code: 'no_dominant', reason: 'x' }).ok === false, 'a refusal propagates');
+// same pictures, same answer: two runs on the same pixels give identical results and fingerprints
+const run1 = M.measureTryon(person2, tryon, NAMES), run2 = M.measureTryon(person2, img((x, y) => dress(x, y) ? [180, 30, 40] : body(x, y) ? SKIN : [200, 200, 200]), NAMES);
+ok(JSON.stringify(run1) === JSON.stringify(run2) && run1.input.tryon === run2.input.tryon, 'same pictures, same answer (try-on): ' + run1.input.tryon);
+const s1 = M.measureShop(shop, NAMES), s2 = M.measureShop({ ...shop, data: new Uint8ClampedArray(shop.data) }, NAMES);
+ok(JSON.stringify(s1) === JSON.stringify(s2), 'same pictures, same answer (shop photo): ' + s1.input.shop);
+const pts = M.binLab([[50, 10, 10], [50, 10, 10], [20, -5, 30], [80, 0, 0], [20, -5, 30]]);
+ok(JSON.stringify(M.kmeans(pts, 2)) === JSON.stringify(M.kmeans(pts.map(p => ({ lab: p.lab.slice(), w: p.w })), 2)), 'k-means start is fixed (heaviest bin, then farthest)');
+ok(M.fingerprint(tryon) !== M.fingerprint(brighter), 'different pixels, different fingerprint');
+ok(run1.masks && run1.masks.measured.length === W * H && !Object.keys(run1).includes('masks'), 'garment mask returned for drawing, not in JSON');
 // resize
 const small = M.resize(person, 100, 150); ok(small.width === 100 && small.data[(75 * 100 + 5) * 4] === 200, 'area resize keeps flat colour');
 console.log(fail ? fail + ' FAILED' : 'all passed'); process.exit(fail ? 1 : 0);

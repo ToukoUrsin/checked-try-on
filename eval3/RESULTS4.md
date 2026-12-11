@@ -1,6 +1,6 @@
 # Measured colour test (protocol 4), 2026-12-11
 
-Protocol: PROTOCOL4.md, written before anything beyond 4 development try-ons was measured. Method files unchanged since the protocol (sha256 match): yes. Scripts: run_agreement.mjs, score_agreement.mjs, make_colourtest.mjs, score_colourtest.mjs, report.mjs; unit tests: test_measure.mjs. Every step of the measurement runs in public/js/measure.js, the file the app runs in the browser; the eval only decodes the JPEGs with PIL.
+Protocol: PROTOCOL4.md, written before anything beyond 4 development try-ons was measured. Method files unchanged since the protocol (sha256 match): no; re-run on 2026-12-11 with the files recorded in the protocol's addendum (sha256 match), see the end. Scripts: run_agreement.mjs, score_agreement.mjs, make_colourtest.mjs, score_colourtest.mjs, report.mjs; unit tests: test_measure.mjs. Every step of the measurement runs in public/js/measure.js, the file the app runs in the browser; the eval only decodes the JPEGs with PIL.
 
 ## (a) Does the try-on keep the shop photo's colour? 51 labelled Clothsy try-ons
 
@@ -23,7 +23,7 @@ Median dE 4.95, largest 13.35. p07_g24_A (colour change marked by one labeller o
 
 Without the 4 development try-ons: A at 10: 2/21 = 9.5% (2.7%-28.9%); all: 2/39 = 5.1% (1.4%-16.9%).
 
-Time: median 105 ms to measure one try-on in Node on one CPU core.
+Time: median 117 ms to measure one try-on in Node on one CPU core.
 
 ### Sensitivity check (SYNTHETIC, not real try-ons)
 
@@ -54,6 +54,12 @@ Measured, not right: p02_g03 (none/none): "Sleeveless maxi dress: colour not mea
 ## What this means
 
 - As a same/different colour check, the measurement at 10 raised 2 false alarms in 43 measured try-ons and refused 8 of 51, most of them pale garments on a pale shop background. There were no real colour changes in this set, so how many real changes it catches is only known from the synthetic hue turns above.
-- As a colour name, the ISCC-NBS name was graded right by both labellers on 25 of 35, the AI colour read on 33 and the first AI read on 19. The measured name is the weaker describer; its strength is that it is the same every time and refuses instead of guessing.
+- As a colour name, the ISCC-NBS name was graded right by both labellers on 25 of 35, the AI colour read on 33 and the first AI read on 19. The measured name is the weaker describer; its strength is same pictures, same answer, and it refuses instead of guessing.
 - Limits: the held-out B2 and C images are the same garments and people as the A images; no real colour change was available to test catches; the hue turn is synthetic; a single main colour is a poor summary of a print.
-- After both tests, one wording-only change was made to public/js/measure.js: a refusal reason that starts with "I" is no longer lower-cased in the sentence. No measurement step changed, so every number above stands, but the file's sha256 now differs from the one frozen in the protocol (552e5720…eb1ab at test time, 52a81614…7bb1 now).
+
+## Re-run, 2026-12-11, after wording and determinism fixes
+
+public/js/measure.js changed after the tests: a wording fix in one refusal reason, and each result now carries a fingerprint of its input pictures and the garment masks (protocol addendum). No measuring step changed. Re-run from the repo (eval2/out, eval2/listing) with sha256 bb957a44…233f7 (matches the addendum: yes).
+
+- Test (a): every row equal to the first run except the time taken: yes. The numbers above are the re-run's; the median time to measure one try-on was 105 ms in the first run and 117 ms in the re-run (it depends on the machine's load).
+- Test (b): the re-made measured descriptions and the blind key are byte-identical to the graded ones: yes, so the blind grades stand.

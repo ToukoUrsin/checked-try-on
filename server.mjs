@@ -84,6 +84,9 @@ async function compareOut(prod, tryon) {
 function garmentJob(g) { if (!g.pick || !g.pick.length) return { garment: fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))), photoNo: 1, verify: true };
   const f = n => fs.readFileSync(path.join(ROOT, 'catalogue/listing', g.id, n + '.jpg')); const a = g.pick[1] ? { buf: f(g.pick[1]), no: g.pick[1] } : null;
   return { garment: f(g.pick[0]), photoNo: g.pick[0], alt: a, verify: true }; }
+// the shop photo a try-on of g was made from (photo number n of its listing), as sent to Clothsy
+function shopPhoto(g, n) { if (g.pick && g.pick.length) { const f = path.join(ROOT, 'catalogue/listing', g.id, (n || g.pick[0]) + '.jpg'); if (fs.existsSync(f)) return fs.readFileSync(f); } return fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))); }
+function savedMeta(f) { try { const j = JSON.parse(fs.readFileSync(f + '.json', 'utf8')); return { photo: j.photo, check: j.check || null, latency: j.latency }; } catch { return {}; } }
 function allowed(ip) { return !limitReason(ip); }
 // why a live try-on on the demo key is refused today: 'day_cap' (all visitors), 'visitor_limit' (this visitor), or null
 function limitReason(ip) { if (dayCount.d !== day()) return null; if (dayCount.n >= dayCap()) return 'day_cap'; if ((ipCount.get(ip) || 0) >= PER_IP_DAY) return 'visitor_limit'; return null; }
@@ -133,8 +136,10 @@ async function pump() {
         } catch (e) { job.repair = { error: String(e.message || e).slice(0, 160) }; }
       }
     }
-    if (job.cacheAs) { fs.mkdirSync(path.dirname(job.cacheAs), { recursive: true }); fs.writeFileSync(job.cacheAs, finalImg); }
-    Object.assign(job, { status: 'success', url: '/api/result/' + job.id + '.jpg', latency: job.first.latency, clothsy_s: +(job.first.latency + (job.repair && job.repair.latency || 0)).toFixed(1), check_s: +(checkMs / 1000).toFixed(1), total_s: +((Date.now() - job.startedAt) / 1000).toFixed(1), check: finalCheck });
+    const photo = job.repair && job.repair.used ? job.repair.photo : job.photoNo;
+    Object.assign(job, { status: 'success', url: '/api/result/' + job.id + '.jpg', photo, latency: job.first.latency, clothsy_s: +(job.first.latency + (job.repair && job.repair.latency || 0)).toFixed(1), check_s: +(checkMs / 1000).toFixed(1), total_s: +((Date.now() - job.startedAt) / 1000).toFixed(1), wait_s: +((job.startedAt - job.created) / 1000).toFixed(1), check: finalCheck });
+    // a model try-on kept for the day: the picture, plus which shop photo it was made from and its check, so a revisit shows the same thing without new calls
+    if (job.cacheAs) { fs.mkdirSync(path.dirname(job.cacheAs), { recursive: true }); fs.writeFileSync(job.cacheAs, finalImg); fs.writeFileSync(job.cacheAs + '.json', JSON.stringify({ photo, check: finalCheck, latency: job.latency })); }
   } catch (e) { job.status = 'failed'; job.error = String(e.message || e).slice(0, 200); }
   finally { if (job.dk && inflight.get(job.dk) === job) inflight.delete(job.dk); job.person = job.garment = job.key = job.alt = null; busy = false; setTimeout(pump, 300); }
 }
@@ -158,7 +163,7 @@ http.createServer(async (req, res) => {
         if (fs.existsSync(saved)) return send(res, 200, { status: 'success', url: '/catalogue/tryons/' + m.id + '_' + g.id + '.jpg', saved: true });
         person = fs.readFileSync(path.join(ROOT, 'catalogue', m.file || ('people/' + m.id + '.jpg')));
         cacheAs = path.join(TMP, 'saved', m.id + '_' + g.id + '.jpg');
-        if (fs.existsSync(cacheAs)) return send(res, 200, { status: 'success', url: '/api/saved/' + m.id + '_' + g.id + '.jpg', saved: true });
+        if (fs.existsSync(cacheAs)) return send(res, 200, { status: 'success', url: '/api/saved/' + m.id + '_' + g.id + '.jpg', saved: true, ...savedMeta(cacheAs) });
       } else {
         if (j.consent !== true) return send(res, 400, { error: 'Please confirm the photo is of you and you are 18 or over.' });
         const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(j.photo || ''); if (!m) return send(res, 400, { error: 'Please send a JPEG or PNG photo.' });
@@ -200,8 +205,10 @@ http.createServer(async (req, res) => {
       const j = JSON.parse((await body(req)).toString()); let prod, tbuf;
       const img64 = d => { const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(d || ''); return m ? Buffer.from(m[2], 'base64') : null; };
       if (j.saved) { const id = String(j.saved); if (!/^p\d+_g\d+$/.test(id)) return send(res, 400, { error: 'Unknown try-on.' }); if (SAVED_CMP[id]) return send(res, 200, { ...SAVED_CMP[id], saved: true }); const g = G[id.split('_')[1]];
-        const f = [path.join(ROOT, 'catalogue/tryons', id + '.jpg'), path.join(TMP, 'saved', id + '.jpg')].find(x => fs.existsSync(x)); if (!f || !g) return send(res, 404, { error: 'That try-on is not saved.' }); tbuf = fs.readFileSync(f); prod = fs.readFileSync(path.join(ROOT, 'catalogue', g.file)); }
-      else if (j.job) { const jb = jobs.get(String(j.job)); const f = jb && jb.status === 'success' && path.join(TMP, jb.id + '.jpg'); const g = jb && G[jb.garmentId]; if (!f || !fs.existsSync(f) || !g) return send(res, 404, { error: 'That try-on is no longer here. Make it again.' }); tbuf = fs.readFileSync(f); prod = fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))); }
+        const f = [path.join(ROOT, 'catalogue/tryons', id + '.jpg'), path.join(TMP, 'saved', id + '.jpg')].find(x => fs.existsSync(x)); if (!f || !g) return send(res, 404, { error: 'That try-on is not saved.' });
+        const meta = savedMeta(f); if (meta.check) return send(res, 200, { ...meta.check, cached: true, saved: true });
+        tbuf = fs.readFileSync(f); prod = shopPhoto(g, meta.photo); }
+      else if (j.job) { const jb = jobs.get(String(j.job)); const f = jb && jb.status === 'success' && path.join(TMP, jb.id + '.jpg'); const g = jb && G[jb.garmentId]; if (!f || !fs.existsSync(f) || !g) return send(res, 404, { error: 'That try-on is no longer here. Make it again.' }); if (jb.check) return send(res, 200, { ...jb.check, cached: true }); tbuf = fs.readFileSync(f); prod = shopPhoto(g, jb.photo); }
       else { if (j.consent !== true) return send(res, 400, { error: 'Please confirm you may use these photos.' }); tbuf = img64(j.photo); prod = img64(j.product); if (!tbuf || !prod) return send(res, 400, { error: 'Please send two JPEG or PNG photos.' }); if (tbuf.length > 4e6 || prod.length > 4e6) return send(res, 400, { error: 'Each photo must be under 4 MB.' }); }
       const ip = ipOf(req);
       if (!RELAY_TOKEN) return send(res, 503, { error: 'Checking is switched off on this server.' });
@@ -210,7 +217,7 @@ http.createServer(async (req, res) => {
       try { return send(res, 200, await compareOut(prod, tbuf)); } catch (e) { return send(res, 502, { error: 'The checker did not answer. Try again in a minute.' }); }
     }
     if (p === '/api/key-check' && req.method === 'POST') { const j = JSON.parse((await body(req, 4000)).toString()); const uk = String(j.apiKey || '').trim(); if (!KEY_RE.test(uk)) return send(res, 400, { error: 'That does not look like a Clothsy API key.' }); const ip = ipOf(req); if (!byoAllowed(ip, 20)) return send(res, 429, { error: 'Too many key checks today.' }); byoBump(ip); const kc = await creditsOf(uk); if (kc == null) return send(res, 401, { error: 'Clothsy did not accept that key.' }); return send(res, 200, { ok: true, credits: kc }); }
-    if (p.startsWith('/api/job/')) { const j = jobs.get(p.slice(9)); if (!j) return send(res, 404, { error: 'Unknown job.' }); return send(res, 200, { status: j.status, url: j.url, latency: j.latency, error: j.error, position: j.status === 'queued' ? queue.indexOf(j) + 1 : 0, first: j.first && { url: j.first.url, latency: j.first.latency, photo: j.first.photo, check: j.first.check }, repair: j.repair, check: j.check, clothsy_s: j.clothsy_s, check_s: j.check_s, total_s: j.total_s }); }
+    if (p.startsWith('/api/job/')) { const j = jobs.get(p.slice(9)); if (!j) return send(res, 404, { error: 'Unknown job.' }); return send(res, 200, { status: j.status, url: j.url, photo: j.photo, wait_s: j.wait_s, latency: j.latency, error: j.error, position: j.status === 'queued' ? queue.indexOf(j) + 1 : 0, first: j.first && { url: j.first.url, latency: j.first.latency, photo: j.first.photo, check: j.first.check }, repair: j.repair, check: j.check, clothsy_s: j.clothsy_s, check_s: j.check_s, total_s: j.total_s }); }
     if (p.startsWith('/api/result/') || p.startsWith('/api/saved/')) { const f = p.startsWith('/api/result/') ? path.join(TMP, path.basename(p)) : path.join(TMP, 'saved', path.basename(p)); if (!fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'content-type': 'image/jpeg', 'cache-control': 'private, max-age=3600' }); return fs.createReadStream(f).pipe(res); }
     // static
     let f = path.join(ROOT, decodeURIComponent(p)); if (!f.startsWith(ROOT)) { res.writeHead(403); return res.end(); }

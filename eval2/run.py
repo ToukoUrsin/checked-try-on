@@ -2,7 +2,7 @@ import os, sys, json, time, random, subprocess, base64, requests, glob
 # eval2: held-out test of check-and-repair. Arms: A = store default (listing photo 1 + title); B = picker photo, check, one repair retry; C = re-roll of A (control, flagged A only, max 8).
 E='.'; W='work'; D=W+'/eval2'
 sys.path.insert(0, W+'/tools'); from compare import compare
-PK=json.load(open(E+'/picker_prompt.json')); TOK=os.environ['HK_RELAY_TOKEN_DEVPOST_HACKTHEFASHION_GLOBAL_26']
+PK=json.load(open(E+'/picker_prompt.json')); TOK=os.environ['RELAY_TOKEN']
 def tryon(person, garment, title, out, salt=''):
     if os.path.exists(out) and os.path.exists(out+'.json'): return json.load(open(out+'.json'))
     cmd=['python3',W+'/tools/tryon_cached.py',person,garment,title,out,'--tag','eval2']+(['--salt',salt] if salt else [])

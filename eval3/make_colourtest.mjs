@@ -1,11 +1,13 @@
 // Test (b) of PROTOCOL4.md: measured colour description for each colourtest item, then a blind folder with
 // three descriptions per item (old, new, measured) in a seeded random order under new ids.
-// node eval3/make_colourtest.mjs <eval2 dir> <out dir>
+// node eval3/make_colourtest.mjs [eval2 dir, default: the repo's eval2] [out dir, default: /tmp/colourtest3/colourtest3]
+// The item images for the blind folder are copied only when the downscaled set (eval2/colourtest/items) is there; it is not in the repo.
 import fs from 'node:fs'; import path from 'node:path';
 import { M, NAMES, load, REPO } from './lib.mjs';
-const [EV2, OUT] = process.argv.slice(2);
+const EV2 = process.argv[2] || path.join(REPO, 'eval2'), OUT = process.argv[3] || '/tmp/colourtest3/colourtest3';
 const map = JSON.parse(fs.readFileSync(path.join(EV2, 'colourtest_map.json'), 'utf8'));
-const desc = JSON.parse(fs.readFileSync(path.join(EV2, 'colourtest/descriptions.json'), 'utf8'));
+const dp = [path.join(EV2, 'colourtest/descriptions.json'), path.join(EV2, 'colourtest_descriptions.json')].find(f => fs.existsSync(f));
+const desc = JSON.parse(fs.readFileSync(dp, 'utf8'));
 const readings = JSON.parse(fs.readFileSync(path.join(REPO, 'public/catalogue/readings.json'), 'utf8'));
 let seed = 4; const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
 const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
@@ -23,7 +25,7 @@ for (const it of map) {
   out[nid] = Object.fromEntries(order.map((k, i) => ['ABC'[i], methods[k]]));
   key[nid] = { id: it.id, ...Object.fromEntries(order.map((k, i) => ['ABC'[i], k])) };
   fs.mkdirSync(path.join(OUT, 'items', nid), { recursive: true });
-  fs.copyFileSync(path.join(EV2, 'colourtest/items', it.iid, 'tryon.jpg'), path.join(OUT, 'items', nid, 'tryon.jpg'));
+  const src = path.join(EV2, 'colourtest/items', it.iid, 'tryon.jpg'); if (fs.existsSync(src)) fs.copyFileSync(src, path.join(OUT, 'items', nid, 'tryon.jpg'));
 }
 const sorted = o => Object.fromEntries(Object.keys(o).sort().map(k => [k, o[k]]));
 fs.writeFileSync(path.join(OUT, 'descriptions.json'), JSON.stringify(sorted(out), null, 1));

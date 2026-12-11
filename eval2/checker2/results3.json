@@ -1,0 +1,4348 @@
+{
+ "date": "2026-12-11",
+ "protocol": "PROTOCOL3.md",
+ "model": "gpt-6-luna",
+ "n_images": 51,
+ "failed_looks": 0,
+ "rules": {
+  "R1": {
+   "looks": 2,
+   "min_votes": 1
+  },
+  "R2": {
+   "looks": 2,
+   "min_votes": 2
+  },
+  "R3": {
+   "looks": 3,
+   "min_votes": 2
+  },
+  "R4": {
+   "looks": 5,
+   "min_votes": 3
+  },
+  "R5": {
+   "looks": 5,
+   "min_votes": 4
+  }
+ },
+ "per_rule": {
+  "R1": {
+   "A": {
+    "n": 30,
+    "flagged": 11,
+    "caught": 3,
+    "changed": 4,
+    "false_alarms": 8,
+    "unchanged": 26,
+    "fa_share": 0.308,
+    "fa_ci95": [
+     0.165,
+     0.5
+    ],
+    "catch_share": 0.75,
+    "catch_ci95": [
+     0.301,
+     0.954
+    ],
+    "precision": 0.273,
+    "missed": [
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p04_g37_A",
+     "p02_g04_A",
+     "p02_g35_A",
+     "p02_g18_A",
+     "p03_g28_A",
+     "p05_g30_A",
+     "p07_g12_A",
+     "p05_g22_A"
+    ]
+   },
+   "B2C": {
+    "n": 21,
+    "flagged": 15,
+    "caught": 1,
+    "changed": 3,
+    "false_alarms": 14,
+    "unchanged": 18,
+    "fa_share": 0.778,
+    "fa_ci95": [
+     0.548,
+     0.91
+    ],
+    "catch_share": 0.333,
+    "catch_ci95": [
+     0.061,
+     0.792
+    ],
+    "precision": 0.067,
+    "missed": [
+     "p08_g33_B2",
+     "p05_g38_B2"
+    ],
+    "false_alarm_images": [
+     "p07_g12_C",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p03_g28_B2",
+     "p04_g20_C",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p05_g30_B2",
+     "p05_g22_B2",
+     "p02_g18_B2",
+     "p03_g28_C"
+    ]
+   },
+   "all": {
+    "n": 51,
+    "flagged": 26,
+    "caught": 4,
+    "changed": 7,
+    "false_alarms": 22,
+    "unchanged": 44,
+    "fa_share": 0.5,
+    "fa_ci95": [
+     0.358,
+     0.642
+    ],
+    "catch_share": 0.571,
+    "catch_ci95": [
+     0.25,
+     0.842
+    ],
+    "precision": 0.154,
+    "missed": [
+     "p08_g33_B2",
+     "p05_g38_B2",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p04_g37_A",
+     "p02_g04_A",
+     "p07_g12_C",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p02_g35_A",
+     "p03_g28_B2",
+     "p02_g18_A",
+     "p04_g20_C",
+     "p03_g28_A",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g30_A",
+     "p05_g22_C",
+     "p05_g30_B2",
+     "p07_g12_A",
+     "p05_g22_B2",
+     "p05_g22_A",
+     "p02_g18_B2",
+     "p03_g28_C"
+    ]
+   }
+  },
+  "R2": {
+   "A": {
+    "n": 30,
+    "flagged": 5,
+    "caught": 1,
+    "changed": 4,
+    "false_alarms": 4,
+    "unchanged": 26,
+    "fa_share": 0.154,
+    "fa_ci95": [
+     0.061,
+     0.335
+    ],
+    "catch_share": 0.25,
+    "catch_ci95": [
+     0.046,
+     0.699
+    ],
+    "precision": 0.2,
+    "missed": [
+     "p06_g31_A",
+     "p05_g38_A",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p02_g04_A",
+     "p02_g18_A",
+     "p07_g12_A",
+     "p05_g22_A"
+    ]
+   },
+   "B2C": {
+    "n": 21,
+    "flagged": 8,
+    "caught": 0,
+    "changed": 3,
+    "false_alarms": 8,
+    "unchanged": 18,
+    "fa_share": 0.444,
+    "fa_ci95": [
+     0.246,
+     0.663
+    ],
+    "catch_share": 0,
+    "catch_ci95": [
+     0,
+     0.562
+    ],
+    "precision": 0,
+    "missed": [
+     "p07_g32_B2",
+     "p08_g33_B2",
+     "p05_g38_B2"
+    ],
+    "false_alarm_images": [
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p04_g20_C",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p05_g22_B2"
+    ]
+   },
+   "all": {
+    "n": 51,
+    "flagged": 13,
+    "caught": 1,
+    "changed": 7,
+    "false_alarms": 12,
+    "unchanged": 44,
+    "fa_share": 0.273,
+    "fa_ci95": [
+     0.163,
+     0.418
+    ],
+    "catch_share": 0.143,
+    "catch_ci95": [
+     0.026,
+     0.513
+    ],
+    "precision": 0.077,
+    "missed": [
+     "p06_g31_A",
+     "p07_g32_B2",
+     "p08_g33_B2",
+     "p05_g38_A",
+     "p05_g38_B2",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p02_g04_A",
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p02_g18_A",
+     "p04_g20_C",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p07_g12_A",
+     "p05_g22_B2",
+     "p05_g22_A"
+    ]
+   }
+  },
+  "R3": {
+   "A": {
+    "n": 30,
+    "flagged": 7,
+    "caught": 2,
+    "changed": 4,
+    "false_alarms": 5,
+    "unchanged": 26,
+    "fa_share": 0.192,
+    "fa_ci95": [
+     0.085,
+     0.379
+    ],
+    "catch_share": 0.5,
+    "catch_ci95": [
+     0.15,
+     0.85
+    ],
+    "precision": 0.286,
+    "missed": [
+     "p06_g31_A",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p04_g37_A",
+     "p02_g04_A",
+     "p02_g18_A",
+     "p07_g12_A",
+     "p05_g22_A"
+    ]
+   },
+   "B2C": {
+    "n": 21,
+    "flagged": 14,
+    "caught": 1,
+    "changed": 3,
+    "false_alarms": 13,
+    "unchanged": 18,
+    "fa_share": 0.722,
+    "fa_ci95": [
+     0.491,
+     0.875
+    ],
+    "catch_share": 0.333,
+    "catch_ci95": [
+     0.061,
+     0.792
+    ],
+    "precision": 0.071,
+    "missed": [
+     "p08_g33_B2",
+     "p05_g38_B2"
+    ],
+    "false_alarm_images": [
+     "p07_g12_C",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p03_g28_B2",
+     "p04_g20_C",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p05_g30_B2",
+     "p05_g22_B2",
+     "p03_g28_C"
+    ]
+   },
+   "all": {
+    "n": 51,
+    "flagged": 21,
+    "caught": 3,
+    "changed": 7,
+    "false_alarms": 18,
+    "unchanged": 44,
+    "fa_share": 0.409,
+    "fa_ci95": [
+     0.277,
+     0.556
+    ],
+    "catch_share": 0.429,
+    "catch_ci95": [
+     0.158,
+     0.75
+    ],
+    "precision": 0.143,
+    "missed": [
+     "p06_g31_A",
+     "p08_g33_B2",
+     "p05_g38_B2",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p04_g37_A",
+     "p02_g04_A",
+     "p07_g12_C",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p03_g28_B2",
+     "p02_g18_A",
+     "p04_g20_C",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p05_g30_B2",
+     "p07_g12_A",
+     "p05_g22_B2",
+     "p05_g22_A",
+     "p03_g28_C"
+    ]
+   }
+  },
+  "R4": {
+   "A": {
+    "n": 30,
+    "flagged": 8,
+    "caught": 2,
+    "changed": 4,
+    "false_alarms": 6,
+    "unchanged": 26,
+    "fa_share": 0.231,
+    "fa_ci95": [
+     0.11,
+     0.421
+    ],
+    "catch_share": 0.5,
+    "catch_ci95": [
+     0.15,
+     0.85
+    ],
+    "precision": 0.25,
+    "missed": [
+     "p06_g31_A",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p04_g37_A",
+     "p02_g04_A",
+     "p02_g18_A",
+     "p05_g30_A",
+     "p07_g12_A",
+     "p05_g22_A"
+    ]
+   },
+   "B2C": {
+    "n": 21,
+    "flagged": 15,
+    "caught": 1,
+    "changed": 3,
+    "false_alarms": 14,
+    "unchanged": 18,
+    "fa_share": 0.778,
+    "fa_ci95": [
+     0.548,
+     0.91
+    ],
+    "catch_share": 0.333,
+    "catch_ci95": [
+     0.061,
+     0.792
+    ],
+    "precision": 0.067,
+    "missed": [
+     "p08_g33_B2",
+     "p05_g38_B2"
+    ],
+    "false_alarm_images": [
+     "p02_g18_C",
+     "p07_g12_C",
+     "p04_g20_B2",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p03_g28_B2",
+     "p04_g20_C",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p05_g22_B2",
+     "p03_g28_C"
+    ]
+   },
+   "all": {
+    "n": 51,
+    "flagged": 23,
+    "caught": 3,
+    "changed": 7,
+    "false_alarms": 20,
+    "unchanged": 44,
+    "fa_share": 0.455,
+    "fa_ci95": [
+     0.317,
+     0.599
+    ],
+    "catch_share": 0.429,
+    "catch_ci95": [
+     0.158,
+     0.75
+    ],
+    "precision": 0.13,
+    "missed": [
+     "p06_g31_A",
+     "p08_g33_B2",
+     "p05_g38_B2",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p04_g37_A",
+     "p02_g04_A",
+     "p02_g18_C",
+     "p07_g12_C",
+     "p04_g20_B2",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_C",
+     "p03_g08_B2",
+     "p03_g28_B2",
+     "p02_g18_A",
+     "p04_g20_C",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g30_A",
+     "p05_g22_C",
+     "p07_g12_A",
+     "p05_g22_B2",
+     "p05_g22_A",
+     "p03_g28_C"
+    ]
+   }
+  },
+  "R5": {
+   "A": {
+    "n": 30,
+    "flagged": 5,
+    "caught": 1,
+    "changed": 4,
+    "false_alarms": 4,
+    "unchanged": 26,
+    "fa_share": 0.154,
+    "fa_ci95": [
+     0.061,
+     0.335
+    ],
+    "catch_share": 0.25,
+    "catch_ci95": [
+     0.046,
+     0.699
+    ],
+    "precision": 0.2,
+    "missed": [
+     "p06_g31_A",
+     "p05_g38_A",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p02_g04_A",
+     "p02_g18_A",
+     "p07_g12_A",
+     "p05_g22_A"
+    ]
+   },
+   "B2C": {
+    "n": 21,
+    "flagged": 10,
+    "caught": 1,
+    "changed": 3,
+    "false_alarms": 9,
+    "unchanged": 18,
+    "fa_share": 0.5,
+    "fa_ci95": [
+     0.29,
+     0.71
+    ],
+    "catch_share": 0.333,
+    "catch_ci95": [
+     0.061,
+     0.792
+    ],
+    "precision": 0.1,
+    "missed": [
+     "p08_g33_B2",
+     "p05_g38_B2"
+    ],
+    "false_alarm_images": [
+     "p07_g12_C",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_B2",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p05_g22_B2",
+     "p03_g28_C"
+    ]
+   },
+   "all": {
+    "n": 51,
+    "flagged": 15,
+    "caught": 2,
+    "changed": 7,
+    "false_alarms": 13,
+    "unchanged": 44,
+    "fa_share": 0.295,
+    "fa_ci95": [
+     0.182,
+     0.442
+    ],
+    "catch_share": 0.286,
+    "catch_ci95": [
+     0.082,
+     0.641
+    ],
+    "precision": 0.133,
+    "missed": [
+     "p06_g31_A",
+     "p08_g33_B2",
+     "p05_g38_A",
+     "p05_g38_B2",
+     "p08_g33_A"
+    ],
+    "false_alarm_images": [
+     "p02_g04_A",
+     "p07_g12_C",
+     "p02_g27_B2",
+     "p05_g30_C",
+     "p03_g08_B2",
+     "p02_g18_A",
+     "p07_g12_B2",
+     "p02_g27_C",
+     "p05_g22_C",
+     "p07_g12_A",
+     "p05_g22_B2",
+     "p05_g22_A",
+     "p03_g28_C"
+    ]
+   }
+  }
+ },
+ "chosen": "R2",
+ "chosen_why": "no rule <= 10%; lowest A false-alarm share",
+ "chosen_fa_fields": {
+  "collar": {
+   "A": 1,
+   "B2C": 4
+  },
+  "pattern": {
+   "A": 2,
+   "B2C": 3
+  },
+  "colour": {
+   "A": 0,
+   "B2C": 1
+  },
+  "sleeves": {
+   "A": 2,
+   "B2C": 3
+  }
+ },
+ "chosen_fa_detail": [
+  {
+   "key": "p02_g04_A",
+   "fields": [
+    "collar"
+   ],
+   "shop_tryon": {
+    "collar": [
+     {
+      "shop": "wide pointed shirt collar",
+      "tryon": "small pointed shirt collar",
+      "same": false
+     },
+     {
+      "shop": "large pointed flat collar",
+      "tryon": "small pointed flat collar",
+      "same": false
+     },
+     {
+      "shop": "wide pointed flat collar",
+      "tryon": "small pointed flat collar",
+      "same": false
+     },
+     {
+      "shop": "wide pointed flat collar",
+      "tryon": "small pointed flat collar",
+      "same": false
+     },
+     {
+      "shop": "wide flat pointed collar",
+      "tryon": "small flat pointed collar",
+      "same": true
+     }
+    ]
+   }
+  },
+  {
+   "key": "p05_g30_C",
+   "fields": [
+    "pattern",
+    "collar"
+   ],
+   "shop_tryon": {
+    "pattern": [
+     {
+      "shop": "solid textured woven fabric",
+      "tryon": "subtle floral textured pattern",
+      "same": false
+     },
+     {
+      "shop": "solid textured fabric",
+      "tryon": "textured with faint floral motifs",
+      "same": false
+     },
+     {
+      "shop": "subtle woven texture",
+      "tryon": "subtle woven texture",
+      "same": true
+     },
+     {
+      "shop": "solid textured woven fabric",
+      "tryon": "subtle floral textured pattern",
+      "same": false
+     },
+     {
+      "shop": "subtle woven textured fabric",
+      "tryon": "subtle woven textured fabric",
+      "same": true
+     }
+    ],
+    "collar": [
+     {
+      "shop": "round neckline with short stand",
+      "tryon": "wide V neckline",
+      "same": false
+     },
+     {
+      "shop": "overlapping V neckline",
+      "tryon": "wide rounded V neckline",
+      "same": false
+     },
+     {
+      "shop": "round collarless neckline",
+      "tryon": "wide V neckline",
+      "same": false
+     },
+     {
+      "shop": "short stand collar with V opening",
+      "tryon": "wide rounded V neckline",
+      "same": false
+     },
+     {
+      "shop": "rounded collarless neckline",
+      "tryon": "rounded collarless neckline",
+      "same": true
+     }
+    ]
+   }
+  },
+  {
+   "key": "p03_g08_C",
+   "fields": [
+    "collar"
+   ],
+   "shop_tryon": {
+    "collar": [
+     {
+      "shop": "short stand collar with V notch",
+      "tryon": "short stand collar",
+      "same": false
+     },
+     {
+      "shop": "short stand collar, V opening",
+      "tryon": "short stand collar, closed",
+      "same": false
+     },
+     {
+      "shop": "stand collar with V opening",
+      "tryon": "high stand collar",
+      "same": false
+     },
+     {
+      "shop": "short stand collar with V opening",
+      "tryon": "short stand collar",
+      "same": true
+     },
+     {
+      "shop": "short stand collar",
+      "tryon": "short stand collar",
+      "same": true
+     }
+    ]
+   }
+  },
+  {
+   "key": "p03_g08_B2",
+   "fields": [
+    "collar"
+   ],
+   "shop_tryon": {
+    "collar": [
+     {
+      "shop": "stand collar with V opening",
+      "tryon": "high stand collar",
+      "same": false
+     },
+     {
+      "shop": "stand collar with V opening",
+      "tryon": "closed stand collar",
+      "same": false
+     },
+     {
+      "shop": "stand collar with V opening",
+      "tryon": "closed stand collar",
+      "same": false
+     },
+     {
+      "shop": "mandarin collar with V opening",
+      "tryon": "closed stand-up collar",
+      "same": false
+     },
+     {
+      "shop": "short stand collar with V opening",
+      "tryon": "short stand collar",
+      "same": false
+     }
+    ]
+   }
+  },
+  {
+   "key": "p02_g18_A",
+   "fields": [
+    "pattern"
+   ],
+   "shop_tryon": {
+    "pattern": [
+     {
+      "shop": "solid coarse woven texture",
+      "tryon": "raised geometric line pattern",
+      "same": false
+     },
+     {
+      "shop": "solid coarse woven texture",
+      "tryon": "raised geometric textured pattern",
+      "same": false
+     },
+     {
+      "shop": "solid coarse woven texture",
+      "tryon": "raised geometric line pattern",
+      "same": false
+     },
+     {
+      "shop": "solid woven fabric",
+      "tryon": "raised geometric texture",
+      "same": false
+     },
+     {
+      "shop": "plain coarse woven texture",
+      "tryon": "raised geometric stitched pattern",
+      "same": false
+     }
+    ]
+   }
+  },
+  {
+   "key": "p04_g20_C",
+   "fields": [
+    "colour"
+   ],
+   "shop_tryon": {
+    "colour": [
+     {
+      "shop": "black with dark burgundy lining",
+      "tryon": "black",
+      "same": false
+     },
+     {
+      "shop": "black with dark burgundy lining",
+      "tryon": "black",
+      "same": false
+     },
+     {
+      "shop": "black with dark burgundy lining",
+      "tryon": "black",
+      "same": false
+     },
+     {
+      "shop": "black with dark burgundy lining",
+      "tryon": "black with dark burgundy lining",
+      "same": true
+     },
+     {
+      "shop": "solid black",
+      "tryon": "solid black",
+      "same": true
+     }
+    ]
+   }
+  },
+  {
+   "key": "p07_g12_B2",
+   "fields": [
+    "sleeves"
+   ],
+   "shop_tryon": {
+    "sleeves": [
+     {
+      "shop": "sleeveless with wide shoulders",
+      "tryon": "short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "sleeveless with broad shoulders",
+      "tryon": "short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "sleeveless with wide shoulders",
+      "tryon": "short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "Sleeveless with wide shoulders",
+      "tryon": "Short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "sleeveless with wide shoulders",
+      "tryon": "short cap sleeves",
+      "same": false
+     }
+    ]
+   }
+  },
+  {
+   "key": "p02_g27_C",
+   "fields": [
+    "collar"
+   ],
+   "shop_tryon": {
+    "collar": [
+     {
+      "shop": "button-down shirt collar",
+      "tryon": "open pointed shirt collar",
+      "same": false
+     },
+     {
+      "shop": "button-down pointed shirt collar",
+      "tryon": "open pointed shirt collar",
+      "same": false
+     },
+     {
+      "shop": "button-down shirt collar",
+      "tryon": "open pointed shirt collar",
+      "same": false
+     },
+     {
+      "shop": "Button-down shirt collar",
+      "tryon": "Open pointed shirt collar",
+      "same": false
+     },
+     {
+      "shop": "Pointed button-down shirt collar",
+      "tryon": "Open pointed shirt collar",
+      "same": false
+     }
+    ]
+   }
+  },
+  {
+   "key": "p05_g22_C",
+   "fields": [
+    "pattern",
+    "sleeves"
+   ],
+   "shop_tryon": {
+    "pattern": [
+     {
+      "shop": "Subtle multicolored flecked weave",
+      "tryon": "Prominent diamond textured pattern",
+      "same": false
+     },
+     {
+      "shop": "subtle multicolored tweed texture",
+      "tryon": "raised diamond quilted texture",
+      "same": false
+     },
+     {
+      "shop": "Fine speckled woven texture",
+      "tryon": "Raised diamond quilted texture",
+      "same": false
+     },
+     {
+      "shop": "Multicolored flecked texture",
+      "tryon": "Raised diamond texture",
+      "same": false
+     },
+     {
+      "shop": "Fine multicolored flecked texture",
+      "tryon": "Raised diamond quilted texture",
+      "same": false
+     }
+    ],
+    "sleeves": [
+     {
+      "shop": "Long straight sleeves",
+      "tryon": "Three-quarter length sleeves",
+      "same": false
+     },
+     {
+      "shop": "long sleeves",
+      "tryon": "three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "Long sleeves to wrists",
+      "tryon": "Three-quarter length sleeves",
+      "same": false
+     },
+     {
+      "shop": "Long sleeves",
+      "tryon": "Three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "Long sleeves",
+      "tryon": "Three-quarter sleeves",
+      "same": false
+     }
+    ]
+   }
+  },
+  {
+   "key": "p07_g12_A",
+   "fields": [
+    "sleeves"
+   ],
+   "shop_tryon": {
+    "sleeves": [
+     {
+      "shop": "sleeveless with wide shoulders",
+      "tryon": "short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "sleeveless with wide shoulder straps",
+      "tryon": "short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "Sleeveless with wide shoulders",
+      "tryon": "Short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "Sleeveless with wide shoulders",
+      "tryon": "Short cap sleeves",
+      "same": false
+     },
+     {
+      "shop": "sleeveless with wide shoulders",
+      "tryon": "short cap sleeves",
+      "same": false
+     }
+    ]
+   }
+  },
+  {
+   "key": "p05_g22_B2",
+   "fields": [
+    "pattern",
+    "sleeves"
+   ],
+   "shop_tryon": {
+    "pattern": [
+     {
+      "shop": "subtle multicolored flecked texture",
+      "tryon": "raised diamond-like textured pattern",
+      "same": false
+     },
+     {
+      "shop": "Fine multicolored flecked texture",
+      "tryon": "Raised floral-like textured pattern",
+      "same": false
+     },
+     {
+      "shop": "Subtle multicolor flecked texture",
+      "tryon": "Raised repeating textured pattern",
+      "same": false
+     },
+     {
+      "shop": "subtle flecked woven texture",
+      "tryon": "prominent raised lace-like texture",
+      "same": false
+     },
+     {
+      "shop": "Multicolored flecked tweed",
+      "tryon": "Raised mottled texture",
+      "same": false
+     }
+    ],
+    "sleeves": [
+     {
+      "shop": "long sleeves",
+      "tryon": "three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "Long sleeves",
+      "tryon": "Three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "Long sleeves",
+      "tryon": "Three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "long sleeves",
+      "tryon": "three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "Long sleeves",
+      "tryon": "Three-quarter sleeves",
+      "same": false
+     }
+    ]
+   }
+  },
+  {
+   "key": "p05_g22_A",
+   "fields": [
+    "pattern",
+    "sleeves"
+   ],
+   "shop_tryon": {
+    "pattern": [
+     {
+      "shop": "fine multicolor flecked texture",
+      "tryon": "prominent raised lace-like texture",
+      "same": false
+     },
+     {
+      "shop": "subtle flecked wool texture",
+      "tryon": "raised irregular textured pattern",
+      "same": false
+     },
+     {
+      "shop": "subtle flecked woven texture",
+      "tryon": "open lace-like textured pattern",
+      "same": false
+     },
+     {
+      "shop": "Fine multicolored flecked texture",
+      "tryon": "Raised allover textured pattern",
+      "same": false
+     },
+     {
+      "shop": "subtle flecked woven texture",
+      "tryon": "large raised textured motifs",
+      "same": false
+     }
+    ],
+    "sleeves": [
+     {
+      "shop": "long sleeves to wrists",
+      "tryon": "three-quarter length sleeves",
+      "same": false
+     },
+     {
+      "shop": "long sleeves",
+      "tryon": "three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "long sleeves",
+      "tryon": "three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "Long sleeves",
+      "tryon": "Three-quarter sleeves",
+      "same": false
+     },
+     {
+      "shop": "long sleeves",
+      "tryon": "three-quarter sleeves",
+      "same": false
+     }
+    ]
+   }
+  }
+ ],
+ "time": {
+  "wall_2_median_s": 2.53,
+  "wall_2_p90_s": 51.06,
+  "wall_k_median_s": 2.53,
+  "wall_k_p90_s": 51.06,
+  "extra_s_median": 0,
+  "extra_s_p90": 0,
+  "batch5_median_s": 2.73,
+  "k": 2
+ },
+ "rows": [
+  {
+   "key": "p04_g37_A",
+   "case": "p04_g37",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "pattern": [
+     0,
+     1,
+     1,
+     1,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern"
+    ],
+    "R2": [],
+    "R3": [
+     "pattern"
+    ],
+    "R4": [
+     "pattern"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.79,
+    "3": 2.79,
+    "5": 2.79
+   },
+   "batch_wall_s": 2.79,
+   "failed_looks": 0
+  },
+  {
+   "key": "p04_g37_B2",
+   "case": "p04_g37",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.39,
+    "3": 2.54,
+    "5": 2.74
+   },
+   "batch_wall_s": 2.74,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g19_A",
+   "case": "p03_g19",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.5,
+    "3": 2.5,
+    "5": 2.78
+   },
+   "batch_wall_s": 2.79,
+   "failed_looks": 0
+  },
+  {
+   "key": "p06_g31_A",
+   "case": "p06_g31",
+   "arm": "A",
+   "truth": [
+    "pattern"
+   ],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "sleeves"
+    ],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.4,
+    "3": 2.64,
+    "5": 2.64
+   },
+   "batch_wall_s": 2.65,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g04_A",
+   "case": "p02_g04",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [
+     "collar"
+    ],
+    "R3": [
+     "collar"
+    ],
+    "R4": [
+     "collar"
+    ],
+    "R5": [
+     "collar"
+    ]
+   },
+   "wall": {
+    "2": 2.47,
+    "3": 2.6,
+    "5": 2.6
+   },
+   "batch_wall_s": 2.61,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g18_C",
+   "case": "p02_g18",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [
+     "pattern"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.34,
+    "3": 2.34,
+    "5": 2.45
+   },
+   "batch_wall_s": 2.45,
+   "failed_looks": 0
+  },
+  {
+   "key": "p07_g12_C",
+   "case": "p07_g12",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "sleeves"
+    ],
+    "R2": [],
+    "R3": [
+     "sleeves"
+    ],
+    "R4": [
+     "sleeves"
+    ],
+    "R5": [
+     "sleeves"
+    ]
+   },
+   "wall": {
+    "2": 50.93,
+    "3": 51.03,
+    "5": 51.31
+   },
+   "batch_wall_s": 51.32,
+   "failed_looks": 0
+  },
+  {
+   "key": "p08_g16_A",
+   "case": "p08_g16",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.89,
+    "3": 2.89,
+    "5": 2.89
+   },
+   "batch_wall_s": 2.9,
+   "failed_looks": 0
+  },
+  {
+   "key": "p06_g23_A",
+   "case": "p06_g23",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.35,
+    "3": 2.48,
+    "5": 2.64
+   },
+   "batch_wall_s": 2.65,
+   "failed_looks": 0
+  },
+  {
+   "key": "p07_g32_B2",
+   "case": "p07_g32",
+   "arm": "B2",
+   "truth": [
+    "collar"
+   ],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [],
+    "R3": [
+     "collar"
+    ],
+    "R4": [
+     "collar"
+    ],
+    "R5": [
+     "collar"
+    ]
+   },
+   "wall": {
+    "2": 2.35,
+    "3": 2.38,
+    "5": 2.38
+   },
+   "batch_wall_s": 2.38,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g27_A",
+   "case": "p02_g27",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.54,
+    "3": 2.6,
+    "5": 2.6
+   },
+   "batch_wall_s": 2.61,
+   "failed_looks": 0
+  },
+  {
+   "key": "p01_g26_A",
+   "case": "p01_g26",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 3.08,
+    "3": 3.08,
+    "5": 3.08
+   },
+   "batch_wall_s": 3.09,
+   "failed_looks": 0
+  },
+  {
+   "key": "p04_g20_B2",
+   "case": "p04_g20",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [
+     "colour"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 51.06,
+    "3": 51.06,
+    "5": 51.06
+   },
+   "batch_wall_s": 51.07,
+   "failed_looks": 0
+  },
+  {
+   "key": "p06_g11_A",
+   "case": "p06_g11",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.74,
+    "3": 2.74,
+    "5": 2.74
+   },
+   "batch_wall_s": 2.74,
+   "failed_looks": 0
+  },
+  {
+   "key": "p08_g33_B2",
+   "case": "p08_g33",
+   "arm": "B2",
+   "truth": [
+    "pattern"
+   ],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.72,
+    "3": 2.72,
+    "5": 2.72
+   },
+   "batch_wall_s": 2.72,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g27_B2",
+   "case": "p02_g27",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern",
+     "collar"
+    ],
+    "R2": [],
+    "R3": [
+     "collar"
+    ],
+    "R4": [
+     "collar"
+    ],
+    "R5": [
+     "collar"
+    ]
+   },
+   "wall": {
+    "2": 2.88,
+    "3": 2.88,
+    "5": 2.88
+   },
+   "batch_wall_s": 2.88,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g30_C",
+   "case": "p05_g30",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    "collar": [
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern",
+     "collar"
+    ],
+    "R2": [
+     "pattern",
+     "collar"
+    ],
+    "R3": [
+     "pattern",
+     "collar"
+    ],
+    "R4": [
+     "pattern",
+     "collar"
+    ],
+    "R5": [
+     "collar"
+    ]
+   },
+   "wall": {
+    "2": 2.73,
+    "3": 2.73,
+    "5": 2.73
+   },
+   "batch_wall_s": 2.74,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g08_C",
+   "case": "p03_g08",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [
+     "collar"
+    ],
+    "R3": [
+     "collar"
+    ],
+    "R4": [
+     "collar"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.61,
+    "3": 2.74,
+    "5": 2.74
+   },
+   "batch_wall_s": 2.74,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g38_A",
+   "case": "p05_g38",
+   "arm": "A",
+   "truth": [
+    "pattern"
+   ],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern"
+    ],
+    "R2": [],
+    "R3": [
+     "pattern"
+    ],
+    "R4": [
+     "pattern"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 51.09,
+    "3": 51.09,
+    "5": 51.24
+   },
+   "batch_wall_s": 51.24,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g08_B2",
+   "case": "p03_g08",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [
+     "collar"
+    ],
+    "R3": [
+     "collar"
+    ],
+    "R4": [
+     "collar"
+    ],
+    "R5": [
+     "collar"
+    ]
+   },
+   "wall": {
+    "2": 2.34,
+    "3": 2.34,
+    "5": 2.73
+   },
+   "batch_wall_s": 2.73,
+   "failed_looks": 0
+  },
+  {
+   "key": "p06_g39_A",
+   "case": "p06_g39",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.61,
+    "3": 2.69,
+    "5": 2.69
+   },
+   "batch_wall_s": 2.7,
+   "failed_looks": 0
+  },
+  {
+   "key": "p07_g32_A",
+   "case": "p07_g32",
+   "arm": "A",
+   "truth": [
+    "collar"
+   ],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [
+     "collar"
+    ],
+    "R3": [
+     "collar"
+    ],
+    "R4": [
+     "collar"
+    ],
+    "R5": [
+     "collar"
+    ]
+   },
+   "wall": {
+    "2": 2.53,
+    "3": 2.53,
+    "5": 2.57
+   },
+   "batch_wall_s": 2.57,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g36_B2",
+   "case": "p03_g36",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.49,
+    "3": 2.49,
+    "5": 2.75
+   },
+   "batch_wall_s": 2.76,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g38_B2",
+   "case": "p05_g38",
+   "arm": "B2",
+   "truth": [
+    "pattern"
+   ],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.23,
+    "3": 2.55,
+    "5": 2.55
+   },
+   "batch_wall_s": 2.55,
+   "failed_looks": 0
+  },
+  {
+   "key": "p08_g33_A",
+   "case": "p08_g33",
+   "arm": "A",
+   "truth": [
+    "pattern"
+   ],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 50.99,
+    "3": 51.11,
+    "5": 51.11
+   },
+   "batch_wall_s": 51.11,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g35_A",
+   "case": "p02_g35",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.52,
+    "3": 2.6,
+    "5": 2.6
+   },
+   "batch_wall_s": 2.6,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g28_B2",
+   "case": "p03_g28",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     1,
+     0,
+     1,
+     1,
+     0
+    ],
+    "type": [
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "sleeves",
+     "type"
+    ],
+    "R2": [],
+    "R3": [
+     "sleeves"
+    ],
+    "R4": [
+     "sleeves"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.52,
+    "3": 2.52,
+    "5": 2.52
+   },
+   "batch_wall_s": 2.52,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g10_A",
+   "case": "p05_g10",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.22,
+    "3": 2.29,
+    "5": 2.36
+   },
+   "batch_wall_s": 2.37,
+   "failed_looks": 0
+  },
+  {
+   "key": "p04_g09_A",
+   "case": "p04_g09",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.72,
+    "3": 2.72,
+    "5": 2.72
+   },
+   "batch_wall_s": 2.73,
+   "failed_looks": 0
+  },
+  {
+   "key": "p01_g01_A",
+   "case": "p01_g01",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.54,
+    "3": 2.54,
+    "5": 2.55
+   },
+   "batch_wall_s": 2.55,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g18_A",
+   "case": "p02_g18",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern"
+    ],
+    "R2": [
+     "pattern"
+    ],
+    "R3": [
+     "pattern"
+    ],
+    "R4": [
+     "pattern"
+    ],
+    "R5": [
+     "pattern"
+    ]
+   },
+   "wall": {
+    "2": 51.2,
+    "3": 51.2,
+    "5": 51.2
+   },
+   "batch_wall_s": 51.21,
+   "failed_looks": 0
+  },
+  {
+   "key": "p04_g20_C",
+   "case": "p04_g20",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "colour"
+    ],
+    "R2": [
+     "colour"
+    ],
+    "R3": [
+     "colour"
+    ],
+    "R4": [
+     "colour"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.33,
+    "3": 2.33,
+    "5": 2.49
+   },
+   "batch_wall_s": 2.49,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g28_A",
+   "case": "p03_g28",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "sleeves"
+    ],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.5,
+    "3": 2.5,
+    "5": 2.76
+   },
+   "batch_wall_s": 2.76,
+   "failed_looks": 0
+  },
+  {
+   "key": "p07_g12_B2",
+   "case": "p07_g12",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "sleeves"
+    ],
+    "R2": [
+     "sleeves"
+    ],
+    "R3": [
+     "sleeves"
+    ],
+    "R4": [
+     "sleeves"
+    ],
+    "R5": [
+     "sleeves"
+    ]
+   },
+   "wall": {
+    "2": 2.57,
+    "3": 2.57,
+    "5": 2.7
+   },
+   "batch_wall_s": 2.7,
+   "failed_looks": 0
+  },
+  {
+   "key": "p01_g34_A",
+   "case": "p01_g34",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.38,
+    "3": 2.51,
+    "5": 2.51
+   },
+   "batch_wall_s": 2.52,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g27_C",
+   "case": "p02_g27",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [
+     "collar"
+    ],
+    "R3": [
+     "collar"
+    ],
+    "R4": [
+     "collar"
+    ],
+    "R5": [
+     "collar"
+    ]
+   },
+   "wall": {
+    "2": 2.51,
+    "3": 2.51,
+    "5": 2.74
+   },
+   "batch_wall_s": 2.75,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g30_A",
+   "case": "p05_g30",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "collar": [
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "collar"
+    ],
+    "R2": [],
+    "R3": [],
+    "R4": [
+     "pattern",
+     "collar"
+    ],
+    "R5": []
+   },
+   "wall": {
+    "2": 51.3,
+    "3": 51.3,
+    "5": 51.31
+   },
+   "batch_wall_s": 51.31,
+   "failed_looks": 0
+  },
+  {
+   "key": "p08_g25_A",
+   "case": "p08_g25",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.55,
+    "3": 2.55,
+    "5": 2.55
+   },
+   "batch_wall_s": 2.55,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g22_C",
+   "case": "p05_g22",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern",
+     "sleeves"
+    ],
+    "R2": [
+     "pattern",
+     "sleeves"
+    ],
+    "R3": [
+     "pattern",
+     "sleeves"
+    ],
+    "R4": [
+     "pattern",
+     "sleeves"
+    ],
+    "R5": [
+     "pattern",
+     "sleeves"
+    ]
+   },
+   "wall": {
+    "2": 3.08,
+    "3": 3.08,
+    "5": 3.08
+   },
+   "batch_wall_s": 3.09,
+   "failed_looks": 0
+  },
+  {
+   "key": "p07_g24_A",
+   "case": "p07_g24",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.01,
+    "3": 2.55,
+    "5": 2.55
+   },
+   "batch_wall_s": 2.55,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g30_B2",
+   "case": "p05_g30",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "collar": [
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern",
+     "collar"
+    ],
+    "R2": [],
+    "R3": [
+     "collar"
+    ],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.48,
+    "3": 2.48,
+    "5": 4.21
+   },
+   "batch_wall_s": 4.22,
+   "failed_looks": 0
+  },
+  {
+   "key": "p07_g12_A",
+   "case": "p07_g12",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "sleeves": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "sleeves"
+    ],
+    "R2": [
+     "sleeves"
+    ],
+    "R3": [
+     "sleeves"
+    ],
+    "R4": [
+     "sleeves"
+    ],
+    "R5": [
+     "sleeves"
+    ]
+   },
+   "wall": {
+    "2": 2.44,
+    "3": 2.44,
+    "5": 2.58
+   },
+   "batch_wall_s": 2.59,
+   "failed_looks": 0
+  },
+  {
+   "key": "p01_g17_A",
+   "case": "p01_g17",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 51.12,
+    "3": 51.19,
+    "5": 51.19
+   },
+   "batch_wall_s": 51.2,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g22_B2",
+   "case": "p05_g22",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern",
+     "sleeves"
+    ],
+    "R2": [
+     "pattern",
+     "sleeves"
+    ],
+    "R3": [
+     "pattern",
+     "sleeves"
+    ],
+    "R4": [
+     "pattern",
+     "sleeves"
+    ],
+    "R5": [
+     "pattern",
+     "sleeves"
+    ]
+   },
+   "wall": {
+    "2": 2.51,
+    "3": 2.58,
+    "5": 2.58
+   },
+   "batch_wall_s": 2.58,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g08_A",
+   "case": "p03_g08",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.64,
+    "3": 2.64,
+    "5": 2.64
+   },
+   "batch_wall_s": 2.65,
+   "failed_looks": 0
+  },
+  {
+   "key": "p04_g20_A",
+   "case": "p04_g20",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.58,
+    "3": 2.61,
+    "5": 2.61
+   },
+   "batch_wall_s": 2.61,
+   "failed_looks": 0
+  },
+  {
+   "key": "p04_g29_A",
+   "case": "p04_g29",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.41,
+    "3": 2.41,
+    "5": 2.41
+   },
+   "batch_wall_s": 2.41,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g36_A",
+   "case": "p03_g36",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.43,
+    "3": 2.52,
+    "5": 2.79
+   },
+   "batch_wall_s": 2.79,
+   "failed_looks": 0
+  },
+  {
+   "key": "p05_g22_A",
+   "case": "p05_g22",
+   "arm": "A",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern",
+     "sleeves"
+    ],
+    "R2": [
+     "pattern",
+     "sleeves"
+    ],
+    "R3": [
+     "pattern",
+     "sleeves"
+    ],
+    "R4": [
+     "pattern",
+     "sleeves"
+    ],
+    "R5": [
+     "pattern",
+     "sleeves"
+    ]
+   },
+   "wall": {
+    "2": 51.17,
+    "3": 51.23,
+    "5": 52.34
+   },
+   "batch_wall_s": 52.34,
+   "failed_looks": 0
+  },
+  {
+   "key": "p02_g18_B2",
+   "case": "p02_g18",
+   "arm": "B2",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "type": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "pattern"
+    ],
+    "R2": [],
+    "R3": [],
+    "R4": [],
+    "R5": []
+   },
+   "wall": {
+    "2": 2.37,
+    "3": 2.46,
+    "5": 2.46
+   },
+   "batch_wall_s": 2.47,
+   "failed_looks": 0
+  },
+  {
+   "key": "p03_g28_C",
+   "case": "p03_g28",
+   "arm": "C",
+   "truth": [],
+   "votes": {
+    "colour": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "pattern": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "collar": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sleeves": [
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "type": [
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "flags": {
+    "R1": [
+     "sleeves",
+     "type"
+    ],
+    "R2": [],
+    "R3": [
+     "sleeves"
+    ],
+    "R4": [
+     "sleeves"
+    ],
+    "R5": [
+     "sleeves"
+    ]
+   },
+   "wall": {
+    "2": 2.48,
+    "3": 3.09,
+    "5": 3.09
+   },
+   "batch_wall_s": 3.09,
+   "failed_looks": 0
+  }
+ ],
+ "time_by_looks": {
+  "2": {
+   "med": 2.53,
+   "p90": 51.06,
+   "extra_med": 0,
+   "extra_p90": 0,
+   "extra_max": 0
+  },
+  "3": {
+   "med": 2.6,
+   "p90": 51.09,
+   "extra_med": 0,
+   "extra_p90": 0.13000000000000034,
+   "extra_max": 0.6099999999999999
+  },
+  "5": {
+   "med": 2.72,
+   "p90": 51.19,
+   "extra_med": 0.08999999999999986,
+   "extra_p90": 0.38000000000000256,
+   "extra_max": 1.73
+  }
+ },
+ "relay_429": {
+  "images_hit": [
+   "p07_g12_C",
+   "p04_g20_B2",
+   "p05_g38_A",
+   "p08_g33_A",
+   "p02_g18_A",
+   "p05_g30_A",
+   "p01_g17_A",
+   "p05_g22_A"
+  ],
+  "note": "On 8 of 51 images all 5 looks got three HTTP 429 replies from the relay before a 200; the retry backoff (8+16+24 s) put those images at ~51 s. Model time itself was ~2-4 s per look. This is relay rate limiting, not the extra looks, and it hit looks 1-2 as well."
+ },
+ "notes": [
+  "R1 \"caught\" p06_g31_A only through a sleeves vote in look 1; the labelled change there is pattern, which no look flagged. Counted as caught because the metric is per image, as pre-registered.",
+  "R1 on A this run: 11 flagged, 8 false alarms of 26 (the original eval2 run of the same rule flagged 13 with 10 false alarms; that run used compare.py, which did not drop \"not visible\" shop values, and is a different random draw).",
+  "Of the 12 false alarms of R2, 1 field (p02_g04_A collar) was marked changed by one labeller; the other 11 were marked same by both. Several are consistent across all 5 looks (p07_g12 sleeveless->cap sleeves, p05_g22 long->three-quarter sleeves and flecked->raised pattern, p02_g27_C button-down->open collar), so more looks cannot remove them."
+ ]
+}

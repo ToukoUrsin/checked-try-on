@@ -1,0 +1,461 @@
+[
+ {
+  "case": "p04_g37",
+  "arm": "A",
+  "id": "icbntc",
+  "garment": "g37",
+  "photo": 1,
+  "shop": "eval2/listing/g37/1.jpg",
+  "tryon": "eval2/out/p04_g37_A.jpg"
+ },
+ {
+  "case": "p04_g37",
+  "arm": "B2",
+  "id": "ix3j4m",
+  "garment": "g37",
+  "photo": 1,
+  "shop": "eval2/listing/g37/1.jpg",
+  "tryon": "eval2/out/p04_g37_B2.jpg"
+ },
+ {
+  "case": "p03_g19",
+  "arm": "A",
+  "id": "id8qht",
+  "garment": "g19",
+  "photo": 1,
+  "shop": "eval2/listing/g19/1.jpg",
+  "tryon": "eval2/out/p03_g19_A.jpg"
+ },
+ {
+  "case": "p06_g31",
+  "arm": "A",
+  "id": "i54sde",
+  "garment": "g31",
+  "photo": 1,
+  "shop": "eval2/listing/g31/1.jpg",
+  "tryon": "eval2/out/p06_g31_A.jpg"
+ },
+ {
+  "case": "p02_g04",
+  "arm": "A",
+  "id": "ian3ap",
+  "garment": "g04",
+  "photo": 1,
+  "shop": "eval2/listing/g04/1.jpg",
+  "tryon": "eval2/out/p02_g04_A.jpg"
+ },
+ {
+  "case": "p02_g18",
+  "arm": "C",
+  "id": "i8xj7g",
+  "garment": "g18",
+  "photo": 1,
+  "shop": "eval2/listing/g18/1.jpg",
+  "tryon": "eval2/out/p02_g18_C.jpg"
+ },
+ {
+  "case": "p07_g12",
+  "arm": "C",
+  "id": "idazc7",
+  "garment": "g12",
+  "photo": 1,
+  "shop": "eval2/listing/g12/1.jpg",
+  "tryon": "eval2/out/p07_g12_C.jpg"
+ },
+ {
+  "case": "p08_g16",
+  "arm": "A",
+  "id": "im3vff",
+  "garment": "g16",
+  "photo": 1,
+  "shop": "eval2/listing/g16/1.jpg",
+  "tryon": "eval2/out/p08_g16_A.jpg"
+ },
+ {
+  "case": "p06_g23",
+  "arm": "A",
+  "id": "i2knf4",
+  "garment": "g23",
+  "photo": 1,
+  "shop": "eval2/listing/g23/1.jpg",
+  "tryon": "eval2/out/p06_g23_A.jpg"
+ },
+ {
+  "case": "p07_g32",
+  "arm": "B2",
+  "id": "i23r4z",
+  "garment": "g32",
+  "photo": 1,
+  "shop": "eval2/listing/g32/1.jpg",
+  "tryon": "eval2/out/p07_g32_B2.jpg"
+ },
+ {
+  "case": "p02_g27",
+  "arm": "A",
+  "id": "ieahdd",
+  "garment": "g27",
+  "photo": 1,
+  "shop": "eval2/listing/g27/1.jpg",
+  "tryon": "eval2/out/p02_g27_A.jpg"
+ },
+ {
+  "case": "p01_g26",
+  "arm": "A",
+  "id": "i5mzk9",
+  "garment": "g26",
+  "photo": 1,
+  "shop": "eval2/listing/g26/1.jpg",
+  "tryon": "eval2/out/p01_g26_A.jpg"
+ },
+ {
+  "case": "p04_g20",
+  "arm": "B2",
+  "id": "ibtsn8",
+  "garment": "g20",
+  "photo": 1,
+  "shop": "eval2/listing/g20/1.jpg",
+  "tryon": "eval2/out/p04_g20_B2.jpg"
+ },
+ {
+  "case": "p06_g11",
+  "arm": "A",
+  "id": "ias7jn",
+  "garment": "g11",
+  "photo": 1,
+  "shop": "eval2/listing/g11/1.jpg",
+  "tryon": "eval2/out/p06_g11_A.jpg"
+ },
+ {
+  "case": "p08_g33",
+  "arm": "B2",
+  "id": "i5negc",
+  "garment": "g33",
+  "photo": 1,
+  "shop": "eval2/listing/g33/1.jpg",
+  "tryon": "eval2/out/p08_g33_B2.jpg"
+ },
+ {
+  "case": "p02_g27",
+  "arm": "B2",
+  "id": "i7sajy",
+  "garment": "g27",
+  "photo": 1,
+  "shop": "eval2/listing/g27/1.jpg",
+  "tryon": "eval2/out/p02_g27_B2.jpg"
+ },
+ {
+  "case": "p05_g30",
+  "arm": "C",
+  "id": "iy9qqa",
+  "garment": "g30",
+  "photo": 1,
+  "shop": "eval2/listing/g30/1.jpg",
+  "tryon": "eval2/out/p05_g30_C.jpg"
+ },
+ {
+  "case": "p03_g08",
+  "arm": "C",
+  "id": "itwtwy",
+  "garment": "g08",
+  "photo": 1,
+  "shop": "eval2/listing/g08/1.jpg",
+  "tryon": "eval2/out/p03_g08_C.jpg"
+ },
+ {
+  "case": "p05_g38",
+  "arm": "A",
+  "id": "im6gtt",
+  "garment": "g38",
+  "photo": 1,
+  "shop": "eval2/listing/g38/1.jpg",
+  "tryon": "eval2/out/p05_g38_A.jpg"
+ },
+ {
+  "case": "p03_g08",
+  "arm": "B2",
+  "id": "its54w",
+  "garment": "g08",
+  "photo": 1,
+  "shop": "eval2/listing/g08/1.jpg",
+  "tryon": "eval2/out/p03_g08_B2.jpg"
+ },
+ {
+  "case": "p06_g39",
+  "arm": "A",
+  "id": "iswfkv",
+  "garment": "g39",
+  "photo": 1,
+  "shop": "eval2/listing/g39/1.jpg",
+  "tryon": "eval2/out/p06_g39_A.jpg"
+ },
+ {
+  "case": "p07_g32",
+  "arm": "A",
+  "id": "iuhxhc",
+  "garment": "g32",
+  "photo": 1,
+  "shop": "eval2/listing/g32/1.jpg",
+  "tryon": "eval2/out/p07_g32_A.jpg"
+ },
+ {
+  "case": "p03_g36",
+  "arm": "B2",
+  "id": "iwbcy9",
+  "garment": "g36",
+  "photo": 1,
+  "shop": "eval2/listing/g36/1.jpg",
+  "tryon": "eval2/out/p03_g36_B2.jpg"
+ },
+ {
+  "case": "p05_g38",
+  "arm": "B2",
+  "id": "i8myq5",
+  "garment": "g38",
+  "photo": 1,
+  "shop": "eval2/listing/g38/1.jpg",
+  "tryon": "eval2/out/p05_g38_B2.jpg"
+ },
+ {
+  "case": "p08_g33",
+  "arm": "A",
+  "id": "ie6ez4",
+  "garment": "g33",
+  "photo": 1,
+  "shop": "eval2/listing/g33/1.jpg",
+  "tryon": "eval2/out/p08_g33_A.jpg"
+ },
+ {
+  "case": "p02_g35",
+  "arm": "A",
+  "id": "ibsa2f",
+  "garment": "g35",
+  "photo": 1,
+  "shop": "eval2/listing/g35/1.jpg",
+  "tryon": "eval2/out/p02_g35_A.jpg"
+ },
+ {
+  "case": "p03_g28",
+  "arm": "B2",
+  "id": "iambzv",
+  "garment": "g28",
+  "photo": 1,
+  "shop": "eval2/listing/g28/1.jpg",
+  "tryon": "eval2/out/p03_g28_B2.jpg"
+ },
+ {
+  "case": "p05_g10",
+  "arm": "A",
+  "id": "icujts",
+  "garment": "g10",
+  "photo": 1,
+  "shop": "eval2/listing/g10/1.jpg",
+  "tryon": "eval2/out/p05_g10_A.jpg"
+ },
+ {
+  "case": "p04_g09",
+  "arm": "A",
+  "id": "inasub",
+  "garment": "g09",
+  "photo": 1,
+  "shop": "eval2/listing/g09/1.jpg",
+  "tryon": "eval2/out/p04_g09_A.jpg"
+ },
+ {
+  "case": "p01_g01",
+  "arm": "A",
+  "id": "iwekzm",
+  "garment": "g01",
+  "photo": 1,
+  "shop": "eval2/listing/g01/1.jpg",
+  "tryon": "eval2/out/p01_g01_A.jpg"
+ },
+ {
+  "case": "p02_g18",
+  "arm": "A",
+  "id": "ibhrqs",
+  "garment": "g18",
+  "photo": 1,
+  "shop": "eval2/listing/g18/1.jpg",
+  "tryon": "eval2/out/p02_g18_A.jpg"
+ },
+ {
+  "case": "p04_g20",
+  "arm": "C",
+  "id": "i2pmmn",
+  "garment": "g20",
+  "photo": 1,
+  "shop": "eval2/listing/g20/1.jpg",
+  "tryon": "eval2/out/p04_g20_C.jpg"
+ },
+ {
+  "case": "p03_g28",
+  "arm": "A",
+  "id": "i4hbnm",
+  "garment": "g28",
+  "photo": 1,
+  "shop": "eval2/listing/g28/1.jpg",
+  "tryon": "eval2/out/p03_g28_A.jpg"
+ },
+ {
+  "case": "p07_g12",
+  "arm": "B2",
+  "id": "i6yyff",
+  "garment": "g12",
+  "photo": 1,
+  "shop": "eval2/listing/g12/1.jpg",
+  "tryon": "eval2/out/p07_g12_B2.jpg"
+ },
+ {
+  "case": "p01_g34",
+  "arm": "A",
+  "id": "ipe3y3",
+  "garment": "g34",
+  "photo": 1,
+  "shop": "eval2/listing/g34/1.jpg",
+  "tryon": "eval2/out/p01_g34_A.jpg"
+ },
+ {
+  "case": "p02_g27",
+  "arm": "C",
+  "id": "i5vbqz",
+  "garment": "g27",
+  "photo": 1,
+  "shop": "eval2/listing/g27/1.jpg",
+  "tryon": "eval2/out/p02_g27_C.jpg"
+ },
+ {
+  "case": "p05_g30",
+  "arm": "A",
+  "id": "igkjyx",
+  "garment": "g30",
+  "photo": 1,
+  "shop": "eval2/listing/g30/1.jpg",
+  "tryon": "eval2/out/p05_g30_A.jpg"
+ },
+ {
+  "case": "p08_g25",
+  "arm": "A",
+  "id": "iz7krz",
+  "garment": "g25",
+  "photo": 1,
+  "shop": "eval2/listing/g25/1.jpg",
+  "tryon": "eval2/out/p08_g25_A.jpg"
+ },
+ {
+  "case": "p05_g22",
+  "arm": "C",
+  "id": "ik32cj",
+  "garment": "g22",
+  "photo": 1,
+  "shop": "eval2/listing/g22/1.jpg",
+  "tryon": "eval2/out/p05_g22_C.jpg"
+ },
+ {
+  "case": "p07_g24",
+  "arm": "A",
+  "id": "i45rwq",
+  "garment": "g24",
+  "photo": 1,
+  "shop": "eval2/listing/g24/1.jpg",
+  "tryon": "eval2/out/p07_g24_A.jpg"
+ },
+ {
+  "case": "p05_g30",
+  "arm": "B2",
+  "id": "i4wznn",
+  "garment": "g30",
+  "photo": 1,
+  "shop": "eval2/listing/g30/1.jpg",
+  "tryon": "eval2/out/p05_g30_B2.jpg"
+ },
+ {
+  "case": "p07_g12",
+  "arm": "A",
+  "id": "imb5g4",
+  "garment": "g12",
+  "photo": 1,
+  "shop": "eval2/listing/g12/1.jpg",
+  "tryon": "eval2/out/p07_g12_A.jpg"
+ },
+ {
+  "case": "p01_g17",
+  "arm": "A",
+  "id": "ixyrt2",
+  "garment": "g17",
+  "photo": 1,
+  "shop": "eval2/listing/g17/1.jpg",
+  "tryon": "eval2/out/p01_g17_A.jpg"
+ },
+ {
+  "case": "p05_g22",
+  "arm": "B2",
+  "id": "ijwvnr",
+  "garment": "g22",
+  "photo": 1,
+  "shop": "eval2/listing/g22/1.jpg",
+  "tryon": "eval2/out/p05_g22_B2.jpg"
+ },
+ {
+  "case": "p03_g08",
+  "arm": "A",
+  "id": "i7hgvx",
+  "garment": "g08",
+  "photo": 1,
+  "shop": "eval2/listing/g08/1.jpg",
+  "tryon": "eval2/out/p03_g08_A.jpg"
+ },
+ {
+  "case": "p04_g20",
+  "arm": "A",
+  "id": "ijtkdt",
+  "garment": "g20",
+  "photo": 1,
+  "shop": "eval2/listing/g20/1.jpg",
+  "tryon": "eval2/out/p04_g20_A.jpg"
+ },
+ {
+  "case": "p04_g29",
+  "arm": "A",
+  "id": "isuvnb",
+  "garment": "g29",
+  "photo": 1,
+  "shop": "eval2/listing/g29/1.jpg",
+  "tryon": "eval2/out/p04_g29_A.jpg"
+ },
+ {
+  "case": "p03_g36",
+  "arm": "A",
+  "id": "ij2zzu",
+  "garment": "g36",
+  "photo": 1,
+  "shop": "eval2/listing/g36/1.jpg",
+  "tryon": "eval2/out/p03_g36_A.jpg"
+ },
+ {
+  "case": "p05_g22",
+  "arm": "A",
+  "id": "i46pjs",
+  "garment": "g22",
+  "photo": 1,
+  "shop": "eval2/listing/g22/1.jpg",
+  "tryon": "eval2/out/p05_g22_A.jpg"
+ },
+ {
+  "case": "p02_g18",
+  "arm": "B2",
+  "id": "iu26zk",
+  "garment": "g18",
+  "photo": 1,
+  "shop": "eval2/listing/g18/1.jpg",
+  "tryon": "eval2/out/p02_g18_B2.jpg"
+ },
+ {
+  "case": "p03_g28",
+  "arm": "C",
+  "id": "i2jg8z",
+  "garment": "g28",
+  "photo": 1,
+  "shop": "eval2/listing/g28/1.jpg",
+  "tryon": "eval2/out/p03_g28_C.jpg"
+ }
+]

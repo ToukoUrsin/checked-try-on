@@ -1,7 +1,7 @@
 import os, sys, json, base64, time, requests, concurrent.futures as cf
 # usage: compare.py SHOP.jpg TRYON.jpg  -> JSON {changed:[...], kept:[...], looks, ms}; same logic as server.mjs compareOut (2 looks, changed if either look is sure)
 CMP=json.load(open(os.environ.get('CMP_PROMPT','./compare_prompt.json')))
-TOK=os.environ['HK_RELAY_TOKEN_DEVPOST_HACKTHEFASHION_GLOBAL_26']; URL='https://hk-llm-relay.fly.dev/v1/chat/completions'
+TOK=os.environ['RELAY_TOKEN']; URL='https://hk-llm-relay.fly.dev/v1/chat/completions'
 def img(p): return {'type':'image_url','image_url':{'url':'data:image/jpeg;base64,'+base64.b64encode(open(p,'rb').read()).decode()}}
 def once(a,b):
     body={'model':CMP['model'],'messages':[{'role':'user','content':[{'type':'text','text':CMP['prompt']},img(a),img(b)]}],'max_tokens':CMP['max_tokens'],'response_format':{'type':'json_object'}}

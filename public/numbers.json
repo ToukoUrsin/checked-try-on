@@ -72,7 +72,7 @@
   "caught_pct": 85,
   "note": "tuning set: the check prompt was written on these 20 pairs"
  },
- "home_kept": "On 30 garments it had never seen, Clothsy kept the colour, print, collar, sleeves and type in 26 of 30 try-ons (judged by two labellers who never saw how each was made; median 17.1 s a try-on). The colour is now measured from the pixels, not guessed: of 51 labelled try-ons that kept their colour, the check measured 43 and wrongly called 2 of them different; it refused the other 8 and said why.",
+ "home_kept": "On 30 garments it had never seen, Clothsy kept the colour, print, collar, sleeves and type in 26 of 30 try-ons (judged by two AI labellers (Claude agents) who never saw how each was made; median 17.1 s a try-on). The colour is now measured from the pixels, not guessed: of 51 labelled try-ons that kept their colour, the check measured 43 and wrongly called 2 of them different; it refused the other 8 and said why.",
  "home": "Tested on 60 fashion photos labelled by people: this read-out got 79% of lengths and sleeves right. A general AI photo description got 50%; in 27 of the 60 photos it never said where the garment ends.",
  "eval2": {
   "n_cases": 30,
@@ -125,7 +125,7 @@
   ],
   "protocol": "eval2/COLOURTEST_PROTOCOL.md"
  },
- "shops": "How far to trust each line. Colour is measured, so it gets a tick or a flag: of 51 labelled Clothsy try-ons that kept their colour, the check measured 43 and wrongly flagged 2; it refused 8, mostly pale garments on a pale background. None of the 51 changed colour, so how often it catches a real change is only known from synthetic tests: with the garment's hue turned 40 degrees it caught 17 of 17 colourful garments, but only 26 of 43 garments overall, because black, white and grey barely change. Print, collar, sleeves and type are AI descriptions with no tick or flag: asking the AI five times and voting did not bring false alarms under 10%. With the app's rule the AI described a difference on 8 of 26 first try-ons and 14 of 18 retries that two labellers judged unchanged.",
+ "shops": "How far to trust each line. The colour check against the shop photo is measured, so it gets a tick or a flag: of 51 labelled Clothsy try-ons that kept their colour, the check measured 43 and wrongly flagged 2; it refused 8, mostly pale garments on a pale background. None of the 51 changed colour, so how often it catches a real change is only known from synthetic tests: with the garment's hue turned 40 degrees it caught 17 of 17 colourful garments, but only 26 of 43 garments overall, because black, white and grey barely change. Print, collar, sleeves and type are AI descriptions with no tick or flag: asking the AI five times and voting did not bring false alarms under 10%. With the app's rule the AI described a difference on 8 of 26 first try-ons and 14 of 18 retries that two AI labellers (Claude agents) judged unchanged.",
  "eval3": {
   "protocol": "eval3/PROTOCOL4.md (written before the test), results eval3/results4.json, eval3/RESULTS4.md",
   "what": "colour measured in the browser (public/js/measure.js, no AI): try-on minus person photo gives the garment; CIELAB main colour, ISCC-NBS name; CIEDE2000 against the shop photo garment",
@@ -480,7 +480,7 @@
     }
    }
   },
-  "ms_per_tryon_median": 105,
+  "ms_per_tryon_median": 117,
   "ms_note": "Node, one CPU core",
   "naming": {
    "n": 35,
@@ -511,7 +511,16 @@
     "ai_colour_read": 29,
     "measured_iscc_nbs": 22
    },
-   "decision": "the AI colour words stay the spoken colour; the measured name is shown and spoken beside it"
+   "decision": "the AI colour words are the one spoken colour name; the measured ISCC-NBS name and CIELAB numbers are only under \"How it was measured\""
+  },
+  "rerun": {
+   "date": "2026-12-11",
+   "why": "after wording and determinism fixes (PROTOCOL4.md addendum)",
+   "measure_js_sha256": "bb957a44e5f9ac672bfdd351ed4e85477472728da5f1b4d47f75672eaab233f7",
+   "rows_equal_to_first_run_except_time": true,
+   "colourtest_descriptions_identical": true,
+   "first_run_ms_median": 105,
+   "inputs": "eval2/out (51 Clothsy outputs) and eval2/listing/<g>/1.jpg, in the repo byte for byte"
   }
  },
  "checker2": {
@@ -696,7 +705,17 @@
   },
   "chosen": "R2",
   "chosen_why": "no rule <= 10%; lowest A false-alarm share",
-  "decision": "no voting rule reached 10% false alarms, so the AI shape notes are shown as \"Described by AI, not checked\", with no ticks or flags"
+  "decision": "no voting rule reached 10% false alarms, so the AI shape notes are shown as \"Described by AI, not checked\", with no ticks or flags",
+  "colour_field": {
+   "what": "the AI comparison says the colour differs (either of 2 looks, as in the app) on try-ons where both labellers marked nothing changed",
+   "rule": "R1",
+   "false_alarms": 1,
+   "unchanged": 44,
+   "ids": [
+    "p04_g20_C"
+   ],
+   "real_colour_changes": 0
+  }
  },
  "catalogue": {
   "garments": 40,
