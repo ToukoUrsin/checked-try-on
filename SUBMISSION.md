@@ -61,6 +61,6 @@ A shop adds two lines to a product page and gets a "Hear this try-on" button tha
 
 Run it with visually impaired shoppers, starting with the questions from the Sheffield study: which colour, where it ends, and whether the picture is the garment that will arrive.
 
-Track: Fashion for Everyone.
+Track: Fashion for Everyone. Code: https://github.com/ToukoUrsin/checked-try-on (the held-out test is in eval2/).
 
 Built by AI agents (Claude) run by Touko Ursin.
