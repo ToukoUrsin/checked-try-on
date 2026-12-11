@@ -1,10 +1,10 @@
-## The dress that came in the wrong colours
+## "I have to take them at their word"
 
-"It was a black dress with red flowers on it, and the description was a white dress with black flowers."
+Sofia Gallo is legally blind. She went looking for a lilac sweater, searched three brands she likes for "lilac", and found one on each. Then she asked her sister what colour each really was. One was "a white-ish purple, even lighter than lilac". Another was "closer to light pink". In her words: "if a website calls something 'lilac,' I have to take them at their word." (Sofia Gallo, "Is This Sweater Purple or Lilac?", Equal Entry, 2019.)
 
-That is participant 1L, a shopper with a visual impairment, in a University of Sheffield interview study of how visually impaired people shop for clothes online (Alluqmani, Harvey and Zhang, 2023). Her complaint was not the website layout. It was that the words about the garment were wrong, and she had no way to see the picture that would have told her.
+She is not alone. In a University of Sheffield interview study of how visually impaired people shop for clothes online (Alluqmani, Harvey and Zhang, 2023), participant 1L described a delivery: "It was a black dress with red flowers on it, and the description was a white dress with black flowers."
 
-A virtual try-on is one more picture. For a sighted shopper it answers "how will this look on me?" For 1L it answers nothing, unless something says it out loud. And a try-on can quietly change the garment it shows: a collar, a print, a sleeve. A sighted shopper might notice. She would not.
+A virtual try-on is one more picture she has to take on trust. And a try-on can quietly change the garment it shows: a collar, a print, a sleeve. A sighted shopper might notice. She would not, unless something says it out loud.
 
 ## What it does
 

@@ -4,6 +4,8 @@ Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: t
 
 **Live:** https://hk-hackthefashion-global.fly.dev
 
+Why: Sofia Gallo, who is legally blind, asked her sister what colour three "lilac" sweaters really were (one "a white-ish purple", one "closer to light pink") and wrote: "if a website calls something 'lilac,' I have to take them at their word" ("Is This Sweater Purple or Lilac?", Equal Entry, 2019). A try-on picture is one more thing she would have to take on trust.
+
 ## The number
 
 On 60 fashion photos whose garment length and sleeve length were labelled by people (Fashionpedia val2020, not by us), the read-out got **79.2%** of length and sleeve facts right. The cheapest alternative a blind shopper has today, a general AI photo description from the same model ("describe the outfit so I can decide whether to buy it"), got **50%**: **+29.2 points, 95% CI [20, 39.2]** (paired bootstrap).
