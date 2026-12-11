@@ -10,9 +10,12 @@ const DAY_CAP = +(process.env.DAY_CAP || 25);            // live try-ons per day
 // before judging opens a reserve is kept for the judges (1-8 Jan 2027)
 const JUDGING_FROM = Date.parse(process.env.JUDGING_FROM || '2026-12-31T22:00:00Z');
 const floor = () => Date.now() < JUDGING_FROM ? +(process.env.CREDIT_FLOOR_PRE || 24) : FLOOR;
-const dayCap = () => Date.now() < JUDGING_FROM ? +(process.env.DAY_CAP_PRE || 8) : DAY_CAP;
+const JUDGING_TO = Date.parse(process.env.JUDGING_TO || '2027-01-09T00:00:00Z');
+// during judging, spread what is left over the days left, so the last judge still gets live try-ons
+const dayCap = () => { if (Date.now() < JUDGING_FROM) return +(process.env.DAY_CAP_PRE || 8); const daysLeft = Math.max(1, Math.ceil((JUDGING_TO - Date.now()) / 864e5)); const spare = credits == null ? DAY_CAP : Math.max(0, credits - FLOOR); return Math.min(DAY_CAP, Math.max(4, Math.ceil(spare / daysLeft))); };
 const RELAY = 'https://hk-llm-relay.fly.dev/v1/chat/completions'; const RELAY_TOKEN = process.env.RELAY_TOKEN || '';
 const READ = JSON.parse(fs.readFileSync(path.resolve('read_prompt.json'), 'utf8'));
+const SAVED_READ = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/readings.json'), 'utf8')), SAVED_CMP = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/compares.json'), 'utf8'));
 const COL = JSON.parse(fs.readFileSync(path.resolve('colour_prompt.json'), 'utf8'));   // base colour + print, a second call in parallel (eval/colour)   // the exact prompt the test in eval/fp scored
 const CMP = JSON.parse(fs.readFileSync(path.resolve('compare_prompt.json'), 'utf8'));   // try-on vs shop photo
 const READ_PER_IP_DAY = +(process.env.READ_PER_IP_DAY || 20), READ_DAY_CAP = +(process.env.READ_DAY_CAP || 300);
@@ -171,7 +174,7 @@ http.createServer(async (req, res) => {
     }
     if (p === '/api/read' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); let buf;
-      if (j.saved) { const id = String(j.saved); if (!/^p\d+_g\d+$/.test(id)) return send(res, 400, { error: 'Unknown try-on.' });
+      if (j.saved) { const id = String(j.saved); if (!/^p\d+_g\d+$/.test(id)) return send(res, 400, { error: 'Unknown try-on.' }); if (SAVED_READ[id]) return send(res, 200, { ...SAVED_READ[id], saved: true });
         const f = [path.join(ROOT, 'catalogue/tryons', id + '.jpg'), path.join(TMP, 'saved', id + '.jpg')].find(x => fs.existsSync(x)); if (!f) return send(res, 404, { error: 'That try-on is not saved.' }); buf = fs.readFileSync(f); }
       else if (j.job) { const jb = jobs.get(String(j.job)); const f = jb && jb.status === 'success' && path.join(TMP, jb.id + '.jpg'); if (!f || !fs.existsSync(f)) return send(res, 404, { error: 'That try-on is no longer here. Make it again.' }); buf = fs.readFileSync(f); }
       else { if (j.consent !== true) return send(res, 400, { error: 'Please confirm you may use this photo and any person in it is you or agreed, and 18 or over.' });
@@ -186,7 +189,7 @@ http.createServer(async (req, res) => {
     if (p === '/api/compare' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); let prod, tbuf;
       const img64 = d => { const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(d || ''); return m ? Buffer.from(m[2], 'base64') : null; };
-      if (j.saved) { const id = String(j.saved); if (!/^p\d+_g\d+$/.test(id)) return send(res, 400, { error: 'Unknown try-on.' }); const g = G[id.split('_')[1]];
+      if (j.saved) { const id = String(j.saved); if (!/^p\d+_g\d+$/.test(id)) return send(res, 400, { error: 'Unknown try-on.' }); if (SAVED_CMP[id]) return send(res, 200, { ...SAVED_CMP[id], saved: true }); const g = G[id.split('_')[1]];
         const f = [path.join(ROOT, 'catalogue/tryons', id + '.jpg'), path.join(TMP, 'saved', id + '.jpg')].find(x => fs.existsSync(x)); if (!f || !g) return send(res, 404, { error: 'That try-on is not saved.' }); tbuf = fs.readFileSync(f); prod = fs.readFileSync(path.join(ROOT, 'catalogue', g.file)); }
       else if (j.job) { const jb = jobs.get(String(j.job)); const f = jb && jb.status === 'success' && path.join(TMP, jb.id + '.jpg'); const g = jb && G[jb.garmentId]; if (!f || !fs.existsSync(f) || !g) return send(res, 404, { error: 'That try-on is no longer here. Make it again.' }); tbuf = fs.readFileSync(f); prod = fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))); }
       else { if (j.consent !== true) return send(res, 400, { error: 'Please confirm you may use these photos.' }); tbuf = img64(j.photo); prod = img64(j.product); if (!tbuf || !prod) return send(res, 400, { error: 'Please send two JPEG or PNG photos.' }); if (tbuf.length > 4e6 || prod.length > 4e6) return send(res, 400, { error: 'Each photo must be under 4 MB.' }); }

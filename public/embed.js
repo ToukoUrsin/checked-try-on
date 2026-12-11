@@ -17,7 +17,7 @@
   }
   const post = async (p, b) => { const r = await fetch(API + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) }); const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The check did not answer.'); return j; };
   function textOf(rd, cx) {
-    const s = []; const what = [rd.colour, strip(rd.garment)].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.');
+    const s = []; const what = [rd.say || rd.colour, strip(rd.garment)].filter(Boolean).join(' '); if (what) s.push(cap(what) + '.');
     if (rd.hem) s.push(rd.hem === 'to the floor' ? 'It reaches the floor.' : 'It ends ' + rd.hem + '.'); if (rd.sleeve) s.push(cap(rd.sleeve) + '.');
     if (cx) { const ch = cx.changed || []; const src = 'the product photo';
       if (!ch.length) s.push('It matches ' + src + ': same colour, print, collar and sleeves.');
@@ -32,7 +32,9 @@
       btn.disabled = true; btn.textContent = 'Reading the try-on…'; out.textContent = '';
       try {
         const photo = await dataUrl(box.dataset.hearTryon, 1280); const product = box.dataset.product ? await dataUrl(box.dataset.product, 1600) : null;
-        const [rd, cx] = await Promise.all([post('/api/read', { photo, consent: true }), product ? post('/api/compare', { photo, product, consent: true }).catch(() => null) : null]);
+        // a saved Clothsy try-on from this demo's own catalogue: its read-out and check are saved with it
+        const sid = (() => { try { const u = new URL(document.querySelector(box.dataset.hearTryon).src, location.href); const m = u.origin === API && /\/catalogue\/tryons\/(p\d+_g\d+)\.jpg$/.exec(u.pathname); return m ? m[1] : null; } catch { return null; } })();
+        const [rd, cx] = sid ? await Promise.all([post('/api/read', { saved: sid }), post('/api/compare', { saved: sid }).catch(() => null)]) : await Promise.all([post('/api/read', { photo, consent: true }), product ? post('/api/compare', { photo, product, consent: true }).catch(() => null) : null]);
         const t = textOf(rd, cx); out.textContent = t; const u = new SpeechSynthesisUtterance(t); u.onend = () => { btn.textContent = 'Hear this try-on'; }; speechSynthesis.cancel(); speechSynthesis.speak(u); btn.textContent = 'Stop reading';
       } catch (e) { out.textContent = e.message; btn.textContent = 'Hear this try-on'; }
       btn.disabled = false;
