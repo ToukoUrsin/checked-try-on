@@ -16,6 +16,8 @@ const dayCap = () => { if (Date.now() < JUDGING_FROM) return +(process.env.DAY_C
 const RELAY = 'https://hk-llm-relay.fly.dev/v1/chat/completions'; const RELAY_TOKEN = process.env.RELAY_TOKEN || '';
 const READ = JSON.parse(fs.readFileSync(path.resolve('read_prompt.json'), 'utf8'));
 const SAVED_READ = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/readings.json'), 'utf8')), SAVED_CMP = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/compares.json'), 'utf8'));
+// the same catalogue picture, sent as a file instead of by id, gets the same stored reading (sha256 of the bytes -> readings.json)
+const SAVED_BY_SHA = new Map(); for (const id of Object.keys(SAVED_READ)) { try { SAVED_BY_SHA.set(crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'catalogue/tryons', id + '.jpg'))).digest('hex'), id); } catch { } }
 const COL = JSON.parse(fs.readFileSync(path.resolve('colour_prompt.json'), 'utf8'));   // base colour + print, a second call in parallel (eval/colour)   // the exact prompt the test in eval/fp scored
 const CMP = JSON.parse(fs.readFileSync(path.resolve('compare_prompt.json'), 'utf8'));   // try-on vs shop photo
 const READ_PER_IP_DAY = +(process.env.READ_PER_IP_DAY || 20), READ_DAY_CAP = +(process.env.READ_DAY_CAP || 300);
@@ -46,9 +48,10 @@ function readAllowed(ip) { if (readDay.d !== day()) { readDay = { d: day(), n: 0
 function readBump(ip) { readDay.n++; readIp.set(ip, (readIp.get(ip) || 0) + 1); }
 const readCache = new Map(); // sha -> reading
 async function readOut(buf, noperson = false) {
+  const sid = SAVED_BY_SHA.get(crypto.createHash('sha256').update(buf).digest('hex')); if (sid) return { ...SAVED_READ[sid], saved: true };
   const h = crypto.createHash('sha256').update(buf).update(noperson ? 'np' : '').digest('hex'); if (readCache.has(h)) return { ...readCache.get(h), cached: true };
   const t0 = Date.now(); let r, tries = 0; const colP = noperson ? Promise.resolve(null) : colourOut(buf).catch(() => null);
-  const bodyJ = { model: READ.model, messages: [{ role: 'user', content: [{ type: 'text', text: READ.prompt + (noperson ? ' Also add key "clothing": true if a garment is clearly visible (worn or laid flat), false if the photo shows no garment (blank, noise, scenery, an object).' : '') }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + buf.toString('base64') } }] }], max_tokens: READ.max_tokens, response_format: { type: 'json_object' } };
+  const bodyJ = { model: READ.model, messages: [{ role: 'user', content: [{ type: 'text', text: READ.prompt + (noperson ? ' Also add key "clothing": true if a garment is clearly visible (worn or laid flat), false if the photo shows no garment (blank, noise, scenery, an object).' : '') }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + buf.toString('base64') } }] }], max_tokens: READ.max_tokens, temperature: READ.temperature ?? 0, response_format: { type: 'json_object' } };
   while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 2000 * tries)); }
   if (!r.ok) throw new Error('reader ' + r.status);
   let j = {}; try { j = JSON.parse((await r.json()).choices[0].message.content); } catch { }
@@ -59,7 +62,7 @@ async function readOut(buf, noperson = false) {
   readCache.set(h, out); if (readCache.size > 500) readCache.delete(readCache.keys().next().value); return out;
 }
 async function colourOut(buf) {
-  const bodyJ = { model: COL.model, messages: [{ role: 'user', content: [{ type: 'text', text: COL.prompt }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + buf.toString('base64') } }] }], max_tokens: COL.max_tokens, response_format: { type: 'json_object' } };
+  const bodyJ = { model: COL.model, messages: [{ role: 'user', content: [{ type: 'text', text: COL.prompt }, { type: 'image_url', image_url: { url: 'data:image/jpeg;base64,' + buf.toString('base64') } }] }], max_tokens: COL.max_tokens, temperature: COL.temperature ?? 0, response_format: { type: 'json_object' } };
   let r, tries = 0; while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 2000 * tries)); }
   if (!r.ok) return null; try { return JSON.parse((await r.json()).choices[0].message.content); } catch { return null; }
 }
@@ -86,7 +89,7 @@ function garmentJob(g) { if (!g.pick || !g.pick.length) return { garment: fs.rea
   return { garment: f(g.pick[0]), photoNo: g.pick[0], alt: a, verify: true }; }
 // the shop photo a try-on of g was made from (photo number n of its listing), as sent to Clothsy
 function shopPhoto(g, n) { if (g.pick && g.pick.length) { const f = path.join(ROOT, 'catalogue/listing', g.id, (n || g.pick[0]) + '.jpg'); if (fs.existsSync(f)) return fs.readFileSync(f); } return fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))); }
-function savedMeta(f) { try { const j = JSON.parse(fs.readFileSync(f + '.json', 'utf8')); return { photo: j.photo, check: j.check || null, latency: j.latency }; } catch { return {}; } }
+function savedMeta(f) { try { const j = JSON.parse(fs.readFileSync(f + '.json', 'utf8')); return { photo: j.photo, check: j.check || null, latency: j.latency, total_s: j.total_s, wait_s: j.wait_s }; } catch { return {}; } }
 function allowed(ip) { return !limitReason(ip); }
 // why a live try-on on the demo key is refused today: 'day_cap' (all visitors), 'visitor_limit' (this visitor), or null
 function limitReason(ip) { if (dayCount.d !== day()) return null; if (dayCount.n >= dayCap()) return 'day_cap'; if ((ipCount.get(ip) || 0) >= PER_IP_DAY) return 'visitor_limit'; return null; }
@@ -139,7 +142,7 @@ async function pump() {
     const photo = job.repair && job.repair.used ? job.repair.photo : job.photoNo;
     Object.assign(job, { status: 'success', url: '/api/result/' + job.id + '.jpg', photo, latency: job.first.latency, clothsy_s: +(job.first.latency + (job.repair && job.repair.latency || 0)).toFixed(1), check_s: +(checkMs / 1000).toFixed(1), total_s: +((Date.now() - job.startedAt) / 1000).toFixed(1), wait_s: +((job.startedAt - job.created) / 1000).toFixed(1), check: finalCheck });
     // a model try-on kept for the day: the picture, plus which shop photo it was made from and its check, so a revisit shows the same thing without new calls
-    if (job.cacheAs) { fs.mkdirSync(path.dirname(job.cacheAs), { recursive: true }); fs.writeFileSync(job.cacheAs, finalImg); fs.writeFileSync(job.cacheAs + '.json', JSON.stringify({ photo, check: finalCheck, latency: job.latency })); }
+    if (job.cacheAs) { fs.mkdirSync(path.dirname(job.cacheAs), { recursive: true }); fs.writeFileSync(job.cacheAs, finalImg); fs.writeFileSync(job.cacheAs + '.json', JSON.stringify({ photo, check: finalCheck, latency: job.latency, total_s: job.total_s, wait_s: job.wait_s })); }
   } catch (e) { job.status = 'failed'; job.error = String(e.message || e).slice(0, 200); }
   finally { if (job.dk && inflight.get(job.dk) === job) inflight.delete(job.dk); job.person = job.garment = job.key = job.alt = null; busy = false; setTimeout(pump, 300); }
 }
@@ -163,7 +166,7 @@ http.createServer(async (req, res) => {
         if (fs.existsSync(saved)) return send(res, 200, { status: 'success', url: '/catalogue/tryons/' + m.id + '_' + g.id + '.jpg', saved: true });
         person = fs.readFileSync(path.join(ROOT, 'catalogue', m.file || ('people/' + m.id + '.jpg')));
         cacheAs = path.join(TMP, 'saved', m.id + '_' + g.id + '.jpg');
-        if (fs.existsSync(cacheAs)) return send(res, 200, { status: 'success', url: '/api/saved/' + m.id + '_' + g.id + '.jpg', saved: true, ...savedMeta(cacheAs) });
+        if (fs.existsSync(cacheAs)) return send(res, 200, { status: 'success', url: '/api/saved/' + m.id + '_' + g.id + '.jpg', saved: true, made: 'live', ...savedMeta(cacheAs) });
       } else {
         if (j.consent !== true) return send(res, 400, { error: 'Please confirm the photo is of you and you are 18 or over.' });
         const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(j.photo || ''); if (!m) return send(res, 400, { error: 'Please send a JPEG or PNG photo.' });

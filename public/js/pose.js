@@ -7,7 +7,7 @@ export async function initModels(base = '/') {
   if (pose) return;
   const mp = await import(base + 'vendor/mp/vision_bundle.mjs');
   const fs = await mp.FilesetResolver.forVisionTasks(base + 'vendor/mp');
-  pose = await mp.PoseLandmarker.createFromOptions(fs, { baseOptions: { modelAssetPath: base + 'models/pose_landmarker_full.task', delegate: 'CPU' }, runningMode: 'IMAGE', numPoses: 2, minPoseDetectionConfidence: 0.5 });
+  pose = await mp.PoseLandmarker.createFromOptions(fs, { baseOptions: { modelAssetPath: base + 'models/pose_landmarker_full.task', delegate: 'CPU' }, runningMode: 'IMAGE', numPoses: 2, minPoseDetectionConfidence: 0.4 });
   seg = await mp.ImageSegmenter.createFromOptions(fs, { baseOptions: { modelAssetPath: base + 'models/selfie_multiclass_256x256.tflite', delegate: 'CPU' }, runningMode: 'IMAGE', outputCategoryMask: true, outputConfidenceMasks: false });
 }
 
@@ -37,7 +37,16 @@ function landmarks(canvas) {
   const x = sq.getContext('2d'); x.fillStyle = '#808080'; x.fillRect(0, 0, S, S); x.drawImage(canvas, 0, 0);
   const r = pose.detect(sq);
   const map = lms => lms.map(p => ({ ...p, x: p.x * S / w, y: p.y * S / h }));
-  return { n: r.landmarks.length, lm: r.landmarks[0] ? map(r.landmarks[0]) : null };
+  if (r.landmarks.length) return { n: r.landmarks.length, lm: map(r.landmarks[0]) };
+  // a full-length street photo padded to a square leaves the person small for the detector (it runs at 224 px):
+  // look again at square crops of the photo's centre and top, where the person is larger
+  const s = Math.min(w, h);
+  for (const [ox, oy] of [[(w - s) / 2, (h - s) / 2], [(w - s) / 2, 0]]) {
+    const c2 = (typeof OffscreenCanvas !== 'undefined') ? new OffscreenCanvas(s, s) : Object.assign(document.createElement('canvas'), { width: s, height: s });
+    c2.getContext('2d').drawImage(canvas, ox, oy, s, s, 0, 0, s, s); const r2 = pose.detect(c2);
+    if (r2.landmarks.length) return { n: r2.landmarks.length, partial: true, lm: r2.landmarks[0].map(p => ({ ...p, x: (p.x * s + ox) / w, y: (p.y * s + oy) / h })) };
+  }
+  return { n: 0, lm: null };
 }
 function boxBlurLab(id) { // returns Float32Array L,a,b per pixel after 3x3 blur
   const { width: w, height: h, data } = id; const lab = new Float32Array(w * h * 3);
@@ -110,12 +119,14 @@ export function productColour(productImg) {
 
 // ---- photo check before spending a credit ----
 export function checkPersonPhoto(img) {
-  const c = toCanvas(img); const { n, lm } = landmarks(c);
+  const c = toCanvas(img); const { n, lm, partial } = landmarks(c);
   if (n === 0) return { ok: false, code: 'NO_PERSON', say: 'I could not find a person in this photo.' };
   // a garment on a mannequin or a flat lay can fool the pose model: a person shows some skin or hair
   { const cm = categoryMask(c); let s = 0; for (let i = 0; i < cm.d.length; i++) { const v = cm.d[i]; if (v === 1 || v === 2 || v === 3) s++; }
     if (s / cm.d.length < 0.004) return { ok: false, code: 'NO_PERSON', say: 'I could not find a person in this photo.' }; }
   if (n > 1) return { ok: false, code: 'MANY', say: 'There is more than one person in this photo. Use a photo of just you.' };
+  // found only in a crop: a person is there, but head-to-feet framing can't be judged from the crop
+  if (partial) return { ok: true, full: false, partial: true, issues: [], say: 'I found a person on a closer look, but could not check that your head and feet are both in the frame.' };
   const v = i => lm[i].visibility ?? 1;
   const top = lm[0].y, feet = Math.max(lm[27].y, lm[28].y, lm[29]?.y ?? 0, lm[30]?.y ?? 0);
   const issues = [];

@@ -69,14 +69,19 @@ export function colourVsListing(rd, g) {
 export const HEM_I = ['above your waist (cropped)', 'at your hips', 'at the top of your thighs', 'at mid-thigh', 'just above your knee', 'at your knee', 'just below your knee', 'at mid-calf', 'at your lower calf', 'at your ankle', 'to the floor'];
 const LEN = [[/\bmini\b/, 'mini', [2, 4]], [/knee[- ]length|\bknee\b/, 'knee-length', [4, 6]], [/\bmidi\b|tea[- ]length|calf[- ]length/, 'midi', [6, 8]], [/\bmaxi\b|ankle[- ]length|floor[- ]length|full[- ]length|\bgown\b/, 'maxi', [9, 10]]];
 export function lengthOf(text) { const t = String(text || '').toLowerCase(); for (const [re, word, range] of LEN) if (re.test(t)) return { word, range }; return null; }
+const colsOf = t => { const cols = []; let run = [], mod = ''; for (const w of wordsOf(t)) { if (FAM[w]) run.push(w); else { if (run.length) cols.push((mod ? mod + ' ' : '') + run.join(' ')); run = []; mod = MOD[w] ? w : ''; } } if (run.length) cols.push((mod ? mod + ' ' : '') + run.join(' ')); return [...new Set(cols)]; };
 export function parseListing(text) {
   const t = String(text || '').toLowerCase().replace(/\s+/g, ' ').trim(); if (!t) return null;
-  const cols = []; let run = [], mod = ''; for (const w of wordsOf(t)) { if (FAM[w]) run.push(w); else { if (run.length) cols.push((mod ? mod + ' ' : '') + run.join(' ')); run = []; mod = MOD[w] ? w : ''; } } if (run.length) cols.push((mod ? mod + ' ' : '') + run.join(' '));
+  const cols = colsOf(t);
   const print = /print|floral|stripe|dots|check|plaid|pattern/.test(t);
   // sleeve words written out beat what a garment type implies ("tank top with long sleeves" -> long)
   const sleeve = /sleeveless|strapless|spaghetti/.test(t) ? 'none' : /three[- ]quarter|3\/4/.test(t) ? 'three-quarter' : /elbow/.test(t) ? 'elbow' : /long[- ]sleeve/.test(t) ? 'long' : /short[- ]sleeve|cap[- ]sleeve/.test(t) ? 'short' : /\bcami|tank|halter/.test(t) ? 'none' : /t-shirt|\btee\b/.test(t) ? 'short' : null;
   const type = (TYPE_RE.exec(t) || [])[1] || null;
-  return { colour_name: cols.length ? [...new Set(cols)].slice(0, 3).join(' and ') + (print && cols.length ? ' (print)' : '') : null, sleeve, len: lengthOf(t), type, pasted: true };
+  // every listed colour is kept: "yellow blouse with green and blue stripes" -> "yellow with green and blue stripes" (ground colour first)
+  let colour_name = cols.length ? cols.join(' and ') + (print ? ' (print)' : '') : null;
+  const wi = t.indexOf(' with '), pw = wi > 0 ? /\b(stripes?|polka dots|dots|florals?|flowers|checks?|plaid|print|pattern)\b/.exec(t.slice(wi + 6)) : null;
+  if (print && pw) { const gc = colsOf(t.slice(0, wi)), pc = colsOf(t.slice(wi + 6)); if (gc.length && pc.length) colour_name = gc.join(' and ') + ' with ' + pc.join(' and ') + ' ' + pw[1]; }
+  return { colour_name, sleeve, len: lengthOf(t), type, pasted: true };
 }
 export function hemVsListing(rd, g) { const L = g && (g.len || lengthOf(g.title)); const i = HEM_I.indexOf(rd.hem); if (!L || i < 0) return null; return { agree: i >= L.range[0] && i <= L.range[1], listing: L.word }; }
 
@@ -94,6 +99,8 @@ export function nameOf(rd, g) { const gn = gname(rd && rd.garment); if (g && g.g
 export const FW = { colour: 'colour', pattern: 'print or surface', collar: 'collar', sleeves: 'sleeves', length: 'length', type: 'garment type' };
 export const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
 export const shapeChanges = (c, bottom = false) => c && c.changed ? c.changed.filter(x => x.field !== 'colour' && !(bottom && (x.field === 'sleeves' || x.field === 'collar'))) : [];
+// the AI's comparison says the try-on may be a different garment altogether: the loudest warning, said first
+export const differentGarment = (c, bottom = false) => { const ch = shapeChanges(c, bottom); return ch.some(x => x.field === 'type') || ch.length >= 4; };
 export function shapeWords(c, bottom = false, src = 'the shop photo') {
   if (!c) return 'the AI could not compare it with ' + src;
   const ch = shapeChanges(c, bottom), head = 'the AI\'s shape notes are not checked: it ';
@@ -112,6 +119,8 @@ const ends = h => h === 'to the floor' ? 'reaches the floor' : 'ends ' + h;
 // colour was not measured, or null), cmp (the AI comparison; undefined = none asked), src/it (what the photos are called), cropWhy, extra
 export function readAloud(rd, g, o = {}) {
   const src = o.src || 'the shop photo', it = o.it || 'the try-on', bottom = isBottom(g, rd), s = [], name = o.name ? cap(o.name) + '. ' : '';
+  const diff = o.cmp && differentGarment(o.cmp, bottom);
+  if (diff) s.push('Warning: the AI\'s comparison says this may be a different garment from ' + src + '.');
   const aiw = rd.bw ? '' : rd.say || rd.colour, cc = aiw ? colourVsListing(rd, g) : null, lw = cc ? cc.listing.replace(/ \(print\)/, ' print') : '';
   if (rd.bw) s.push(name + 'The photo is black and white or tinted, so I can\'t tell the colour.');
   else if (!aiw) s.push(name + 'I could not tell the colour.');
@@ -128,7 +137,7 @@ export function readAloud(rd, g, o = {}) {
   else { const hc = hemVsListing(rd, g); s.push(cap(ends(rd.hem)) + (hc ? (hc.agree ? ', as the listing says.' : ', but the listing says ' + hc.listing + '.') : '.')); }
   if (!bottom) { if (!rd.sleeve) s.push('I can\'t see the sleeves well enough.'); else { const c = sleeveVsListing(rd, g); s.push(cap(rd.sleeve) + (c ? (c.agree ? ', as the listing says.' : ', but the listing says ' + c.listing + '.') : '.')); } }
   let cav = rd.colour || rd.hem || rd.sleeve ? (bottom ? 'Colour words and length are read by AI' : 'Colour words, length and sleeves are read by AI') : '';
-  if (o.cmp !== undefined) { const sh = shapeWords(o.cmp, bottom, src); cav = cav ? cav + '; ' + sh : cap(sh); }
+  if (o.cmp !== undefined && !diff) { const sh = shapeWords(o.cmp, bottom, src); cav = cav ? cav + '; ' + sh : cap(sh); }
   if (cav) s.push(cav + '.');
   if (o.extra) s.push(o.extra);
   return s.join(' ');

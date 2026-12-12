@@ -1,5 +1,5 @@
 // Checked Try-On: hash-routed, one thing per screen.
-import { sleeveVsListing, colourVsListing, lengthOf, parseListing, hemVsListing, readAloud, isBottom, shapeChanges, shapeWords, lightnessWord, nameOf, gname, FW, andList } from './listing.js';
+import { sleeveVsListing, colourVsListing, lengthOf, parseListing, hemVsListing, readAloud, isBottom, shapeChanges, shapeWords, differentGarment, lightnessWord, nameOf, gname, FW, andList } from './listing.js';
 const qs = (s, r = document) => r.querySelector(s);
 const view = qs('#view'), sayBox = qs('#say'), liveEl = qs('#live');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -49,6 +49,8 @@ async function measureColour({ tryon, person, shop }) {
 }
 const measureSoon = (args, ms = 6000) => Promise.race([measureColour(args).catch(() => null), sleep(ms).then(() => null)]);
 const personSrc = p => '/catalogue/' + (p.file || 'people/' + p.id + '.jpg');
+// how long a live try-on takes, from numbers.json (eval2: Clothsy calls on held-out garments): median and p90, never a fixed time
+const liveTime = D => { const l = (D && D.numbers && D.numbers.eval2 && D.numbers.eval2.clothsy_latency_s) || { median: 17.1, p90: 26 }; return { med: Math.round(l.median), p90: Math.round(l.p90) }; };
 const VISITOR_MSG = 'This network has used its live try-ons for today. The saved try-ons still work.';
 
 // ---------- speech ----------
@@ -88,11 +90,13 @@ const diffList = (ch, mine) => ch.map(x => esc(FW[x.field] || x.field) + ': shop
 function keptLine(c, mine = false, bottom = false) {
   const K = mine ? 'Vs product photo, shape' : 'Vs shop photo, shape';
   if (!c) return lineHTML('kept', K, 'ai', 'The AI could not compare it with the ' + (mine ? 'product' : 'shop') + ' photo.', AI_NOTE);
-  const ch = shapeOnly(c, bottom);
-  if (ch.some(x => x.field === 'type') || ch.length >= 4) return lineHTML('kept', K, 'ai', 'The AI says it may be a different garment', AI_NOTE + ' · ' + diffList(ch, mine));
-  if (!ch.length) return lineHTML('kept', K, 'ai', 'The AI saw no difference', AI_NOTE + ' · ' + (bottom ? 'print' : 'print, collar and sleeves'));
-  return lineHTML('kept', K, 'ai', 'The AI says the ' + esc(andList(ch.map(x => FW[x.field] || x.field))) + ' may differ', AI_NOTE + ' · ' + diffList(ch, mine));
+  const ch = shapeOnly(c, bottom), src = mine ? 'the product photo' : 'the shop photo';
+  // a different garment is the loudest warning: flagged, and listed first (see firstIfDifferent)
+  if (differentGarment(c, bottom)) return lineHTML('kept', mine ? 'Vs product photo' : 'Vs shop photo', 'flag', 'Warning: the AI says this may be a different garment', 'the AI\'s comparison with ' + src + ' · ' + diffList(ch, mine), 'flag');
+  // the same words as the spoken read-out (listing.js shapeWords)
+  return lineHTML('kept', K, 'ai', esc(cap(shapeWords(c, bottom, src))), ch.length ? diffList(ch, mine) : '');
 }
+const firstIfDifferent = (lines, c, bottom) => differentGarment(c, bottom) ? [lines[lines.length - 1], ...lines.slice(0, -1)] : lines;
 // the same request twice in this visit (Back/Forward, "Read it" again) is answered from memory: no second AI call
 const memo = new Map(); const strHash = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return s.length + ':' + (h >>> 0).toString(16); };
 async function once(path, body, fn) { const k = path + ' ' + strHash(JSON.stringify(body)); if (memo.has(k)) return { ...memo.get(k), cached: true }; const j = await fn(); memo.set(k, j); if (memo.size > 40) memo.delete(memo.keys().next().value); return j; }
@@ -110,7 +114,7 @@ function isGreyImg(im) { try { const c = document.createElement('canvas'); c.wid
   if (!(k > 48 * 48 * 0.85 && Math.hypot(cs, sn) / k > 0.97)) return false; const B = Array.from({ length: 16 }, () => [0, 0, 0, 0, 0]); const px = [];
   for (let i = 0; i < d.length; i += 4) { const r = d[i], g = d[i + 1], b = d[i + 2], L = (r + g + b) / 3, j = Math.min(15, L >> 4); B[j][0] += r - L; B[j][1] += g - L; B[j][2] += b - L; B[j][3]++; px.push([j, r - L, g - L, b - L]); }
   let e = 0; for (const [j, a, g, b] of px) { const m = B[j]; e += (a - m[0] / m[3]) ** 2 + (g - m[1] / m[3]) ** 2 + (b - m[2] / m[3]) ** 2; } if (Math.sqrt(e / px.length) >= 5.2) return false; const q = []; for (let i = 0; i < d.length; i += 4) q.push(Math.max(d[i], d[i + 1], d[i + 2]) - Math.min(d[i], d[i + 1], d[i + 2])); q.sort((a, b) => a - b); return q[Math.floor(q.length * 0.95)] < 85; } catch { return false; } }
-const cropWhy = c => c === 'seated' ? 'the person seems to be sitting' : 'the feet are out of the picture';
+const cropWhy = c => c === 'seated' ? 'the person seems to be sitting' : c === 'none' ? 'the pose check found no person, so it is from the AI alone, not measured' : 'the feet are out of the picture';
 const lowerFirst = s => s && !/^I\b/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
 const pctOf = x => Math.round(x * 100) + '%';
 // ---------- colour: one colour name (the AI's words); every conflict is shown with a flag and said aloud ----------
@@ -149,10 +153,10 @@ function sameLine(mc, cmp, mine = false) {
   return lineHTML('same', K, 'unsure', 'Not compared', 'not measured: ' + esc(why), 'flag');
 }
 function readLines(rd, g, o = {}) {
-  const cropped = o.cropped || false; const out = []; if (cropped === 'none') rd = { ...rd, hem: null, noPerson: true };
+  const cropped = o.cropped || false; const out = []; if (cropped === 'none' && !rd.hem) rd = { ...rd, noPerson: true };
   out.push(colourLine(rd, g, o.mc)); const sl = o.mc === undefined && o.cmp === undefined ? null : sameLine(o.mc, o.cmp, o.mine); if (sl) out.push(sl);
   const hc = rd.hem && !cropped ? hemVsListing(rd, g) : null;
-  out.push(rd.noPerson ? lineHTML('hem', 'Length', 'unsure', 'I couldn\'t find a whole person in the photo, so I can\'t tell where it ends on the body.', '', 'flag') : !rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'ai', cap(esc(ends(rd.hem))) + '?', AI_READ + ' · ' + cropWhy(cropped) + ', so this is a guess')
+  out.push(rd.noPerson ? lineHTML('hem', 'Length', 'unsure', 'I couldn\'t find a whole person in the photo, so I can\'t tell where it ends on the body.', '', 'flag') : !rd.hem ? lineHTML('hem', 'Length', 'unsure', 'I can\'t tell where it ends in this picture.', '', 'flag') : cropped ? lineHTML('hem', 'Length', 'ai', cap(esc(ends(rd.hem))) + '?', AI_READ + ' · ' + (cropped === 'none' ? 'from the AI alone, not measured: the pose check found no person' : cropWhy(cropped) + ', so this is a guess'))
     : hc && !hc.agree ? lineHTML('hem', 'Length', 'flag', cap(esc(ends(rd.hem))), AI_READ + ' · the listing says ' + esc(hc.listing) + (g.pasted ? ', so the length may be off' : ', so the try-on may have changed the length'), 'flag') : lineHTML('hem', 'Length', 'ai', cap(esc(ends(rd.hem))), AI_READ + (hc ? ' · matches the listing: ' + esc(hc.listing) : '')));
   // skirts, trousers, shorts: the sleeves in the picture are the model's own top, so no Sleeves line
   if (isBottom(g, rd)) return out;
@@ -162,14 +166,15 @@ function readLines(rd, g, o = {}) {
 }
 // the spoken read-out (public/js/listing.js readAloud, the same sentences as the shop button): shape notes only when o.shape
 function readText(rd, g, o = {}) {
-  const cropped = o.cropped || false; if (cropped === 'none') rd = { ...rd, hem: null, noPerson: true };
+  const cropped = o.cropped || false; if (cropped === 'none' && !rd.hem) rd = { ...rd, noPerson: true };
   const c = o.mc && o.mc !== 'wait' && o.mc.cmp, measured = c && c.ok ? c : null, ac = !measured && !rd.bw ? aiColour(o.cmp) : null;
   return readAloud(rd, g, { name: nameOf(rd, g), measured, aiColour: ac, notCompared: !measured && !ac && !o.mine && o.mc ? measuredWhy(o.mc, o.mine) : null, cmp: o.shape ? (o.cmp || null) : undefined,
-    src: o.mine ? 'the product photo' : 'the shop photo', it: o.mine ? 'your photo' : 'the try-on', cropWhy: cropped && cropped !== 'none' ? cropWhy(cropped) : '', extra: o.extra });
+    src: o.mine ? 'the product photo' : 'the shop photo', it: o.mine ? 'your photo' : 'the try-on', cropWhy: cropped ? cropWhy(cropped) : '', extra: o.extra });
 }
 // "How it was measured": the measured names and numbers, the pictures' fingerprints, and the garment masks drawn small
 function howHTML(mc, mine = false) {
-  if (!mc || mc === 'wait' || (!mc.tryon && !mc.shop)) return '';
+  // nothing measured: no "How it was measured" heading at all
+  if (!mc || mc === 'wait' || !((mc.tryon && mc.tryon.ok) || (mc.shop && mc.shop.ok))) return '';
   const { M } = mc, t = mc.tryon, s = mc.shop, c = mc.cmp;
   const one = (m, what) => !m ? '' : '<li><b>' + what + ':</b> ' + (m.ok ? esc(m.main.name) + ' (ISCC-NBS name), ' + M.labWords(m.main.lab) + (m.colours.length > 1 ? '; also ' + m.colours.slice(1).map(x => esc(x.name) + ' ' + pctOf(x.share)).join(', ') : '') : 'not measured: ' + esc(lowerFirst(m.reason))) + '</li>';
   const fp = [t && t.input ? 'try-on ' + t.input.tryon + ', photo before it ' + t.input.person : '', s && s.input ? (mine ? 'product photo ' : 'shop photo ') + s.input.shop + ' (worked at ' + s.input.work + ')' : ''].filter(Boolean).join('; ');
@@ -204,7 +209,7 @@ async function printLines(slip, htmls) {
   for (const h of htmls) {
     const key = /data-k="(\w+)"/.exec(h)[1]; const old = qs('[data-k="' + key + '"]', ul);
     const t = document.createElement('template'); t.innerHTML = h.trim(); const li = t.content.firstChild; li.classList.add('in');
-    if (old) old.replaceWith(li); else if (prev && prev.parentNode === ul) prev.after(li); else ul.append(li); prev = li;
+    if (old) old.replaceWith(li); else if (prev && prev.parentNode === ul) prev.after(li); else if (!prev) ul.prepend(li); else ul.append(li); prev = li;
     if (!reduce) await sleep(260);
   }
 }
@@ -226,7 +231,7 @@ async function home() {
     (ex && rd ? '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="AI-generated try-on: ' + esc(g.title) + ' on an AI-generated model." fetchpriority="high"><span class="tag">AI-generated try-on</span>' + '<span class="inset"><img src="' + ((D.compares[ex.person + '_' + ex.garment] || {}).photo ? '/catalogue/' + D.compares[ex.person + '_' + ex.garment].photo : '/catalogue/thumbs/' + g.id + '.jpg') + '" alt="The shop\'s photo of the garment, for comparison." loading="lazy"><span>Shop photo</span></span>' + '</div>' +
       '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(garmentHead(g), { total: '<span>saved try-on · Clothsy · ' + D.numbers.example.latency_s.toFixed(1) + ' s</span><span>read-out and shop-photo check saved with it</span>' }) + '</div>' : '') + proof.replace('proof wide', 'proof narrow') + '</div>';
   if (ex && rd) { const slip = qs('.slip', view); const cx = D.compares[ex.person + '_' + ex.garment]; const sid = ex.person + '_' + ex.garment; const mc = await measureSoon({ tryon: '/catalogue/tryons/' + sid + '.jpg', person: personSrc(p), shop: cx && cx.photo ? '/catalogue/' + cx.photo : '/catalogue/thumbs/' + g.id + '.jpg' });
-    const lines = [...readLines(rd, g, { mc, cmp: cx || null }), ...(cx ? [keptLine(cx, false, isBottom(g, rd))] : [])], text = readText(rd, g, { mc, cmp: cx || null, shape: !!cx, extra: 'This is a saved try-on.' });
+    const lines = cx ? firstIfDifferent([...readLines(rd, g, { mc, cmp: cx }), keptLine(cx, false, isBottom(g, rd))], cx, isBottom(g, rd)) : readLines(rd, g, { mc, cmp: null }), text = readText(rd, g, { mc, cmp: cx || null, shape: !!cx, extra: 'This is a saved try-on.' });
     await printLines(slip, lines); setHow(slip, mc); wireSpeak(slip, text);
     // the big button: read it aloud and print the slip again as it is spoken
     speakButton(qs('#hear', view), text, () => { qs('.lines', slip).innerHTML = ''; printLines(slip, lines); }); }
@@ -259,14 +264,14 @@ async function who(gid) {
   view.innerHTML = '<a class="back" href="#/pick">' + ICON.back + 'All garments</a>' +
     '<div class="chosen"><img src="/catalogue/thumbs/' + g.id + '.jpg" alt=""><div><b>' + esc(g.title) + '</b><small>' + credit(g) + '</small></div></div>' +
     '<div class="head" style="margin-top:22px"><h1 tabindex="-1">Who should wear it?</h1></div>' +
-    '<div class="choices"><section aria-labelledby="h-m"><h2 id="h-m">An AI-generated model</h2><p class="sub">These people are not real; they were made with an image model for this demo. Saved try-ons show at once; live ones take about 20 seconds.</p>' +
+    '<div class="choices"><section aria-labelledby="h-m"><h2 id="h-m">An AI-generated model</h2><p class="sub">These people are not real; they were made with an image model for this demo. Saved try-ons show at once; live ones usually take about ' + liveTime(D).med + ' s (9 in 10 within ' + liveTime(D).p90 + ' s in our test), up to a minute when busy.</p>' +
     '<ul class="models"></ul></section>' +
     '<section aria-labelledby="h-y"><h2 id="h-y">Your own photo</h2><p class="sub">One full-length photo of you, head to feet, facing the camera. Fitted clothes and a plain wall work best.</p>' +
     '<div class="upload"><div class="file"><span class="btn ghost">' + ICON.camera + 'Choose or take a photo</span><input type="file" accept="image/jpeg,image/png" aria-label="Choose or take a full-length photo of yourself"></div>' +
     '<div class="preview" hidden><img alt="Your photo"><p class="note" role="status"></p></div>' +
     '<label class="check"><input type="checkbox" id="consent"> <span>This is a photo of me, I am 18 or over, and I agree to send it to Clothsy to make the try-on.</span></label>' +
     '<button class="btn primary" type="button" id="go" disabled>Try it on' + ICON.arrow + '</button><p class="err" hidden></p></div></section></div>';
-  const drawModels = live => { qs('.models', view).innerHTML = [...D.people].sort((a, b) => D.saved.has(b.id + '_' + g.id) - D.saved.has(a.id + '_' + g.id)).map(p => { const s = D.saved.has(p.id + '_' + g.id); const inner = '<img loading="lazy" src="/catalogue/thumbs/' + p.id + '.jpg" alt=""><span><em' + (s ? ' class="ready"' : '') + '>' + (s ? 'Ready' : live ? 'Live · 20 s' : 'Paused') + '</em><br>' + esc(modelLabel(p)) + '</span>'; return '<li>' + (s || live ? '<a href="#/r/' + g.id + '/' + p.id + '" aria-label="' + esc(modelLabel(p)) + (s ? ', saved try-on' : ', live try-on') + '">' + inner + '</a>' : '<span class="off" aria-label="' + esc(modelLabel(p)) + ', paused">' + inner + '</span>') + '</li>'; }).join(''); };
+  const drawModels = live => { qs('.models', view).innerHTML = [...D.people].sort((a, b) => D.saved.has(b.id + '_' + g.id) - D.saved.has(a.id + '_' + g.id)).map(p => { const s = D.saved.has(p.id + '_' + g.id); const inner = '<img loading="lazy" src="/catalogue/thumbs/' + p.id + '.jpg" alt=""><span><em' + (s ? ' class="ready"' : '') + '>' + (s ? 'Ready' : live ? 'Live · ~' + liveTime(D).med + ' s, up to 1 min' : 'Paused') + '</em><br>' + esc(modelLabel(p)) + '</span>'; return '<li>' + (s || live ? '<a href="#/r/' + g.id + '/' + p.id + '" aria-label="' + esc(modelLabel(p)) + (s ? ', saved try-on' : ', live try-on, usually about ' + liveTime(D).med + ' seconds, up to a minute when busy') + '">' + inner + '</a>' : '<span class="off" aria-label="' + esc(modelLabel(p)) + ', paused">' + inner + '</span>') + '</li>'; }).join(''); };
   drawModels(isLive(lastStatus));
   const inp = qs('input[type=file]', view), pv = qs('.preview', view), note = qs('.note', view), go = qs('#go', view), consent = qs('#consent', view), err = qs('.err', view);
   let ok = false; const upd = () => go.disabled = !(ok && consent.checked);
@@ -315,16 +320,17 @@ async function result(gid, pid) {
     slipHTML(garmentHead(g), { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: waitLines(isBottom(g)) }) + '</div></div>';
   const pic = qs('.pic', view), slip = qs('.slip', view), clock = qs('.wait-art b', view); let w = qs('.wait-art .w', view);
   const showPic = (ti, res, status) => { pic.parentElement.style.setProperty('--ar', ti.naturalWidth + '/' + ti.naturalHeight); ti.alt = 'AI-generated try-on of the ' + g.garment_type + (p ? ' on an AI-generated model.' : ' on you.');
-    pic.innerHTML = ''; pic.append(ti); pic.insertAdjacentHTML('beforeend', '<span class="tag">AI-generated try-on' + (res && res.saved ? ' · saved' : '') + '</span>' + (res ? '<span class="inset"><img src="' + shopSrc(g, res, D, p) + '" alt="The shop\'s photo of the garment, for comparison." loading="lazy"><span>Shop photo</span></span>' : '') + (status ? '<span class="tag st" role="status">' + esc(status) + '</span>' : '')); w = qs('.tag.st', pic) || w; };
+    pic.innerHTML = ''; pic.append(ti); pic.insertAdjacentHTML('beforeend', '<span class="tag">AI-generated try-on' + (res && res.live ? ' · live' : res && res.saved ? ' · saved' : '') + '</span>' + (res ? '<span class="inset"><img src="' + shopSrc(g, res, D, p) + '" alt="The shop\'s photo of the garment, for comparison." loading="lazy"><span>Shop photo</span></span>' : '') + (status ? '<span class="tag st" role="status">' + esc(status) + '</span>' : '')); w = qs('.tag.st', pic) || w; };
   if (done) { // shown again from this visit: same picture, same read-out, same measurement; no new calls
     try { const ti = await loadImg(done.res.url); if (my !== nav) return; showPic(ti, done.res); await printLines(slip, done.lines); setHow(slip, done.mc); qs('.total', slip).innerHTML = done.total + '<span>shown again from this visit: nothing sent again</span>'; if (done.res.repair && done.res.first && done.res.first.url) showFirst(pic, done.res, g); wireSpeak(view, done.text); sayBox.textContent = done.text; }
     catch (e) { DONE.delete(key); if (my === nav) route(); }
     return;
   }
-  const tick = setInterval(() => { if (my !== nav) return clearInterval(tick); if (clock.isConnected) clock.textContent = Math.round((performance.now() - t0) / 1000) + ' s'; }, 500);
-  sayBox.textContent = 'Making the try-on. This usually takes about 20 seconds.';
+  // elapsed seconds all through a live run: on the waiting card, then on the status tag once Clothsy's picture shows
+  let lastState = ''; const tick = setInterval(() => { if (my !== nav) return clearInterval(tick); const el = Math.round((performance.now() - t0) / 1000) + ' s'; if (clock.isConnected) clock.textContent = el; else { const st = qs('.tag.st', pic); if (st) st.textContent = (lastState ? lastState + ' · ' : '') + el; } }, 500);
+  sayBox.textContent = 'Making the try-on. This usually takes about ' + liveTime(D).med + ' seconds, up to a minute when busy.';
   let res, early = null, tPic = 0;
-  try { res = await tryon(g, p, my, (s, firstUrl) => { w.textContent = s;
+  try { res = await tryon(g, p, my, (s, firstUrl) => { w.textContent = s; lastState = s;
       // Clothsy's picture is ready while the server checks it: show it now, not after the check
       if (firstUrl && !early) { early = loadImg(firstUrl).then(ti => { if (my !== nav || tPic) return; tPic = performance.now(); showPic(ti, null, s); }, () => { }); } }); }
   catch (e) { clearInterval(tick); if (my !== nav) return; pic.innerHTML = '<div class="wait-art"><div>' + esc(e.message) + '</div></div>'; await printLines(slip, [lineHTML('colour', 'Colour', 'unsure', 'Not read', ''), lineHTML('hem', 'Length', 'unsure', 'Not read', ''), lineHTML('sleeve', 'Sleeves', 'unsure', 'Not read', '')]); speak(e.message); return; }
@@ -338,15 +344,15 @@ async function result(gid, pid) {
     const mcP = measureSoon({ tryon: ti, person: p ? personSrc(p) : myPhoto && myPhoto.url, shop: shopSrc(g, res, D, p) }, 8000);
     const rd = saved || await readPhoto(cbody); if (my !== nav) return; const [mc, cmp] = await Promise.all([mcP, cmpP]); if (my !== nav) return;
     const tot = qs('.total', slip);
-    const made = inCat ? 'saved try-on, made earlier with Clothsy' : res.saved ? 'try-on made earlier today with Clothsy' + (res.latency ? ' (' + res.latency.toFixed(1) + ' s)' : '') : 'live try-on: picture ' + secs(tPic - t0) + ' s after your click (Clothsy ' + res.latency.toFixed(1) + ' s' + (res.repair && res.repair.latency ? ' + ' + res.repair.latency.toFixed(1) + ' s retry' : '') + (res.wait_s >= 0.1 ? ', waiting in the queue ' + res.wait_s.toFixed(1) + ' s' : '') + ')';
+    const made = inCat ? 'saved try-on, made earlier with Clothsy' : res.live ? 'live try-on, made earlier for this same request (Clothsy ' + (+res.latency || 0).toFixed(1) + ' s' + (res.total_s ? ', ready ' + res.total_s.toFixed(1) + ' s after it started' : '') + '); shown again, no new credit used' : res.saved ? 'try-on made earlier today with Clothsy' + (res.latency ? ' (' + res.latency.toFixed(1) + ' s)' : '') : 'live try-on: picture ' + secs(tPic - t0) + ' s after your click (Clothsy ' + res.latency.toFixed(1) + ' s' + (res.repair && res.repair.latency ? ' + ' + res.repair.latency.toFixed(1) + ' s retry' : '') + (res.wait_s >= 0.1 ? ', waiting in the queue ' + res.wait_s.toFixed(1) + ' s' : '') + ')';
     tot.innerHTML = '<span>' + made + '</span><span>' + (saved ? 'read-out saved with it' : rd.cached ? (res.saved ? 'read earlier (same picture)' : 'read-out reused: Clothsy sent back a picture it had made before') : 'read in ' + secs(performance.now() - t1) + ' s') + '</span>';
-    const lines = [...readLines(rd, g, { mc, cmp }), keptLine(cmp, false, isBottom(g, rd)), ...(res.repair ? [fixLine(res)] : [])];
+    const lines = [...firstIfDifferent([...readLines(rd, g, { mc, cmp }), keptLine(cmp, false, isBottom(g, rd))], cmp, isBottom(g, rd)), ...(res.repair ? [fixLine(res)] : [])];
     await printLines(slip, lines); if (my !== nav) return; setHow(slip, mc);
     if (res.repair && res.first && res.first.url) showFirst(pic, res, g);
     if (cmp) tot.insertAdjacentHTML('beforeend', '<span>' + (cmp.saved || sc ? 'shop-photo check saved with it' : res.verified ? ((res.check_s || 0) < 0.1 ? 'check reused (same picture as an earlier try-on)' : 'checked against the shop photo in ' + res.check_s.toFixed(1) + ' s') : cmp.cached ? 'compared earlier (same pictures)' : 'compared live in ' + secs(tc - t1) + ' s') + '</span>');
     if (mc && mc.tryon) tot.insertAdjacentHTML('beforeend', '<span>colour measured in this browser (CIELAB, CIEDE2000)</span>');
     if (!res.saved) tot.insertAdjacentHTML('beforeend', '<span>read-out ready ' + secs(performance.now() - t0) + ' s after your click</span>');
-    const text = readText(rd, g, { mc, cmp, shape: true, extra: [fixText(res), res.saved ? 'This is a saved try-on.' : ''].filter(Boolean).join(' ') }); wireSpeak(view, text); sayBox.textContent = text;
+    const text = readText(rd, g, { mc, cmp, shape: true, extra: [fixText(res), res.saved && !res.live ? 'This is a saved try-on.' : ''].filter(Boolean).join(' ') }); wireSpeak(view, text); sayBox.textContent = text;
     DONE.set(key, { res, lines, mc, total: tot.innerHTML, text });
   } catch (e) { if (my !== nav) return; await printLines(slip, [lineHTML('colour', 'Colour', 'flag', esc(e.message), '', 'flag')]); }
 }
@@ -362,7 +368,7 @@ async function tryon(g, p, my, onState) {
   const body = p ? { garment: g.id, model: p.id } : { garment: g.id, photo: myPhoto.url, consent: true }; if (byoKey) body.apiKey = byoKey;
   const r = await fetch('/api/tryon', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
   const j = await r.json().catch(() => ({}));
-  if (r.status === 200 && j.status === 'success') return { url: j.url, saved: !!j.saved, latency: j.latency || 0, photo: j.photo, verified: !!j.check, check: j.check || null };
+  if (r.status === 200 && j.status === 'success') return { url: j.url, saved: !!j.saved, live: j.made === 'live', latency: j.latency || 0, total_s: j.total_s || 0, wait_s: j.wait_s, photo: j.photo, verified: !!j.check, check: j.check || null };
   if (r.status !== 202) throw new Error(j.reason === 'visitor_limit' ? VISITOR_MSG : j.error || 'The try-on service did not answer. Try again in a minute.');
   for (;;) {
     await sleep(1500); if (my !== nav) throw new Error('cancelled');
@@ -399,7 +405,7 @@ async function readAny() {
     note.hidden = false; note.className = 'note'; note.textContent = 'Looking for a person…';
     try { const li = await loadImg(url); if (isBlankImg(li)) { url = null; okPerson = false; note.hidden = true; picked.hidden = true; upd(); return fail('I can\'t see anything in this photo: it looks blank or like noise. Try a photo of someone wearing the outfit.'); } bw = isGreyImg(li); const m = await Promise.race([models(), new Promise(ok => setTimeout(() => ok(null), 2500))]); if (!m) { okPerson = true; cropped = false; note.textContent = 'Ready. (The person check is still loading, so I\'ll read the photo as it is.)'; if (bw) note.textContent += ' The photo is black and white or tinted, so I can\'t say the colour.'; upd(); return; } const c = m.checkPersonPhoto(li);
       okPerson = true; const none = !c.ok && c.code === 'NO_PERSON'; cropped = none ? 'none' : !c.issues ? false : c.issues.some(x => /sitting/.test(x)) ? 'seated' : c.issues.some(x => /feet/.test(x));
-      note.textContent = none ? 'I could not find a person wearing this, so I can only say the colour and sleeves, and may get them wrong. You can still try.' : c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? cap(cropWhy(cropped)) + ', so the length will be a guess.' : 'A person in full view. Ready.'; if (bw) note.textContent += ' The photo is black and white or tinted, so I can\'t say the colour.'; note.classList.toggle('bad', none);
+      note.textContent = none ? 'The pose check could not find a person, so the length will be the AI\'s alone, not measured. You can still try.' : c.code === 'MANY' ? 'More than one person: I\'ll read the main one.' : cropped ? cap(cropWhy(cropped)) + ', so the length will be a guess.' : c.partial ? 'A person, found on a closer look. Ready.' : 'A person in full view. Ready.'; if (bw) note.textContent += ' The photo is black and white or tinted, so I can\'t say the colour.'; note.classList.toggle('bad', none);
     } catch { okPerson = true; note.hidden = true; }
     upd();
   };
@@ -415,7 +421,7 @@ async function readAny() {
       if ((!rd.colour && !rd.hem && !rd.sleeve) || /no (garment|clothing)|not visible|^none$/i.test(rd.garment || '')) { out.innerHTML = ''; fail('I couldn\'t find any clothing in this photo. Try a photo of someone wearing the outfit.'); speak('I couldn\'t find any clothing in this photo.'); }
       else { const gl = parseListing(qs('#listing', view).value); if (nameOf(rd, gl)) qs('h2', slip).textContent = cap(nameOf(rd, gl)); const mc = prodUrl && !bw ? await measureSoon({ shop: prodUrl }) : null; if (mine !== nav) return;
         await printLines(slip, [...readLines(rd, gl, { cropped, mc, cmp: cmpP ? 'wait' : undefined, mine: true }), ...(cmpP ? [lineHTML('kept', 'Vs product photo, shape', 'wait', 'The AI is comparing it with the product photo…', '', 'wait')] : [])]); if (mine !== nav) return; if (isBottom(gl, rd)) { const sl = qs('[data-k="sleeve"]', slip); if (sl) sl.remove(); }
-        let cmp = cmpP ? await cmpP : null; if (cmp && bw && cmp.changed) cmp = { ...cmp, changed: cmp.changed.filter(x => x.field !== 'colour') }; if (mine !== nav) return; if (cmpP) await printLines(slip, [bw ? lineHTML('same', 'Colour vs product photo', 'unsure', 'Not compared', 'the photo is black and white or tinted', 'flag') : sameLine(mc, cmp, true) || lineHTML('same', 'Colour vs product photo', 'unsure', 'Not compared', '', 'flag'), keptLine(cmp, true, isBottom(gl, rd))]); if (mc) setHow(slip, mc, true);
+        let cmp = cmpP ? await cmpP : null; if (cmp && bw && cmp.changed) cmp = { ...cmp, changed: cmp.changed.filter(x => x.field !== 'colour') }; if (mine !== nav) return; if (cmpP) await printLines(slip, [bw ? lineHTML('same', 'Colour vs product photo', 'unsure', 'Not compared', 'the photo is black and white or tinted', 'flag') : sameLine(mc, cmp, true) || lineHTML('same', 'Colour vs product photo', 'unsure', 'Not compared', '', 'flag'), keptLine(cmp, true, isBottom(gl, rd))]); { const kl = qs('[data-k="kept"].flag', slip); if (kl) qs('.lines', slip).prepend(kl); } if (mc) setHow(slip, mc, true);
         qs('.total', slip).innerHTML = '<span>' + took + '</span><span>' + (gl ? 'checked against your listing' : 'no listing to check against') + '</span>' + (cmp ? '<span>' + (cmp.cached ? 'compared earlier (same photos)' : 'compared with the product photo in ' + secs(tc - t1) + ' s') + '</span>' : ''); const text = readText(rd, gl, { cropped, mc, cmp, mine: true, shape: !!cmpP }); wireSpeak(out, text); sayBox.textContent = text; done = true;
         slip.insertAdjacentHTML('beforeend', '<div class="next"><button class="btn ghost" type="button" id="again">Read another photo</button></div>'); qs('#again', slip).onclick = () => { inp.value = ''; qs('#listing', view).value = ''; pinp.value = ''; prodUrl = null; prodp.hidden = true; qs('.fl2', view).textContent = 'Add the product photo'; bw = false; out.innerHTML = ''; sayBox.textContent = ''; consent.checked = false; err.hidden = true; picked.hidden = true; note.hidden = true; url = null; okPerson = false; done = false; qs('.fl', view).textContent = 'Choose or take a photo'; upd(); window.scrollTo(0, 0); inp.click(); };
         qs('h2', slip).focus({ preventScroll: true }); } }

@@ -47,6 +47,12 @@ ok(P('Navy maxi skirt with red waistband').type === 'skirt' && L.isBottom(P('Nav
 ok(L.isBottom(G.g20) && L.isBottom(G.g19) && !L.isBottom(G.g12) && !L.isBottom(G.g28), 'catalogue skirts are bottoms, dresses and blouses are not');
 ok(L.isBottom(null, { garment: 'wide-leg trousers' }) && !L.isBottom(null, { garment: 'wrap dress' }), 'with no listing, the AI garment word decides');
 
+// every listed colour is kept in the parse and the paraphrase: ground colour first, then each print colour
+ok(P('Yellow blouse with green and blue stripes').colour_name === 'yellow with green and blue stripes', 'parseListing keeps every stripe colour: ' + P('Yellow blouse with green and blue stripes').colour_name);
+ok(G.g27.colour_name === 'yellow with green and blue stripes', 'catalogue g27 listing keeps the blue stripe');
+c = L.colourVsListing({ colour: 'yellow', say: 'yellow with green and blue stripes', print: 'green and blue stripes' }, P('Yellow blouse with green and blue stripes')); ok(c && c.agree && /green and blue stripes/.test(c.listing), 'yellow striped read vs the striped listing: match, listing said whole');
+ok(/The listing says yellow with green and blue stripes\./.test(L.readAloud({ colour: 'yellow', say: 'yellow with green stripes', print: 'green stripes', hem: 'at your hips', sleeve: 'long sleeves that reach your wrist', garment: 'blouse' }, P('Yellow blouse with green and blue stripes'), {})), 'the blue stripe is said aloud from the listing');
+
 // 4. the spoken read-out
 const g12 = G.g12, r12 = READS.p07_g12, cmp12 = { changed: [{ field: 'sleeves', shop: 'sleeveless', tryon: 'short cap sleeves' }] };
 let s = L.readAloud(r12, g12, { name: L.nameOf(r12, g12), measured: { ok: true, same: true }, cmp: cmp12 });
@@ -66,5 +72,9 @@ ok(/Colour: solid green, but the listing says pink print\./.test(s) && !/plain/.
 s = L.readAloud({ colour: 'teal', say: 'solid teal', print: '', hem: 'at mid-calf', sleeve: 'sleeveless', garment: 'wrap dress' }, P('Navy midi dress'), { name: 'wrap dress' });
 ok(/Colour: solid teal, but the listing says navy\./.test(s) && !/matching/.test(s), 'teal vs "Navy midi dress": the clash said aloud');
 ok(L.lightnessWord([16.1, 4.5, -7.2]) === 'very dark' && L.lightnessWord([27, 2, -4.3]) === '' && L.lightnessWord([90.5, 0.9, 10.3]) === 'very light' && L.lightnessWord([53, 58, 24]) === '', 'very dark / very light from CIELAB L and chroma');
+
+// a different garment is the loudest warning: said first, not buried in the not-checked caveat
+s = L.readAloud(r12, g12, { name: L.nameOf(r12, g12), measured: { ok: true, same: true }, cmp: { changed: [{ field: 'type', shop: 'dress', tryon: 'jumpsuit' }] } });
+ok(/^Warning: the AI's comparison says this may be a different garment from the shop photo\./.test(s) && !/shape notes are not checked/.test(s), 'different garment: warning said first: ' + s);
 
 console.log(fail ? fail + ' of ' + n + ' FAILED' : 'all ' + n + ' passed'); process.exit(fail ? 1 : 0);
