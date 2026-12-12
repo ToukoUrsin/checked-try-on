@@ -5,6 +5,12 @@ import http from 'node:http'; import fs from 'node:fs'; import path from 'node:p
 const PORT = +process.env.PORT || 8080; const ROOT = path.resolve('public');
 const KEY = process.env.CLOTHSY_API_KEY || ''; const API = 'https://api.clothsyai.fabricvton.com/api/v1';
 const FLOOR = +(process.env.CREDIT_FLOOR || 5);          // never spend below this many credits
+// before judging, keep the try-on allowance for the judges: live try-ons open on the submission deadline
+const JUDGING_FROM = Date.parse(process.env.JUDGING_FROM || '2026-12-31T22:00:00Z');
+const floor = () => Date.now() < JUDGING_FROM ? +(process.env.CREDIT_FLOOR_PRE || 24) : FLOOR;
+const JUDGING_TO = Date.parse(process.env.JUDGING_TO || '2027-01-09T00:00:00Z');
+// spread what is left over the judging days so a judge late in the week still gets a live try-on
+const dayCap = () => { const daysLeft = Math.max(1, Math.ceil((JUDGING_TO - Date.now()) / 864e5)); const spare = credits == null ? DAY_CAP : Math.max(0, credits - FLOOR); return Math.min(DAY_CAP, Math.max(3, Math.ceil(spare / daysLeft))); };
 const PER_IP_DAY = +(process.env.PER_IP_DAY || 4);       // live try-ons per visitor per day
 const DAY_CAP = +(process.env.DAY_CAP || 25);            // live try-ons per day in total
 const RELAY = 'https://hk-llm-relay.fly.dev/v1/chat/completions'; const RELAY_TOKEN = process.env.RELAY_TOKEN || '';
@@ -66,7 +72,7 @@ async function compareOut(prod, tryon) {
   const out = { changed, kept, other, looks: looks.length, ms: Date.now() - t0 };
   cmpCache.set(h, out); if (cmpCache.size > 300) cmpCache.delete(cmpCache.keys().next().value); return out;
 }
-function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < DAY_CAP && (ipCount.get(ip) || 0) < PER_IP_DAY; }
+function allowed(ip) { if (dayCount.d !== day()) return true; return dayCount.n < dayCap() && (ipCount.get(ip) || 0) < PER_IP_DAY; }
 async function pump() {
   if (busy || !queue.length) return; busy = true; const job = queue.shift();
   try {
@@ -99,7 +105,7 @@ http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x'); const p = url.pathname;
     if (req.method === 'OPTIONS' && (p === '/api/read' || p === '/api/compare')) { res.writeHead(204, { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' }); return res.end(); }
-    if (p === '/api/status') { const c = await getCredits(); return send(res, 200, { live: !!KEY && c != null && c > FLOOR && allowed(ipOf(req)), queue: queue.length + (busy ? 1 : 0) }); }
+    if (p === '/api/status') { const c = await getCredits(); return send(res, 200, { live: !!KEY && c != null && c > floor() && allowed(ipOf(req)), queue: queue.length + (busy ? 1 : 0) }); }
     if (p === '/api/tryon' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); const g = G[j.garment]; if (!g) return send(res, 400, { error: 'Unknown garment.' });
       let person, cacheAs = null;
@@ -121,7 +127,7 @@ http.createServer(async (req, res) => {
         byoBump(ip); const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, key: uk, garment: fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))), garmentId: g.id, title: g.title, cacheAs };
         jobs.set(id, job); queue.push(job); pump(); return send(res, 202, { job: id, position: queue.length }); }
       const c = await getCredits();
-      if (!KEY || c == null || c <= FLOOR) return send(res, 503, { error: 'Live try-ons are paused: the demo has used its try-on allowance. Saved results still work.', live: false });
+      if (!KEY || c == null || c <= floor()) return send(res, 503, { error: 'Live try-ons are paused: the demo has used its try-on allowance. Saved results still work.', live: false });
       if (!allowed(ip)) return send(res, 429, { error: 'This demo allows ' + PER_IP_DAY + ' live try-ons per visitor per day. Saved results still work.', live: false });
       bump(ip);
       const id = crypto.randomUUID(); const job = { id, created: Date.now(), status: 'queued', person, garment: fs.readFileSync(path.join(ROOT, 'catalogue', g.file || ('garments/' + g.id + '.jpg'))), garmentId: g.id, title: g.title, cacheAs };
