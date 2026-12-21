@@ -73,7 +73,7 @@ The button reads the try-on aloud and says what it changed from the product phot
 - The read-out is a model's reading of a picture, not a tape measure: 1 in 5 facts was wrong in the test.
 - Lengths are guesses when the feet are out of the picture; the app says so.
 - The shop-photo check does not judge length, and was tested on 20 try-ons with AI labellers, not people.
-- Live try-ons are paused: the demo's free Clothsy credits are used up. The 5 saved try-ons (made with Clothsy, read by the same read-out) and "Read me any photo" still work.
+- Live try-ons run on the hackathon's Clothsy key from the end of the submission period through judging (1-8 Jan), a few each day; before that they are paused. The 5 saved try-ons (made with Clothsy, read by the same read-out) and "Read me any photo" always work.
 - Anyone with a Clothsy API key can run live try-ons on their own credits: open a garment and use "Have a Clothsy API key?". The key stays in the page's memory, goes to the server only with that visitor's try-ons, and is never stored or logged.
 
 ## Run it

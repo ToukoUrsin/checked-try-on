@@ -13,7 +13,7 @@ How it uses the Clothsy API
 
 Test it yourself: "Read me any photo" checks any try-on live. For shops: a two-line button for a product page that reads the try-on and checks it (demo: /demo-shop.html).
 
-Clothsy team: our free credits ran out, so live try-ons are paused; the 5 saved ones are labelled. Paste your own Clothsy key to run live ones (kept in page memory).
+Judges: live try-ons run on the hackathon's Clothsy key during judging (1-8 Jan), a few each day; the 5 saved ones are labelled and always work. You can also paste your own Clothsy key (kept in page memory only).
 
 Real vs made: try-ons are real Clothsy output. The 79% test uses Fashionpedia val2020 human labels (CC BY 4.0). The 20-try-on labels come from AI agents, not people. Scripts, labels and numbers are in the repo. Model photos are AI-generated and labelled. Music made for the video.
 
