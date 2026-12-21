@@ -53,7 +53,9 @@ S = {'what': 'eval6: real Clothsy try-ons scored against the Smithsonian NMAAHC 
         'ci95_diff_pp': boot(rows, lambda r: (r['tryon_match'], r['shop_match'])),
         'both_match': sum(r['tryon_match'] and r['shop_match'] for r in rows), 'tryon_only': sum(r['tryon_match'] and not r['shop_match'] for r in rows),
         'shop_only': sum(r['shop_match'] and not r['tryon_match'] for r in rows), 'neither': sum(not r['tryon_match'] and not r['shop_match'] for r in rows),
-        'lenient': {'tryon': share(rows, 'tryon_match_lenient'), 'shop': share(rows, 'shop_match_lenient')}},
+        'lenient': {'tryon': share(rows, 'tryon_match_lenient'), 'shop': share(rows, 'shop_match_lenient')},
+        # descriptive, not pre-registered: the pairs where both sides gave a colour
+        'both_measured': {'n': sum(not r['tryon_refused'] and not r['shop_refused'] for r in rows), 'tryon': sum(r['tryon_match'] for r in rows if not r['tryon_refused'] and not r['shop_refused']), 'shop': sum(r['shop_match'] for r in rows if not r['tryon_refused'] and not r['shop_refused'])}},
      'b_heard': {}}
 for arm in ('app_served', 'app_fresh'):
     S['b_heard'][arm + '_vs_plain'] = {'app': share(rows, arm + '_match'), 'plain': share(rows, 'plain_match'),

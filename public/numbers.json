@@ -184,5 +184,79 @@
    ]
   }
  },
- "home_vizwiz": "1,583 of the questions blind people sent to sighted helpers with a photo were about clothes; 1,026 asked the colour (VizWiz). On 343 of those real questions, not the 332 its prompt was revised against, this named a wrong colour 32 times; the same AI asked plainly, 55."
+ "home_vizwiz": "1,583 of the questions blind people sent to sighted helpers with a photo were about clothes; 1,026 asked the colour (VizWiz). On 343 of those real questions, not the 332 its prompt was revised against, this named a wrong colour 32 times; the same AI asked plainly, 55.",
+ "eval6": {
+  "source": "Smithsonian NMAAHC catalogue Descriptions (Open Access, CC0)",
+  "n_tryons": 43,
+  "n_garments": 32,
+  "left_out": 3,
+  "model": "gpt-6-luna",
+  "measured_tryon": {
+   "k": 30,
+   "n": 43,
+   "pct": 69.8,
+   "wilson95": [
+    54.9,
+    81.4
+   ]
+  },
+  "measured_shop": {
+   "k": 25,
+   "n": 43,
+   "pct": 58.1,
+   "wilson95": [
+    43.3,
+    71.6
+   ]
+  },
+  "shop_refused": 10,
+  "tryon_refused": 2,
+  "diff_tryon_minus_shop_pp": 11.6,
+  "ci95_diff_pp": [
+   2.4,
+   22.5
+  ],
+  "shop_in_tryon_out": 0,
+  "both_measured": {
+   "n": 32,
+   "tryon": 27,
+   "shop": 25
+  },
+  "app": {
+   "k": 37,
+   "n": 43,
+   "pct": 86.0,
+   "wilson95": [
+    72.7,
+    93.4
+   ]
+  },
+  "plain": {
+   "k": 38,
+   "n": 43,
+   "pct": 88.4,
+   "wilson95": [
+    75.5,
+    94.9
+   ]
+  },
+  "diff_app_minus_plain_pp": -2.3,
+  "ci95_app_minus_plain_pp": [
+   -7.7,
+   0.0
+  ],
+  "app_fresh": {
+   "k": 36,
+   "n": 43,
+   "pct": 83.7,
+   "wilson95": [
+    70.0,
+    91.9
+   ]
+  },
+  "ci95_app_fresh_minus_plain_pp": [
+   -12.5,
+   0.0
+  ]
+ }
 }

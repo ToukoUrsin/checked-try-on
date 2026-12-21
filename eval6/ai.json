@@ -1,0 +1,876 @@
+{
+ "4822d097ff1fef09a44867e8f07c161c5ecc58ccce95a6a5afcac70a23e5b3ed": {
+  "n": 1,
+  "tryon": "eval2/out/p01_g01_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"black\",\"print\":\"pink and white flowers\",\"say\":\"black with pink and white flowers\"}",
+   "json": {
+    "colour": "black",
+    "print": "pink and white flowers",
+    "say": "black with pink and white flowers"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:31:57Z"
+  },
+  "plain": {
+   "raw": "The garment is black with a small pink and light-colored floral print.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:31:58Z"
+  }
+ },
+ "9d9f7f6b4dcaa5333ce639018e70ef454194300d1d67e7e043e7507a437f09cf": {
+  "n": 2,
+  "tryon": "eval2/out/p01_g17_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"turquoise\",\"print\":null,\"say\":\"solid turquoise\"}",
+   "json": {
+    "colour": "turquoise",
+    "print": null,
+    "say": "solid turquoise"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:00Z"
+  },
+  "plain": {
+   "raw": "The garment is turquoise blue.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:02Z"
+  }
+ },
+ "8c7b3fc5628c82a9c8c98dd02389cbf4e7ee7c3414897c5e21b66685d2fdb08f": {
+  "n": 3,
+  "tryon": "eval2/out/p01_g26_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"peach floral brocade\",\"say\":\"cream with peach floral brocade\"}",
+   "json": {
+    "colour": "cream",
+    "print": "peach floral brocade",
+    "say": "cream with peach floral brocade"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:04Z"
+  },
+  "plain": {
+   "raw": "The garment is a light gold or champagne colour with a subtle floral pattern.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:06Z"
+  }
+ },
+ "0ba2ff1d1c6229e54de1b29f2ec3a32b2d64daff284384549368746b6121dc07": {
+  "n": 4,
+  "tryon": "eval2/out/p01_g34_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"turquoise\",\"print\":\"multicolored floral embroidery\",\"say\":\"turquoise with multicolored floral embroidery\"}",
+   "json": {
+    "colour": "turquoise",
+    "print": "multicolored floral embroidery",
+    "say": "turquoise with multicolored floral embroidery"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:08Z"
+  },
+  "plain": {
+   "raw": "The garment is turquoise blue.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:10Z"
+  }
+ },
+ "f8d02bd9eed695e2386c9e5b68b45d170a9f26154aef3bdd683684d2f6a826bb": {
+  "n": 5,
+  "tryon": "eval2/out/p02_g04_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"blue\",\"print\":\"pink and white geometric motifs\",\"say\":\"blue with pink and white geometric motifs\"}",
+   "json": {
+    "colour": "blue",
+    "print": "pink and white geometric motifs",
+    "say": "blue with pink and white geometric motifs"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:13Z"
+  },
+  "plain": {
+   "raw": "The garment is blue, with a small multicoloured pattern.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:14Z"
+  }
+ },
+ "4eada0be4a6a4205ac2aefbdb2255c900fc092c403f4ce0660aa7bb5310d9c07": {
+  "n": 6,
+  "tryon": "eval2/out/p02_g18_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"cream geometric texture\",\"say\":\"cream with geometric texture\"}",
+   "json": {
+    "colour": "cream",
+    "print": "cream geometric texture",
+    "say": "cream with geometric texture"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:16Z"
+  },
+  "plain": {
+   "raw": "The garment is a light cream or beige colour.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:18Z"
+  }
+ },
+ "a33df43418050a8dda6eab19f7416c4f85f2bbac28199acf3068c1dc453cc6d4": {
+  "n": 7,
+  "tryon": "eval2/out/p02_g27_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"yellow\",\"print\":\"green vertical stripes\",\"say\":\"yellow with green vertical stripes\"}",
+   "json": {
+    "colour": "yellow",
+    "print": "green vertical stripes",
+    "say": "yellow with green vertical stripes"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:20Z"
+  },
+  "plain": {
+   "raw": "The garment is bright yellow with dark green vertical stripes.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:22Z"
+  }
+ },
+ "5c6cb08be6edd0c63eb8e9e9dd7aebc8ea4795690d17f70daca810483e4fb4c8": {
+  "n": 8,
+  "tryon": "eval2/out/p02_g35_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"peach\",\"print\":\"gold floral motifs\",\"say\":\"peach with gold floral motifs\"}",
+   "json": {
+    "colour": "peach",
+    "print": "gold floral motifs",
+    "say": "peach with gold floral motifs"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:24Z"
+  },
+  "plain": {
+   "raw": "The jacket is a light peach colour with pale gold detailing.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:26Z"
+  }
+ },
+ "9d903b69fc3d15a33cfc3a16038b148edb93b28fa161c1f560ed5910646a2ed8": {
+  "n": 9,
+  "tryon": "eval2/out/p03_g08_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"coral\",\"print\":\"pale pink flowers\",\"say\":\"coral with pale pink flowers\"}",
+   "json": {
+    "colour": "coral",
+    "print": "pale pink flowers",
+    "say": "coral with pale pink flowers"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:28Z"
+  },
+  "plain": {
+   "raw": "The garment is bright pink with a pale floral pattern.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:30Z"
+  }
+ },
+ "938f97cddc8cb8794467b50cd9178bdf04d5395012eedbc503666d813247791e": {
+  "n": 10,
+  "tryon": "eval2/out/p03_g19_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"navy\",\"print\":null,\"say\":\"solid navy\"}",
+   "json": {
+    "colour": "navy",
+    "print": null,
+    "say": "solid navy"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:32Z"
+  },
+  "plain": {
+   "raw": "The skirt is dark blue, and the top is gray.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:34Z"
+  }
+ },
+ "f753b7fde0c93aebacbda6badda4319a762000c911391e58a14e6af80fc5cb6b": {
+  "n": 11,
+  "tryon": "eval2/out/p03_g28_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"black\",\"print\":null,\"say\":\"solid black\"}",
+   "json": {
+    "colour": "black",
+    "print": null,
+    "say": "solid black"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:36Z"
+  },
+  "plain": {
+   "raw": "The garment is black.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:38Z"
+  }
+ },
+ "70e9c77370b35c71fcb3286e3d23b99a3383af5b0149638ca148061619395931": {
+  "n": 12,
+  "tryon": "eval2/out/p03_g36_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"taupe\",\"print\":null,\"say\":\"solid taupe\"}",
+   "json": {
+    "colour": "taupe",
+    "print": null,
+    "say": "solid taupe"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:40Z"
+  },
+  "plain": {
+   "raw": "The blazer is a light taupe beige.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:42Z"
+  }
+ },
+ "f98978b12cb629a3fe9fdee04b27ab21261aac59a2b290acc5f9e0991e7311f1": {
+  "n": 13,
+  "tryon": "eval2/out/p04_g09_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"charcoal\",\"print\":\"null\",\"say\":\"solid charcoal\"}",
+   "json": {
+    "colour": "charcoal",
+    "print": "null",
+    "say": "solid charcoal"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:44Z"
+  },
+  "plain": {
+   "raw": "The garment is dark gray.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:46Z"
+  }
+ },
+ "dce771045ef1a83ca6d3bdafd776781cab0188781adbc6a90944325c2f56393f": {
+  "n": 14,
+  "tryon": "eval2/out/p04_g20_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"black\",\"print\":null,\"say\":\"solid black\"}",
+   "json": {
+    "colour": "black",
+    "print": null,
+    "say": "solid black"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:48Z"
+  },
+  "plain": {
+   "raw": "The garment is black.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:50Z"
+  }
+ },
+ "15a0d026bcdd10d69d27cad3347c831f985377ea8d428f50b444c11ba7fa309a": {
+  "n": 15,
+  "tryon": "eval2/out/p04_g29_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"white and black embroidery\",\"say\":\"cream with white and black embroidery\"}",
+   "json": {
+    "colour": "cream",
+    "print": "white and black embroidery",
+    "say": "cream with white and black embroidery"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:52Z"
+  },
+  "plain": {
+   "raw": "The garment is a light cream or ivory colour.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:54Z"
+  }
+ },
+ "86272e5c06eb6143ee5e399e6ee56f4348013e9b7f8a2350d1b0f5b05db11bdc": {
+  "n": 16,
+  "tryon": "eval2/out/p04_g37_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"taupe\",\"print\":null,\"say\":\"solid taupe\"}",
+   "json": {
+    "colour": "taupe",
+    "print": null,
+    "say": "solid taupe"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:32:56Z"
+  },
+  "plain": {
+   "raw": "The blazer is a light taupe beige.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:00Z"
+  }
+ },
+ "dbe5b4eb87671dd67ca50405e053a64c01c1897440c893bf8f59275d6a068545": {
+  "n": 17,
+  "tryon": "eval2/out/p05_g10_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"lilac\",\"print\":null,\"say\":\"solid lilac\"}",
+   "json": {
+    "colour": "lilac",
+    "print": null,
+    "say": "solid lilac"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:01Z"
+  },
+  "plain": {
+   "raw": "The garment is a muted lavender-purple.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:03Z"
+  }
+ },
+ "18dbf6d9fab8e1df0d5a2e602c51280e7a5e0bec540127d612651e524e54d94f": {
+  "n": 18,
+  "tryon": "eval2/out/p05_g22_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"mauve\",\"print\":\"mauve textured weave\",\"say\":\"mauve with a textured weave\"}",
+   "json": {
+    "colour": "mauve",
+    "print": "mauve textured weave",
+    "say": "mauve with a textured weave"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:05Z"
+  },
+  "plain": {
+   "raw": "The coat is a muted mauve, or dusty rose.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:07Z"
+  }
+ },
+ "bc6b47142ba56090712023af78dd7062eeb25fbe8e3058cf5bd66d829486ae7d": {
+  "n": 19,
+  "tryon": "eval2/out/p05_g30_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"blue\",\"print\":null,\"say\":\"solid blue\"}",
+   "json": {
+    "colour": "blue",
+    "print": null,
+    "say": "solid blue"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:09Z"
+  },
+  "plain": {
+   "raw": "The garment is light blue.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:11Z"
+  }
+ },
+ "e59bdefd0afc53619324c5061ef07dc1f9fd7247413793084cb2f09e5153d9fa": {
+  "n": 20,
+  "tryon": "eval2/out/p05_g38_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"charcoal\",\"print\":\"fine gray ribbing\",\"say\":\"charcoal with fine gray ribbing\"}",
+   "json": {
+    "colour": "charcoal",
+    "print": "fine gray ribbing",
+    "say": "charcoal with fine gray ribbing"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:13Z"
+  },
+  "plain": {
+   "raw": "The garment is dark gray.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:15Z"
+  }
+ },
+ "ae94b1613e6bf9675ac2a5742e857b735155f31728818a5394026dfdea426d4a": {
+  "n": 21,
+  "tryon": "eval2/out/p06_g11_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"red and orange flowers\",\"say\":\"cream with red and orange flowers\"}",
+   "json": {
+    "colour": "cream",
+    "print": "red and orange flowers",
+    "say": "cream with red and orange flowers"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:26Z"
+  },
+  "plain": {
+   "raw": "The garment is predominantly red and orange, with a floral pattern in cream and black.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:27Z"
+  }
+ },
+ "bdbe91f8372767389d5ff36388b1296f3f59c24ec7c6ef3a3c9b4588b119ec8d": {
+  "n": 22,
+  "tryon": "eval2/out/p06_g23_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"lilac\",\"print\":\"purple polka dots\",\"say\":\"lilac with purple polka dots\"}",
+   "json": {
+    "colour": "lilac",
+    "print": "purple polka dots",
+    "say": "lilac with purple polka dots"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:29Z"
+  },
+  "plain": {
+   "raw": "The shirt is light lavender with dark purple polka dots.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:31Z"
+  }
+ },
+ "3b31b59b3d98c980bbaf83a2da3ca63e67edb15813e55a71195bffed8373662b": {
+  "n": 23,
+  "tryon": "eval2/out/p06_g31_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"black\",\"print\":null,\"say\":\"solid black\"}",
+   "json": {
+    "colour": "black",
+    "print": null,
+    "say": "solid black"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:33Z"
+  },
+  "plain": {
+   "raw": "The jacket is black.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:35Z"
+  }
+ },
+ "214f8133dbaed29b2aee0806db681d8031789b0c548d623a5dffb86ecda45175": {
+  "n": 24,
+  "tryon": "eval2/out/p06_g39_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"tan\",\"print\":\"burgundy grid and diamonds\",\"say\":\"tan with a burgundy grid and diamonds\"}",
+   "json": {
+    "colour": "tan",
+    "print": "burgundy grid and diamonds",
+    "say": "tan with a burgundy grid and diamonds"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:37Z"
+  },
+  "plain": {
+   "raw": "The garment is reddish-brown with a dark red pattern.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:41Z"
+  }
+ },
+ "f4f6a48211cd6e4e32bbaf6245bb95d5714dbf148b2df82f4e4244654d073fb3": {
+  "n": 25,
+  "tryon": "eval2/out/p07_g12_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"navy\",\"print\":\"white and pink chevron stripes\",\"say\":\"navy with white and pink chevron stripes\"}",
+   "json": {
+    "colour": "navy",
+    "print": "white and pink chevron stripes",
+    "say": "navy with white and pink chevron stripes"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:42Z"
+  },
+  "plain": {
+   "raw": "The garment is dark navy blue with pink and white stripes.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:44Z"
+  }
+ },
+ "7659ae605cb5216587255d991e905febfde0601b93c6a4dbe7e2c58ce36f96ff": {
+  "n": 26,
+  "tryon": "eval2/out/p07_g24_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":null,\"say\":\"solid cream\"}",
+   "json": {
+    "colour": "cream",
+    "print": null,
+    "say": "solid cream"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:46Z"
+  },
+  "plain": {
+   "raw": "The garment is white.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:48Z"
+  }
+ },
+ "5d806843f85a79dba00e5115aa92e79f1bf919bd56cfd3979ecabad9d893ab8d": {
+  "n": 27,
+  "tryon": "eval2/out/p07_g32_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"red\",\"print\":null,\"say\":\"solid red\"}",
+   "json": {
+    "colour": "red",
+    "print": null,
+    "say": "solid red"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:50Z"
+  },
+  "plain": {
+   "raw": "The garment is bright red.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:52Z"
+  }
+ },
+ "7d42fb9155cfd4f50bb208c3d508a934432126f4fba64a468b148a6c1fb853d0": {
+  "n": 28,
+  "tryon": "eval2/out/p08_g16_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"black geometric motifs\",\"say\":\"cream with black geometric motifs\"}",
+   "json": {
+    "colour": "cream",
+    "print": "black geometric motifs",
+    "say": "cream with black geometric motifs"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:54Z"
+  },
+  "plain": {
+   "raw": "The garment is cream with a black geometric pattern.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:56Z"
+  }
+ },
+ "f2c34302dbc8343e0692a043ee3dc67a90fed4018da28f4f6dc35cce3f959d8b": {
+  "n": 29,
+  "tryon": "eval2/out/p08_g25_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"gray floral embroidery\",\"say\":\"cream with gray floral embroidery\"}",
+   "json": {
+    "colour": "cream",
+    "print": "gray floral embroidery",
+    "say": "cream with gray floral embroidery"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:33:58Z"
+  },
+  "plain": {
+   "raw": "The jacket is ivory white with light gray detailing.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:00Z"
+  }
+ },
+ "fdb0abf4c74fc4e3df5c62a934d88dec440590d0342a90e840c870bbae0e15d5": {
+  "n": 30,
+  "tryon": "eval2/out/p08_g33_A.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"gold floral embroidery\",\"say\":\"cream with gold floral embroidery\"}",
+   "json": {
+    "colour": "cream",
+    "print": "gold floral embroidery",
+    "say": "cream with gold floral embroidery"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:02Z"
+  },
+  "plain": {
+   "raw": "The garment is white, with light gold embroidery.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:06Z"
+  }
+ },
+ "7921e6bc39a068f4bb36e84edb2c007738a014738f649c495b9c0bf51b9c2969": {
+  "n": 31,
+  "tryon": "eval2/out/p02_g18_B2.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":null,\"say\":\"solid cream\"}",
+   "json": {
+    "colour": "cream",
+    "print": null,
+    "say": "solid cream"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:07Z"
+  },
+  "plain": {
+   "raw": "The skirt is a light cream colour.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:09Z"
+  }
+ },
+ "dafd6a9d397f0e477bc74b33e16f8c6839dccb96c81f2409fb34345d09f14604": {
+  "n": 32,
+  "tryon": "eval2/out/p02_g27_C.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"yellow\",\"print\":\"dark green vertical stripes\",\"say\":\"yellow with dark green vertical stripes\"}",
+   "json": {
+    "colour": "yellow",
+    "print": "dark green vertical stripes",
+    "say": "yellow with dark green vertical stripes"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:11Z"
+  },
+  "plain": {
+   "raw": "The garment is bright yellow with dark green vertical stripes.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:12Z"
+  }
+ },
+ "0b3dcd259dc083c8fddd5661147b0deef8d4378663585ae0571f27389bb2f693": {
+  "n": 33,
+  "tryon": "eval2/out/p04_g20_B2.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"black\",\"print\":null,\"say\":\"solid black\"}",
+   "json": {
+    "colour": "black",
+    "print": null,
+    "say": "solid black"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:15Z"
+  },
+  "plain": {
+   "raw": "The skirt is black, and the top is light gray.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:16Z"
+  }
+ },
+ "34499884ea8f409f4cd5edb24c55f61c365ef1719342e1b12fc3dc2f94bfb392": {
+  "n": 34,
+  "tryon": "eval2/out/p04_g37_B2.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"taupe\",\"print\":null,\"say\":\"solid taupe\"}",
+   "json": {
+    "colour": "taupe",
+    "print": null,
+    "say": "solid taupe"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:19Z"
+  },
+  "plain": {
+   "raw": "The blazer is a light taupe, and the top underneath is gray.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:20Z"
+  }
+ },
+ "a03cf9969556700a92465a601094c72a55648cc063047c300b82857b2cfbd34c": {
+  "n": 35,
+  "tryon": "eval2/out/p05_g22_C.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"mauve\",\"print\":\"mauve textured weave\",\"say\":\"mauve with a textured weave\"}",
+   "json": {
+    "colour": "mauve",
+    "print": "mauve textured weave",
+    "say": "mauve with a textured weave"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:23Z"
+  },
+  "plain": {
+   "raw": "The coat is a muted dusty mauve, a pinkish-purple shade.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:24Z"
+  }
+ },
+ "2570630c8f7145a8f174374b9fdbceb976d0dc7a0d9b4958b148a1114a2f7100": {
+  "n": 36,
+  "tryon": "eval2/out/p05_g38_B2.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"charcoal\",\"print\":null,\"say\":\"solid charcoal\"}",
+   "json": {
+    "colour": "charcoal",
+    "print": null,
+    "say": "solid charcoal"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:27Z"
+  },
+  "plain": {
+   "raw": "The garment is dark gray.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:29Z"
+  }
+ },
+ "1cf4022c122e0991cd5dfd4ce69e3714b3302d7108bc956366a0dfdf6451be60": {
+  "n": 37,
+  "tryon": "eval2/out/p07_g12_B2.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"navy\",\"print\":\"pink and white chevron stripes\",\"say\":\"navy with pink and white chevron stripes\"}",
+   "json": {
+    "colour": "navy",
+    "print": "pink and white chevron stripes",
+    "say": "navy with pink and white chevron stripes"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:32Z"
+  },
+  "plain": {
+   "raw": "The garment is primarily dark navy, with pink and white stripes.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:33Z"
+  }
+ },
+ "6936e0481549bdf71be0b9a38c5e017ba701d47f0fd91d7e317426ec6bc0ca24": {
+  "n": 38,
+  "tryon": "eval2/out/p07_g32_B2.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"red\",\"print\":null,\"say\":\"solid red\"}",
+   "json": {
+    "colour": "red",
+    "print": null,
+    "say": "solid red"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:36Z"
+  },
+  "plain": {
+   "raw": "The garment is bright red.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:37Z"
+  }
+ },
+ "00d006adadef4dde027328d31a417dd2e969d4b1deb5c083a8da28d14c777cb2": {
+  "n": 39,
+  "tryon": "public/catalogue/tryons/p02_g03.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"burgundy flowers\",\"say\":\"cream with burgundy flowers\"}",
+   "json": {
+    "colour": "cream",
+    "print": "burgundy flowers",
+    "say": "cream with burgundy flowers"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:39Z"
+  },
+  "plain": {
+   "raw": "The garment is cream with a burgundy floral pattern.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:42Z"
+  }
+ },
+ "9c9b8ff892c7d648e5e22ba4fca0f66d4c7477c6b0e7d3f5cacb1b6b8fdcafbf": {
+  "n": 40,
+  "tryon": "public/catalogue/tryons/p03_g05.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":\"cream textured floral pattern\",\"say\":\"cream with a textured floral pattern\"}",
+   "json": {
+    "colour": "cream",
+    "print": "cream textured floral pattern",
+    "say": "cream with a textured floral pattern"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:43Z"
+  },
+  "plain": {
+   "raw": "The garment is a light cream or ivory colour.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:45Z"
+  }
+ },
+ "8e98638d6ad6b6686812055fb95afe5bdc3e06533357c130dfe45a6813786bf6": {
+  "n": 41,
+  "tryon": "public/catalogue/tryons/p04_g14.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":null,\"say\":\"solid cream\"}",
+   "json": {
+    "colour": "cream",
+    "print": null,
+    "say": "solid cream"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:48Z"
+  },
+  "plain": {
+   "raw": "The garment is a light champagne beige.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:50Z"
+  }
+ },
+ "34b287efdc56292a16d92df16bd523961ab4794ae3da79fa62ec60f708d9e28f": {
+  "n": 42,
+  "tryon": "public/catalogue/tryons/p05_g21.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"charcoal\",\"print\":\"charcoal textured pattern\",\"say\":\"charcoal with a subtle textured pattern\"}",
+   "json": {
+    "colour": "charcoal",
+    "print": "charcoal textured pattern",
+    "say": "charcoal with a subtle textured pattern"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:52Z"
+  },
+  "plain": {
+   "raw": "The garment is dark charcoal gray.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:54Z"
+  }
+ },
+ "05ceb03079b009f8f1b78bd61ec64b682a727499ee3b570e88a5a9d0994c0559": {
+  "n": 43,
+  "tryon": "public/catalogue/tryons/p06_g13.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"burgundy\",\"print\":null,\"say\":\"solid burgundy\"}",
+   "json": {
+    "colour": "burgundy",
+    "print": null,
+    "say": "solid burgundy"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:56Z"
+  },
+  "plain": {
+   "raw": "The garment is a deep burgundy red.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:34:57Z"
+  }
+ },
+ "388c4b6905026a372d6261a91495fbaa4cd99a277838d971afe97ff8751aaf8f": {
+  "n": 50,
+  "tryon": "eval4/img/tryon_upgrade-spike_g14_alt.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":null,\"say\":\"solid cream\"}",
+   "json": {
+    "colour": "cream",
+    "print": null,
+    "say": "solid cream"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:35:00Z"
+  },
+  "plain": {
+   "raw": "The garment is a light champagne beige.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:35:01Z"
+  }
+ },
+ "08a508b41808dec5f3b50b7716aa42ac3da56bc04e6996fe45e7641ce802886a": {
+  "n": 51,
+  "tryon": "eval4/img/tryon_upgrade-spike_g13_alt.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"burgundy\",\"print\":null,\"say\":\"solid burgundy\"}",
+   "json": {
+    "colour": "burgundy",
+    "print": null,
+    "say": "solid burgundy"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:35:03Z"
+  },
+  "plain": {
+   "raw": "The garment is dark red.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:35:05Z"
+  }
+ },
+ "6bfda3bb7af130db167239c0093ca2c04ef96cb4ffb33052f238e5cc4a0c190d": {
+  "n": 52,
+  "tryon": "eval4/img/tryon_upgrade-spike_g05_alt.jpg",
+  "app_fresh": {
+   "raw": "{\"colour\":\"cream\",\"print\":null,\"say\":\"solid cream\"}",
+   "json": {
+    "colour": "cream",
+    "print": null,
+    "say": "solid cream"
+   },
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:35:08Z"
+  },
+  "plain": {
+   "raw": "The garment is a light cream colour.",
+   "model": "gpt-6-luna",
+   "at": "2026-12-21T07:35:09Z"
+  }
+ }
+}

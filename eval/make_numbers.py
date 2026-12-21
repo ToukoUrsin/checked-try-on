@@ -33,4 +33,10 @@ n['vizwiz'] = {'source': 'VizWiz VQA (Gurari et al., CVPR 2018), CC BY 4.0', 'qu
 z = n['vizwiz']
 n['home_vizwiz'] = (f"{z['clothing']:,} of the questions blind people sent to sighted helpers with a photo were about clothes; {z['clothing_colour']:,} asked the colour (VizWiz). "
   f"On {z['fresh']['n']} of those real questions, not the 332 its prompt was revised against, this named a wrong colour {z['fresh']['ours']['wrong_total']} times; the same AI asked plainly, {z['fresh']['plain']['wrong_total']}.")
+e6 = json.load(open('eval6/score.json')); a6 = e6['a_measured']; b6 = e6['b_heard']
+n['eval6'] = {'source': 'Smithsonian NMAAHC catalogue Descriptions (Open Access, CC0)', 'n_tryons': e6['n_tryons'], 'n_garments': e6['n_garments'], 'left_out': len(e6['left_out']), 'model': 'gpt-6-luna',
+  'measured_tryon': a6['tryon'], 'measured_shop': a6['shop'], 'shop_refused': a6['shop_refused'], 'tryon_refused': a6['tryon_refused'],
+  'diff_tryon_minus_shop_pp': a6['diff_tryon_minus_shop_pp'], 'ci95_diff_pp': a6['ci95_diff_pp'], 'shop_in_tryon_out': a6['shop_only'], 'both_measured': a6['both_measured'],
+  'app': b6['app_served_vs_plain']['app'], 'plain': b6['app_served_vs_plain']['plain'], 'diff_app_minus_plain_pp': b6['app_served_vs_plain']['diff_pp'], 'ci95_app_minus_plain_pp': b6['app_served_vs_plain']['ci95_diff_pp'],
+  'app_fresh': b6['app_fresh_vs_plain']['app'], 'ci95_app_fresh_minus_plain_pp': b6['app_fresh_vs_plain']['ci95_diff_pp']}
 json.dump(n, open('public/numbers.json', 'w'), indent=1); print(json.dumps(n, indent=1))

@@ -131,6 +131,32 @@ The wrong notes repeat on every look (a sleeveless garment read as cap sleeves, 
 
 An earlier version of this check scored 17 of 20 changes with 2 false alarms on 20 pairs, but those were the pairs its prompt was written on (`eval/kept/`); the tests above replace it.
 
+## Clothsy on its own output (eval6/)
+
+Labels the build did not make: for every Clothsy try-on we hold of a museum garment, the colour the Smithsonian's cataloguers wrote in the garment's own record (NMAAHC Open Access, the first sentence of the "Description", e.g. "A black silk twill mid length dress printed with pink and blue flowers"), mapped to 11 colour families by a fixed word rule and checked by hand on all 35 records: 32 labelled, 1 ambiguous (pink in one sentence, peach in the next) and 2 with no colour in the first sentence, left out. Cases: **43 try-ons of 32 garments** (eval4/inventory.json; no new try-ons). Protocol committed before scoring: `eval6/PROTOCOL.md`.
+
+| | in the museum's colour family | Wilson 95% CI |
+|---|---|---|
+| measured main colour of the garment in the try-on (no AI, `measure.js`) | **30 of 43** (69.8%) | 54.9 to 81.4 |
+| the same measurement on the museum's own photo | 25 of 43 (58.1%) | 43.3 to 71.6 |
+| colour the app says (`colour_prompt.json`) | **37 of 43** (86.0%) | 72.7 to 93.4 |
+| same AI asked plainly "What colour is this garment?" | 38 of 43 (88.4%) | 75.5 to 94.9 |
+
+- Clothsy's colour, measured: in no case did the museum photo measure inside the museum's colour family and the try-on outside it (0 of 25). The try-on did better than the museum photo (+11.6 points, paired bootstrap over garments, 95% CI [2.4, 22.5]) mostly because the measurement refused 10 museum photos where the garment fills too little of the frame; where both sides were measured, 27 and 25 of 32. So this test shows no colour drift by Clothsy; it does not prove there is none. Of the 13 misses, 5 are pairs where the museum photo also measured outside the family (peach, red, black and taupe garments), 2 are refusals, and 6 are pale garments (5 cream, 1 pale green) measured as pale yellowish pink, brownish pink, pinkish white or pale orange yellow, where the museum photo could not be measured.
+- What a shopper hears: the app's colour and the plain answer matched the museum about equally often, -2.3 points (95% CI [-7.7, 0.0]): **no difference shown**, and no claim that the app's colour word is better. They differ on one garment (g39, "a plaid red jacket" of red and tan wool: the app said "tan with burgundy", plainly "reddish-brown"). Both said pink for the museum's red qipao (g08), where the measurement said strong red. The app's answers here are the saved readings it serves for 32 catalogue try-ons (made with the colour prompt of 11 Dec) and fresh ones for the other 11; the current prompt run fresh on all 43 scored 36 of 43 (CI of the difference [-12.5, 0.0]).
+
+Limits: the museum's words describe the garment as catalogued, not the photo or the try-on (fading and lighting can differ); colour families are coarse (navy and sky blue are both blue; cream counts as white or brown); the people in most try-ons are AI-generated model photos; n is small and 11 try-ons repeat a garment. The DEMO_KEY allowed 9 records before HTTP 429; the other 26 came from the Smithsonian's public bulk copy of the same records (identical Descriptions on the 9 fetched both ways).
+
+Reproduce:
+
+```
+python3 eval6/fetch_si.py; python3 eval6/fetch_s3.py   # records -> eval6/si/ (cached)
+python3 eval6/labels.py                                 # rule -> eval6/labels_rule.json (hand check in eval6/labels.json)
+node eval4/measure5.mjs eval6/measured.json             # the frozen measurement
+OPENAI_API_KEY=... python3 eval6/run_ai.py              # both AI arms -> eval6/ai.json
+python3 eval6/score.py && python3 eval/make_numbers.py  # -> eval6/score.json, public/numbers.json ("eval6")
+```
+
 ## What we tried first and dropped
 
 Our first browser measurement (MediaPipe pose and a clothes segmenter) got sleeves right less often than the vision model, and correcting the try-on's colour was dropped with it. The colour measurement now in the app is a different method: it uses the person's own photo to find the garment, which only works because Clothsy leaves the rest of the picture alone. MediaPipe is still used for the photo check (is the whole body in the frame?).
