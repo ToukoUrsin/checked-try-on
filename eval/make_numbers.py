@@ -29,6 +29,6 @@ n['vizwiz'] = {'source': 'VizWiz VQA (Gurari et al., CVPR 2018), CC BY 4.0', 'qu
   'ours': vs['ours'], 'plain': vs['plain'], 'diff_wrong': vs['diff_wrong'], 'ci95_diff_wrong': vs['ci95_diff_wrong'],
   'diff_right_A_pp': vs['diff_right_A_pp'], 'ci95_diff_right_A_pp': vs['ci95_diff_right_A_pp'], 'coders_agree': v['coder_agreement']}
 z = n['vizwiz']
-n['home_vizwiz'] = (f"Blind people sent {z['clothing']:,} photos of clothing with a question to sighted helpers; {z['clothing_colour']:,} asked the colour (VizWiz). "
+n['home_vizwiz'] = (f"{z['clothing']:,} of the questions blind people sent to sighted helpers with a photo were about clothes; {z['clothing_colour']:,} asked the colour (VizWiz). "
   f"On {z['test_n']} of those real questions, this said a wrong or unsupported colour {z['ours']['wrong_total']} times; the same AI asked plainly, {z['plain']['wrong_total']}.")
 json.dump(n, open('public/numbers.json', 'w'), indent=1); print(json.dumps(n, indent=1))
