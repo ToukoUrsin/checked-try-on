@@ -51,19 +51,33 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .back{display:inline-flex;align-items:center;gap:6px;color:var(--ink-2);text-decoration:none;font-size:15px;margin:4px 0 14px;min-height:40px}
 .back:hover{color:var(--ink)}
 
-/* home */
-.home{display:grid;gap:clamp(20px,3vw,40px);grid-template-columns:minmax(0,1fr);align-items:start;padding-top:clamp(4px,2vw,24px)}
-.home h1{font-size:clamp(42px,6.2vw,84px);line-height:.98;letter-spacing:-.035em;font-weight:600;max-width:11ch}
-.home h1 .a{color:var(--accent);display:block}
-.lede{color:var(--ink-2);font-size:clamp(16px,1.4vw,18.5px);max-width:46ch;margin-top:14px}
-.home .row{margin-top:22px}
-.home .row.second{margin-top:12px}
-.proof{margin-top:26px;padding-top:16px;border-top:1px solid var(--rule);max-width:46ch;font-size:15px;color:var(--ink-2)}
+/* home: a real question from a blind person first, then the try-on */
+.home{display:grid;gap:clamp(28px,4vw,56px);grid-template-columns:minmax(0,1fr);align-items:start;padding-top:clamp(4px,2vw,24px)}
+.real{display:grid;gap:clamp(18px,3vw,44px);grid-template-columns:minmax(0,1fr);align-items:center}
+@media (min-width:620px){.real{grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}}
+@media (min-width:1000px){.real{grid-template-columns:minmax(0,420px) minmax(0,1fr)}}
+.vzpic{margin:0;background:var(--paper);border-radius:var(--r);box-shadow:var(--shadow);padding:10px}
+.vzpic img{width:100%;height:auto;border-radius:8px;background:var(--rule-2)}
+.vzpic figcaption{font-size:13px;color:var(--ink-2);padding:9px 4px 2px;line-height:1.4}
+@media (max-width:619px){.vzpic img{aspect-ratio:3/2;object-fit:cover;object-position:50% 60%}}
+.kick{font:500 13px/1.2 var(--mono);color:var(--ink-2);letter-spacing:.02em;text-transform:uppercase}
+.real h1{font-size:clamp(32px,4.6vw,60px);line-height:1.02;letter-spacing:-.03em;font-weight:600;margin-top:10px;max-width:16ch}
+.real .ans{font-size:clamp(17px,1.6vw,20px);margin-top:16px;max-width:40ch}
+.real .ans b{font-weight:600}
+.real .cnt{font:400 14px/1.4 var(--mono);color:var(--ink-2);margin-top:4px}
+.real .why{margin-top:10px;max-width:46ch;color:var(--ink-2);font-size:16px;line-height:1.45}
+.real .stat{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule);max-width:44ch;color:var(--ink-2);font-size:16px}
+.real .then{margin-top:8px;font-size:clamp(19px,1.9vw,24px);font-weight:600;letter-spacing:-.012em;color:var(--accent);max-width:30ch;line-height:1.25}
+.real .acts{margin-top:20px}
+@media (max-width:619px){.real .acts .btn{flex:1 1 100%}}
+.exhome{display:grid;gap:16px;border-top:1px solid var(--rule);padding-top:clamp(20px,3vw,32px)}
+.exhead h2{font-size:clamp(20px,2.2vw,26px);letter-spacing:-.02em;font-weight:600}
+.exhead p{color:var(--ink-2);margin-top:6px;max-width:58ch}
+.exhead .row{margin-top:12px}
+.proof{margin-top:26px;padding-top:16px;border-top:1px solid var(--rule);max-width:62ch;font-size:15px;color:var(--ink-2)}
+.exhome .proof{margin-top:6px}
 .proof b{font:500 15px var(--mono);color:var(--ink)}
-.home .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.proof.narrow{display:none}
-@media (max-width:619px){.home .pair{grid-template-columns:minmax(0,1fr)}.home{gap:22px}.proof.wide{display:none}.proof.narrow{display:block;margin-top:0}.home .row.second{flex-wrap:wrap;gap:8px}.home .row.second .btn{flex:1 1 40%;padding:0 12px;font-size:15px;white-space:nowrap}}
-@media (min-width:900px){.home{grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr)}.home .intro{position:sticky;top:24px;padding-top:24px}}
+@media (min-width:900px){.exhome .pair{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);max-width:980px}}
 
 /* the pair: try-on plate + slip */
 .pair{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);align-items:start}
@@ -194,3 +208,58 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .snip{max-width:760px;overflow-x:auto;background:#15171a;color:#f2f2f2;border-radius:10px;padding:14px 16px;font:13px/1.5 ui-monospace,Menlo,monospace;margin:10px 0 18px;white-space:pre}
 .sh + .sub{color:var(--ink-2);max-width:62ch;margin:0}
 .shoplist small{color:var(--ink-2)}
+.shoplist li{background:#fff;border-radius:12px}.shoplist a{background:none}
+.shoplist em{display:inline-flex;align-items:center;gap:6px}.shoplist em svg{flex:none;width:18px;height:18px}.shoplist em.m-flag{color:#8a5a00}.shoplist em.m-unsure{color:var(--ink-2)}
+.shoplist .notes{padding:0 12px 10px 12px;font-size:14px;color:var(--ink-2)}.shoplist .notes summary{cursor:pointer;padding:10px 0;color:var(--ink);list-style:none}.shoplist .notes summary::-webkit-details-marker{display:none}.shoplist .notes summary::before{content:"\25B8";display:inline-block;width:1.2em}.shoplist .notes[open] summary::before{content:"\25BE"}.shoplist .notes p{margin:4px 0;line-height:1.45}
+
+/* second try */
+.firsttry{display:flex;gap:12px;align-items:center;margin-top:10px}.firsttry img{width:72px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px;box-shadow:0 1px 4px rgb(22 22 22/.18)}.firsttry span{font:500 14px/1.3 var(--sans);color:var(--ink-2)}
+/* How it was measured: collapsed, numbers and masks only here */
+.how{margin-top:12px;border-top:1px dashed var(--rule);padding-top:10px;font-size:14px;color:var(--ink-2)}
+.how summary{cursor:pointer;font-weight:500;color:var(--ink);min-height:40px;display:flex;align-items:center}
+.how .howb ul{margin:6px 0 10px;padding-left:18px}.how .howb li{margin:4px 0;line-height:1.45}.how .howb b{font-weight:500;color:var(--ink)}
+.how .howb p{margin:8px 0 0;line-height:1.45}
+.how .masks{display:flex;flex-wrap:wrap;gap:12px}.how .masks figure{margin:0;width:120px}.how .masks img{display:block;width:120px;height:auto;border-radius:6px;box-shadow:inset 0 0 0 1px var(--rule)}
+.how .masks figcaption{font-size:12px;line-height:1.35;margin-top:4px}
+.tag.st{top:auto;bottom:10px;max-width:calc(100% - 20px);line-height:1.3}
+
+/* questions on a try-on's slip: the answer is said, the matching lines are highlighted */
+.qbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn.q{min-height:44px;padding:0 16px;font-size:15px}
+.btn.q.on{background:var(--ink);color:var(--paper)}
+.qa{margin-top:10px;font-size:15.5px;line-height:1.45;background:var(--ground);border-radius:10px;padding:10px 12px}
+.line.hl{background:#f4efe4;margin:0 -10px;padding-left:10px;padding-right:10px;border-radius:8px;box-shadow:inset 3px 0 0 var(--accent)}
+
+/* ask about your clothes */
+.askgrid{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media (min-width:900px){.askgrid{grid-template-columns:minmax(0,520px) minmax(0,1fr)}}
+.listing input[type=text]{min-height:48px;border:1px solid var(--rule);border-radius:12px;padding:0 14px;font:400 17px var(--sans);background:var(--paper);color:var(--ink);width:100%}
+.listing input[type=text]:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.slip.ask{display:grid;gap:6px}
+.slip.ask .k,.asked .k{font-size:13.5px;color:var(--ink-2);margin-top:10px;display:block}
+.slip.ask .k:first-child{margin-top:0}
+.slip.ask h3{font-size:clamp(20px,2.2vw,26px);line-height:1.2;letter-spacing:-.015em;font-weight:600}
+.slip.ask h3:focus{outline:none}
+.asked{display:flex;gap:14px;align-items:flex-start}.asked img{width:72px;height:72px;object-fit:cover;border-radius:10px;flex:none;background:var(--rule-2)}.asked p{font-size:17px;font-weight:500}
+.answer{display:grid;gap:4px;padding:14px 0 4px;border-top:1px dashed var(--rule);margin-top:10px}
+.mine .answer{border-top:0;padding-top:2px;margin-top:0}
+.answer .big{font-size:clamp(26px,3.4vw,38px);line-height:1.1;letter-spacing:-.02em;font-weight:600;display:flex;gap:10px;align-items:center}
+.answer.no .big{color:var(--flag)}
+.answer.wait .big{color:var(--ink-2);font-size:20px;font-weight:500}
+.answer dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:6px 0 0;font-size:17px}.answer dt{color:var(--ink-2)}.answer dd{margin:0;font-weight:500}
+.answer .how{font:400 12.5px/1.5 var(--mono);color:var(--ink-2);margin-top:6px}
+.vzsec{margin-top:12px}
+.vzlist{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr);max-width:980px}
+@media (min-width:760px){.vzlist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vzb{appearance:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%;height:100%;display:flex;gap:12px;align-items:center;background:var(--paper);border-radius:12px;padding:8px;box-shadow:0 1px 2px rgb(22 22 22/.06);min-height:88px;transition:box-shadow .25s var(--ease)}
+.vzb:hover{box-shadow:var(--shadow)}
+.vzb[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--ink)}
+.vzb img{width:64px;height:72px;object-fit:cover;border-radius:8px;flex:none;background:var(--rule-2)}
+.vzb span{display:grid;gap:4px;min-width:0}.vzb q{font-weight:500;font-size:15.5px;line-height:1.3}.vzb small{font:400 12.5px/1.4 var(--mono);color:var(--ink-2)}
+.vzout .pair{margin-top:18px;max-width:980px}
+.vzcase .plate .pic{max-height:62vh}.vzcase .plate .pic img{object-fit:cover}
+@media (max-width:619px){.vzcase .slip{order:-1}.vzcase .plate .pic{max-height:42vh}}
+.helpers{font:500 16px/1.4 var(--mono)}
+blockquote.plain{margin:0;font-size:16px;line-height:1.45;border-left:3px solid var(--rule);padding-left:12px}
+.credit{font-size:13px;color:var(--ink-2);margin-top:10px}
+.vzsec .proof{margin-top:20px}

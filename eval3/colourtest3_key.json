@@ -1,0 +1,212 @@
+{
+ "m0kamg": {
+  "id": "p02_g03",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ },
+ "m0sy8p": {
+  "id": "p05_g22",
+  "A": "measured",
+  "B": "old",
+  "C": "new"
+ },
+ "m3qlmy": {
+  "id": "p05_g38",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ },
+ "m471z3": {
+  "id": "p04_g37",
+  "A": "new",
+  "B": "measured",
+  "C": "old"
+ },
+ "m5oz4t": {
+  "id": "p04_g14",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "m5twwf": {
+  "id": "p01_g26",
+  "A": "old",
+  "B": "new",
+  "C": "measured"
+ },
+ "m6r0fm": {
+  "id": "p06_g11",
+  "A": "old",
+  "B": "new",
+  "C": "measured"
+ },
+ "m78tl1": {
+  "id": "p04_g29",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ },
+ "m7jkmt": {
+  "id": "p08_g16",
+  "A": "measured",
+  "B": "old",
+  "C": "new"
+ },
+ "m7t27o": {
+  "id": "p06_g23",
+  "A": "measured",
+  "B": "old",
+  "C": "new"
+ },
+ "maz9iv": {
+  "id": "p05_g10",
+  "A": "new",
+  "B": "measured",
+  "C": "old"
+ },
+ "mbrsb9": {
+  "id": "p03_g28",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ },
+ "mbvk8f": {
+  "id": "p07_g12",
+  "A": "new",
+  "B": "measured",
+  "C": "old"
+ },
+ "me3sdu": {
+  "id": "p05_g30",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "mfab0z": {
+  "id": "p07_g24",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "mfo6va": {
+  "id": "p02_g35",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ },
+ "mhlt3g": {
+  "id": "p07_g32",
+  "A": "old",
+  "B": "new",
+  "C": "measured"
+ },
+ "mhtjld": {
+  "id": "p01_g17",
+  "A": "old",
+  "B": "new",
+  "C": "measured"
+ },
+ "miihhf": {
+  "id": "p03_g05",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "mk4hpe": {
+  "id": "p06_g13",
+  "A": "measured",
+  "B": "old",
+  "C": "new"
+ },
+ "mk5j4x": {
+  "id": "p02_g18",
+  "A": "old",
+  "B": "new",
+  "C": "measured"
+ },
+ "mlzrej": {
+  "id": "p06_g39",
+  "A": "measured",
+  "B": "old",
+  "C": "new"
+ },
+ "mmz40e": {
+  "id": "p01_g34",
+  "A": "old",
+  "B": "new",
+  "C": "measured"
+ },
+ "movlmi": {
+  "id": "p02_g27",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "mqgmlj": {
+  "id": "p05_g21",
+  "A": "measured",
+  "B": "old",
+  "C": "new"
+ },
+ "mqprc1": {
+  "id": "p02_g04",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "mqvxaf": {
+  "id": "p04_g09",
+  "A": "new",
+  "B": "measured",
+  "C": "old"
+ },
+ "mr87e6": {
+  "id": "p08_g25",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ },
+ "mrbajp": {
+  "id": "p01_g01",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "ms4jlv": {
+  "id": "p08_g33",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "mvymrp": {
+  "id": "p06_g31",
+  "A": "new",
+  "B": "measured",
+  "C": "old"
+ },
+ "mx0jdb": {
+  "id": "p04_g20",
+  "A": "measured",
+  "B": "new",
+  "C": "old"
+ },
+ "mx241t": {
+  "id": "p03_g08",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ },
+ "mxbxm6": {
+  "id": "p03_g19",
+  "A": "new",
+  "B": "measured",
+  "C": "old"
+ },
+ "mz8n87": {
+  "id": "p03_g36",
+  "A": "old",
+  "B": "measured",
+  "C": "new"
+ }
+}

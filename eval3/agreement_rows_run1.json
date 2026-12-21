@@ -1,0 +1,5008 @@
+{
+ "thresholds": [
+  5,
+  8,
+  10,
+  12
+ ],
+ "angles": [
+  20,
+  40,
+  60
+ ],
+ "measure_params": {
+  "diffThreshold": 60,
+  "medianSize": 9,
+  "maxOutsideMedian": 12,
+  "maxAspectDiff": 0.03,
+  "minMaskShare": 0.03,
+  "maxMaskShare": 0.6,
+  "erode": 2,
+  "skinHueTol": 15,
+  "skinChromaTol": 15,
+  "skinMinPixels": 500,
+  "skinMaxDrop": 0.5,
+  "shopMaxSide": 400,
+  "bgDE": 12,
+  "minBorderFit": 0.8,
+  "minShopShare": 0.05,
+  "maxShopShare": 0.9,
+  "k": 4,
+  "mergeDE": 10,
+  "minColourShare": 0.04,
+  "dominantShare": 0.5,
+  "dominantRatio": 1.5,
+  "maxSamples": 60000,
+  "sameDE": 10
+ },
+ "rows": [
+  {
+   "case": "p04_g37",
+   "arm": "A",
+   "garment": "g37",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "light olive gray",
+     "lab": [
+      59.83,
+      0.9,
+      9.86
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "light olive gray",
+      "lab": [
+       59.83,
+       0.9,
+       9.86
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.4826,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": false,
+    "code": "no_dominant",
+    "reason": "No single main colour: light grayish yellowish brown 59%, brownish gray 41%.",
+    "main": null,
+    "colours": [
+     {
+      "name": "light grayish yellowish brown",
+      "lab": [
+       64.8,
+       3.57,
+       6.28
+      ],
+      "share": 0.5857
+     },
+     {
+      "name": "brownish gray",
+      "lab": [
+       38.27,
+       2.29,
+       3.39
+      ],
+      "share": 0.4143
+     }
+    ],
+    "maskShare": 0.0775,
+    "outsideMedian": 3,
+    "skinDropped": 0.0102,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 197,
+   "dE": null,
+   "refused": true,
+   "refusal": "tryon_no_dominant"
+  },
+  {
+   "case": "p04_g37",
+   "arm": "B2",
+   "garment": "g37",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "light olive gray",
+     "lab": [
+      59.83,
+      0.9,
+      9.86
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "light olive gray",
+      "lab": [
+       59.83,
+       0.9,
+       9.86
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.4826,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "light brownish gray",
+     "lab": [
+      62.89,
+      3.49,
+      6.05
+     ],
+     "share": 0.6698
+    },
+    "colours": [
+     {
+      "name": "light brownish gray",
+      "lab": [
+       62.89,
+       3.49,
+       6.05
+      ],
+      "share": 0.6698
+     },
+     {
+      "name": "brownish gray",
+      "lab": [
+       35.78,
+       2.13,
+       3
+      ],
+      "share": 0.3302
+     }
+    ],
+    "maskShare": 0.0776,
+    "outsideMedian": 3,
+    "skinDropped": 0.0101,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 106,
+   "dE": 5.55,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 3.4,
+     "refusal": null,
+     "name": "light grayish yellowish brown"
+    },
+    "40": {
+     "dE": null,
+     "refusal": "tryon_no_dominant",
+     "name": null
+    },
+    "60": {
+     "dE": 7.43,
+     "refusal": null,
+     "name": "grayish yellow green"
+    }
+   }
+  },
+  {
+   "case": "p03_g19",
+   "arm": "A",
+   "garment": "g19",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "deep purplish blue",
+     "lab": [
+      24.34,
+      11.64,
+      -24.15
+     ],
+     "share": 0.9779
+    },
+    "colours": [
+     {
+      "name": "deep purplish blue",
+      "lab": [
+       24.34,
+       11.64,
+       -24.15
+      ],
+      "share": 0.9779
+     }
+    ],
+    "maskShare": 0.439,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "deep purplish blue",
+     "lab": [
+      18.6,
+      14.39,
+      -25.53
+     ],
+     "share": 0.9446
+    },
+    "colours": [
+     {
+      "name": "deep purplish blue",
+      "lab": [
+       18.6,
+       14.39,
+       -25.53
+      ],
+      "share": 0.9446
+     }
+    ],
+    "maskShare": 0.1992,
+    "outsideMedian": 4,
+    "skinDropped": 0.0028,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 213,
+   "dE": 4.36,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 10.09,
+     "refusal": null,
+     "name": "very deep purple"
+    },
+    "40": {
+     "dE": 15.67,
+     "refusal": null,
+     "name": "very deep purplish red"
+    },
+    "60": {
+     "dE": 20.05,
+     "refusal": null,
+     "name": "very dark red"
+    }
+   }
+  },
+  {
+   "case": "p06_g31",
+   "arm": "A",
+   "garment": "g31",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      6.2,
+      0.85,
+      -0.12
+     ],
+     "share": 0.9653
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       6.2,
+       0.85,
+       -0.12
+      ],
+      "share": 0.9653
+     }
+    ],
+    "maskShare": 0.5995,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "purplish black",
+     "lab": [
+      9.45,
+      1.54,
+      -1.04
+     ],
+     "share": 0.9749
+    },
+    "colours": [
+     {
+      "name": "purplish black",
+      "lab": [
+       9.45,
+       1.54,
+       -1.04
+      ],
+      "share": 0.9749
+     }
+    ],
+    "maskShare": 0.1049,
+    "outsideMedian": 3,
+    "skinDropped": 0.0061,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 101,
+   "dE": 2.37,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 2.34,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "40": {
+     "dE": 2.46,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "60": {
+     "dE": 2.41,
+     "refusal": null,
+     "name": "black"
+    }
+   }
+  },
+  {
+   "case": "p02_g04",
+   "arm": "A",
+   "garment": "g04",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brilliant purplish blue",
+     "lab": [
+      53.61,
+      3.44,
+      -30.14
+     ],
+     "share": 0.9643
+    },
+    "colours": [
+     {
+      "name": "brilliant purplish blue",
+      "lab": [
+       53.61,
+       3.44,
+       -30.14
+      ],
+      "share": 0.9643
+     }
+    ],
+    "maskShare": 0.5869,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brilliant blue",
+     "lab": [
+      55.56,
+      3.9,
+      -38.32
+     ],
+     "share": 0.9611
+    },
+    "colours": [
+     {
+      "name": "brilliant blue",
+      "lab": [
+       55.56,
+       3.9,
+       -38.32
+      ],
+      "share": 0.9611
+     }
+    ],
+    "maskShare": 0.1328,
+    "outsideMedian": 3,
+    "skinDropped": 0.1212,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 147,
+   "dE": 3.95,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 8.48,
+     "refusal": null,
+     "name": "light purplish blue"
+    },
+    "40": {
+     "dE": 18.25,
+     "refusal": null,
+     "name": "light violet"
+    },
+    "60": {
+     "dE": 25.77,
+     "refusal": null,
+     "name": "light reddish purple"
+    }
+   }
+  },
+  {
+   "case": "p02_g18",
+   "arm": "C",
+   "garment": "g18",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": false,
+    "code": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "main": null,
+    "colours": [],
+    "maskShare": 0.0237,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale yellowish pink",
+     "lab": [
+      85.43,
+      3.7,
+      13.24
+     ],
+     "share": 0.96
+    },
+    "colours": [
+     {
+      "name": "pale yellowish pink",
+      "lab": [
+       85.43,
+       3.7,
+       13.24
+      ],
+      "share": 0.96
+     },
+     {
+      "name": "moderate brown",
+      "lab": [
+       39.74,
+       8.7,
+       17.04
+      ],
+      "share": 0.04
+     }
+    ],
+    "maskShare": 0.0894,
+    "outsideMedian": 3,
+    "skinDropped": 0.0788,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 110,
+   "dE": null,
+   "refused": true,
+   "refusal": "shop_shop_small"
+  },
+  {
+   "case": "p07_g12",
+   "arm": "C",
+   "garment": "g12",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark grayish blue",
+     "lab": [
+      27.89,
+      1.68,
+      -4.04
+     ],
+     "share": 0.8538
+    },
+    "colours": [
+     {
+      "name": "dark grayish blue",
+      "lab": [
+       27.89,
+       1.68,
+       -4.04
+      ],
+      "share": 0.8538
+     },
+     {
+      "name": "strong purplish pink",
+      "lab": [
+       65.49,
+       36.08,
+       -4.87
+      ],
+      "share": 0.107
+     }
+    ],
+    "maskShare": 0.4448,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "blackish purple",
+     "lab": [
+      15.98,
+      4.56,
+      -7.12
+     ],
+     "share": 0.6203
+    },
+    "colours": [
+     {
+      "name": "blackish purple",
+      "lab": [
+       15.98,
+       4.56,
+       -7.12
+      ],
+      "share": 0.6203
+     },
+     {
+      "name": "purplish white",
+      "lab": [
+       91.75,
+       3.56,
+       -1.37
+      ],
+      "share": 0.1529
+     },
+     {
+      "name": "purplish gray",
+      "lab": [
+       50.5,
+       2.94,
+       -5.97
+      ],
+      "share": 0.1334
+     },
+     {
+      "name": "strong purplish pink",
+      "lab": [
+       68.47,
+       45.78,
+       -5.77
+      ],
+      "share": 0.0935
+     }
+    ],
+    "maskShare": 0.1735,
+    "outsideMedian": 4,
+    "skinDropped": 0.0663,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 134,
+   "dE": 9.34,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 10.45,
+     "refusal": null,
+     "name": "blackish purple"
+    },
+    "40": {
+     "dE": 10.32,
+     "refusal": null,
+     "name": "blackish purple"
+    },
+    "60": {
+     "dE": 11.18,
+     "refusal": null,
+     "name": "blackish red"
+    }
+   }
+  },
+  {
+   "case": "p08_g16",
+   "arm": "A",
+   "garment": "g16",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "yellowish gray",
+     "lab": [
+      75.34,
+      -1.29,
+      14.59
+     ],
+     "share": 0.5913
+    },
+    "colours": [
+     {
+      "name": "yellowish gray",
+      "lab": [
+       75.34,
+       -1.29,
+       14.59
+      ],
+      "share": 0.5913
+     },
+     {
+      "name": "grayish olive",
+      "lab": [
+       38.68,
+       0.52,
+       12.81
+      ],
+      "share": 0.2515
+     },
+     {
+      "name": "olive black",
+      "lab": [
+       15.32,
+       1.14,
+       6
+      ],
+      "share": 0.1572
+     }
+    ],
+    "maskShare": 0.4549,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pinkish white",
+     "lab": [
+      86.14,
+      0.04,
+      4.91
+     ],
+     "share": 0.5384
+    },
+    "colours": [
+     {
+      "name": "pinkish white",
+      "lab": [
+       86.14,
+       0.04,
+       4.91
+      ],
+      "share": 0.5384
+     },
+     {
+      "name": "brownish black",
+      "lab": [
+       12.63,
+       1.74,
+       5.34
+      ],
+      "share": 0.2721
+     },
+     {
+      "name": "olive gray",
+      "lab": [
+       41.27,
+       1.24,
+       5.85
+      ],
+      "share": 0.1896
+     }
+    ],
+    "maskShare": 0.1583,
+    "outsideMedian": 3,
+    "skinDropped": 0.125,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 97,
+   "dE": 10.12,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": null,
+     "refusal": "tryon_no_dominant",
+     "name": null
+    },
+    "40": {
+     "dE": null,
+     "refusal": "tryon_no_dominant",
+     "name": null
+    },
+    "60": {
+     "dE": null,
+     "refusal": "tryon_no_dominant",
+     "name": null
+    }
+   }
+  },
+  {
+   "case": "p06_g23",
+   "arm": "A",
+   "garment": "g23",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "very pale violet",
+     "lab": [
+      71.79,
+      5.66,
+      -9.78
+     ],
+     "share": 0.8427
+    },
+    "colours": [
+     {
+      "name": "very pale violet",
+      "lab": [
+       71.79,
+       5.66,
+       -9.78
+      ],
+      "share": 0.8427
+     },
+     {
+      "name": "brilliant violet",
+      "lab": [
+       49.76,
+       15.86,
+       -27.5
+      ],
+      "share": 0.1
+     },
+     {
+      "name": "grayish purple",
+      "lab": [
+       44.88,
+       7.22,
+       -10.55
+      ],
+      "share": 0.0573
+     }
+    ],
+    "maskShare": 0.3728,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "very pale purple",
+     "lab": [
+      79.63,
+      9.21,
+      -7.42
+     ],
+     "share": 0.8265
+    },
+    "colours": [
+     {
+      "name": "very pale purple",
+      "lab": [
+       79.63,
+       9.21,
+       -7.42
+      ],
+      "share": 0.8265
+     },
+     {
+      "name": "grayish purple",
+      "lab": [
+       45.96,
+       12.5,
+       -13.99
+      ],
+      "share": 0.0997
+     },
+     {
+      "name": "purplish black",
+      "lab": [
+       8.7,
+       4.2,
+       -3.9
+      ],
+      "share": 0.0739
+     }
+    ],
+    "maskShare": 0.0775,
+    "outsideMedian": 3,
+    "skinDropped": 0.0094,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 115,
+   "dE": 7.23,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 9.37,
+     "refusal": null,
+     "name": "pale purplish pink"
+    },
+    "40": {
+     "dE": 11.32,
+     "refusal": null,
+     "name": "pale purplish pink"
+    },
+    "60": {
+     "dE": 13.16,
+     "refusal": null,
+     "name": "grayish pink"
+    }
+   }
+  },
+  {
+   "case": "p07_g32",
+   "arm": "B2",
+   "garment": "g32",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "vivid red",
+     "lab": [
+      41.69,
+      58.91,
+      29.71
+     ],
+     "share": 0.9894
+    },
+    "colours": [
+     {
+      "name": "vivid red",
+      "lab": [
+       41.69,
+       58.91,
+       29.71
+      ],
+      "share": 0.9894
+     }
+    ],
+    "maskShare": 0.5654,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      48.59,
+      67.69,
+      37.13
+     ],
+     "share": 0.9563
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       48.59,
+       67.69,
+       37.13
+      ],
+      "share": 0.9563
+     },
+     {
+      "name": "deep red",
+      "lab": [
+       27.2,
+       44.87,
+       24.9
+      ],
+      "share": 0.0437
+     }
+    ],
+    "maskShare": 0.1316,
+    "outsideMedian": 4,
+    "skinDropped": 0.0056,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 96,
+   "dE": 7.19,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 15.31,
+     "refusal": null,
+     "name": "vivid reddish orange"
+    },
+    "40": {
+     "dE": 24.95,
+     "refusal": null,
+     "name": "deep orange"
+    },
+    "60": {
+     "dE": 38.8,
+     "refusal": null,
+     "name": "light olive brown"
+    }
+   }
+  },
+  {
+   "case": "p02_g27",
+   "arm": "A",
+   "garment": "g27",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong greenish yellow",
+     "lab": [
+      77.45,
+      -12.43,
+      65.99
+     ],
+     "share": 0.7759
+    },
+    "colours": [
+     {
+      "name": "strong greenish yellow",
+      "lab": [
+       77.45,
+       -12.43,
+       65.99
+      ],
+      "share": 0.7759
+     },
+     {
+      "name": "dark grayish olive green",
+      "lab": [
+       22.55,
+       -2.78,
+       -0.67
+      ],
+      "share": 0.1139
+     },
+     {
+      "name": "deep yellow green",
+      "lab": [
+       46.35,
+       -13,
+       25.04
+      ],
+      "share": 0.1102
+     }
+    ],
+    "maskShare": 0.4108,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brilliant greenish yellow",
+     "lab": [
+      83.26,
+      -10.07,
+      63.16
+     ],
+     "share": 0.6253
+    },
+    "colours": [
+     {
+      "name": "brilliant greenish yellow",
+      "lab": [
+       83.26,
+       -10.07,
+       63.16
+      ],
+      "share": 0.6253
+     },
+     {
+      "name": "purplish black",
+      "lab": [
+       10.01,
+       1.55,
+       -1.87
+      ],
+      "share": 0.2326
+     },
+     {
+      "name": "strong olive green",
+      "lab": [
+       30.76,
+       -10.78,
+       30.88
+      ],
+      "share": 0.1421
+     }
+    ],
+    "maskShare": 0.0816,
+    "outsideMedian": 3,
+    "skinDropped": 0.0016,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 136,
+   "dE": 4.23,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 11.93,
+     "refusal": null,
+     "name": "brilliant yellow green"
+    },
+    "40": {
+     "dE": 21.19,
+     "refusal": null,
+     "name": "brilliant yellowish green"
+    },
+    "60": {
+     "dE": 28.66,
+     "refusal": null,
+     "name": "brilliant yellowish green"
+    }
+   }
+  },
+  {
+   "case": "p01_g26",
+   "arm": "A",
+   "garment": "g26",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brownish pink",
+     "lab": [
+      69.68,
+      3.75,
+      16.79
+     ],
+     "share": 0.9636
+    },
+    "colours": [
+     {
+      "name": "brownish pink",
+      "lab": [
+       69.68,
+       3.75,
+       16.79
+      ],
+      "share": 0.9636
+     }
+    ],
+    "maskShare": 0.5133,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "yellowish white",
+     "lab": [
+      88.44,
+      1.68,
+      15.07
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "yellowish white",
+      "lab": [
+       88.44,
+       1.68,
+       15.07
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.0711,
+    "outsideMedian": 3,
+    "skinDropped": 0.4988,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 91,
+   "dE": 13.35,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 11.07,
+     "refusal": null,
+     "name": "yellowish gray"
+    },
+    "40": {
+     "dE": 15.37,
+     "refusal": null,
+     "name": "pale yellow green"
+    },
+    "60": {
+     "dE": 19.78,
+     "refusal": null,
+     "name": "pale yellow green"
+    }
+   }
+  },
+  {
+   "case": "p04_g20",
+   "arm": "B2",
+   "garment": "g20",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      8.8,
+      0.6,
+      -1.33
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       8.8,
+       0.6,
+       -1.33
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.6255,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "purplish black",
+     "lab": [
+      7.82,
+      1.58,
+      -1.88
+     ],
+     "share": 0.8588
+    },
+    "colours": [
+     {
+      "name": "purplish black",
+      "lab": [
+       7.82,
+       1.58,
+       -1.88
+      ],
+      "share": 0.8588
+     },
+     {
+      "name": "light gray",
+      "lab": [
+       66.27,
+       -0.09,
+       0.07
+      ],
+      "share": 0.0941
+     },
+     {
+      "name": "brownish gray",
+      "lab": [
+       41.08,
+       3.44,
+       2.61
+      ],
+      "share": 0.0471
+     }
+    ],
+    "maskShare": 0.0875,
+    "outsideMedian": 4,
+    "skinDropped": 0.0446,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 119,
+   "dE": 1.56,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 2.25,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "40": {
+     "dE": 2.66,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "60": {
+     "dE": 2.89,
+     "refusal": null,
+     "name": "purplish black"
+    }
+   }
+  },
+  {
+   "case": "p06_g11",
+   "arm": "A",
+   "garment": "g11",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark reddish orange",
+     "lab": [
+      37.61,
+      36.84,
+      27.36
+     ],
+     "share": 0.6086
+    },
+    "colours": [
+     {
+      "name": "dark reddish orange",
+      "lab": [
+       37.61,
+       36.84,
+       27.36
+      ],
+      "share": 0.6086
+     },
+     {
+      "name": "light grayish brown",
+      "lab": [
+       59.72,
+       6.03,
+       11.84
+      ],
+      "share": 0.2144
+     },
+     {
+      "name": "dark grayish yellowish brown",
+      "lab": [
+       27.33,
+       5.9,
+       4.94
+      ],
+      "share": 0.177
+     }
+    ],
+    "maskShare": 0.5327,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "deep reddish orange",
+     "lab": [
+      44,
+      49.87,
+      35
+     ],
+     "share": 0.6883
+    },
+    "colours": [
+     {
+      "name": "deep reddish orange",
+      "lab": [
+       44,
+       49.87,
+       35
+      ],
+      "share": 0.6883
+     },
+     {
+      "name": "dark reddish brown",
+      "lab": [
+       20.4,
+       14.21,
+       7.34
+      ],
+      "share": 0.1738
+     },
+     {
+      "name": "light grayish red",
+      "lab": [
+       64.77,
+       12.49,
+       9
+      ],
+      "share": 0.1378
+     }
+    ],
+    "maskShare": 0.1905,
+    "outsideMedian": 4,
+    "skinDropped": 0.148,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 137,
+   "dE": 7.26,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 12.85,
+     "refusal": null,
+     "name": "brownish orange"
+    },
+    "40": {
+     "dE": 21.38,
+     "refusal": null,
+     "name": "strong yellowish brown"
+    },
+    "60": {
+     "dE": 33.19,
+     "refusal": null,
+     "name": "moderate olive"
+    }
+   }
+  },
+  {
+   "case": "p08_g33",
+   "arm": "B2",
+   "garment": "g33",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": false,
+    "code": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "main": null,
+    "colours": [],
+    "maskShare": 0.0098,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pinkish white",
+     "lab": [
+      93.94,
+      1.15,
+      1.35
+     ],
+     "share": 0.9869
+    },
+    "colours": [
+     {
+      "name": "pinkish white",
+      "lab": [
+       93.94,
+       1.15,
+       1.35
+      ],
+      "share": 0.9869
+     }
+    ],
+    "maskShare": 0.1116,
+    "outsideMedian": 3,
+    "skinDropped": 0.0225,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 109,
+   "dE": null,
+   "refused": true,
+   "refusal": "shop_shop_small"
+  },
+  {
+   "case": "p02_g27",
+   "arm": "B2",
+   "garment": "g27",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong greenish yellow",
+     "lab": [
+      77.45,
+      -12.43,
+      65.99
+     ],
+     "share": 0.7759
+    },
+    "colours": [
+     {
+      "name": "strong greenish yellow",
+      "lab": [
+       77.45,
+       -12.43,
+       65.99
+      ],
+      "share": 0.7759
+     },
+     {
+      "name": "dark grayish olive green",
+      "lab": [
+       22.55,
+       -2.78,
+       -0.67
+      ],
+      "share": 0.1139
+     },
+     {
+      "name": "deep yellow green",
+      "lab": [
+       46.35,
+       -13,
+       25.04
+      ],
+      "share": 0.1102
+     }
+    ],
+    "maskShare": 0.4108,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brilliant greenish yellow",
+     "lab": [
+      83.26,
+      -10.07,
+      63.16
+     ],
+     "share": 0.6253
+    },
+    "colours": [
+     {
+      "name": "brilliant greenish yellow",
+      "lab": [
+       83.26,
+       -10.07,
+       63.16
+      ],
+      "share": 0.6253
+     },
+     {
+      "name": "purplish black",
+      "lab": [
+       10.01,
+       1.55,
+       -1.87
+      ],
+      "share": 0.2326
+     },
+     {
+      "name": "strong olive green",
+      "lab": [
+       30.76,
+       -10.78,
+       30.88
+      ],
+      "share": 0.1421
+     }
+    ],
+    "maskShare": 0.0816,
+    "outsideMedian": 3,
+    "skinDropped": 0.0016,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 98,
+   "dE": 4.23,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 11.93,
+     "refusal": null,
+     "name": "brilliant yellow green"
+    },
+    "40": {
+     "dE": 21.19,
+     "refusal": null,
+     "name": "brilliant yellowish green"
+    },
+    "60": {
+     "dE": 28.66,
+     "refusal": null,
+     "name": "brilliant yellowish green"
+    }
+   }
+  },
+  {
+   "case": "p05_g30",
+   "arm": "C",
+   "garment": "g30",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale purplish blue",
+     "lab": [
+      57.99,
+      0.81,
+      -13.56
+     ],
+     "share": 0.977
+    },
+    "colours": [
+     {
+      "name": "pale purplish blue",
+      "lab": [
+       57.99,
+       0.81,
+       -13.56
+      ],
+      "share": 0.977
+     }
+    ],
+    "maskShare": 0.5273,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale blue",
+     "lab": [
+      65.78,
+      -1.32,
+      -15.87
+     ],
+     "share": 0.8072
+    },
+    "colours": [
+     {
+      "name": "pale blue",
+      "lab": [
+       65.78,
+       -1.32,
+       -15.87
+      ],
+      "share": 0.8072
+     },
+     {
+      "name": "dark grayish blue",
+      "lab": [
+       28.01,
+       0.27,
+       -9.16
+      ],
+      "share": 0.1928
+     }
+    ],
+    "maskShare": 0.0843,
+    "outsideMedian": 4,
+    "skinDropped": 0.0013,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 99,
+   "dE": 7.35,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 7.67,
+     "refusal": null,
+     "name": "pale purplish blue"
+    },
+    "40": {
+     "dE": 11.92,
+     "refusal": null,
+     "name": "pale violet"
+    },
+    "60": {
+     "dE": 16.07,
+     "refusal": null,
+     "name": "pale purple"
+    }
+   }
+  },
+  {
+   "case": "p03_g08",
+   "arm": "C",
+   "garment": "g08",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      50.55,
+      50.58,
+      15.63
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       50.55,
+       50.58,
+       15.63
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.4721,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      53.17,
+      58.14,
+      24.54
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       53.17,
+       58.14,
+       24.54
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.1904,
+    "outsideMedian": 4,
+    "skinDropped": 0.0872,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 121,
+   "dE": 4.95,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 15.49,
+     "refusal": null,
+     "name": "strong reddish orange"
+    },
+    "40": {
+     "dE": 26.62,
+     "refusal": null,
+     "name": "deep orange"
+    },
+    "60": {
+     "dE": 37.6,
+     "refusal": null,
+     "name": "light olive brown"
+    }
+   }
+  },
+  {
+   "case": "p05_g38",
+   "arm": "A",
+   "garment": "g38",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark gray",
+     "lab": [
+      40.32,
+      0.26,
+      -0.64
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "dark gray",
+      "lab": [
+       40.32,
+       0.26,
+       -0.64
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.3667,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark gray",
+     "lab": [
+      29.22,
+      0.53,
+      -2.01
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "dark gray",
+      "lab": [
+       29.22,
+       0.53,
+       -2.01
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.113,
+    "outsideMedian": 4,
+    "skinDropped": 0.0085,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 91,
+   "dE": 9.2,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 9.15,
+     "refusal": null,
+     "name": "dark gray"
+    },
+    "40": {
+     "dE": 9.24,
+     "refusal": null,
+     "name": "dark gray"
+    },
+    "60": {
+     "dE": 9.3,
+     "refusal": null,
+     "name": "brownish gray"
+    }
+   }
+  },
+  {
+   "case": "p03_g08",
+   "arm": "B2",
+   "garment": "g08",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      50.55,
+      50.58,
+      15.63
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       50.55,
+       50.58,
+       15.63
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.4721,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      53.17,
+      58.14,
+      24.54
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       53.17,
+       58.14,
+       24.54
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.1904,
+    "outsideMedian": 4,
+    "skinDropped": 0.0872,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 135,
+   "dE": 4.95,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 15.49,
+     "refusal": null,
+     "name": "strong reddish orange"
+    },
+    "40": {
+     "dE": 26.62,
+     "refusal": null,
+     "name": "deep orange"
+    },
+    "60": {
+     "dE": 37.6,
+     "refusal": null,
+     "name": "light olive brown"
+    }
+   }
+  },
+  {
+   "case": "p06_g39",
+   "arm": "A",
+   "garment": "g39",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "moderate reddish brown",
+     "lab": [
+      29.7,
+      25.05,
+      14.73
+     ],
+     "share": 0.644
+    },
+    "colours": [
+     {
+      "name": "moderate reddish brown",
+      "lab": [
+       29.7,
+       25.05,
+       14.73
+      ],
+      "share": 0.644
+     },
+     {
+      "name": "moderate yellowish brown",
+      "lab": [
+       46.11,
+       12.21,
+       17.89
+      ],
+      "share": 0.3265
+     }
+    ],
+    "maskShare": 0.6408,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark red",
+     "lab": [
+      29.51,
+      30.05,
+      18.3
+     ],
+     "share": 0.611
+    },
+    "colours": [
+     {
+      "name": "dark red",
+      "lab": [
+       29.51,
+       30.05,
+       18.3
+      ],
+      "share": 0.611
+     },
+     {
+      "name": "grayish reddish orange",
+      "lab": [
+       52.61,
+       27.65,
+       16.66
+      ],
+      "share": 0.2171
+     },
+     {
+      "name": "dark grayish brown",
+      "lab": [
+       22.62,
+       3.69,
+       -0.19
+      ],
+      "share": 0.172
+     }
+    ],
+    "maskShare": 0.1045,
+    "outsideMedian": 3,
+    "skinDropped": 0.3675,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 107,
+   "dE": 2.56,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 9.65,
+     "refusal": null,
+     "name": "strong brown"
+    },
+    "40": {
+     "dE": 19.59,
+     "refusal": null,
+     "name": "moderate olive brown"
+    },
+    "60": {
+     "dE": 27.02,
+     "refusal": null,
+     "name": "moderate olive"
+    }
+   }
+  },
+  {
+   "case": "p07_g32",
+   "arm": "A",
+   "garment": "g32",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "vivid red",
+     "lab": [
+      41.69,
+      58.91,
+      29.71
+     ],
+     "share": 0.9894
+    },
+    "colours": [
+     {
+      "name": "vivid red",
+      "lab": [
+       41.69,
+       58.91,
+       29.71
+      ],
+      "share": 0.9894
+     }
+    ],
+    "maskShare": 0.5654,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      47.62,
+      66.93,
+      36.75
+     ],
+     "share": 0.9961
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       47.62,
+       66.93,
+       36.75
+      ],
+      "share": 0.9961
+     }
+    ],
+    "maskShare": 0.1317,
+    "outsideMedian": 4,
+    "skinDropped": 0.0057,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 105,
+   "dE": 6.25,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 15.35,
+     "refusal": null,
+     "name": "vivid reddish orange"
+    },
+    "40": {
+     "dE": 24.98,
+     "refusal": null,
+     "name": "deep orange"
+    },
+    "60": {
+     "dE": 38.86,
+     "refusal": null,
+     "name": "light olive brown"
+    }
+   }
+  },
+  {
+   "case": "p03_g36",
+   "arm": "B2",
+   "garment": "g36",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "light grayish brown",
+     "lab": [
+      60.11,
+      3.75,
+      11.2
+     ],
+     "share": 0.9659
+    },
+    "colours": [
+     {
+      "name": "light grayish brown",
+      "lab": [
+       60.11,
+       3.75,
+       11.2
+      ],
+      "share": 0.9659
+     }
+    ],
+    "maskShare": 0.5221,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "light grayish yellowish brown",
+     "lab": [
+      61.13,
+      5.15,
+      12.13
+     ],
+     "share": 0.8236
+    },
+    "colours": [
+     {
+      "name": "light grayish yellowish brown",
+      "lab": [
+       61.13,
+       5.15,
+       12.13
+      ],
+      "share": 0.8236
+     },
+     {
+      "name": "grayish brown",
+      "lab": [
+       33.26,
+       4.2,
+       8.93
+      ],
+      "share": 0.1764
+     }
+    ],
+    "maskShare": 0.0984,
+    "outsideMedian": 4,
+    "skinDropped": 0.1345,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 95,
+   "dE": 1.86,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 5.35,
+     "refusal": null,
+     "name": "light grayish yellowish brown"
+    },
+    "40": {
+     "dE": 10.42,
+     "refusal": null,
+     "name": "grayish yellow green"
+    },
+    "60": {
+     "dE": 15.13,
+     "refusal": null,
+     "name": "grayish yellow green"
+    }
+   }
+  },
+  {
+   "case": "p05_g38",
+   "arm": "B2",
+   "garment": "g38",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark gray",
+     "lab": [
+      40.32,
+      0.26,
+      -0.64
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "dark gray",
+      "lab": [
+       40.32,
+       0.26,
+       -0.64
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.3667,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark gray",
+     "lab": [
+      28.77,
+      0.54,
+      -2.06
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "dark gray",
+      "lab": [
+       28.77,
+       0.54,
+       -2.06
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.113,
+    "outsideMedian": 4,
+    "skinDropped": 0.0088,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 84,
+   "dE": 9.55,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 9.49,
+     "refusal": null,
+     "name": "dark gray"
+    },
+    "40": {
+     "dE": 9.61,
+     "refusal": null,
+     "name": "dark gray"
+    },
+    "60": {
+     "dE": 9.66,
+     "refusal": null,
+     "name": "brownish gray"
+    }
+   }
+  },
+  {
+   "case": "p08_g33",
+   "arm": "A",
+   "garment": "g33",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": false,
+    "code": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "main": null,
+    "colours": [],
+    "maskShare": 0.0098,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pinkish white",
+     "lab": [
+      93.94,
+      1.15,
+      1.35
+     ],
+     "share": 0.9869
+    },
+    "colours": [
+     {
+      "name": "pinkish white",
+      "lab": [
+       93.94,
+       1.15,
+       1.35
+      ],
+      "share": 0.9869
+     }
+    ],
+    "maskShare": 0.1116,
+    "outsideMedian": 3,
+    "skinDropped": 0.0225,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 93,
+   "dE": null,
+   "refused": true,
+   "refusal": "shop_shop_small"
+  },
+  {
+   "case": "p02_g35",
+   "arm": "A",
+   "garment": "g35",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brownish pink",
+     "lab": [
+      77.01,
+      6.9,
+      20.24
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "brownish pink",
+      "lab": [
+       77.01,
+       6.9,
+       20.24
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.4304,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale yellowish pink",
+     "lab": [
+      87.84,
+      7.93,
+      16.37
+     ],
+     "share": 0.8924
+    },
+    "colours": [
+     {
+      "name": "pale yellowish pink",
+      "lab": [
+       87.84,
+       7.93,
+       16.37
+      ],
+      "share": 0.8924
+     },
+     {
+      "name": "dark grayish yellowish brown",
+      "lab": [
+       28.07,
+       4.52,
+       4.14
+      ],
+      "share": 0.0604
+     },
+     {
+      "name": "grayish reddish orange",
+      "lab": [
+       56.18,
+       20.78,
+       27.07
+      ],
+      "share": 0.0472
+     }
+    ],
+    "maskShare": 0.0891,
+    "outsideMedian": 3,
+    "skinDropped": 0.2502,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 105,
+   "dE": 7.86,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 6.92,
+     "refusal": null,
+     "name": "pale orange yellow"
+    },
+    "40": {
+     "dE": 13.42,
+     "refusal": null,
+     "name": "pale yellow green"
+    },
+    "60": {
+     "dE": 19.51,
+     "refusal": null,
+     "name": "pale yellow green"
+    }
+   }
+  },
+  {
+   "case": "p03_g28",
+   "arm": "B2",
+   "garment": "g28",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      18.94,
+      -0.01,
+      0.02
+     ],
+     "share": 0.992
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       18.94,
+       -0.01,
+       0.02
+      ],
+      "share": 0.992
+     }
+    ],
+    "maskShare": 0.4563,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      11.88,
+      -0.06,
+      -0.03
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       11.88,
+       -0.06,
+       -0.03
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.1184,
+    "outsideMedian": 4,
+    "skinDropped": 0.0129,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 111,
+   "dE": 4.66,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 4.73,
+     "refusal": null,
+     "name": "black"
+    },
+    "40": {
+     "dE": 4.72,
+     "refusal": null,
+     "name": "black"
+    },
+    "60": {
+     "dE": 4.71,
+     "refusal": null,
+     "name": "black"
+    }
+   }
+  },
+  {
+   "case": "p05_g10",
+   "arm": "A",
+   "garment": "g10",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale purple",
+     "lab": [
+      60.09,
+      9,
+      -6.65
+     ],
+     "share": 0.9811
+    },
+    "colours": [
+     {
+      "name": "pale purple",
+      "lab": [
+       60.09,
+       9,
+       -6.65
+      ],
+      "share": 0.9811
+     }
+    ],
+    "maskShare": 0.4919,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale reddish purple",
+     "lab": [
+      59.79,
+      12.49,
+      -5.36
+     ],
+     "share": 0.8406
+    },
+    "colours": [
+     {
+      "name": "pale reddish purple",
+      "lab": [
+       59.79,
+       12.49,
+       -5.36
+      ],
+      "share": 0.8406
+     },
+     {
+      "name": "dark grayish purple",
+      "lab": [
+       36.69,
+       13.05,
+       -1.71
+      ],
+      "share": 0.1594
+     }
+    ],
+    "maskShare": 0.1225,
+    "outsideMedian": 4,
+    "skinDropped": 0.1873,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 100,
+   "dE": 3.32,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 6.02,
+     "refusal": null,
+     "name": "light grayish purplish red"
+    },
+    "40": {
+     "dE": 8.57,
+     "refusal": null,
+     "name": "light grayish red"
+    },
+    "60": {
+     "dE": 12.01,
+     "refusal": null,
+     "name": "light grayish reddish brown"
+    }
+   }
+  },
+  {
+   "case": "p04_g09",
+   "arm": "A",
+   "garment": "g09",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark gray",
+     "lab": [
+      42.67,
+      0.13,
+      -0.31
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "dark gray",
+      "lab": [
+       42.67,
+       0.13,
+       -0.31
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.3542,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark gray",
+     "lab": [
+      32.93,
+      -0.25,
+      0.16
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "dark gray",
+      "lab": [
+       32.93,
+       -0.25,
+       0.16
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.17,
+    "outsideMedian": 4,
+    "skinDropped": 0.0737,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 95,
+   "dE": 8.34,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 8.32,
+     "refusal": null,
+     "name": "dark gray"
+    },
+    "40": {
+     "dE": 8.31,
+     "refusal": null,
+     "name": "dark gray"
+    },
+    "60": {
+     "dE": 8.28,
+     "refusal": null,
+     "name": "dark gray"
+    }
+   }
+  },
+  {
+   "case": "p01_g01",
+   "arm": "A",
+   "garment": "g01",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      16.17,
+      0.16,
+      -1.02
+     ],
+     "share": 0.9504
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       16.17,
+       0.16,
+       -1.02
+      ],
+      "share": 0.9504
+     },
+     {
+      "name": "light reddish brown",
+      "lab": [
+       51.69,
+       18.36,
+       10.89
+      ],
+      "share": 0.0496
+     }
+    ],
+    "maskShare": 0.4825,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "purplish black",
+     "lab": [
+      12.99,
+      1.42,
+      -1.76
+     ],
+     "share": 0.9057
+    },
+    "colours": [
+     {
+      "name": "purplish black",
+      "lab": [
+       12.99,
+       1.42,
+       -1.76
+      ],
+      "share": 0.9057
+     },
+     {
+      "name": "light grayish red",
+      "lab": [
+       66.06,
+       15.28,
+       5.23
+      ],
+      "share": 0.0597
+     }
+    ],
+    "maskShare": 0.1216,
+    "outsideMedian": 4,
+    "skinDropped": 0.2218,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 105,
+   "dE": 2.82,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 3.45,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "40": {
+     "dE": 3.69,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "60": {
+     "dE": 3.81,
+     "refusal": null,
+     "name": "purplish black"
+    }
+   }
+  },
+  {
+   "case": "p02_g18",
+   "arm": "A",
+   "garment": "g18",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": false,
+    "code": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "main": null,
+    "colours": [],
+    "maskShare": 0.0237,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale yellowish pink",
+     "lab": [
+      85.43,
+      3.7,
+      13.24
+     ],
+     "share": 0.96
+    },
+    "colours": [
+     {
+      "name": "pale yellowish pink",
+      "lab": [
+       85.43,
+       3.7,
+       13.24
+      ],
+      "share": 0.96
+     },
+     {
+      "name": "moderate brown",
+      "lab": [
+       39.74,
+       8.7,
+       17.04
+      ],
+      "share": 0.04
+     }
+    ],
+    "maskShare": 0.0894,
+    "outsideMedian": 3,
+    "skinDropped": 0.0788,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 107,
+   "dE": null,
+   "refused": true,
+   "refusal": "shop_shop_small"
+  },
+  {
+   "case": "p04_g20",
+   "arm": "C",
+   "garment": "g20",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      8.8,
+      0.6,
+      -1.33
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       8.8,
+       0.6,
+       -1.33
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.6255,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "purplish black",
+     "lab": [
+      7.82,
+      1.58,
+      -1.88
+     ],
+     "share": 0.8588
+    },
+    "colours": [
+     {
+      "name": "purplish black",
+      "lab": [
+       7.82,
+       1.58,
+       -1.88
+      ],
+      "share": 0.8588
+     },
+     {
+      "name": "light gray",
+      "lab": [
+       66.27,
+       -0.09,
+       0.07
+      ],
+      "share": 0.0941
+     },
+     {
+      "name": "brownish gray",
+      "lab": [
+       41.08,
+       3.44,
+       2.61
+      ],
+      "share": 0.0471
+     }
+    ],
+    "maskShare": 0.0875,
+    "outsideMedian": 4,
+    "skinDropped": 0.0446,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 93,
+   "dE": 1.56,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 2.25,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "40": {
+     "dE": 2.66,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "60": {
+     "dE": 2.89,
+     "refusal": null,
+     "name": "purplish black"
+    }
+   }
+  },
+  {
+   "case": "p03_g28",
+   "arm": "A",
+   "garment": "g28",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      18.94,
+      -0.01,
+      0.02
+     ],
+     "share": 0.992
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       18.94,
+       -0.01,
+       0.02
+      ],
+      "share": 0.992
+     }
+    ],
+    "maskShare": 0.4563,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      11.88,
+      -0.06,
+      -0.03
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       11.88,
+       -0.06,
+       -0.03
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.1184,
+    "outsideMedian": 4,
+    "skinDropped": 0.0129,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 91,
+   "dE": 4.66,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 4.73,
+     "refusal": null,
+     "name": "black"
+    },
+    "40": {
+     "dE": 4.72,
+     "refusal": null,
+     "name": "black"
+    },
+    "60": {
+     "dE": 4.71,
+     "refusal": null,
+     "name": "black"
+    }
+   }
+  },
+  {
+   "case": "p07_g12",
+   "arm": "B2",
+   "garment": "g12",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark grayish blue",
+     "lab": [
+      27.89,
+      1.68,
+      -4.04
+     ],
+     "share": 0.8538
+    },
+    "colours": [
+     {
+      "name": "dark grayish blue",
+      "lab": [
+       27.89,
+       1.68,
+       -4.04
+      ],
+      "share": 0.8538
+     },
+     {
+      "name": "strong purplish pink",
+      "lab": [
+       65.49,
+       36.08,
+       -4.87
+      ],
+      "share": 0.107
+     }
+    ],
+    "maskShare": 0.4448,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "blackish purple",
+     "lab": [
+      15.98,
+      4.56,
+      -7.12
+     ],
+     "share": 0.6203
+    },
+    "colours": [
+     {
+      "name": "blackish purple",
+      "lab": [
+       15.98,
+       4.56,
+       -7.12
+      ],
+      "share": 0.6203
+     },
+     {
+      "name": "purplish white",
+      "lab": [
+       91.75,
+       3.56,
+       -1.37
+      ],
+      "share": 0.1529
+     },
+     {
+      "name": "purplish gray",
+      "lab": [
+       50.5,
+       2.94,
+       -5.97
+      ],
+      "share": 0.1334
+     },
+     {
+      "name": "strong purplish pink",
+      "lab": [
+       68.47,
+       45.78,
+       -5.77
+      ],
+      "share": 0.0935
+     }
+    ],
+    "maskShare": 0.1735,
+    "outsideMedian": 4,
+    "skinDropped": 0.0663,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 116,
+   "dE": 9.34,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 10.45,
+     "refusal": null,
+     "name": "blackish purple"
+    },
+    "40": {
+     "dE": 10.32,
+     "refusal": null,
+     "name": "blackish purple"
+    },
+    "60": {
+     "dE": 11.18,
+     "refusal": null,
+     "name": "blackish red"
+    }
+   }
+  },
+  {
+   "case": "p01_g34",
+   "arm": "A",
+   "garment": "g34",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brilliant greenish blue",
+     "lab": [
+      59.57,
+      -18.04,
+      -19.25
+     ],
+     "share": 0.8611
+    },
+    "colours": [
+     {
+      "name": "brilliant greenish blue",
+      "lab": [
+       59.57,
+       -18.04,
+       -19.25
+      ],
+      "share": 0.8611
+     },
+     {
+      "name": "grayish green",
+      "lab": [
+       45.06,
+       -7.75,
+       9.43
+      ],
+      "share": 0.0839
+     },
+     {
+      "name": "moderate brown",
+      "lab": [
+       39.92,
+       14.85,
+       20.13
+      ],
+      "share": 0.055
+     }
+    ],
+    "maskShare": 0.4121,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brilliant greenish blue",
+     "lab": [
+      59.93,
+      -25.18,
+      -21.59
+     ],
+     "share": 0.8077
+    },
+    "colours": [
+     {
+      "name": "brilliant greenish blue",
+      "lab": [
+       59.93,
+       -25.18,
+       -21.59
+      ],
+      "share": 0.8077
+     },
+     {
+      "name": "pale green",
+      "lab": [
+       64.28,
+       -13.05,
+       9.7
+      ],
+      "share": 0.1325
+     },
+     {
+      "name": "moderate reddish brown",
+      "lab": [
+       31.92,
+       14.72,
+       13.56
+      ],
+      "share": 0.0597
+     }
+    ],
+    "maskShare": 0.0812,
+    "outsideMedian": 4,
+    "skinDropped": 0.0139,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 103,
+   "dE": 3.64,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 5.47,
+     "refusal": null,
+     "name": "vivid blue"
+    },
+    "40": {
+     "dE": 10.52,
+     "refusal": null,
+     "name": "brilliant blue"
+    },
+    "60": {
+     "dE": 16.95,
+     "refusal": null,
+     "name": "light purplish blue"
+    }
+   }
+  },
+  {
+   "case": "p02_g27",
+   "arm": "C",
+   "garment": "g27",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong greenish yellow",
+     "lab": [
+      77.45,
+      -12.43,
+      65.99
+     ],
+     "share": 0.7759
+    },
+    "colours": [
+     {
+      "name": "strong greenish yellow",
+      "lab": [
+       77.45,
+       -12.43,
+       65.99
+      ],
+      "share": 0.7759
+     },
+     {
+      "name": "dark grayish olive green",
+      "lab": [
+       22.55,
+       -2.78,
+       -0.67
+      ],
+      "share": 0.1139
+     },
+     {
+      "name": "deep yellow green",
+      "lab": [
+       46.35,
+       -13,
+       25.04
+      ],
+      "share": 0.1102
+     }
+    ],
+    "maskShare": 0.4108,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "brilliant greenish yellow",
+     "lab": [
+      83.26,
+      -9.96,
+      63.42
+     ],
+     "share": 0.621
+    },
+    "colours": [
+     {
+      "name": "brilliant greenish yellow",
+      "lab": [
+       83.26,
+       -9.96,
+       63.42
+      ],
+      "share": 0.621
+     },
+     {
+      "name": "purplish black",
+      "lab": [
+       10.12,
+       1.53,
+       -1.77
+      ],
+      "share": 0.2409
+     },
+     {
+      "name": "strong olive green",
+      "lab": [
+       31.08,
+       -10.9,
+       30.89
+      ],
+      "share": 0.1381
+     }
+    ],
+    "maskShare": 0.0816,
+    "outsideMedian": 3,
+    "skinDropped": 0.0012,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 88,
+   "dE": 4.24,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 11.85,
+     "refusal": null,
+     "name": "brilliant yellow green"
+    },
+    "40": {
+     "dE": 21.16,
+     "refusal": null,
+     "name": "brilliant yellowish green"
+    },
+    "60": {
+     "dE": 28.67,
+     "refusal": null,
+     "name": "brilliant yellowish green"
+    }
+   }
+  },
+  {
+   "case": "p05_g30",
+   "arm": "A",
+   "garment": "g30",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale purplish blue",
+     "lab": [
+      57.99,
+      0.81,
+      -13.56
+     ],
+     "share": 0.977
+    },
+    "colours": [
+     {
+      "name": "pale purplish blue",
+      "lab": [
+       57.99,
+       0.81,
+       -13.56
+      ],
+      "share": 0.977
+     }
+    ],
+    "maskShare": 0.5273,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale blue",
+     "lab": [
+      65.78,
+      -1.32,
+      -15.87
+     ],
+     "share": 0.8072
+    },
+    "colours": [
+     {
+      "name": "pale blue",
+      "lab": [
+       65.78,
+       -1.32,
+       -15.87
+      ],
+      "share": 0.8072
+     },
+     {
+      "name": "dark grayish blue",
+      "lab": [
+       28.01,
+       0.27,
+       -9.16
+      ],
+      "share": 0.1928
+     }
+    ],
+    "maskShare": 0.0843,
+    "outsideMedian": 4,
+    "skinDropped": 0.0013,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 86,
+   "dE": 7.35,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 7.67,
+     "refusal": null,
+     "name": "pale purplish blue"
+    },
+    "40": {
+     "dE": 11.92,
+     "refusal": null,
+     "name": "pale violet"
+    },
+    "60": {
+     "dE": 16.07,
+     "refusal": null,
+     "name": "pale purple"
+    }
+   }
+  },
+  {
+   "case": "p08_g25",
+   "arm": "A",
+   "garment": "g25",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": false,
+    "code": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "main": null,
+    "colours": [],
+    "maskShare": 0.002,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "white",
+     "lab": [
+      93.15,
+      -0.35,
+      3.23
+     ],
+     "share": 0.8842
+    },
+    "colours": [
+     {
+      "name": "white",
+      "lab": [
+       93.15,
+       -0.35,
+       3.23
+      ],
+      "share": 0.8842
+     },
+     {
+      "name": "light grayish yellowish brown",
+      "lab": [
+       64.51,
+       -0.27,
+       4.67
+      ],
+      "share": 0.0752
+     },
+     {
+      "name": "bluish black",
+      "lab": [
+       23.65,
+       -0.52,
+       -0.94
+      ],
+      "share": 0.0406
+     }
+    ],
+    "maskShare": 0.105,
+    "outsideMedian": 3,
+    "skinDropped": 0.002,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 87,
+   "dE": null,
+   "refused": true,
+   "refusal": "shop_shop_small"
+  },
+  {
+   "case": "p05_g22",
+   "arm": "C",
+   "garment": "g22",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "grayish purple",
+     "lab": [
+      45.35,
+      8.01,
+      0.47
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "grayish purple",
+      "lab": [
+       45.35,
+       8.01,
+       0.47
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.5383,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "grayish reddish purple",
+     "lab": [
+      47.68,
+      12.56,
+      1.9
+     ],
+     "share": 0.9379
+    },
+    "colours": [
+     {
+      "name": "grayish reddish purple",
+      "lab": [
+       47.68,
+       12.56,
+       1.9
+      ],
+      "share": 0.9379
+     },
+     {
+      "name": "blackish red",
+      "lab": [
+       13.78,
+       8.9,
+       1.89
+      ],
+      "share": 0.0621
+     }
+    ],
+    "maskShare": 0.1789,
+    "outsideMedian": 4,
+    "skinDropped": 0.0108,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 143,
+   "dE": 4.68,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 5.65,
+     "refusal": null,
+     "name": "grayish red"
+    },
+    "40": {
+     "dE": 7.78,
+     "refusal": null,
+     "name": "grayish yellowish brown"
+    },
+    "60": {
+     "dE": 11.11,
+     "refusal": null,
+     "name": "grayish yellowish brown"
+    }
+   }
+  },
+  {
+   "case": "p07_g24",
+   "arm": "A",
+   "garment": "g24",
+   "label_colour": [
+    "changed",
+    "same"
+   ],
+   "shop": {
+    "ok": false,
+    "code": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "main": null,
+    "colours": [],
+    "maskShare": 0.001,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pinkish white",
+     "lab": [
+      89.67,
+      -0.54,
+      3.19
+     ],
+     "share": 0.8418
+    },
+    "colours": [
+     {
+      "name": "pinkish white",
+      "lab": [
+       89.67,
+       -0.54,
+       3.19
+      ],
+      "share": 0.8418
+     },
+     {
+      "name": "black",
+      "lab": [
+       5.12,
+       0.56,
+       -1.29
+      ],
+      "share": 0.1582
+     }
+    ],
+    "maskShare": 0.1293,
+    "outsideMedian": 3,
+    "skinDropped": 0.0043,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 81,
+   "dE": null,
+   "refused": true,
+   "refusal": "shop_shop_small"
+  },
+  {
+   "case": "p05_g30",
+   "arm": "B2",
+   "garment": "g30",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale purplish blue",
+     "lab": [
+      57.99,
+      0.81,
+      -13.56
+     ],
+     "share": 0.977
+    },
+    "colours": [
+     {
+      "name": "pale purplish blue",
+      "lab": [
+       57.99,
+       0.81,
+       -13.56
+      ],
+      "share": 0.977
+     }
+    ],
+    "maskShare": 0.5273,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale blue",
+     "lab": [
+      65.78,
+      -1.32,
+      -15.87
+     ],
+     "share": 0.8072
+    },
+    "colours": [
+     {
+      "name": "pale blue",
+      "lab": [
+       65.78,
+       -1.32,
+       -15.87
+      ],
+      "share": 0.8072
+     },
+     {
+      "name": "dark grayish blue",
+      "lab": [
+       28.01,
+       0.27,
+       -9.16
+      ],
+      "share": 0.1928
+     }
+    ],
+    "maskShare": 0.0843,
+    "outsideMedian": 4,
+    "skinDropped": 0.0013,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 87,
+   "dE": 7.35,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 7.67,
+     "refusal": null,
+     "name": "pale purplish blue"
+    },
+    "40": {
+     "dE": 11.92,
+     "refusal": null,
+     "name": "pale violet"
+    },
+    "60": {
+     "dE": 16.07,
+     "refusal": null,
+     "name": "pale purple"
+    }
+   }
+  },
+  {
+   "case": "p07_g12",
+   "arm": "A",
+   "garment": "g12",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "dark grayish blue",
+     "lab": [
+      27.89,
+      1.68,
+      -4.04
+     ],
+     "share": 0.8538
+    },
+    "colours": [
+     {
+      "name": "dark grayish blue",
+      "lab": [
+       27.89,
+       1.68,
+       -4.04
+      ],
+      "share": 0.8538
+     },
+     {
+      "name": "strong purplish pink",
+      "lab": [
+       65.49,
+       36.08,
+       -4.87
+      ],
+      "share": 0.107
+     }
+    ],
+    "maskShare": 0.4448,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "blackish purple",
+     "lab": [
+      16.14,
+      4.51,
+      -7.18
+     ],
+     "share": 0.6222
+    },
+    "colours": [
+     {
+      "name": "blackish purple",
+      "lab": [
+       16.14,
+       4.51,
+       -7.18
+      ],
+      "share": 0.6222
+     },
+     {
+      "name": "purplish white",
+      "lab": [
+       91.97,
+       3.44,
+       -1.39
+      ],
+      "share": 0.1539
+     },
+     {
+      "name": "purplish gray",
+      "lab": [
+       50.12,
+       2.95,
+       -5.93
+      ],
+      "share": 0.1297
+     },
+     {
+      "name": "strong purplish pink",
+      "lab": [
+       68.85,
+       45.6,
+       -6.15
+      ],
+      "share": 0.0942
+     }
+    ],
+    "maskShare": 0.1751,
+    "outsideMedian": 4,
+    "skinDropped": 0.064,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 119,
+   "dE": 9.23,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 10.34,
+     "refusal": null,
+     "name": "blackish purple"
+    },
+    "40": {
+     "dE": 11.13,
+     "refusal": null,
+     "name": "blackish red"
+    },
+    "60": {
+     "dE": 11.14,
+     "refusal": null,
+     "name": "blackish red"
+    }
+   }
+  },
+  {
+   "case": "p01_g17",
+   "arm": "A",
+   "garment": "g17",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "vivid greenish blue",
+     "lab": [
+      53.35,
+      -13.96,
+      -17.74
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "vivid greenish blue",
+      "lab": [
+       53.35,
+       -13.96,
+       -17.74
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.5254,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "vivid greenish blue",
+     "lab": [
+      49.13,
+      -19.75,
+      -22.01
+     ],
+     "share": 0.9078
+    },
+    "colours": [
+     {
+      "name": "vivid greenish blue",
+      "lab": [
+       49.13,
+       -19.75,
+       -22.01
+      ],
+      "share": 0.9078
+     },
+     {
+      "name": "light greenish blue",
+      "lab": [
+       75.03,
+       -29.01,
+       -22.7
+      ],
+      "share": 0.0556
+     }
+    ],
+    "maskShare": 0.1299,
+    "outsideMedian": 4,
+    "skinDropped": 0.0139,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 98,
+   "dE": 5.52,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 5.96,
+     "refusal": null,
+     "name": "vivid greenish blue"
+    },
+    "40": {
+     "dE": 11.11,
+     "refusal": null,
+     "name": "moderate blue"
+    },
+    "60": {
+     "dE": 17.61,
+     "refusal": null,
+     "name": "brilliant purplish blue"
+    }
+   }
+  },
+  {
+   "case": "p05_g22",
+   "arm": "B2",
+   "garment": "g22",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "grayish purple",
+     "lab": [
+      45.35,
+      8.01,
+      0.47
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "grayish purple",
+      "lab": [
+       45.35,
+       8.01,
+       0.47
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.5383,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "grayish reddish purple",
+     "lab": [
+      47.39,
+      12.5,
+      1.9
+     ],
+     "share": 0.9376
+    },
+    "colours": [
+     {
+      "name": "grayish reddish purple",
+      "lab": [
+       47.39,
+       12.5,
+       1.9
+      ],
+      "share": 0.9376
+     },
+     {
+      "name": "blackish red",
+      "lab": [
+       11.79,
+       7.18,
+       1.44
+      ],
+      "share": 0.0624
+     }
+    ],
+    "maskShare": 0.1776,
+    "outsideMedian": 4,
+    "skinDropped": 0.0098,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 125,
+   "dE": 4.51,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 5.43,
+     "refusal": null,
+     "name": "grayish red"
+    },
+    "40": {
+     "dE": 7.79,
+     "refusal": null,
+     "name": "grayish yellowish brown"
+    },
+    "60": {
+     "dE": 11.03,
+     "refusal": null,
+     "name": "grayish yellowish brown"
+    }
+   }
+  },
+  {
+   "case": "p03_g08",
+   "arm": "A",
+   "garment": "g08",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      50.55,
+      50.58,
+      15.63
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       50.55,
+       50.58,
+       15.63
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.4721,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "strong red",
+     "lab": [
+      53.17,
+      58.14,
+      24.54
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "strong red",
+      "lab": [
+       53.17,
+       58.14,
+       24.54
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.1904,
+    "outsideMedian": 4,
+    "skinDropped": 0.0872,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 153,
+   "dE": 4.95,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 15.49,
+     "refusal": null,
+     "name": "strong reddish orange"
+    },
+    "40": {
+     "dE": 26.62,
+     "refusal": null,
+     "name": "deep orange"
+    },
+    "60": {
+     "dE": 37.6,
+     "refusal": null,
+     "name": "light olive brown"
+    }
+   }
+  },
+  {
+   "case": "p04_g20",
+   "arm": "A",
+   "garment": "g20",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      8.8,
+      0.6,
+      -1.33
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       8.8,
+       0.6,
+       -1.33
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.6255,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "purplish black",
+     "lab": [
+      7.48,
+      1.37,
+      -2.19
+     ],
+     "share": 0.8424
+    },
+    "colours": [
+     {
+      "name": "purplish black",
+      "lab": [
+       7.48,
+       1.37,
+       -2.19
+      ],
+      "share": 0.8424
+     },
+     {
+      "name": "bluish gray",
+      "lab": [
+       64.39,
+       0.03,
+       0.12
+      ],
+      "share": 0.1049
+     },
+     {
+      "name": "grayish reddish brown",
+      "lab": [
+       31.72,
+       7.91,
+       5.87
+      ],
+      "share": 0.0527
+     }
+    ],
+    "maskShare": 0.0877,
+    "outsideMedian": 4,
+    "skinDropped": 0.0429,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 89,
+   "dE": 1.54,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 2.36,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "40": {
+     "dE": 2.81,
+     "refusal": null,
+     "name": "purplish black"
+    },
+    "60": {
+     "dE": 2.99,
+     "refusal": null,
+     "name": "purplish black"
+    }
+   }
+  },
+  {
+   "case": "p04_g29",
+   "arm": "A",
+   "garment": "g29",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "yellowish gray",
+     "lab": [
+      77.54,
+      1.56,
+      16.45
+     ],
+     "share": 0.9375
+    },
+    "colours": [
+     {
+      "name": "yellowish gray",
+      "lab": [
+       77.54,
+       1.56,
+       16.45
+      ],
+      "share": 0.9375
+     },
+     {
+      "name": "light grayish brown",
+      "lab": [
+       53.87,
+       4.3,
+       21.71
+      ],
+      "share": 0.0625
+     }
+    ],
+    "maskShare": 0.0558,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "yellowish white",
+     "lab": [
+      90.46,
+      0.9,
+      10.3
+     ],
+     "share": 0.9781
+    },
+    "colours": [
+     {
+      "name": "yellowish white",
+      "lab": [
+       90.46,
+       0.9,
+       10.3
+      ],
+      "share": 0.9781
+     }
+    ],
+    "maskShare": 0.0795,
+    "outsideMedian": 3,
+    "skinDropped": 0.0149,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 84,
+   "dE": 9.41,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 11.16,
+     "refusal": null,
+     "name": "yellowish white"
+    },
+    "40": {
+     "dE": 14.05,
+     "refusal": null,
+     "name": "yellowish white"
+    },
+    "60": {
+     "dE": 16.81,
+     "refusal": null,
+     "name": "very pale green"
+    }
+   }
+  },
+  {
+   "case": "p03_g36",
+   "arm": "A",
+   "garment": "g36",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "light grayish brown",
+     "lab": [
+      60.11,
+      3.75,
+      11.2
+     ],
+     "share": 0.9659
+    },
+    "colours": [
+     {
+      "name": "light grayish brown",
+      "lab": [
+       60.11,
+       3.75,
+       11.2
+      ],
+      "share": 0.9659
+     }
+    ],
+    "maskShare": 0.5221,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "light grayish yellowish brown",
+     "lab": [
+      61.13,
+      5.15,
+      12.13
+     ],
+     "share": 0.8236
+    },
+    "colours": [
+     {
+      "name": "light grayish yellowish brown",
+      "lab": [
+       61.13,
+       5.15,
+       12.13
+      ],
+      "share": 0.8236
+     },
+     {
+      "name": "grayish brown",
+      "lab": [
+       33.26,
+       4.2,
+       8.93
+      ],
+      "share": 0.1764
+     }
+    ],
+    "maskShare": 0.0984,
+    "outsideMedian": 4,
+    "skinDropped": 0.1345,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 109,
+   "dE": 1.86,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 5.35,
+     "refusal": null,
+     "name": "light grayish yellowish brown"
+    },
+    "40": {
+     "dE": 10.42,
+     "refusal": null,
+     "name": "grayish yellow green"
+    },
+    "60": {
+     "dE": 15.13,
+     "refusal": null,
+     "name": "grayish yellow green"
+    }
+   }
+  },
+  {
+   "case": "p05_g22",
+   "arm": "A",
+   "garment": "g22",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "grayish purple",
+     "lab": [
+      45.35,
+      8.01,
+      0.47
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "grayish purple",
+      "lab": [
+       45.35,
+       8.01,
+       0.47
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.5383,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "grayish reddish purple",
+     "lab": [
+      47.39,
+      12.5,
+      1.9
+     ],
+     "share": 0.9376
+    },
+    "colours": [
+     {
+      "name": "grayish reddish purple",
+      "lab": [
+       47.39,
+       12.5,
+       1.9
+      ],
+      "share": 0.9376
+     },
+     {
+      "name": "blackish red",
+      "lab": [
+       11.79,
+       7.18,
+       1.44
+      ],
+      "share": 0.0624
+     }
+    ],
+    "maskShare": 0.1776,
+    "outsideMedian": 4,
+    "skinDropped": 0.0098,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 110,
+   "dE": 4.51,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 5.43,
+     "refusal": null,
+     "name": "grayish red"
+    },
+    "40": {
+     "dE": 7.79,
+     "refusal": null,
+     "name": "grayish yellowish brown"
+    },
+    "60": {
+     "dE": 11.03,
+     "refusal": null,
+     "name": "grayish yellowish brown"
+    }
+   }
+  },
+  {
+   "case": "p02_g18",
+   "arm": "B2",
+   "garment": "g18",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": false,
+    "code": "shop_small",
+    "reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+    "main": null,
+    "colours": [],
+    "maskShare": 0.0237,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "pale yellowish pink",
+     "lab": [
+      85.09,
+      3.71,
+      13.3
+     ],
+     "share": 0.9674
+    },
+    "colours": [
+     {
+      "name": "pale yellowish pink",
+      "lab": [
+       85.09,
+       3.71,
+       13.3
+      ],
+      "share": 0.9674
+     }
+    ],
+    "maskShare": 0.0893,
+    "outsideMedian": 3,
+    "skinDropped": 0.0802,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 96,
+   "dE": null,
+   "refused": true,
+   "refusal": "shop_shop_small"
+  },
+  {
+   "case": "p03_g28",
+   "arm": "C",
+   "garment": "g28",
+   "label_colour": [
+    "same",
+    "same"
+   ],
+   "shop": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      18.94,
+      -0.01,
+      0.02
+     ],
+     "share": 0.992
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       18.94,
+       -0.01,
+       0.02
+      ],
+      "share": 0.992
+     }
+    ],
+    "maskShare": 0.4563,
+    "outsideMedian": null,
+    "skinDropped": null,
+    "skinKept": null,
+    "borderFit": 1
+   },
+   "tryon": {
+    "ok": true,
+    "code": null,
+    "reason": null,
+    "main": {
+     "name": "black",
+     "lab": [
+      11.88,
+      -0.06,
+      -0.03
+     ],
+     "share": 1
+    },
+    "colours": [
+     {
+      "name": "black",
+      "lab": [
+       11.88,
+       -0.06,
+       -0.03
+      ],
+      "share": 1
+     }
+    ],
+    "maskShare": 0.1184,
+    "outsideMedian": 4,
+    "skinDropped": 0.0129,
+    "skinKept": false,
+    "borderFit": null
+   },
+   "tryon_ms": 107,
+   "dE": 4.66,
+   "refused": false,
+   "refusal": null,
+   "rotated": {
+    "20": {
+     "dE": 4.73,
+     "refusal": null,
+     "name": "black"
+    },
+    "40": {
+     "dE": 4.72,
+     "refusal": null,
+     "name": "black"
+    },
+    "60": {
+     "dE": 4.71,
+     "refusal": null,
+     "name": "black"
+    }
+   }
+  }
+ ]
+}

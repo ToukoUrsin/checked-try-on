@@ -1,0 +1,626 @@
+{
+ "n_cases": 30,
+ "A_changed": 4,
+ "pipeline_changed": 4,
+ "A_share": 0.13333333333333333,
+ "pipeline_share": 0.13333333333333333,
+ "diff": 0.0,
+ "diff_ci95": [
+  0.0,
+  0.0
+ ],
+ "either_labeller": {
+  "A": 0.23333333333333334,
+  "pipeline": 0.23333333333333334
+ },
+ "per_labeller": {
+  "L1": {
+   "A": 0.16666666666666666,
+   "pipeline": 0.16666666666666666
+  },
+  "L2": {
+   "A": 0.2,
+   "pipeline": 0.2
+  }
+ },
+ "checker_on_A": {
+  "flagged": 13,
+  "flagged_and_agreed": 3,
+  "agreed_total": 4,
+  "precision": 0.23076923076923078,
+  "recall": 0.75
+ },
+ "repair_vs_reroll": {
+  "cases_A_agreed_changed_with_both": 0,
+  "repair_fixed": 0,
+  "reroll_fixed": 0,
+  "all_flagged_with_both": 8,
+  "repair_clean_all": 8,
+  "reroll_clean_all": 8
+ },
+ "latency": {
+  "clothsy_calls": 51,
+  "clothsy_median_s": 17.1,
+  "clothsy_p90_s": 26.0,
+  "pipeline_case_median_s": 26.1315,
+  "pipeline_case_p90_s": 47.092999999999996
+ },
+ "extra_credits_per_case": 0.43333333333333335,
+ "retries": 13,
+ "labeller_field_agreement": 0.9882352941176471,
+ "rows": [
+  {
+   "case": "p01_g01",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p01_g17",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p01_g26",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p01_g34",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p02_g04",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [
+    "collar"
+   ],
+   "ship_either": [
+    "collar"
+   ],
+   "A_L1": [],
+   "A_L2": [
+    "collar"
+   ],
+   "ship_L1": [],
+   "ship_L2": [
+    "collar"
+   ],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p02_g18",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "pattern"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p02_g27",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "collar"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p02_g35",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p03_g08",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "collar"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p03_g19",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p03_g28",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "sleeves"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p03_g36",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "type"
+   ],
+   "B2": [],
+   "C": null
+  },
+  {
+   "case": "p04_g09",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [
+    "collar"
+   ],
+   "ship_either": [
+    "collar"
+   ],
+   "A_L1": [],
+   "A_L2": [
+    "collar"
+   ],
+   "ship_L1": [],
+   "ship_L2": [
+    "collar"
+   ],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p04_g20",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "colour"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p04_g29",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p04_g37",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "colour",
+    "pattern"
+   ],
+   "B2": [],
+   "C": null
+  },
+  {
+   "case": "p05_g10",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p05_g22",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "pattern",
+    "sleeves"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p05_g30",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "pattern",
+    "collar"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p05_g38",
+   "A": [
+    "pattern"
+   ],
+   "ship_arm": "B2",
+   "ship": [
+    "pattern"
+   ],
+   "A_either": [
+    "pattern"
+   ],
+   "ship_either": [
+    "pattern"
+   ],
+   "A_L1": [
+    "pattern"
+   ],
+   "A_L2": [
+    "pattern"
+   ],
+   "ship_L1": [
+    "pattern"
+   ],
+   "ship_L2": [
+    "pattern"
+   ],
+   "checker_A": [
+    "pattern"
+   ],
+   "B2": [
+    "pattern"
+   ],
+   "C": null
+  },
+  {
+   "case": "p06_g11",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p06_g23",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p06_g31",
+   "A": [
+    "pattern"
+   ],
+   "ship_arm": "A",
+   "ship": [
+    "pattern"
+   ],
+   "A_either": [
+    "pattern"
+   ],
+   "ship_either": [
+    "pattern"
+   ],
+   "A_L1": [
+    "pattern"
+   ],
+   "A_L2": [
+    "pattern"
+   ],
+   "ship_L1": [
+    "pattern"
+   ],
+   "ship_L2": [
+    "pattern"
+   ],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p06_g39",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p07_g12",
+   "A": [],
+   "ship_arm": "B2",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [
+    "sleeves"
+   ],
+   "B2": [],
+   "C": []
+  },
+  {
+   "case": "p07_g24",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [
+    "colour"
+   ],
+   "ship_either": [
+    "colour"
+   ],
+   "A_L1": [
+    "colour"
+   ],
+   "A_L2": [],
+   "ship_L1": [
+    "colour"
+   ],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p07_g32",
+   "A": [
+    "collar"
+   ],
+   "ship_arm": "B2",
+   "ship": [
+    "collar"
+   ],
+   "A_either": [
+    "collar"
+   ],
+   "ship_either": [
+    "collar"
+   ],
+   "A_L1": [
+    "collar"
+   ],
+   "A_L2": [
+    "collar"
+   ],
+   "ship_L1": [
+    "collar"
+   ],
+   "ship_L2": [
+    "collar"
+   ],
+   "checker_A": [
+    "collar"
+   ],
+   "B2": [
+    "collar"
+   ],
+   "C": null
+  },
+  {
+   "case": "p08_g16",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p08_g25",
+   "A": [],
+   "ship_arm": "A",
+   "ship": [],
+   "A_either": [],
+   "ship_either": [],
+   "A_L1": [],
+   "A_L2": [],
+   "ship_L1": [],
+   "ship_L2": [],
+   "checker_A": [],
+   "B2": null,
+   "C": null
+  },
+  {
+   "case": "p08_g33",
+   "A": [
+    "pattern"
+   ],
+   "ship_arm": "B2",
+   "ship": [
+    "pattern"
+   ],
+   "A_either": [
+    "pattern"
+   ],
+   "ship_either": [
+    "pattern"
+   ],
+   "A_L1": [
+    "pattern"
+   ],
+   "A_L2": [
+    "pattern"
+   ],
+   "ship_L1": [
+    "pattern"
+   ],
+   "ship_L2": [
+    "pattern"
+   ],
+   "checker_A": [
+    "sleeves"
+   ],
+   "B2": [
+    "pattern"
+   ],
+   "C": null
+  }
+ ]
+}

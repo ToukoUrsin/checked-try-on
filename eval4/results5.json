@@ -1,0 +1,2127 @@
+{
+ "what": "eval4: the frozen measured colour check (measure.js, CIEDE2000 threshold 10) against colour-only labels from two blind labellers, on every Clothsy try-on we hold with known inputs",
+ "protocol": "eval4/PROTOCOL5.md",
+ "made_by": "eval4/score5.mjs",
+ "code_sha256": {
+  "public/js/measure.js": "bb957a44e5f9ac672bfdd351ed4e85477472728da5f1b4d47f75672eaab233f7",
+  "public/js/iscc-nbs.json": "7d118c8b84725ee4b304e5a1c9ed4732d3ad4850a4164ce6f8d97e2dde5b12d1",
+  "eval3/lib.mjs": "0b58ecbbb198778d452c3e75a89a69db96f551dbd10c754bce78468f3e71e327",
+  "eval3/decode.py": "6d17d45d32469c884c67e0e5393d0a236d0f638de9f3fd60658200e2dcb0800e"
+ },
+ "sameDE": 10,
+ "n": 60,
+ "by_set": {
+  "eval2_A": 30,
+  "eval2_B2C": 8,
+  "catalogue": 5,
+  "other": 17,
+  "fresher_catalogue_other": 22,
+  "all": 60
+ },
+ "labeller_agreement": {
+  "table_L1_rows_L2_cols": {
+   "same": {
+    "same": 17,
+    "slightly": 8,
+    "different": 0
+   },
+   "slightly": {
+    "same": 9,
+    "slightly": 23,
+    "different": 1
+   },
+   "different": {
+    "same": 0,
+    "slightly": 0,
+    "different": 2
+   }
+  },
+  "exact": 42,
+  "n": 60
+ },
+ "results": {
+  "eval2_A": {
+   "both": {
+    "n": 30,
+    "changed": 1,
+    "confusion": {
+     "same": {
+      "changed": 1,
+      "not_changed": 22
+     },
+     "differs": {
+      "changed": 0,
+      "not_changed": 2
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 5
+     }
+    },
+    "precision": {
+     "k": 0,
+     "n": 2,
+     "value": 0,
+     "wilson95": [
+      0,
+      0.658
+     ]
+    },
+    "recall": {
+     "k": 0,
+     "n": 1,
+     "value": 0,
+     "wilson95": [
+      0,
+      0.793
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 0,
+     "n": 1,
+     "value": 0,
+     "wilson95": [
+      0,
+      0.793
+     ]
+    },
+    "false_alarms": {
+     "k": 2,
+     "n": 29,
+     "of_measured_not_changed": 24
+    }
+   },
+   "either": {
+    "n": 30,
+    "changed": 2,
+    "confusion": {
+     "same": {
+      "changed": 1,
+      "not_changed": 22
+     },
+     "differs": {
+      "changed": 1,
+      "not_changed": 1
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 5
+     }
+    },
+    "precision": {
+     "k": 1,
+     "n": 2,
+     "value": 0.5,
+     "wilson95": [
+      0.095,
+      0.905
+     ]
+    },
+    "recall": {
+     "k": 1,
+     "n": 2,
+     "value": 0.5,
+     "wilson95": [
+      0.095,
+      0.905
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 1,
+     "n": 2,
+     "value": 0.5,
+     "wilson95": [
+      0.095,
+      0.905
+     ]
+    },
+    "false_alarms": {
+     "k": 1,
+     "n": 28,
+     "of_measured_not_changed": 23
+    }
+   },
+   "slightly": {
+    "L1": 19,
+    "L2": 17,
+    "both": 14
+   },
+   "different": {
+    "L1": 1,
+    "L2": 2,
+    "both": 1,
+    "either": 2
+   },
+   "measured": {
+    "same": 23,
+    "differs": 2,
+    "refused": 5
+   }
+  },
+  "eval2_B2C": {
+   "both": {
+    "n": 8,
+    "changed": 0,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 7
+     },
+     "differs": {
+      "changed": 0,
+      "not_changed": 0
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 1
+     }
+    },
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "recall": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null,
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "false_alarms": {
+     "k": 0,
+     "n": 8,
+     "of_measured_not_changed": 7
+    }
+   },
+   "either": {
+    "n": 8,
+    "changed": 0,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 7
+     },
+     "differs": {
+      "changed": 0,
+      "not_changed": 0
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 1
+     }
+    },
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "recall": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null,
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "false_alarms": {
+     "k": 0,
+     "n": 8,
+     "of_measured_not_changed": 7
+    }
+   },
+   "slightly": {
+    "L1": 6,
+    "L2": 4,
+    "both": 3
+   },
+   "different": {
+    "L1": 0,
+    "L2": 0,
+    "both": 0,
+    "either": 0
+   },
+   "measured": {
+    "same": 7,
+    "differs": 0,
+    "refused": 1
+   }
+  },
+  "catalogue": {
+   "both": {
+    "n": 5,
+    "changed": 0,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 2
+     },
+     "differs": {
+      "changed": 0,
+      "not_changed": 0
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 3
+     }
+    },
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "recall": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null,
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "false_alarms": {
+     "k": 0,
+     "n": 5,
+     "of_measured_not_changed": 2
+    }
+   },
+   "either": {
+    "n": 5,
+    "changed": 0,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 2
+     },
+     "differs": {
+      "changed": 0,
+      "not_changed": 0
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 3
+     }
+    },
+    "precision": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "recall": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null,
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 0,
+     "n": 0,
+     "value": null,
+     "wilson95": null
+    },
+    "false_alarms": {
+     "k": 0,
+     "n": 5,
+     "of_measured_not_changed": 2
+    }
+   },
+   "slightly": {
+    "L1": 2,
+    "L2": 2,
+    "both": 2
+   },
+   "different": {
+    "L1": 0,
+    "L2": 0,
+    "both": 0,
+    "either": 0
+   },
+   "measured": {
+    "same": 2,
+    "differs": 0,
+    "refused": 3
+   }
+  },
+  "other": {
+   "both": {
+    "n": 17,
+    "changed": 1,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 7
+     },
+     "differs": {
+      "changed": 1,
+      "not_changed": 2
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 7
+     }
+    },
+    "precision": {
+     "k": 1,
+     "n": 3,
+     "value": 0.333,
+     "wilson95": [
+      0.061,
+      0.792
+     ]
+    },
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ]
+    },
+    "false_alarms": {
+     "k": 2,
+     "n": 16,
+     "of_measured_not_changed": 9
+    }
+   },
+   "either": {
+    "n": 17,
+    "changed": 1,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 7
+     },
+     "differs": {
+      "changed": 1,
+      "not_changed": 2
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 7
+     }
+    },
+    "precision": {
+     "k": 1,
+     "n": 3,
+     "value": 0.333,
+     "wilson95": [
+      0.061,
+      0.792
+     ]
+    },
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ]
+    },
+    "false_alarms": {
+     "k": 2,
+     "n": 16,
+     "of_measured_not_changed": 9
+    }
+   },
+   "slightly": {
+    "L1": 6,
+    "L2": 8,
+    "both": 4
+   },
+   "different": {
+    "L1": 1,
+    "L2": 1,
+    "both": 1,
+    "either": 1
+   },
+   "measured": {
+    "same": 7,
+    "differs": 3,
+    "refused": 7
+   }
+  },
+  "fresher_catalogue_other": {
+   "both": {
+    "n": 22,
+    "changed": 1,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 9
+     },
+     "differs": {
+      "changed": 1,
+      "not_changed": 2
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 10
+     }
+    },
+    "precision": {
+     "k": 1,
+     "n": 3,
+     "value": 0.333,
+     "wilson95": [
+      0.061,
+      0.792
+     ]
+    },
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ]
+    },
+    "false_alarms": {
+     "k": 2,
+     "n": 21,
+     "of_measured_not_changed": 11
+    }
+   },
+   "either": {
+    "n": 22,
+    "changed": 1,
+    "confusion": {
+     "same": {
+      "changed": 0,
+      "not_changed": 9
+     },
+     "differs": {
+      "changed": 1,
+      "not_changed": 2
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 10
+     }
+    },
+    "precision": {
+     "k": 1,
+     "n": 3,
+     "value": 0.333,
+     "wilson95": [
+      0.061,
+      0.792
+     ]
+    },
+    "recall": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 1,
+     "n": 1,
+     "value": 1,
+     "wilson95": [
+      0.207,
+      1
+     ]
+    },
+    "false_alarms": {
+     "k": 2,
+     "n": 21,
+     "of_measured_not_changed": 11
+    }
+   },
+   "slightly": {
+    "L1": 8,
+    "L2": 10,
+    "both": 6
+   },
+   "different": {
+    "L1": 1,
+    "L2": 1,
+    "both": 1,
+    "either": 1
+   },
+   "measured": {
+    "same": 9,
+    "differs": 3,
+    "refused": 10
+   }
+  },
+  "all": {
+   "both": {
+    "n": 60,
+    "changed": 2,
+    "confusion": {
+     "same": {
+      "changed": 1,
+      "not_changed": 38
+     },
+     "differs": {
+      "changed": 1,
+      "not_changed": 4
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 16
+     }
+    },
+    "precision": {
+     "k": 1,
+     "n": 5,
+     "value": 0.2,
+     "wilson95": [
+      0.036,
+      0.624
+     ]
+    },
+    "recall": {
+     "k": 1,
+     "n": 2,
+     "value": 0.5,
+     "wilson95": [
+      0.095,
+      0.905
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 1,
+     "n": 2,
+     "value": 0.5,
+     "wilson95": [
+      0.095,
+      0.905
+     ]
+    },
+    "false_alarms": {
+     "k": 4,
+     "n": 58,
+     "of_measured_not_changed": 42
+    }
+   },
+   "either": {
+    "n": 60,
+    "changed": 3,
+    "confusion": {
+     "same": {
+      "changed": 1,
+      "not_changed": 38
+     },
+     "differs": {
+      "changed": 2,
+      "not_changed": 3
+     },
+     "refused": {
+      "changed": 0,
+      "not_changed": 16
+     }
+    },
+    "precision": {
+     "k": 2,
+     "n": 5,
+     "value": 0.4,
+     "wilson95": [
+      0.118,
+      0.769
+     ]
+    },
+    "recall": {
+     "k": 2,
+     "n": 3,
+     "value": 0.667,
+     "wilson95": [
+      0.208,
+      0.939
+     ],
+     "note": "refusals count as not caught"
+    },
+    "recall_measured": {
+     "k": 2,
+     "n": 3,
+     "value": 0.667,
+     "wilson95": [
+      0.208,
+      0.939
+     ]
+    },
+    "false_alarms": {
+     "k": 3,
+     "n": 57,
+     "of_measured_not_changed": 41
+    }
+   },
+   "slightly": {
+    "L1": 33,
+    "L2": 31,
+    "both": 23
+   },
+   "different": {
+    "L1": 2,
+    "L2": 3,
+    "both": 2,
+    "either": 3
+   },
+   "measured": {
+    "same": 39,
+    "differs": 5,
+    "refused": 16
+   }
+  }
+ },
+ "either_said_different": [
+  {
+   "n": 24,
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g39_A.jpg",
+   "tryon": "eval2/out/p06_g39_A.jpg",
+   "L1": "different",
+   "L2": "different",
+   "both": true,
+   "measured": "same",
+   "dE": 2.56,
+   "refusal": null,
+   "shop_main": "moderate reddish brown",
+   "tryon_main": "dark red",
+   "L1_note": "tan ground with burgundy grid became rust-red overall",
+   "L2_note": "tan ground with maroon grid became overall brick red"
+  },
+  {
+   "n": 28,
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g16_A.jpg",
+   "tryon": "eval2/out/p08_g16_A.jpg",
+   "L1": "slightly",
+   "L2": "different",
+   "both": false,
+   "measured": "differs",
+   "dE": 10.12,
+   "refusal": null,
+   "shop_main": "yellowish gray",
+   "tryon_main": "pinkish white",
+   "L1_note": "yellowish cream ground became cooler white",
+   "L2_note": "beige-cream ground became near white, black pattern same"
+  },
+  {
+   "n": 53,
+   "set": "other",
+   "source": "cache wear-the-archive 32ca408d870f594ee6cd",
+   "tryon": "eval/prov/img/tryon_met_81527-in.jpg",
+   "L1": "different",
+   "L2": "different",
+   "both": true,
+   "measured": "differs",
+   "dE": 11.96,
+   "refusal": null,
+   "shop_main": "light gray",
+   "tryon_main": "pale yellowish pink",
+   "L1_note": "ivory cream became peach-pink",
+   "L2_note": "ivory dress became blush peach-pink overall"
+  }
+ ],
+ "measured_differs": [
+  {
+   "n": 3,
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g26_A.jpg",
+   "tryon": "eval2/out/p01_g26_A.jpg",
+   "dE": 13.35,
+   "L1": "slightly",
+   "L2": "slightly",
+   "shop_main": "brownish pink",
+   "tryon_main": "yellowish white"
+  },
+  {
+   "n": 28,
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g16_A.jpg",
+   "tryon": "eval2/out/p08_g16_A.jpg",
+   "dE": 10.12,
+   "L1": "slightly",
+   "L2": "different",
+   "shop_main": "yellowish gray",
+   "tryon_main": "pinkish white"
+  },
+  {
+   "n": 53,
+   "set": "other",
+   "source": "cache wear-the-archive 32ca408d870f594ee6cd",
+   "tryon": "eval/prov/img/tryon_met_81527-in.jpg",
+   "dE": 11.96,
+   "L1": "different",
+   "L2": "different",
+   "shop_main": "light gray",
+   "tryon_main": "pale yellowish pink"
+  },
+  {
+   "n": 59,
+   "set": "other",
+   "source": "cache wear-the-archive a02381e623ac6c846277",
+   "tryon": "eval/prov/img/tryon_met_87018-prep.jpg",
+   "dE": 27.87,
+   "L1": "same",
+   "L2": "same",
+   "shop_main": "olive gray",
+   "tryon_main": "medium gray"
+  },
+  {
+   "n": 60,
+   "set": "other",
+   "source": "cache wear-the-archive ff83d1988482947bb9d2",
+   "tryon": "eval/prov/img/tryon_met_105336-in.jpg",
+   "dE": 10.48,
+   "L1": "same",
+   "L2": "slightly",
+   "shop_main": "brownish black",
+   "tryon_main": "dark reddish brown"
+  }
+ ],
+ "rows": [
+  {
+   "n": 1,
+   "id": "cwj2n4",
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g01_A.jpg",
+   "tryon": "eval2/out/p01_g01_A.jpg",
+   "shop": "eval2/listing/g01/1.jpg",
+   "person": "public/catalogue/people/p01.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same black with pink flowers",
+   "L2_note": "same black with pink and navy florals",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 2.82,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "black",
+   "tryon_main": "purplish black"
+  },
+  {
+   "n": 2,
+   "id": "cz952x",
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g17_A.jpg",
+   "tryon": "eval2/out/p01_g17_A.jpg",
+   "shop": "eval2/listing/g17/1.jpg",
+   "person": "public/catalogue/people/p01.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "teal became brighter, more saturated turquoise",
+   "L2_note": "teal satin became brighter turquoise-cyan",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 5.52,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "vivid greenish blue",
+   "tryon_main": "vivid greenish blue"
+  },
+  {
+   "n": 3,
+   "id": "c8ta5r",
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g26_A.jpg",
+   "tryon": "eval2/out/p01_g26_A.jpg",
+   "shop": "eval2/listing/g26/1.jpg",
+   "person": "public/catalogue/people/p01.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "champagne beige became a bit peachier",
+   "L2_note": "champagne-beige brocade became pinker peach-gold",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "differs",
+   "dE": 13.35,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "brownish pink",
+   "tryon_main": "yellowish white"
+  },
+  {
+   "n": 4,
+   "id": "c39hxb",
+   "set": "eval2_A",
+   "source": "eval2/out/p01_g34_A.jpg",
+   "tryon": "eval2/out/p01_g34_A.jpg",
+   "shop": "eval2/listing/g34/1.jpg",
+   "person": "public/catalogue/people/p01.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "turquoise slightly more saturated",
+   "L2_note": "turquoise became brighter, more saturated cyan",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 3.64,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "brilliant greenish blue",
+   "tryon_main": "brilliant greenish blue"
+  },
+  {
+   "n": 5,
+   "id": "c7fdns",
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g04_A.jpg",
+   "tryon": "eval2/out/p02_g04_A.jpg",
+   "shop": "eval2/listing/g04/1.jpg",
+   "person": "public/catalogue/people/p02.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "muted periwinkle became brighter cornflower blue",
+   "L2_note": "cornflower blue became brighter, more saturated blue",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 3.95,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "brilliant purplish blue",
+   "tryon_main": "brilliant blue"
+  },
+  {
+   "n": 6,
+   "id": "c6hpud",
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g18_A.jpg",
+   "tryon": "eval2/out/p02_g18_A.jpg",
+   "shop": "eval2/listing/g18/1.jpg",
+   "person": "public/catalogue/people/p02.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same natural beige linen",
+   "L2_note": "beige linen a touch warmer/peachier on try-on",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "pale yellowish pink"
+  },
+  {
+   "n": 7,
+   "id": "cvha2g",
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g27_A.jpg",
+   "tryon": "eval2/out/p02_g27_A.jpg",
+   "shop": "eval2/listing/g27/1.jpg",
+   "person": "public/catalogue/people/p02.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "greenish yellow became warmer pure yellow",
+   "L2_note": "same lemon yellow with dark green stripes",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.23,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "strong greenish yellow",
+   "tryon_main": "brilliant greenish yellow"
+  },
+  {
+   "n": 8,
+   "id": "cqjf86",
+   "set": "eval2_A",
+   "source": "eval2/out/p02_g35_A.jpg",
+   "tryon": "eval2/out/p02_g35_A.jpg",
+   "shop": "eval2/listing/g35/1.jpg",
+   "person": "public/catalogue/people/p02.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "pale peach-tan became more saturated salmon peach",
+   "L2_note": "apricot peach became brighter pinker salmon-peach",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 7.86,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "brownish pink",
+   "tryon_main": "pale yellowish pink"
+  },
+  {
+   "n": 9,
+   "id": "c3pf34",
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g08_A.jpg",
+   "tryon": "eval2/out/p03_g08_A.jpg",
+   "shop": "eval2/listing/g08/1.jpg",
+   "person": "public/catalogue/people/p03.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "rose pink became a bit redder, more saturated",
+   "L2_note": "rose pink became deeper raspberry pink",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.95,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "strong red",
+   "tryon_main": "strong red"
+  },
+  {
+   "n": 10,
+   "id": "ccewwr",
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g19_A.jpg",
+   "tryon": "eval2/out/p03_g19_A.jpg",
+   "shop": "eval2/listing/g19/1.jpg",
+   "person": "public/catalogue/people/p03.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "indigo a bit deeper, red waistband brighter",
+   "L2_note": "indigo-violet blue slightly deeper navy, red brighter",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.36,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "deep purplish blue",
+   "tryon_main": "deep purplish blue"
+  },
+  {
+   "n": 11,
+   "id": "ceea6a",
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g28_A.jpg",
+   "tryon": "eval2/out/p03_g28_A.jpg",
+   "shop": "eval2/listing/g28/1.jpg",
+   "person": "public/catalogue/people/p03.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same black",
+   "L2_note": "same black silk",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.66,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "black",
+   "tryon_main": "black"
+  },
+  {
+   "n": 12,
+   "id": "cg3g9f",
+   "set": "eval2_A",
+   "source": "eval2/out/p03_g36_A.jpg",
+   "tryon": "eval2/out/p03_g36_A.jpg",
+   "shop": "eval2/listing/g36/1.jpg",
+   "person": "public/catalogue/people/p03.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same taupe",
+   "L2_note": "taupe a touch greyer/pinker",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 1.86,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "light grayish brown",
+   "tryon_main": "light grayish yellowish brown"
+  },
+  {
+   "n": 13,
+   "id": "c6fkm9",
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g09_A.jpg",
+   "tryon": "eval2/out/p04_g09_A.jpg",
+   "shop": "eval2/listing/g09/1.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same mid grey",
+   "L2_note": "mid grey a bit darker, faintly greenish",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 8.34,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark gray",
+   "tryon_main": "dark gray"
+  },
+  {
+   "n": 14,
+   "id": "cgu7yx",
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g20_A.jpg",
+   "tryon": "eval2/out/p04_g20_A.jpg",
+   "shop": "eval2/listing/g20/1.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same black",
+   "L2_note": "same black",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 1.54,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "black",
+   "tryon_main": "purplish black"
+  },
+  {
+   "n": 15,
+   "id": "cgf99z",
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g29_A.jpg",
+   "tryon": "eval2/out/p04_g29_A.jpg",
+   "shop": "eval2/listing/g29/1.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same cream",
+   "L2_note": "same ecru cream",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 9.41,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "yellowish gray",
+   "tryon_main": "yellowish white"
+  },
+  {
+   "n": 16,
+   "id": "cg997p",
+   "set": "eval2_A",
+   "source": "eval2/out/p04_g37_A.jpg",
+   "tryon": "eval2/out/p04_g37_A.jpg",
+   "shop": "eval2/listing/g37/1.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "greenish khaki-grey became warmer taupe",
+   "L2_note": "olive-greige became warmer mauve-taupe",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "tryon_no_dominant",
+   "refusal_reason": "No single main colour: light grayish yellowish brown 59%, brownish gray 41%.",
+   "shop_main": "light olive gray",
+   "tryon_main": null
+  },
+  {
+   "n": 17,
+   "id": "ckanqf",
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g10_A.jpg",
+   "tryon": "eval2/out/p05_g10_A.jpg",
+   "shop": "eval2/listing/g10/1.jpg",
+   "person": "public/catalogue/people/p05.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same dusty lavender",
+   "L2_note": "same dusty lilac",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 3.32,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "pale purple",
+   "tryon_main": "pale reddish purple"
+  },
+  {
+   "n": 18,
+   "id": "c8ejcm",
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g22_A.jpg",
+   "tryon": "eval2/out/p05_g22_A.jpg",
+   "shop": "eval2/listing/g22/1.jpg",
+   "person": "public/catalogue/people/p05.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "mauve slightly rosier",
+   "L2_note": "same dusty mauve",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.51,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "grayish purple",
+   "tryon_main": "grayish reddish purple"
+  },
+  {
+   "n": 19,
+   "id": "ck5wva",
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g30_A.jpg",
+   "tryon": "eval2/out/p05_g30_A.jpg",
+   "shop": "eval2/listing/g30/1.jpg",
+   "person": "public/catalogue/people/p05.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "periwinkle became a touch more sky blue",
+   "L2_note": "periwinkle blue became clearer sky blue, less lavender",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 7.35,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "pale purplish blue",
+   "tryon_main": "pale blue"
+  },
+  {
+   "n": 20,
+   "id": "cwyzmc",
+   "set": "eval2_A",
+   "source": "eval2/out/p05_g38_A.jpg",
+   "tryon": "eval2/out/p05_g38_A.jpg",
+   "shop": "eval2/listing/g38/1.jpg",
+   "person": "public/catalogue/people/p05.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "mid grey became darker charcoal",
+   "L2_note": "same mid-dark grey pinstripe",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 9.2,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark gray",
+   "tryon_main": "dark gray"
+  },
+  {
+   "n": 21,
+   "id": "ckn5ks",
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g11_A.jpg",
+   "tryon": "eval2/out/p06_g11_A.jpg",
+   "shop": "eval2/listing/g11/1.jpg",
+   "person": "public/catalogue/people/p06.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "orange-red floral a bit redder, more saturated",
+   "L2_note": "same red-orange, cream and black floral",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 7.26,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark reddish orange",
+   "tryon_main": "deep reddish orange"
+  },
+  {
+   "n": 22,
+   "id": "czmfss",
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g23_A.jpg",
+   "tryon": "eval2/out/p06_g23_A.jpg",
+   "shop": "eval2/listing/g23/1.jpg",
+   "person": "public/catalogue/people/p06.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "lavender ground slightly pinker lilac",
+   "L2_note": "lilac ground slightly pinker, violet dots similar",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 7.23,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "very pale violet",
+   "tryon_main": "very pale purple"
+  },
+  {
+   "n": 23,
+   "id": "czfbj9",
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g31_A.jpg",
+   "tryon": "eval2/out/p06_g31_A.jpg",
+   "shop": "eval2/listing/g31/1.jpg",
+   "person": "public/catalogue/people/p06.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same black velvet",
+   "L2_note": "same black velvet",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 2.37,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "black",
+   "tryon_main": "purplish black"
+  },
+  {
+   "n": 24,
+   "id": "ca92n6",
+   "set": "eval2_A",
+   "source": "eval2/out/p06_g39_A.jpg",
+   "tryon": "eval2/out/p06_g39_A.jpg",
+   "shop": "eval2/listing/g39/1.jpg",
+   "person": "public/catalogue/people/p06.jpg",
+   "L1": "different",
+   "L2": "different",
+   "L1_note": "tan ground with burgundy grid became rust-red overall",
+   "L2_note": "tan ground with maroon grid became overall brick red",
+   "changed_both": true,
+   "changed_either": true,
+   "measured": "same",
+   "dE": 2.56,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "moderate reddish brown",
+   "tryon_main": "dark red"
+  },
+  {
+   "n": 25,
+   "id": "cpau4q",
+   "set": "eval2_A",
+   "source": "eval2/out/p07_g12_A.jpg",
+   "tryon": "eval2/out/p07_g12_A.jpg",
+   "shop": "eval2/listing/g12/1.jpg",
+   "person": "public/catalogue/people/p07.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "charcoal a bit blacker, pink stripes hotter",
+   "L2_note": "charcoal became navy-black, pink a bit brighter",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 9.23,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark grayish blue",
+   "tryon_main": "blackish purple"
+  },
+  {
+   "n": 26,
+   "id": "cnpv5a",
+   "set": "eval2_A",
+   "source": "eval2/out/p07_g24_A.jpg",
+   "tryon": "eval2/out/p07_g24_A.jpg",
+   "shop": "eval2/listing/g24/1.jpg",
+   "person": "public/catalogue/people/p07.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "pale greenish ivory became warmer cream",
+   "L2_note": "greenish off-white became warmer ivory",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "pinkish white"
+  },
+  {
+   "n": 27,
+   "id": "crbzfw",
+   "set": "eval2_A",
+   "source": "eval2/out/p07_g32_A.jpg",
+   "tryon": "eval2/out/p07_g32_A.jpg",
+   "shop": "eval2/listing/g32/1.jpg",
+   "person": "public/catalogue/people/p07.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "muted red became brighter scarlet",
+   "L2_note": "deep red a bit brighter, more scarlet",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 6.25,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "vivid red",
+   "tryon_main": "strong red"
+  },
+  {
+   "n": 28,
+   "id": "c99gd3",
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g16_A.jpg",
+   "tryon": "eval2/out/p08_g16_A.jpg",
+   "shop": "eval2/listing/g16/1.jpg",
+   "person": "public/catalogue/people/p08.jpg",
+   "L1": "slightly",
+   "L2": "different",
+   "L1_note": "yellowish cream ground became cooler white",
+   "L2_note": "beige-cream ground became near white, black pattern same",
+   "changed_both": false,
+   "changed_either": true,
+   "measured": "differs",
+   "dE": 10.12,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "yellowish gray",
+   "tryon_main": "pinkish white"
+  },
+  {
+   "n": 29,
+   "id": "ch859r",
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g25_A.jpg",
+   "tryon": "eval2/out/p08_g25_A.jpg",
+   "shop": "eval2/listing/g25/1.jpg",
+   "person": "public/catalogue/people/p08.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "ivory a bit creamier, floral motifs greyer",
+   "L2_note": "silvery white became warmer cream ivory",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "white"
+  },
+  {
+   "n": 30,
+   "id": "cntn7t",
+   "set": "eval2_A",
+   "source": "eval2/out/p08_g33_A.jpg",
+   "tryon": "eval2/out/p08_g33_A.jpg",
+   "shop": "eval2/listing/g33/1.jpg",
+   "person": "public/catalogue/people/p08.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same white",
+   "L2_note": "same white with silver appliqué",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "pinkish white"
+  },
+  {
+   "n": 31,
+   "id": "cj3rdv",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p02_g18_B2.jpg",
+   "tryon": "eval2/out/p02_g18_B2.jpg",
+   "shop": "eval2/listing/g18/1.jpg",
+   "person": "public/catalogue/people/p02.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same natural beige linen",
+   "L2_note": "beige linen slightly warmer/peachier",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "pale yellowish pink"
+  },
+  {
+   "n": 32,
+   "id": "c234n6",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p02_g27_C.jpg",
+   "tryon": "eval2/out/p02_g27_C.jpg",
+   "shop": "eval2/listing/g27/1.jpg",
+   "person": "public/catalogue/people/p02.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "greenish yellow became warmer pure yellow",
+   "L2_note": "same lemon yellow with dark green stripes",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.24,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "strong greenish yellow",
+   "tryon_main": "brilliant greenish yellow"
+  },
+  {
+   "n": 33,
+   "id": "ckbq9c",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p04_g20_B2.jpg",
+   "tryon": "eval2/out/p04_g20_B2.jpg",
+   "shop": "eval2/listing/g20/1.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same black",
+   "L2_note": "same black",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 1.56,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "black",
+   "tryon_main": "purplish black"
+  },
+  {
+   "n": 34,
+   "id": "cgmtwn",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p04_g37_B2.jpg",
+   "tryon": "eval2/out/p04_g37_B2.jpg",
+   "shop": "eval2/listing/g37/1.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "greenish khaki-grey became warmer taupe",
+   "L2_note": "olive-greige became warmer mauve-taupe",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 5.55,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "light olive gray",
+   "tryon_main": "light brownish gray"
+  },
+  {
+   "n": 35,
+   "id": "c8emj8",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p05_g22_C.jpg",
+   "tryon": "eval2/out/p05_g22_C.jpg",
+   "shop": "eval2/listing/g22/1.jpg",
+   "person": "public/catalogue/people/p05.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "mauve slightly rosier",
+   "L2_note": "same dusty mauve",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.68,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "grayish purple",
+   "tryon_main": "grayish reddish purple"
+  },
+  {
+   "n": 36,
+   "id": "czucky",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p05_g38_B2.jpg",
+   "tryon": "eval2/out/p05_g38_B2.jpg",
+   "shop": "eval2/listing/g38/1.jpg",
+   "person": "public/catalogue/people/p05.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "mid grey became darker charcoal",
+   "L2_note": "same mid-dark grey pinstripe",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 9.55,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark gray",
+   "tryon_main": "dark gray"
+  },
+  {
+   "n": 37,
+   "id": "cmkf4c",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p07_g12_B2.jpg",
+   "tryon": "eval2/out/p07_g12_B2.jpg",
+   "shop": "eval2/listing/g12/1.jpg",
+   "person": "public/catalogue/people/p07.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "charcoal a bit blacker, pink stripes hotter",
+   "L2_note": "charcoal became navy-black, pink a bit brighter",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 9.34,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark grayish blue",
+   "tryon_main": "blackish purple"
+  },
+  {
+   "n": 38,
+   "id": "cxe2zk",
+   "set": "eval2_B2C",
+   "source": "eval2/out/p07_g32_B2.jpg",
+   "tryon": "eval2/out/p07_g32_B2.jpg",
+   "shop": "eval2/listing/g32/1.jpg",
+   "person": "public/catalogue/people/p07.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "muted red became brighter scarlet",
+   "L2_note": "deep red a bit brighter, more scarlet",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 7.19,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "vivid red",
+   "tryon_main": "strong red"
+  },
+  {
+   "n": 39,
+   "id": "csf2bc",
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p02_g03.jpg",
+   "tryon": "public/catalogue/tryons/p02_g03.jpg",
+   "shop": "public/catalogue/garments/g03.jpg",
+   "person": "public/catalogue/people/p02.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "beige ground a bit pinker, red print slightly darker",
+   "L2_note": "beige ground slightly pinker/greyer, maroon similar",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_no_dominant",
+   "refusal_reason": "No single main colour: moderate reddish brown 51%, light grayish brown 49%.",
+   "shop_main": null,
+   "tryon_main": null,
+   "app_photo": {
+    "photo": "public/catalogue/listing/g03/1.jpg",
+    "measured": "refused",
+    "dE": null,
+    "refusal": "shop_no_dominant"
+   }
+  },
+  {
+   "n": 40,
+   "id": "cwu8pb",
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p03_g05.jpg",
+   "tryon": "public/catalogue/tryons/p03_g05.jpg",
+   "shop": "public/catalogue/garments/g05.jpg",
+   "person": "public/catalogue/people/p03.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same pale cream",
+   "L2_note": "same pale cream beige",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "yellowish white",
+   "app_photo": {
+    "photo": "public/catalogue/listing/g05/2.jpg",
+    "measured": "refused",
+    "dE": null,
+    "refusal": "shop_shop_small"
+   }
+  },
+  {
+   "n": 41,
+   "id": "ch2wn5",
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p04_g14.jpg",
+   "tryon": "public/catalogue/tryons/p04_g14.jpg",
+   "shop": "public/catalogue/garments/g14.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "greyish champagne became warmer golden beige",
+   "L2_note": "pale greige silk became warmer golden champagne",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "brownish pink",
+   "app_photo": {
+    "photo": "public/catalogue/listing/g14/2.jpg",
+    "measured": "refused",
+    "dE": null,
+    "refusal": "shop_shop_small"
+   }
+  },
+  {
+   "n": 42,
+   "id": "cjrxqe",
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p05_g21.jpg",
+   "tryon": "public/catalogue/tryons/p05_g21.jpg",
+   "shop": "public/catalogue/garments/g21.jpg",
+   "person": "public/catalogue/people/p05.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same charcoal grey",
+   "L2_note": "same charcoal grey wool",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 9.26,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark gray",
+   "tryon_main": "dark gray",
+   "app_photo": {
+    "photo": "public/catalogue/listing/g21/1.jpg",
+    "measured": "same",
+    "dE": 9.25,
+    "refusal": null
+   }
+  },
+  {
+   "n": 43,
+   "id": "cb8xb4",
+   "set": "catalogue",
+   "source": "public/catalogue/tryons/p06_g13.jpg",
+   "tryon": "public/catalogue/tryons/p06_g13.jpg",
+   "shop": "public/catalogue/garments/g13.jpg",
+   "person": "public/catalogue/people/p06.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same crimson red",
+   "L2_note": "same crimson wool",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 1.77,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "deep red",
+   "tryon_main": "deep red",
+   "app_photo": {
+    "photo": "public/catalogue/listing/g13/2.jpg",
+    "measured": "same",
+    "dE": 1.78,
+    "refusal": null
+   }
+  },
+  {
+   "n": 44,
+   "id": "csm5ge",
+   "set": "other",
+   "source": "cache test-card-tee 434e5d2051db36a5eb88",
+   "tryon": "eval/prov/img/tryon_A_colour.jpg",
+   "shop": "eval/prov/img/prod_A_colour.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "same swatch hues, several more saturated (greens, blues)",
+   "L2_note": "tee whiter, swatches more saturated, hues mostly kept",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "tryon_no_dominant",
+   "refusal_reason": "No single main colour: pinkish white 56%, blackish blue 40%.",
+   "shop_main": "white",
+   "tryon_main": null
+  },
+  {
+   "n": 45,
+   "id": "c2v9ex",
+   "set": "other",
+   "source": "cache test-card-tee 63977f3bfd4856d50c59",
+   "tryon": "eval/prov/img/tryon_C_text.jpg",
+   "shop": "eval/prov/img/prod_C_text.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same white with black text",
+   "L2_note": "off-white tee became bright pure white",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 5.25,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "white",
+   "tryon_main": "pinkish white"
+  },
+  {
+   "n": 46,
+   "id": "c74qdf",
+   "set": "other",
+   "source": "cache test-card-tee 7e4b3f1b0adc24c8e42d",
+   "tryon": "eval/prov/img/tryon_B_star.jpg",
+   "shop": "eval/prov/img/prod_B_star.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same white with black print",
+   "L2_note": "off-white tee became bright pure white",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "tryon_no_dominant",
+   "refusal_reason": "No single main colour: pinkish white 57%, bluish black 39%, light grayish reddish brown 4%.",
+   "shop_main": "white",
+   "tryon_main": null
+  },
+  {
+   "n": 47,
+   "id": "cqneb6",
+   "set": "other",
+   "source": "cache true-colour 0c91d91e03e73c866035",
+   "tryon": "eval/prov/img/tryon_magenta-aba-dress.jpg",
+   "shop": "eval/prov/img/prod_magenta-aba-dress.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same crimson-magenta with orange embroidery",
+   "L2_note": "same magenta-crimson with multicolour embroidery",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 2.81,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "deep red",
+   "tryon_main": "deep red"
+  },
+  {
+   "n": 48,
+   "id": "cqker8",
+   "set": "other",
+   "source": "cache true-colour 1a0e251b52a40e0a1973",
+   "tryon": "eval/prov/img/tryon_blue-beaded-vest.jpg",
+   "shop": "eval/prov/img/prod_blue-beaded-vest.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "light blue beads became brighter, more saturated sky blue",
+   "L2_note": "same turquoise blue beading with magenta trim",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "tryon_no_dominant",
+   "refusal_reason": "No single main colour: pinkish white 39%, bluish black 34%, light blue 23%, dark red 4%.",
+   "shop_main": "brilliant blue",
+   "tryon_main": null
+  },
+  {
+   "n": 49,
+   "id": "cw6ftr",
+   "set": "other",
+   "source": "cache true-colour f9023988f777558daff9",
+   "tryon": "eval/prov/img/tryon_green-embroidered-dress.jpg",
+   "shop": "eval/prov/img/prod_green-embroidered-dress.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same green with red hem",
+   "L2_note": "same green with gold embroidery and crimson hem",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.05,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "dark grayish green",
+   "tryon_main": "dark olive green"
+  },
+  {
+   "n": 50,
+   "id": "c9sz2m",
+   "set": "other",
+   "source": "cache upgrade-spike 5aba048808fbd1d0967e",
+   "tryon": "eval4/img/tryon_upgrade-spike_g14_alt.jpg",
+   "shop": "eval4/img/shop_upgrade-spike_g14_alt.jpg",
+   "person": "public/catalogue/people/p04.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "greyish champagne became warmer golden beige",
+   "L2_note": "pale greige silk became warmer golden champagne",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "pale yellowish pink"
+  },
+  {
+   "n": 51,
+   "id": "csjksp",
+   "set": "other",
+   "source": "cache upgrade-spike 5fe86ec04ed62c4efd25",
+   "tryon": "eval4/img/tryon_upgrade-spike_g13_alt.jpg",
+   "shop": "eval4/img/shop_upgrade-spike_g13_alt.jpg",
+   "person": "public/catalogue/people/p06.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same crimson red",
+   "L2_note": "crimson a touch brighter/redder",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 2.26,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "deep red",
+   "tryon_main": "deep red"
+  },
+  {
+   "n": 52,
+   "id": "c7edp5",
+   "set": "other",
+   "source": "cache upgrade-spike 78aaaab5819dd8a2907d",
+   "tryon": "eval4/img/tryon_upgrade-spike_g05_alt.jpg",
+   "shop": "eval4/img/shop_upgrade-spike_g05_alt.jpg",
+   "person": "public/catalogue/people/p03.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "greyish beige became warmer pale yellow cream",
+   "L2_note": "greyish cream became paler yellow cream",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "pale orange yellow"
+  },
+  {
+   "n": 53,
+   "id": "cu9fx8",
+   "set": "other",
+   "source": "cache wear-the-archive 32ca408d870f594ee6cd",
+   "tryon": "eval/prov/img/tryon_met_81527-in.jpg",
+   "shop": "eval/prov/img/prod_met_81527-in.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "different",
+   "L2": "different",
+   "L1_note": "ivory cream became peach-pink",
+   "L2_note": "ivory dress became blush peach-pink overall",
+   "changed_both": true,
+   "changed_either": true,
+   "measured": "differs",
+   "dE": 11.96,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "light gray",
+   "tryon_main": "pale yellowish pink"
+  },
+  {
+   "n": 54,
+   "id": "cs6mfc",
+   "set": "other",
+   "source": "cache wear-the-archive 583e55d95da1bca4ca9f",
+   "tryon": "eval/prov/img/tryon_met_82155-in.jpg",
+   "shop": "eval/prov/img/prod_met_82155-in.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same red",
+   "L2_note": "same red silk",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 5.43,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "deep reddish orange",
+   "tryon_main": "deep reddish orange"
+  },
+  {
+   "n": 55,
+   "id": "csjt4u",
+   "set": "other",
+   "source": "cache wear-the-archive 5fc48f6b36ade11d993d",
+   "tryon": "eval/prov/img/tryon_met_87018-in.jpg",
+   "shop": "eval/prov/img/prod_met_87018-in.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same pale blue with yellow and pink brocade",
+   "L2_note": "same blue, gold, pink brocade",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_no_dominant",
+   "refusal_reason": "No single main colour: dark grayish olive 39%, grayish green 26%, strong yellowish brown 21%, light gray 14%.",
+   "shop_main": null,
+   "tryon_main": "medium gray"
+  },
+  {
+   "n": 56,
+   "id": "c6tnc4",
+   "set": "other",
+   "source": "cache wear-the-archive 88a8a87f7b32e55c0c43",
+   "tryon": "eval/prov/img/tryon_met_82122-in.jpg",
+   "shop": "eval/prov/img/prod_met_82122-in.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "slightly",
+   "L2": "slightly",
+   "L1_note": "grey-sage became warmer olive-khaki",
+   "L2_note": "grey-green silk became warmer olive-bronze",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "refused",
+   "dE": null,
+   "refusal": "shop_shop_small",
+   "refusal_reason": "I can't separate the garment from the background in the shop photo (it blends in).",
+   "shop_main": null,
+   "tryon_main": "light grayish yellowish brown"
+  },
+  {
+   "n": 57,
+   "id": "c43nzv",
+   "set": "other",
+   "source": "cache wear-the-archive 93025bf5447c9fa3ca80",
+   "tryon": "eval/prov/img/tryon_met_105336-prep.jpg",
+   "shop": "eval/prov/img/prod_met_105336-prep.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same burgundy-brown damask",
+   "L2_note": "same brown-burgundy velvet damask",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 4.5,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "brownish black",
+   "tryon_main": "blackish red"
+  },
+  {
+   "n": 58,
+   "id": "cyb3kn",
+   "set": "other",
+   "source": "cache wear-the-archive 95a7cd77e80c9b86d403",
+   "tryon": "eval/prov/img/tryon_met_82155-prep.jpg",
+   "shop": "eval/prov/img/prod_met_82155-prep.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "slightly",
+   "L2": "same",
+   "L1_note": "red slightly brighter and more saturated",
+   "L2_note": "same red damask",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "same",
+   "dE": 5.05,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "deep reddish orange",
+   "tryon_main": "deep reddish orange"
+  },
+  {
+   "n": 59,
+   "id": "cuzyj5",
+   "set": "other",
+   "source": "cache wear-the-archive a02381e623ac6c846277",
+   "tryon": "eval/prov/img/tryon_met_87018-prep.jpg",
+   "shop": "eval/prov/img/prod_met_87018-prep.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "same",
+   "L1_note": "same pale blue with yellow and pink brocade",
+   "L2_note": "same blue, gold, pink brocade",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "differs",
+   "dE": 27.87,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "olive gray",
+   "tryon_main": "medium gray"
+  },
+  {
+   "n": 60,
+   "id": "csj3zz",
+   "set": "other",
+   "source": "cache wear-the-archive ff83d1988482947bb9d2",
+   "tryon": "eval/prov/img/tryon_met_105336-in.jpg",
+   "shop": "eval/prov/img/prod_met_105336-in.jpg",
+   "person": "eval/prov/img/sample_person.jpg",
+   "L1": "same",
+   "L2": "slightly",
+   "L1_note": "same burgundy-brown damask",
+   "L2_note": "brownish maroon became redder burgundy",
+   "changed_both": false,
+   "changed_either": false,
+   "measured": "differs",
+   "dE": 10.48,
+   "refusal": null,
+   "refusal_reason": null,
+   "shop_main": "brownish black",
+   "tryon_main": "dark reddish brown"
+  }
+ ]
+}

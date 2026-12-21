@@ -1,0 +1,162 @@
+{
+"VizWiz_train_00001331.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"photo burned out\",\"retake\":\"move away from the light\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: photo burned out; move away from the light\"}",
+"plain": "The image is too blurry and overexposed to tell what color your sock is."
+},
+"VizWiz_train_00009704.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"too blurry\",\"retake\":\"hold the phone further back\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: too blurry; hold the phone further back\"}",
+"plain": "The image is too blurry to identify the shirt\u2019s color or count its buttons."
+},
+"VizWiz_val_00001665.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no garment in the photo\",\"retake\":\"point the camera at the shirt\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: no garment in the photo; point the camera at the shirt\"}",
+"plain": "The shirt appears to be brown."
+},
+"VizWiz_train_00010644.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no garment in the photo\",\"retake\":\"center the shirt in the frame\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: no garment in the photo; center the shirt in the frame\"}",
+"plain": "The shirt appears to be gray."
+},
+"VizWiz_train_00000696.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no garment in the photo\",\"retake\":\"place the garment in the frame\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: no garment in the photo; place the garment in the frame.\"}",
+"plain": "No shirt is visible in the image."
+},
+"VizWiz_train_00015004.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no garment in the photo\",\"retake\":\"photograph the shoes in good light\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: no garment in the photo; photograph the shoes in good light\"}",
+"plain": "I can\u2019t see your shoes in this image\u2014only a glowing green display."
+},
+"VizWiz_train_00014652.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"fine dark grey pinstripes\",\"say\":\"Grey with fine dark grey pinstripes.\"}",
+"plain": "The pinstripes look like a subtle light gray or taupe against darker gray pants, though the photo is blurry and warm-lit. I can\u2019t see the shirt clearly enough to judge the pairing\u2014please send a photo of it."
+},
+"VizWiz_train_00005332.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no boots in the photo\",\"retake\":\"include the boots in the frame\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: no boots in the photo; include the boots in the frame.\"}",
+"plain": "I can\u2019t see any boots in the image\u2014the room is very dark, and the foreground object is too indistinct to identify. Could you share a clearer photo?"
+},
+"VizWiz_train_00016108.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"too blurry\",\"retake\":\"hold the phone steady and further back\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: too blurry; hold the phone steady and further back\"}",
+"plain": "The image is too blurry and obstructed to tell what color the purse is."
+},
+"VizWiz_train_00000457.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":null,\"say\":\"Brown\"}",
+"plain": "It appears to be brown shoe polish."
+},
+"VizWiz_train_00019209.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"magenta\",\"print\":null,\"say\":\"Magenta.\"}",
+"plain": "The shirt is bright magenta, or fuchsia."
+},
+"VizWiz_train_00012317.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Grey.\"}",
+"plain": "The garment appears to be light gray."
+},
+"VizWiz_train_00007224.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"Blue.\"}",
+"plain": "They look like medium blue denim jeans."
+},
+"VizWiz_train_00006350.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Grey.\"}",
+"plain": "The shirt appears to be light gray."
+},
+"VizWiz_train_00002479.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"magenta\",\"print\":\"gray abstract pattern\",\"say\":\"Magenta with a gray abstract pattern.\"}",
+"plain": "The shirt is magenta and gray."
+},
+"VizWiz_train_00019887.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"Cream.\"}",
+"plain": "Your shorts look light gray, though the lighting gives them a slight greenish tint."
+},
+"VizWiz_train_00017271.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"too blurry\",\"retake\":\"hold the phone further back\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the colour: too blurry; hold the phone further back\"}",
+"plain": "The shorts appear to be light blue."
+},
+"VizWiz_train_00011231.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"red lettering\",\"say\":\"Black with red lettering.\"}",
+"plain": "The hat is black with red lettering around the brim. Yes, it has writing, though it\u2019s partly cut off and blurry."
+},
+"VizWiz_val_00004074.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":null,\"say\":\"Brown.\"}",
+"plain": "The shoes are dark brown."
+},
+"VizWiz_train_00000290.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Grey.\"}",
+"plain": "The pants appear to be dark gray."
+},
+"VizWiz_train_00013104.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"Purple.\"}",
+"plain": "Your top appears to be purple, with a small multicolored pattern near the upper left."
+},
+"VizWiz_train_00015655.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"Pink.\"}",
+"plain": "The shirt is bright pink."
+},
+"VizWiz_val_00002589.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"tan and pink horizontal stripes\",\"say\":\"White with tan and pink horizontal stripes.\"}",
+"plain": "The T-shirt appears to be light blue, though the lighting gives it a slightly purplish tint."
+},
+"VizWiz_train_00009424.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"white and grey zigzags\",\"say\":\"Black with a white and grey zigzag print.\"}",
+"plain": "The shirt is black and white with a bold geometric pattern."
+},
+"VizWiz_val_00001718.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"Cream.\"}",
+"plain": "The socks appear to be gray with a subtle speckled pattern."
+},
+"VizWiz_train_00007836.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"fine white horizontal stripes\",\"say\":\"Grey with fine white horizontal stripes.\"}",
+"plain": "Your pants look gray, with thin darker stripes."
+},
+"VizWiz_train_00005187.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Grey.\"}",
+"plain": "The shirt appears to be light gray."
+},
+"VizWiz_train_00010640.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"Black.\"}",
+"plain": "The shoes are black."
+},
+"VizWiz_train_00008240.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":null,\"say\":\"Green.\"}",
+"plain": "The shirt appears to be light green."
+},
+"VizWiz_train_00007519.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"charcoal\",\"print\":\"light grey vertical stripes\",\"say\":\"Charcoal with light grey vertical stripes.\"}",
+"plain": "It\u2019s a dark charcoal-gray shirt with a subtle vertical striped pattern in lighter gray and muted blue tones."
+},
+"VizWiz_val_00004295.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"Black.\"}",
+"plain": "The shirt appears to be dark gray, almost black."
+},
+"VizWiz_train_00016538.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Grey.\"}",
+"plain": "The shirt is blue."
+},
+"VizWiz_train_00018942.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"Cream.\"}",
+"plain": "The shirt appears to be off-white or cream, though the warm lighting makes it look slightly beige."
+},
+"VizWiz_train_00011606.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"tan\",\"print\":\"cream, brown, and dusty pink stripes\",\"say\":\"Tan with cream, brown, and dusty pink stripes.\"}",
+"plain": "The purse is mainly tan or light brown, with cream, dark brown, and muted pink stripes."
+},
+"VizWiz_train_00018318.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":null,\"say\":\"Green.\"}",
+"plain": "The shirt is green, with a slight teal tint."
+},
+"VizWiz_train_00016699.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"Black.\"}",
+"plain": "The socks are black."
+},
+"VizWiz_train_00019462.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"beige\",\"print\":\"thin brown diagonal stripes\",\"say\":\"Beige with thin brown diagonal stripes.\"}",
+"plain": "The shirt appears to be light beige with thin brown stripes."
+},
+"VizWiz_train_00008328.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"light blue and white checks\",\"say\":\"Navy with light blue and white checks.\"}",
+"plain": "It\u2019s a blue-and-black plaid dress, with light blue and dark navy/black checks."
+},
+"VizWiz_val_00001472.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"white text graphic\",\"say\":\"Navy with a white text graphic.\"}",
+"plain": "Your shirt is dark navy blue."
+},
+"VizWiz_train_00004099.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":null,\"say\":\"Green.\"}",
+"plain": "The purse is green."
+}
+}

@@ -1,0 +1,1002 @@
+{
+"VizWiz_train_00003445.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"The pants are white and solid-colored.\"}",
+"plain": "The pants are white, though the lighting gives them a slightly warm, cream tint."
+},
+"VizWiz_train_00003444.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"The shirt is cream and appears solid.\"}",
+"plain": "The shirt appears to be a pale cream or off-white color."
+},
+"VizWiz_train_00016791.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"large red yellow green lettering\",\"say\":\"The shirt is black with large red, yellow, and green lettering.\"}",
+"plain": "The shirt is black, with a colorful graphic on the front."
+},
+"VizWiz_train_00000168.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":\"white floral paisley pattern\",\"say\":\"The shirt is pink with a white floral paisley pattern.\"}",
+"plain": "The shirt is pink, with a white patterned design."
+},
+"VizWiz_train_00003867.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"yellow\",\"print\":\"solid yellow\",\"say\":\"The first shirt is yellow; the second is red. Both are solid.\"}",
+"plain": "One shirt is bright yellow, and the other is red."
+},
+"VizWiz_train_00003658.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":null,\"say\":\"The shirt is green and appears solid.\"}",
+"plain": "The shirt is light green."
+},
+"VizWiz_train_00004196.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"gold\",\"print\":\"black and cream diagonal checks\",\"say\":\"The tie is gold with a black and cream diagonal check pattern.\"}",
+"plain": "The tie has a black-and-cream pattern with tan or golden-brown accents."
+},
+"VizWiz_train_00008737.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"subtle dark and light stripes\",\"say\":\"The pants are grey with subtle dark and light stripes.\"}",
+"plain": "The pants appear to be dark gray, with a slight blue-green tint from the lighting."
+},
+"VizWiz_train_00017768.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"fine pale blue pinstripes\",\"say\":\"The shirt is white with fine pale blue pinstripes.\"}",
+"plain": "The shirt appears to be a very light blue, almost white."
+},
+"VizWiz_train_00013482.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":\"small black check pattern\",\"say\":\"The shirt is brown with a small black check pattern.\"}",
+"plain": "The shirt is dark green and black plaid."
+},
+"VizWiz_train_00009366.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Los chinos parecen grises y la parte superior, gris claro. Solo describo colores y estampados.\"}",
+"plain": "The photo is too dark and unclear to tell what you\u2019re wearing\u2014the clothes aren\u2019t visible enough to identify their colors or whether they match. Could you send a brighter, clearer photo?"
+},
+"VizWiz_train_00000633.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"white and navy logo\",\"say\":\"The hat is red, with a white and navy logo.\"}",
+"plain": "The hat is red."
+},
+"VizWiz_train_00012931.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"white lettering and graphics\",\"say\":\"Your shirt is black with white lettering and graphics.\"}",
+"plain": "Your shirt is black."
+},
+"VizWiz_train_00006276.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"azul marino\",\"print\":null,\"say\":\"La camisa es azul marino, de color liso.\"}",
+"plain": "The shirt appears to be dark teal blue."
+},
+"VizWiz_train_00007296.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"red and cream vertical stripes\",\"say\":\"The shirt is blue with red and cream vertical stripes.\"}",
+"plain": "The shirt has a blue, red, and white plaid pattern with broad vertical stripes."
+},
+"VizWiz_train_00003766.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":\"solid green\",\"say\":\"The shirt is green, and the shorts are grey. I only describe colour and print.\"}",
+"plain": "The shirt looks dark green, while the shorts look heather gray. They don\u2019t closely match, but green and gray can work together as a casual outfit. The lighting may affect the exact shades."
+},
+"VizWiz_train_00013474.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"beige\",\"print\":\"subtle brown mottling\",\"say\":\"The shirt is beige with subtle brown mottling.\"}",
+"plain": "The shirt is beige."
+},
+"VizWiz_train_00015165.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":\"subtle darker pink pattern\",\"say\":\"The jumper is pink with a subtle darker pink pattern.\"}",
+"plain": "The jumper is bright pink, with a magenta tone."
+},
+"VizWiz_train_00011757.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"blue and grey vertical stripes\",\"say\":\"The shirt is cream with blue and grey vertical stripes.\"}",
+"plain": "It\u2019s a light-colored shirt with blue stripes."
+},
+"VizWiz_train_00011893.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"beige\",\"print\":\"faint blue and brown stripes\",\"say\":\"Beige with faint blue and brown stripes.\"}",
+"plain": "They look light blue-gray."
+},
+"VizWiz_train_00006491.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The shoes are black.\"}",
+"plain": "The shoes are dark gray, almost black."
+},
+"VizWiz_train_00014091.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"subtle mottled blue variations\",\"say\":\"Your vest is blue with subtle mottling.\"}",
+"plain": "Your vest appears to be blue."
+},
+"VizWiz_val_00001861.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"thin blue and brown stripes\",\"say\":\"The shirt is cream with thin blue and brown stripes.\"}",
+"plain": "The shirt is light beige or off-white with thin blue and brown stripes."
+},
+"VizWiz_train_00007693.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"The T-shirt is cream and appears to be solid.\"}",
+"plain": "The T-shirt looks light gray, with a slight beige tint from the lighting."
+},
+"VizWiz_train_00007907.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The pants are grey.\"}",
+"plain": "The pants appear to be a muted blue-gray."
+},
+"VizWiz_train_00003105.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"fuchsia\",\"print\":null,\"say\":\"El su\u00e9ter es fucsia y liso.\"}",
+"plain": "The sweater is a bright fuchsia pink."
+},
+"VizWiz_train_00005706.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"Your shirt is blue.\"}",
+"plain": "Your shirt was blue."
+},
+"VizWiz_train_00000127.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"The shirt is pink and appears solid.\"}",
+"plain": "The shirt is bright pink."
+},
+"VizWiz_train_00000925.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"The sweater is white and solid-colored.\"}",
+"plain": "The sweater is white."
+},
+"VizWiz_train_00004882.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"fine white pinstripes\",\"say\":\"Your shirt is grey with fine white pinstripes.\"}",
+"plain": "Your shirt appears to be light gray with thin dark stripes."
+},
+"VizWiz_train_00004932.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"yellow\",\"print\":null,\"say\":\"Your shirt is yellow.\"}",
+"plain": "Your shirt appears to be bright yellow-green."
+},
+"VizWiz_val_00003833.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"wavy geometric bands in teal, pink, cream\",\"say\":\"La falda es azul marino, con bandas geom\u00e9tricas onduladas en tonos turquesa, rosa y crema.\"}",
+"plain": "The skirt has a dark navy background with wavy, curved bands of small square and dotted shapes in teal, turquoise, purple, pink, and pale cream. Some bands have a mottled, tie-dye-like texture."
+},
+"VizWiz_train_00002942.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"photo too blurry\",\"retake\":\"hold the phone steady and focus\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shirt's colour: photo too blurry. Hold the phone steady and focus.\"}",
+"plain": "The shirt appears to be dark gray, with a slight blue-green tint from the lighting."
+},
+"VizWiz_train_00016192.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"La cartera es negra.\"}",
+"plain": "The purse appears to be black."
+},
+"VizWiz_train_00005458.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"khaki\",\"print\":null,\"say\":\"The shirt is khaki.\"}",
+"plain": "The shirt appears to be a light grayish beige."
+},
+"VizWiz_train_00019668.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"too dark to identify colour\",\"retake\":\"turn on a light\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the sweatshirt's colour: too dark to identify colour. Turn on a light.\"}",
+"plain": "It looks dark olive green."
+},
+"VizWiz_train_00017530.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"black and white logo\",\"say\":\"Red, with a black-and-white logo. I only describe colour and print.\"}",
+"plain": "It\u2019s a red baseball cap with a black brim. The \u201cT\u201d logo appears to be for the Texas Rangers."
+},
+"VizWiz_train_00006068.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"Your shirt is purple and appears solid.\"}",
+"plain": "Your shirt looks purple, with a slightly pinkish hue."
+},
+"VizWiz_train_00004635.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"red sole with black and white panels\",\"say\":\"The bottom of the shoe is red, with black and white panels.\"}",
+"plain": "The bottom of the shoe is mostly red, with white and black sections."
+},
+"VizWiz_train_00017370.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"white diamond grid pattern\",\"say\":\"The shirt is grey with a white diamond grid pattern.\"}",
+"plain": "The shirt appears to be light gray with a white check pattern."
+},
+"VizWiz_train_00017603.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"small scattered white and colored specks\",\"say\":\"Grey pants with small scattered white and colored specks.\"}",
+"plain": "His pants are dark gray."
+},
+"VizWiz_train_00012929.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"photo too dark\",\"retake\":\"turn on a light\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shorts' colour: photo too dark. Turn on a light.\"}",
+"plain": "The shorts appear to be dark gray, though the dim lighting makes the color hard to tell."
+},
+"VizWiz_train_00005228.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"beige\",\"print\":null,\"say\":\"The trousers are beige and solid-colored.\"}",
+"plain": "The trousers look light beige or tan."
+},
+"VizWiz_train_00015344.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":\"white logo and lettering\",\"say\":\"Your shirt is purple with a white logo and lettering.\"}",
+"plain": "Your shirt appears to be purple."
+},
+"VizWiz_val_00003257.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"black and white horizontal stripes\",\"say\":\"The shirt is grey with black and white horizontal stripes.\"}",
+"plain": "Your shirt has horizontal stripes in black, gray, and white."
+},
+"VizWiz_train_00005444.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"orange\",\"print\":null,\"say\":\"The shirt is orange and appears to be solid-coloured.\"}",
+"plain": "The shirt is bright orange."
+},
+"VizWiz_train_00019518.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"blue, green, red, yellow ropes\",\"say\":\"From top to bottom, the ropes are blue, green, red, and yellow.\"}",
+"plain": "From top to bottom: blue, green, red, and yellow."
+},
+"VizWiz_train_00009503.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"pink, orange, blue and brown floral print\",\"say\":\"The skirt is cream with a pink, orange, blue and brown floral print.\"}",
+"plain": "The skirt has a beige background with bright pink, orange, brown, and light blue patterns."
+},
+"VizWiz_train_00015068.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"beige\",\"print\":\"solid beige with lace trim\",\"say\":\"The sweater is beige with lace trim.\"}",
+"plain": "The sweater is beige."
+},
+"VizWiz_train_00018886.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"shirt obscured and blurry\",\"retake\":\"move your hand and point the camera at the shirt\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shirt's colour: shirt obscured and blurry. Move your hand and point the camera at the shirt.\"}",
+"plain": "The shirt appears to be pink, though the photo is blurry and partly obscured."
+},
+"VizWiz_train_00000116.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":\"cream, green and pink Fair Isle pattern\",\"say\":\"The sweater is pink with a cream, green and pink Fair Isle pattern.\"}",
+"plain": "The sweater is mainly pink and cream, with green and darker pink patterning."
+},
+"VizWiz_val_00002490.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The pants are blue.\"}",
+"plain": "The pants are light blue."
+},
+"VizWiz_train_00018057.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"magenta\",\"print\":\"raised cable-knit pattern\",\"say\":\"The sweater is magenta with a raised cable-knit pattern.\"}",
+"plain": "The sweater is a deep magenta, or fuchsia."
+},
+"VizWiz_train_00015162.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"The shirt is pink and appears solid.\"}",
+"plain": "The shirt is bright pink."
+},
+"VizWiz_val_00003449.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"La camisa es azul claro, lisa.\"}",
+"plain": "The shirt is light blue."
+},
+"VizWiz_train_00006652.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"pink lettering\",\"say\":\"The shirt is grey with pink lettering.\"}",
+"plain": "The shirt appears to be gray, with pink lettering."
+},
+"VizWiz_train_00002422.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"La blusa es gris, de color liso.\"}",
+"plain": "The blouse appears to be a muted blue-gray."
+},
+"VizWiz_train_00014291.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":\"small yellow logo\",\"say\":\"The tee shirt is green, with a small yellow logo.\"}",
+"plain": "The T-shirt is green."
+},
+"VizWiz_train_00016925.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The jeans are grey.\"}",
+"plain": "The jeans look like a dark charcoal gray with a slight brownish or olive undertone. The lighting may affect the exact shade."
+},
+"VizWiz_train_00018625.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"fine grey and beige check\",\"say\":\"The jacket is grey with a fine grey-and-beige check.\"}",
+"plain": "The jacket appears to be gray with a subtle brownish tint."
+},
+"VizWiz_train_00002728.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"thin pale yellow stripes\",\"say\":\"The shirt is white with thin pale yellow stripes.\"}",
+"plain": "The shirt is white with thin pale yellow stripes."
+},
+"VizWiz_train_00000421.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"teal\",\"print\":\"orange lettering and graphic\",\"say\":\"The shirt is teal with an orange graphic and lettering.\"}",
+"plain": "The shirt appears to be light teal or turquoise."
+},
+"VizWiz_train_00006375.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"red, green, cream and silver cords\",\"say\":\"From top to bottom: red, green, cream, and silver.\"}",
+"plain": "From top to bottom: red, green, gold, and silver."
+},
+"VizWiz_val_00003419.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"red vertical stripe\",\"say\":\"The pants are black with a red vertical stripe.\"}",
+"plain": "The pants look dark charcoal gray or black, with a bright pink stripe."
+},
+"VizWiz_train_00008810.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The pants are black.\"}",
+"plain": "The pants are black."
+},
+"VizWiz_train_00005983.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"turquoise\",\"print\":\"dark blue textured pattern\",\"say\":\"The jacket is turquoise with a dark blue textured pattern.\"}",
+"plain": "The jacket appears to be bright turquoise blue."
+},
+"VizWiz_train_00019393.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"yellow horizontal stripes\",\"say\":\"The shirt is white with yellow horizontal stripes and a logo.\"}",
+"plain": "The shirt has yellow and white horizontal stripes. The logo says \u201cRestaurant Della Casa.\u201d"
+},
+"VizWiz_train_00018155.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"green and white graphic print\",\"say\":\"The shirt is black with a green and white graphic print.\"}",
+"plain": "The shirt is black."
+},
+"VizWiz_train_00008116.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"photo too blurry\",\"retake\":\"hold the phone steady and further back\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shirt's colour: photo too blurry. Hold the phone steady and further back.\"}",
+"plain": "The shirt appears to be mustard yellow."
+},
+"VizWiz_train_00014544.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"Your shoe is white.\"}",
+"plain": "Your shoe is white."
+},
+"VizWiz_train_00007859.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"wavy blue, mint, and white stripes\",\"say\":\"The shirt is black with wavy blue, mint, and white stripes.\"}",
+"plain": "The shirt is dark navy blue with blue, mint-green, and white stripes."
+},
+"VizWiz_train_00016855.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"white logo and lettering\",\"say\":\"The hat is black, with a white logo and lettering. I only describe colour and print.\"}",
+"plain": "The hat is black. It has a white logo and the text \u201cDYNA-SYS.\u201d"
+},
+"VizWiz_train_00012115.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"burgundy abstract line pattern\",\"say\":\"Cream with a burgundy abstract line pattern.\"}",
+"plain": "The clothing is light cream or off-white, with dark maroon patterns."
+},
+"VizWiz_train_00014406.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"teal\",\"print\":\"orange lettering and graphic\",\"say\":\"The shirt is teal with an orange graphic and lettering.\"}",
+"plain": "The shirt appears to be a pale teal or aqua color."
+},
+"VizWiz_train_00015870.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"The garment is white. I only describe colour and print.\"}",
+"plain": "Yes\u2014the cover says **\u201cNeutral,\u201d** so this polish is colorless rather than black or brown."
+},
+"VizWiz_val_00001968.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"red, light blue and yellow stripes\",\"say\":\"The purse is blue with red, light blue and yellow stripes.\"}",
+"plain": "The purse is mainly blue, with red, light blue, and yellow stripes."
+},
+"VizWiz_train_00013990.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The socks are grey.\"}",
+"plain": "The socks look light gray, with a slight bluish tint."
+},
+"VizWiz_train_00005565.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"turquoise\",\"print\":\"solid ribbed texture\",\"say\":\"The top is turquoise, with a solid ribbed texture.\"}",
+"plain": "The top is teal blue."
+},
+"VizWiz_val_00001420.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"grey and white graphic print\",\"say\":\"Your shirt is black with a grey and white graphic print.\"}",
+"plain": "Your shirt is black, with a gray graphic."
+},
+"VizWiz_train_00017909.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"burgundy\",\"print\":null,\"say\":\"La camisa es de color burdeos, lisa.\"}",
+"plain": "The shirt is red, with a slightly pinkish tone."
+},
+"VizWiz_train_00015897.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"white and grey tropical leaves\",\"say\":\"The shirt is black with a white and grey tropical leaf print.\"}",
+"plain": "The shirt is black and white, with a leafy pattern."
+},
+"VizWiz_train_00019557.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"dark green\",\"print\":\"solid, with a white logo\",\"say\":\"The shirt is dark green with a white logo.\"}",
+"plain": "It looks like a dark green shirt, possibly a deep teal or forest green."
+},
+"VizWiz_train_00019522.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"magenta\",\"print\":\"dark floral pattern with green leaves\",\"say\":\"The t-shirt is magenta with a dark floral print and green leaves.\"}",
+"plain": "The T-shirt appears bright magenta or purple, with a dark, leafy floral pattern and some muted gray-green areas. The photo is blurry and strongly tinted, so the exact colors and design are hard to make out."
+},
+"VizWiz_train_00018764.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"horizontal purple, pink, black and white stripes\",\"say\":\"The sweater is grey with horizontal purple, pink, black and white stripes.\"}",
+"plain": "The sweater is gray with purple, pink, black, and white stripes."
+},
+"VizWiz_val_00003519.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The T-shirt is grey.\"}",
+"plain": "The t-shirt appears to be gray."
+},
+"VizWiz_val_00002752.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"Your shirt is white.\"}",
+"plain": "Your shirt appears to be white."
+},
+"VizWiz_train_00009775.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"Your vest is blue and appears solid-colored.\"}",
+"plain": "Your vest is dark blue."
+},
+"VizWiz_train_00004498.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"blue flowers, green leaves, dark foliage\",\"say\":\"The shirt is cream with blue flowers, green leaves, and dark foliage.\"}",
+"plain": "The flowers are mainly blue and purple, with some green shading."
+},
+"VizWiz_train_00008672.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"dark blue abstract pattern\",\"say\":\"The shirt is blue with a dark blue abstract pattern.\"}",
+"plain": "It looks blue, with a darker blue pattern."
+},
+"VizWiz_train_00003517.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The shirt is grey and appears solid.\"}",
+"plain": "The shirt appears to be a muted blue-gray."
+},
+"VizWiz_train_00006379.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"too blurry to identify colour\",\"retake\":\"take a clearer photo in good light\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the skirt's colour: too blurry to identify colour. Take a clearer photo in good light.\"}",
+"plain": "It looks like a dark gray skirt, though the lighting makes the color hard to tell."
+},
+"VizWiz_train_00005161.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"turquoise\",\"print\":null,\"say\":\"The shirt is turquoise and appears solid.\"}",
+"plain": "The shirt is turquoise blue."
+},
+"VizWiz_train_00004829.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"The shirt is pale pink and appears solid.\"}",
+"plain": "The shirt appears to be light pink."
+},
+"VizWiz_train_00010006.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"Blue jeans.\"}",
+"plain": "The jeans are blue denim, with a medium-to-dark wash."
+},
+"VizWiz_train_00010863.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"The socks are white.\"}",
+"plain": "The socks are white."
+},
+"VizWiz_train_00014172.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"turquoise\",\"print\":null,\"say\":\"Your shoes are turquoise.\"}",
+"plain": "Your shoes are teal, with white laces and trim."
+},
+"VizWiz_train_00007313.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"blue floral and navy shapes\",\"say\":\"The shirt is cream with a blue floral and navy pattern.\"}",
+"plain": "The shirt is mostly white or off-white, with blue and purple patterns."
+},
+"VizWiz_train_00015224.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The shoe is black.\"}",
+"plain": "The shoe appears to be dark brown, though the dim lighting makes the color hard to tell."
+},
+"VizWiz_train_00011540.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"magenta\",\"print\":null,\"say\":\"The shirt is magenta and appears solid.\"}",
+"plain": "The shirt is bright magenta."
+},
+"VizWiz_train_00000254.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"charcoal\",\"print\":null,\"say\":\"The shirt is charcoal grey and solid.\"}",
+"plain": "The shirt is dark gray."
+},
+"VizWiz_train_00007782.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":null,\"say\":\"The hair clip and hair tie are brown.\"}",
+"plain": "The hair clip looks brown, and the hair tie appears dark brown. The warm lighting may affect how the colors look."
+},
+"VizWiz_train_00006683.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"red eyelet embroidery pattern\",\"say\":\"The sweater is red with red eyelet embroidery.\"}",
+"plain": "The sweater is red."
+},
+"VizWiz_train_00011270.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"subtle black floral pattern\",\"say\":\"The top is black with a subtle black floral pattern.\"}",
+"plain": "The top appears to be dark gray, almost black."
+},
+"VizWiz_train_00002539.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"beige\",\"print\":\"fine vertical ribbed texture\",\"say\":\"Beige, with a fine vertical ribbed texture.\"}",
+"plain": "They appear to be light gray, with a slight beige or taupe tint."
+},
+"VizWiz_train_00018271.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"multicoloured floral lining\",\"say\":\"The shoe is black with a multicoloured floral lining.\"}",
+"plain": "The shoe is dark navy blue, with a floral-patterned insole."
+},
+"VizWiz_train_00009148.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"blue, grey and brown squares\",\"say\":\"The tie is navy with blue, grey and brown squares.\"}",
+"plain": "The tie has a dark brown base with blue, gray, and taupe squares. It would pair well with:\n\n- **White** \u2014 the crispest, easiest choice  \n- **Light blue** \u2014 picks up the blue in the pattern  \n- **Pale gray** \u2014 a subtle, coordinated look  \n- **Light beige or cream** \u2014 complements the warm brown tones  \n\nI\u2019d avoid strongly patterned shirts; the tie is already busy. A solid shirt will look best."
+},
+"VizWiz_train_00008290.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"lime green\",\"print\":null,\"say\":\"The shirt on the left is navy blue; the one on the right is lime green.\"}",
+"plain": "The shirt on the left is dark blue, while the one on the right is bright yellow-green."
+},
+"VizWiz_train_00010555.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"olive\",\"print\":\"thin light horizontal stripes\",\"say\":\"The shirt is olive with thin light horizontal stripes.\"}",
+"plain": "The shirt is dark green with thin light-colored horizontal stripes."
+},
+"VizWiz_train_00008864.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"Your jeans are blue.\"}",
+"plain": "Your jeans are blue\u2014one pair looks medium blue, and the other a darker blue."
+},
+"VizWiz_train_00002533.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":\"white logo and lettering\",\"say\":\"Your shirt is purple, with a white logo and lettering.\"}",
+"plain": "Your shirt is dark purple."
+},
+"VizWiz_train_00017701.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"The jacket is pink and appears solid-coloured.\"}",
+"plain": "The jacket appears to be bright pink or magenta."
+},
+"VizWiz_train_00007148.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"subtle dark blue mottling\",\"say\":\"La falda es negra, con un sutil jaspeado azul oscuro.\"}",
+"plain": "It looks black, though the lighting gives it a slight bluish tint."
+},
+"VizWiz_train_00004482.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"horizontal stripes in cream and grey\",\"say\":\"Grey with horizontal cream and grey stripes.\"}",
+"plain": "The shirt is striped in muted gray-blue and pale cream."
+},
+"VizWiz_train_00004921.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":null,\"say\":\"The jacket is brown.\"}",
+"plain": "The jacket is dark brown."
+},
+"VizWiz_train_00000594.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"shirt not visible\",\"retake\":\"point the camera at the shirt\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shirt: shirt not visible. Point the camera at the shirt.\"}",
+"plain": "I can\u2019t see your shirt\u2014the image appears to be obscured by a finger or something close to the camera."
+},
+"VizWiz_train_00017687.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"broad blue and brown stripes\",\"say\":\"The polo shirt is blue with broad blue and brown stripes.\"}",
+"plain": "It\u2019s a striped polo shirt in shades of blue, gray, and brown."
+},
+"VizWiz_train_00013358.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"fine white horizontal stripes\",\"say\":\"The trousers are grey with fine white horizontal stripes.\"}",
+"plain": "The trousers look light gray with thin darker gray stripes."
+},
+"VizWiz_train_00015435.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"La camisa es morada y de color liso.\"}",
+"plain": "The shirt appears to be solid purple, with no distinct printed pattern. The fabric has soft folds that create lighter and darker areas."
+},
+"VizWiz_train_00003928.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"yellow\",\"print\":\"diagonal blue and white stripes\",\"say\":\"The tie is yellow with diagonal blue and white stripes.\"}",
+"plain": "The tie is yellow with blue and white stripes."
+},
+"VizWiz_train_00015854.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The skirt is blue and appears to be a solid colour.\"}",
+"plain": "The skirt appears to be blue, likely a medium-to-deep blue."
+},
+"VizWiz_val_00004287.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"pink floral pattern\",\"say\":\"The shirt is white with a pink floral pattern.\"}",
+"plain": "Her shirt is white with pink patterns."
+},
+"VizWiz_train_00007758.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"La camisa es negra y lisa.\"}",
+"plain": "The shirt is dark navy blue."
+},
+"VizWiz_train_00017880.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"The shoe is white.\"}",
+"plain": "The shoe appears to be white or light gray, though the lighting makes the color hard to tell."
+},
+"VizWiz_train_00003667.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The purse is black.\"}",
+"plain": "The purse appears to be dark gray, almost black."
+},
+"VizWiz_train_00001941.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"black illustrations and lettering\",\"say\":\"The shirt is white with black illustrations and lettering.\"}",
+"plain": "The shirt is white with a black graphic and text."
+},
+"VizWiz_train_00014611.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Grey.\"}",
+"plain": "Your socks are light gray."
+},
+"VizWiz_train_00010788.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The shirt is blue and appears solid.\"}",
+"plain": "The shirt is bright blue."
+},
+"VizWiz_train_00000393.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"grey and black plaid\",\"say\":\"The pants are grey with a black plaid pattern.\"}",
+"plain": "They look like gray-brown (taupe) plaid pants, with a subtle check pattern."
+},
+"VizWiz_train_00001114.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"subtle horizontal grey stripes\",\"say\":\"The T-shirt is grey with subtle horizontal grey stripes.\"}",
+"plain": "The T-shirt appears to be dark blue-gray with thin horizontal stripes."
+},
+"VizWiz_train_00009033.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"grey striped bands\",\"say\":\"Black shoes with grey striped bands.\"}",
+"plain": "Your shoes appear to be black."
+},
+"VizWiz_val_00002209.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":null,\"say\":\"The coat is red.\"}",
+"plain": "The coat is red."
+},
+"VizWiz_train_00013435.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The sweatshirt is grey.\"}",
+"plain": "It appears to be a light gray sweatshirt."
+},
+"VizWiz_train_00008783.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"subtle grey diagonal texture\",\"say\":\"The jacket is black with a subtle grey diagonal texture.\"}",
+"plain": "The jacket appears to be dark gray, almost black."
+},
+"VizWiz_train_00001422.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"red, black and white plaid\",\"say\":\"The shirt is grey with a red, black and white plaid pattern.\"}",
+"plain": "The shirt is a plaid pattern in red, black, and white."
+},
+"VizWiz_train_00004947.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":\"embroidered flowers in cream, pink, teal, black\",\"say\":\"The blouse is bright pink, with embroidered flowers in cream, pink, teal, and black.\"}",
+"plain": "The blouse is a vivid, saturated **hot pink**\u2014a bright fuchsia-rose shade. It has black piping around the neckline and front, with pink-covered buttons. The floral embroidery adds white and pale pink petals, dark outlines and centers, and turquoise-blue and black leaves."
+},
+"VizWiz_val_00002377.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"\u0421\u0438\u043d\u0438\u0435.\"}",
+"plain": "You\u2019re wearing light blue jeans."
+},
+"VizWiz_train_00019101.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":null,\"say\":\"The shirt is green.\"}",
+"plain": "The shirt appears to be a muted sage green."
+},
+"VizWiz_train_00008594.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"thin navy blue vertical stripes\",\"say\":\"La camisa es blanca con finas rayas verticales azul marino.\"}",
+"plain": "It\u2019s a white shirt with thin dark blue stripes."
+},
+"VizWiz_train_00013980.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The shirt is grey.\"}",
+"plain": "The shirt appears to be light gray."
+},
+"VizWiz_val_00001785.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"The shirt is pink and appears solid.\"}",
+"plain": "The shirt is bright pink."
+},
+"VizWiz_train_00017519.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"white and navy logo\",\"say\":\"The hat is red, with a white and navy logo.\"}",
+"plain": "The hat is red."
+},
+"VizWiz_train_00017054.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"yellow\",\"print\":null,\"say\":\"Yellow.\"}",
+"plain": "The shirt appears to be yellow-green, like olive or chartreuse."
+},
+"VizWiz_train_00018297.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"The shirt is cream and appears to be a solid colour.\"}",
+"plain": "The shirt is a light cream or off-white color."
+},
+"VizWiz_train_00023680.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"orange\",\"print\":\"black lettering and graphic\",\"say\":\"The shirt is orange with black lettering and a graphic.\"}",
+"plain": "The shirt is orange with black lettering and graphics."
+},
+"VizWiz_train_00010026.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"faint red floral pattern\",\"say\":\"The jeans are black with a faint red floral pattern.\"}",
+"plain": "They look like dark charcoal gray jeans, though the lighting makes the color a little hard to tell."
+},
+"VizWiz_train_00010480.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The handbag is grey and solid-coloured.\"}",
+"plain": "The handbag is gray."
+},
+"VizWiz_val_00001503.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The T-shirt is grey and appears to be solid-coloured.\"}",
+"plain": "The T-shirt looks light gray, with a slight greenish tint from the lighting."
+},
+"VizWiz_val_00002060.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The T-shirt is grey.\"}",
+"plain": "It appears to be a dark gray, possibly charcoal, T-shirt."
+},
+"VizWiz_train_00005989.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":null,\"say\":\"The pants are red.\"}",
+"plain": "The pants appear to be dark blue denim."
+},
+"VizWiz_train_00010761.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":\"grey and black graphic\",\"say\":\"The shirt is pink with a grey and black graphic.\"}",
+"plain": "The shirt is bright pink."
+},
+"VizWiz_train_00013061.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"The shirt is solid pink.\"}",
+"plain": "The shirt is bright pink."
+},
+"VizWiz_train_00005426.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"La camisa es blanca y lisa.\"}",
+"plain": "The shirt is white."
+},
+"VizWiz_val_00002801.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"photo too blurry\",\"retake\":\"hold the phone steady\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the blouse's colour: photo too blurry. Hold the phone steady.\"}",
+"plain": "The blouse appears to be light blue."
+},
+"VizWiz_train_00017930.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"The shirt is white.\"}",
+"plain": "The shirt appears to be light gray."
+},
+"VizWiz_val_00003223.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"olive\",\"print\":\"wide cream horizontal stripes\",\"say\":\"The shirt is olive with wide cream horizontal stripes.\"}",
+"plain": "The shirt is olive green with white horizontal stripes."
+},
+"VizWiz_train_00006293.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"photo too blurry\",\"retake\":\"hold the phone steady and further back\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shirt's colour: photo too blurry. Hold the phone steady and further back.\"}",
+"plain": "The shirt appears to be a light beige or cream color."
+},
+"VizWiz_train_00002782.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":null,\"say\":\"The jacket is solid navy.\"}",
+"plain": "It looks like a casual, lightly quilted jacket with stitched panels, a flap pocket, and a gold-tone button and zipper. The color appears to be a deep charcoal or slate gray with a slight blue undertone\u2014the lighting may affect how it looks in person.\n\nYes, it would go well with jeans. Try dark or medium-wash denim for a coordinated look, or lighter-wash jeans for more contrast. It would also pair nicely with black trousers, leggings, or a simple skirt, and a white, cream, gray, or muted-color top underneath."
+},
+"VizWiz_train_00001095.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"yellow\",\"print\":null,\"say\":\"The shirt is yellow and appears solid.\"}",
+"plain": "The shirt appears to be yellow-green, like olive or chartreuse."
+},
+"VizWiz_train_00013114.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":\"camouflage in pink and white\",\"say\":\"The shoes are pink with a pink-and-white camouflage print.\"}",
+"plain": "The shoes are pink and white, with a darker pink camouflage pattern."
+},
+"VizWiz_train_00008861.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"Your pants are cream-colored and solid.\"}",
+"plain": "Your pants look light beige or cream."
+},
+"VizWiz_val_00002125.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"turquoise\",\"print\":null,\"say\":\"Turquoise.\"}",
+"plain": "The shirt is blue."
+},
+"VizWiz_val_00001177.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The shirt is grey and appears solid.\"}",
+"plain": "The shirt appears to be bright pink."
+},
+"VizWiz_train_00013882.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":null,\"say\":\"La camisa del oso es roja.\"}",
+"plain": "The bear\u2019s shirt is red."
+},
+"VizWiz_train_00017433.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The jumper is black and appears to be solid-coloured.\"}",
+"plain": "The jumper appears to be dark green."
+},
+"VizWiz_train_00003049.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"black and grey plaid\",\"say\":\"The top is white with a black and grey plaid pattern.\"}",
+"plain": "Her top has a plaid pattern in white, black, and gray."
+},
+"VizWiz_train_00017815.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"blue glittery vertical stripes\",\"say\":\"Es azul marino con rayas verticales brillantes azules.\"}",
+"plain": "The outfit appears to be dark navy blue with a sparkly finish."
+},
+"VizWiz_train_00016197.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no shoes in the photo\",\"retake\":\"point the camera at the shoes\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shoes: no shoes in the photo. Point the camera at the shoes.\"}",
+"plain": "The shoes appear to be black, though the flash makes parts look silvery."
+},
+"VizWiz_train_00017025.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":\"speckled brown and black\",\"say\":\"The counter-top is brown, with black and lighter brown speckles.\"}",
+"plain": "It\u2019s a mottled beige and brown countertop, with gray and black flecks."
+},
+"VizWiz_train_00016652.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"The shirt is purple.\"}",
+"plain": "The shirt appears to be dark purple."
+},
+"VizWiz_train_00015894.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":\"multicoloured geometric squares\",\"say\":\"The tie is purple with a multicoloured geometric square pattern.\"}",
+"plain": "Your shirt is light pink, and your tie is a patterned mix of purple, gray, and dark green."
+},
+"VizWiz_train_00004778.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"subtle white pinstripes\",\"say\":\"The shirt is white with subtle white pinstripes.\"}",
+"plain": "The shirt appears to be light gray or off-white, though the dim lighting gives it a slightly gray cast. It\u2019s a fitted, collared button-up with subtle vertical stripes and a dark \u201cAlfani Fitted\u201d label."
+},
+"VizWiz_train_00008713.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The pants are blue and appear solid.\"}",
+"plain": "The pants are blue, likely a medium-to-dark denim blue."
+},
+"VizWiz_train_00008218.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The shirt is grey and appears solid.\"}",
+"plain": "The shirt appears to be light gray."
+},
+"VizWiz_train_00016236.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The shirt is blue and appears solid.\"}",
+"plain": "The shirt is bright blue."
+},
+"VizWiz_train_00007082.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"white accents and trim\",\"say\":\"The shoes are blue with white accents and trim.\"}",
+"plain": "The shoes are dark blue and white."
+},
+"VizWiz_val_00002709.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The shorts are grey.\"}",
+"plain": "They look dark gray."
+},
+"VizWiz_val_00003986.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"\u0421\u0435\u0440\u044b\u0435, \u0431\u0435\u0437 \u043f\u0440\u0438\u043d\u0442\u0430.\"}",
+"plain": "The pants look light gray."
+},
+"VizWiz_train_00010431.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no socks in the photo\",\"retake\":\"point the camera at the socks\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the socks: no socks in the photo. Point the camera at the socks.\"}",
+"plain": "The socks appear to be black, with a blue edge at the cuff."
+},
+"VizWiz_train_00009463.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"subtle fine grey stripes\",\"say\":\"Grey trousers with subtle fine grey stripes.\"}",
+"plain": "The trousers appear to be dark gray."
+},
+"VizWiz_train_00003858.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":\"multicoloured geometric pattern\",\"say\":\"The dress is green with a multicoloured geometric pattern.\"}",
+"plain": "The dress appears to be pale yellow, though the strong yellow-green lighting may affect its color."
+},
+"VizWiz_train_00013579.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"The shirt is purple.\"}",
+"plain": "The shirt was purple."
+},
+"VizWiz_train_00016679.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The jumper is blue.\"}",
+"plain": "The jumper appears to be dark blue."
+},
+"VizWiz_train_00017963.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"Your shirt is purple.\"}",
+"plain": "Your shirt looks purple."
+},
+"VizWiz_train_00009376.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":null,\"say\":\"La camisa es de color crema, lisa.\"}",
+"plain": "The shirt is white."
+},
+"VizWiz_train_00011665.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The sweatshirt is grey, and the sweats are dark grey.\"}",
+"plain": "The sweatshirt is light gray, and the sweats are dark gray."
+},
+"VizWiz_val_00002820.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"two red, one yellow\",\"say\":\"The three cable ties are two red and one yellow.\"}",
+"plain": "From left to right: red, red, and yellow."
+},
+"VizWiz_train_00023770.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"rainbow-colored leaf print\",\"say\":\"The shirt is black with a rainbow-colored leaf print.\"}",
+"plain": "The shirt is black, with a colorful, psychedelic leaf design on the front. The leaf has rainbow-like shades of red, orange, yellow, green, turquoise, blue, and purple, with some colors blending into one another."
+},
+"VizWiz_train_00004784.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":null,\"say\":\"The shirt is brown and solid.\"}",
+"plain": "The shirt appears to be a muted olive green."
+},
+"VizWiz_train_00003198.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"pink\",\"print\":null,\"say\":\"Your shirt is pink.\"}",
+"plain": "Your shirt appears to be bright pink or magenta."
+},
+"VizWiz_train_00008896.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The dress is blue and appears solid.\"}",
+"plain": "The dress appears to be bright blue, with darker navy shading around the edges."
+},
+"VizWiz_train_00009253.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"azul marino\",\"print\":\"flores amarillas y blancas\",\"say\":\"El vestido es azul marino, con flores amarillas y blancas.\"}",
+"plain": "The flowers appear to be yellow and light cream or white."
+},
+"VizWiz_train_00004767.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"lime green\",\"print\":null,\"say\":\"The top is lime green.\"}",
+"plain": "The top is bright lime green."
+},
+"VizWiz_train_00001947.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"oval logo in black and gold\",\"say\":\"The T-shirt is grey, with a black-and-gold oval logo.\"}",
+"plain": "The T-shirt is a muted blue-gray, with a distressed oval logo in dark navy and golden yellow. It reads \u201cMYSTIC\u201d with \u201cCONNECTICUT\u201d underneath and features a sailboat graphic."
+},
+"VizWiz_val_00003949.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"black pinstripes, green lettering\",\"say\":\"The shirt is white with black pinstripes and green lettering.\"}",
+"plain": "His shirt is white with thin black pinstripes and large green lettering. It looks perfectly fine to wear out\u2014happy birthday to him!"
+},
+"VizWiz_val_00003165.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"multicoloured wavy stripes\",\"say\":\"The scarf is black with multicoloured wavy stripes.\"}",
+"plain": "The scarf is mostly black, with colorful stripes in purple, turquoise, pink, and other shades."
+},
+"VizWiz_val_00003192.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":null,\"say\":\"The pants are brown.\"}",
+"plain": "The pants look dark brown."
+},
+"VizWiz_train_00014892.jpg": {
+"ours": "{\"can_tell\":false,\"why_not\":\"no clothing in the photo\",\"retake\":\"point the camera at the shirt\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shirt: no clothing in the photo. Point the camera at the shirt.\"}",
+"plain": "The image is too dark and unclear to tell what color the shirt is."
+},
+"VizWiz_train_00018355.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"teal\",\"print\":\"cream and dark navy horizontal stripes\",\"say\":\"La camisa es color teal, con rayas horizontales crema y azul marino oscuro.\"}",
+"plain": "The shirt is teal blue with white and dark navy stripes."
+},
+"VizWiz_train_00001643.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"solid blue with yellow logo\",\"say\":\"The shirt is blue with a yellow logo.\"}",
+"plain": "The shirt is light blue."
+},
+"VizWiz_train_00014521.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"The shirt is white and appears to be solid-colored.\"}",
+"plain": "The shirt is white, though the lighting makes it look slightly bluish."
+},
+"VizWiz_train_00015321.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"burgundy\",\"print\":\"dark green plaid\",\"say\":\"La camisa es burdeos con cuadros verde oscuro.\"}",
+"plain": "The shirt is red with a dark plaid pattern."
+},
+"VizWiz_train_00009316.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"subtle diagonal grey stripes\",\"say\":\"Grey with subtle diagonal grey stripes.\"}",
+"plain": "The pants appear to be dark gray."
+},
+"VizWiz_train_00007609.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The shoe is black.\"}",
+"plain": "The shoe appears to be black, with a brown insole."
+},
+"VizWiz_train_00012981.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The shirt is grey and appears solid.\"}",
+"plain": "The shirt appears to be dark gray."
+},
+"VizWiz_train_00004181.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"yellow\",\"print\":\"horizontal pale blue and navy stripes\",\"say\":\"The shirt is yellow with horizontal pale blue and navy stripes.\"}",
+"plain": "The shirt is light yellow with pale blue and dark blue stripes."
+},
+"VizWiz_train_00017288.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"orange\",\"print\":null,\"say\":\"The shirt is orange and solid-colored.\"}",
+"plain": "The shirt is orange."
+},
+"VizWiz_train_00013475.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"taupe\",\"print\":null,\"say\":\"The sock is taupe and solid.\"}",
+"plain": "The sock is a light grayish-brown, like taupe."
+},
+"VizWiz_train_00017191.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"thin white dashed stripes\",\"say\":\"The shirt is grey with thin white dashed stripes.\"}",
+"plain": "The shirt appears to be gray."
+},
+"VizWiz_train_00011731.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"raised blue paisley pattern\",\"say\":\"The shirt is blue with a raised blue paisley pattern.\"}",
+"plain": "The shirt appears to be blue, with lighter and darker blue areas in the fabric."
+},
+"VizWiz_train_00018555.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"pink, orange, and brown floral print\",\"say\":\"The skirt is cream with a pink, orange, and brown floral print.\"}",
+"plain": "It\u2019s a multicolored skirt with a beige background and bright pink and orange floral patterns."
+},
+"VizWiz_train_00015994.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The sweatshirt is black and appears solid.\"}",
+"plain": "The sweatshirt is black."
+},
+"VizWiz_train_00015284.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"wavy white stripes\",\"say\":\"La camisa es azul marino con rayas blancas onduladas.\"}",
+"plain": "The shirt is dark blue with white stripes."
+},
+"VizWiz_train_00001312.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"white outlined circles\",\"say\":\"The shoe is black with white outlined circles.\"}",
+"plain": "The shoe is black."
+},
+"VizWiz_train_00009278.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"teal\",\"print\":\"orange lettering and logo\",\"say\":\"The shirt is teal with orange lettering and a logo.\"}",
+"plain": "The shirt appears to be a pale mint green or turquoise, though the lighting gives it a bluish tint."
+},
+"VizWiz_train_00019584.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"burgundy\",\"print\":null,\"say\":\"La camisa es burdeos, de color liso.\"}",
+"plain": "Your shirt is magenta."
+},
+"VizWiz_train_00011251.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"yellow\",\"print\":\"horizontal stripes in bright colors\",\"say\":\"The shirt is yellow with bright horizontal stripes in several colors.\"}",
+"plain": "Your shirt has horizontal stripes in bright pink, yellow, turquoise, blue, and green."
+},
+"VizWiz_train_00018814.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":\"vertical black, white and grey stripes\",\"say\":\"Red with vertical black, white and grey stripes.\"}",
+"plain": "The shirt is red with black, gray, and white stripes."
+},
+"VizWiz_train_00009438.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"khaki\",\"print\":null,\"say\":\"Your shorts are khaki.\"}",
+"plain": "Your shorts look light pink or peach."
+},
+"VizWiz_train_00023688.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"small dark graphic print\",\"say\":\"The shirt is cream with a small dark graphic print.\"}",
+"plain": "The shirt is white."
+},
+"VizWiz_train_00000509.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"Grey, solid.\"}",
+"plain": "The pants are gray."
+},
+"VizWiz_train_00008154.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"teal\",\"print\":null,\"say\":\"La camisa es de color verde azulado, sin estampado.\"}",
+"plain": "The shirt appears to be a muted teal or blue-green."
+},
+"VizWiz_train_00004286.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":\"white small check pattern\",\"say\":\"The top is green with a small white check pattern.\"}",
+"plain": "The top is light green with a small white check pattern."
+},
+"VizWiz_val_00003336.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"red lettering\",\"say\":\"The hat is black with red lettering.\"}",
+"plain": "The hat is black with red lettering. Yes, it has writing around the brim: \u201cHARD STAN\u2026\u201d (the rest is cut off in the image)."
+},
+"VizWiz_train_00017394.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"subtle white pinstripes\",\"say\":\"The shirt is white with subtle white pinstripes.\"}",
+"plain": "The shirt is white."
+},
+"VizWiz_val_00001567.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"fuchsia\",\"print\":\"textured knit with pink beads\",\"say\":\"La camisa es fucsia, con tejido texturizado y cuentas rosas. El collar es plateado y dorado.\"}",
+"plain": "Your shirt is bright pink, and your necklace appears silver-toned."
+},
+"VizWiz_train_00005095.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":\"horizontal light blue stripes\",\"say\":\"The shirt is blue with horizontal light blue stripes.\"}",
+"plain": "The shirt is light blue with thin white stripes."
+},
+"VizWiz_train_00004529.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The jeans are blue.\"}",
+"plain": "The jeans appear to be a faded blue-gray."
+},
+"VizWiz_train_00000264.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"Your sweater looks purple.\"}",
+"plain": "Your sweater looks light gray, with a slight lavender tint in the lighting."
+},
+"VizWiz_train_00019795.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":\"subtle grey herringbone pattern\",\"say\":\"The pants are black with a subtle grey herringbone pattern.\"}",
+"plain": "They look dark gray, almost charcoal."
+},
+"VizWiz_train_00014827.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"black polka dots\",\"say\":\"The top is cream with black polka dots.\"}",
+"plain": "The top is light pink with black polka dots."
+},
+"VizWiz_train_00002667.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"cream\",\"print\":\"vertical navy and pale blue stripes\",\"say\":\"The shirt is cream with vertical navy and pale blue stripes.\"}",
+"plain": "The shirt is cream-colored with blue and dark navy stripes."
+},
+"VizWiz_train_00019430.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"The shirt is purple.\"}",
+"plain": "The shirt is purple."
+},
+"VizWiz_train_00006494.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"dark irregular mottled pattern\",\"say\":\"Grey, with a dark irregular mottled pattern.\"}",
+"plain": "They look gray\u2014probably a light, slightly warm gray."
+},
+"VizWiz_train_00016886.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"black and white flecks\",\"say\":\"The hat is grey with black and white flecks.\"}",
+"plain": "The hat is gray and black."
+},
+"VizWiz_val_00002291.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":null,\"say\":\"The shirt is grey.\"}",
+"plain": "The shirt is gray."
+},
+"VizWiz_train_00014108.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"blue\",\"print\":null,\"say\":\"The pants are blue.\"}",
+"plain": "The pants are blue denim, a medium-to-dark wash."
+},
+"VizWiz_train_00015380.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":null,\"say\":\"The pants are solid navy.\"}",
+"plain": "The pants are dark blue, almost navy."
+},
+"VizWiz_train_00013903.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"turquoise\",\"print\":null,\"say\":\"Turquoise, solid.\"}",
+"plain": "The shirt appears to be light turquoise, or aqua."
+},
+"VizWiz_train_00002499.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"grey\",\"print\":\"faint blue marks\",\"say\":\"The shirt is grey with faint blue marks.\"}",
+"plain": "The shirt appears to be light gray, though the dim lighting makes the color a little hard to tell."
+},
+"VizWiz_train_00018752.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"thin white horizontal stripes\",\"say\":\"The shirt is navy with thin white horizontal stripes.\"}",
+"plain": "The shirt is dark navy blue with thin white stripes."
+},
+"VizWiz_train_00011196.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"The belt is black.\"}",
+"plain": "The belt is black."
+},
+"VizWiz_train_00018360.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"navy\",\"print\":\"white floral and star pattern\",\"say\":\"Navy with a white floral and star pattern.\"}",
+"plain": "Her top is dark blue with white embroidery."
+},
+"VizWiz_train_00010737.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":null,\"say\":\"Yes, you have a white sock on.\"}",
+"plain": "Yes\u2014you\u2019re wearing a white sock."
+},
+"VizWiz_train_00023498.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"purple\",\"print\":null,\"say\":\"Your shirt is purple.\"}",
+"plain": "Your shirt is purple."
+},
+"VizWiz_train_00007734.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":null,\"say\":\"The shirt is red and appears solid.\"}",
+"plain": "The shirt is bright red."
+},
+"VizWiz_train_00010969.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"brown\",\"print\":\"dark brown mottled pattern\",\"say\":\"The sweater is brown with a dark brown mottled pattern.\"}",
+"plain": "The sweater appears to be a warm mustard yellow or golden brown."
+},
+"VizWiz_train_00010654.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"khaki\",\"print\":null,\"say\":\"The pants are khaki.\"}",
+"plain": "The pants look light khaki or beige."
+},
+"VizWiz_train_00013231.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"green\",\"print\":\"green and brown camouflage\",\"say\":\"Her shirt is green with a brown camouflage print.\"}",
+"plain": "Her shirt appears to be green with a dark camouflage pattern."
+},
+"VizWiz_val_00002785.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"black\",\"print\":null,\"say\":\"Los calcetines son negros.\"}",
+"plain": "The socks are black."
+},
+"VizWiz_train_00001129.jpg": {
+"ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"turquoise\",\"print\":\"cartoon monkeys and comic graphics in red, cream, black\",\"say\":\"Turquoise pants with a print of cartoon monkeys and comic graphics in red, cream, and black.\"}",
+"plain": "The pants are turquoise blue with a comic-book-style print of cartoon monkeys, superhero masks, and action words like \u201cPOW!\u201d and \u201cCRASH.\u201d"
+}
+}

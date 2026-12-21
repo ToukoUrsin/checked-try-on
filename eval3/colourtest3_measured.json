@@ -1,0 +1,515 @@
+{
+ "p03_g05": {
+  "text": "Short-sleeved dress: yellowish white.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "yellowish white",
+    0.9778
+   ]
+  ]
+ },
+ "p06_g13": {
+  "text": "Short-sleeve dress: deep red.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "deep red",
+    0.9918
+   ]
+  ]
+ },
+ "p02_g03": {
+  "text": "Sleeveless maxi dress: colour not measured (no single main colour: light grayish red 52%, moderate reddish brown 48%).",
+  "ok": false,
+  "code": "no_dominant",
+  "colours": [
+   [
+    "light grayish red",
+    0.5198
+   ],
+   [
+    "moderate reddish brown",
+    0.4802
+   ]
+  ]
+ },
+ "p04_g14": {
+  "text": "Long-sleeved midi dress: brownish pink, with moderate yellowish brown (7%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "brownish pink",
+    0.9316
+   ],
+   [
+    "moderate yellowish brown",
+    0.0684
+   ]
+  ]
+ },
+ "p05_g21": {
+  "text": "Long coat: dark gray.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "dark gray",
+    0.9614
+   ]
+  ]
+ },
+ "p01_g01": {
+  "text": "Floral dress: purplish black, with light grayish red (6%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "purplish black",
+    0.9057
+   ],
+   [
+    "light grayish red",
+    0.0597
+   ]
+  ]
+ },
+ "p02_g04": {
+  "text": "Shirt dress: brilliant blue.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "brilliant blue",
+    0.9611
+   ]
+  ]
+ },
+ "p03_g08": {
+  "text": "Sleeveless dress: strong red.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "strong red",
+    1
+   ]
+  ]
+ },
+ "p04_g09": {
+  "text": "Gray knee-length dress: dark gray.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "dark gray",
+    1
+   ]
+  ]
+ },
+ "p05_g10": {
+  "text": "Belted dress: pale reddish purple, with dark grayish purple (16%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "pale reddish purple",
+    0.8406
+   ],
+   [
+    "dark grayish purple",
+    0.1594
+   ]
+  ]
+ },
+ "p06_g11": {
+  "text": "Hooded robe: deep reddish orange, with dark reddish brown (17%) and light grayish red (14%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "deep reddish orange",
+    0.6883
+   ],
+   [
+    "dark reddish brown",
+    0.1738
+   ],
+   [
+    "light grayish red",
+    0.1378
+   ]
+  ]
+ },
+ "p07_g12": {
+  "text": "Patterned dress: blackish purple, with purplish white (15%) and purplish gray (13%) and strong purplish pink (9%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "blackish purple",
+    0.6222
+   ],
+   [
+    "purplish white",
+    0.1539
+   ],
+   [
+    "purplish gray",
+    0.1297
+   ],
+   [
+    "strong purplish pink",
+    0.0942
+   ]
+  ]
+ },
+ "p08_g16": {
+  "text": "Patterned short-sleeve dress: pinkish white, with brownish black (27%) and olive gray (19%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "pinkish white",
+    0.5384
+   ],
+   [
+    "brownish black",
+    0.2721
+   ],
+   [
+    "olive gray",
+    0.1896
+   ]
+  ]
+ },
+ "p01_g17": {
+  "text": "Long skirt: vivid greenish blue, with light greenish blue (6%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "vivid greenish blue",
+    0.9078
+   ],
+   [
+    "light greenish blue",
+    0.0556
+   ]
+  ]
+ },
+ "p02_g18": {
+  "text": "Wrap midi skirt: pale yellowish pink, with moderate brown (4%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "pale yellowish pink",
+    0.96
+   ],
+   [
+    "moderate brown",
+    0.04
+   ]
+  ]
+ },
+ "p03_g19": {
+  "text": "Floor-length skirt: deep purplish blue.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "deep purplish blue",
+    0.9446
+   ]
+  ]
+ },
+ "p04_g20": {
+  "text": "Tank top: purplish black, with bluish gray (10%) and grayish reddish brown (5%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "purplish black",
+    0.8424
+   ],
+   [
+    "bluish gray",
+    0.1049
+   ],
+   [
+    "grayish reddish brown",
+    0.0527
+   ]
+  ]
+ },
+ "p05_g22": {
+  "text": "Long coat: grayish reddish purple, with blackish red (6%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "grayish reddish purple",
+    0.9376
+   ],
+   [
+    "blackish red",
+    0.0624
+   ]
+  ]
+ },
+ "p06_g23": {
+  "text": "Button-front shirt: very pale purple, with grayish purple (10%) and purplish black (7%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "very pale purple",
+    0.8265
+   ],
+   [
+    "grayish purple",
+    0.0997
+   ],
+   [
+    "purplish black",
+    0.0739
+   ]
+  ]
+ },
+ "p07_g24": {
+  "text": "Collared blouse: pinkish white, with black (16%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "pinkish white",
+    0.8418
+   ],
+   [
+    "black",
+    0.1582
+   ]
+  ]
+ },
+ "p08_g25": {
+  "text": "Embroidered jacket: white, with light grayish yellowish brown (8%) and bluish black (4%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "white",
+    0.8842
+   ],
+   [
+    "light grayish yellowish brown",
+    0.0752
+   ],
+   [
+    "bluish black",
+    0.0406
+   ]
+  ]
+ },
+ "p01_g26": {
+  "text": "Brocade jacket: yellowish white.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "yellowish white",
+    1
+   ]
+  ]
+ },
+ "p02_g27": {
+  "text": "Striped button-up blouse: brilliant greenish yellow, with purplish black (23%) and strong olive green (14%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "brilliant greenish yellow",
+    0.6253
+   ],
+   [
+    "purplish black",
+    0.2326
+   ],
+   [
+    "strong olive green",
+    0.1421
+   ]
+  ]
+ },
+ "p03_g28": {
+  "text": "Zip-front jacket: black.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "black",
+    1
+   ]
+  ]
+ },
+ "p04_g29": {
+  "text": "Embroidered tunic top: yellowish white.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "yellowish white",
+    0.9781
+   ]
+  ]
+ },
+ "p05_g30": {
+  "text": "Button-front jacket: pale blue, with dark grayish blue (19%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "pale blue",
+    0.8072
+   ],
+   [
+    "dark grayish blue",
+    0.1928
+   ]
+  ]
+ },
+ "p06_g31": {
+  "text": "Quilted bomber jacket: purplish black.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "purplish black",
+    0.9749
+   ]
+  ]
+ },
+ "p07_g32": {
+  "text": "Ruffled button-up blouse: strong red.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "strong red",
+    0.9961
+   ]
+  ]
+ },
+ "p08_g33": {
+  "text": "Embroidered peplum top: pinkish white.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "pinkish white",
+    0.9869
+   ]
+  ]
+ },
+ "p01_g34": {
+  "text": "Embroidered tunic top: brilliant greenish blue, with pale green (13%) and moderate reddish brown (6%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "brilliant greenish blue",
+    0.8077
+   ],
+   [
+    "pale green",
+    0.1325
+   ],
+   [
+    "moderate reddish brown",
+    0.0597
+   ]
+  ]
+ },
+ "p02_g35": {
+  "text": "Decorative jacket: pale yellowish pink, with dark grayish yellowish brown (6%) and grayish reddish orange (5%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "pale yellowish pink",
+    0.8924
+   ],
+   [
+    "dark grayish yellowish brown",
+    0.0604
+   ],
+   [
+    "grayish reddish orange",
+    0.0472
+   ]
+  ]
+ },
+ "p03_g36": {
+  "text": "Tailored blazer: light grayish yellowish brown, with grayish brown (18%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "light grayish yellowish brown",
+    0.8236
+   ],
+   [
+    "grayish brown",
+    0.1764
+   ]
+  ]
+ },
+ "p04_g37": {
+  "text": "Double-breasted blazer: colour not measured (no single main colour: light grayish yellowish brown 59%, brownish gray 41%).",
+  "ok": false,
+  "code": "no_dominant",
+  "colours": [
+   [
+    "light grayish yellowish brown",
+    0.5857
+   ],
+   [
+    "brownish gray",
+    0.4143
+   ]
+  ]
+ },
+ "p05_g38": {
+  "text": "Open-front cardigan: dark gray.",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "dark gray",
+    1
+   ]
+  ]
+ },
+ "p06_g39": {
+  "text": "Patterned long jacket: dark red, with grayish reddish orange (22%) and dark grayish brown (17%).",
+  "ok": true,
+  "code": null,
+  "colours": [
+   [
+    "dark red",
+    0.611
+   ],
+   [
+    "grayish reddish orange",
+    0.2171
+   ],
+   [
+    "dark grayish brown",
+    0.172
+   ]
+  ]
+ }
+}

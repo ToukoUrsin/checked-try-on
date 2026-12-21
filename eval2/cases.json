@@ -1,0 +1,242 @@
+[
+ {
+  "id": "p01_g01",
+  "person": "p01",
+  "garment": "g01",
+  "title": "Black floral print silk day dress, short sleeves",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.946"
+ },
+ {
+  "id": "p02_g04",
+  "person": "p02",
+  "garment": "g04",
+  "title": "Blue floral print collared dress, short sleeves",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.881"
+ },
+ {
+  "id": "p03_g08",
+  "person": "p03",
+  "garment": "g08",
+  "title": "Red floral sleeveless qipao dress",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.685"
+ },
+ {
+  "id": "p04_g09",
+  "person": "p04",
+  "garment": "g09",
+  "title": "Grey pinstripe shift dress",
+  "n_photos": 4,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.67.1"
+ },
+ {
+  "id": "p05_g10",
+  "person": "p05",
+  "garment": "g10",
+  "title": "Lilac knit sheath dress, short sleeves",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.816"
+ },
+ {
+  "id": "p06_g11",
+  "person": "p06",
+  "garment": "g11",
+  "title": "Red floral print dress with bishop sleeves",
+  "n_photos": 4,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.381"
+ },
+ {
+  "id": "p07_g12",
+  "person": "p07",
+  "garment": "g12",
+  "title": "Black A-line dress with pink and white chevron stripes",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.695"
+ },
+ {
+  "id": "p08_g16",
+  "person": "p08",
+  "garment": "g16",
+  "title": "Cream eyelet dress with black flocked print",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.691"
+ },
+ {
+  "id": "p01_g17",
+  "person": "p01",
+  "garment": "g17",
+  "title": "Turquoise blue satin ankle-length skirt",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.632"
+ },
+ {
+  "id": "p02_g18",
+  "person": "p02",
+  "garment": "g18",
+  "title": "Cream pleated pencil skirt",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.922"
+ },
+ {
+  "id": "p03_g19",
+  "person": "p03",
+  "garment": "g19",
+  "title": "Navy maxi skirt with red waistband",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.74"
+ },
+ {
+  "id": "p04_g20",
+  "person": "p04",
+  "garment": "g20",
+  "title": "Black gathered satin wrap midi skirt",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.832"
+ },
+ {
+  "id": "p05_g22",
+  "person": "p05",
+  "garment": "g22",
+  "title": "Lavender tweed swing coat",
+  "n_photos": 4,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.52.1"
+ },
+ {
+  "id": "p06_g23",
+  "person": "p06",
+  "garment": "g23",
+  "title": "Lilac polka dot blouse with scarf collar",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.847"
+ },
+ {
+  "id": "p07_g24",
+  "person": "p07",
+  "garment": "g24",
+  "title": "Ivory blouse with lace trim, long sleeves",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.225"
+ },
+ {
+  "id": "p08_g25",
+  "person": "p08",
+  "garment": "g25",
+  "title": "Cream and silver double-breasted jacket",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.654"
+ },
+ {
+  "id": "p01_g26",
+  "person": "p01",
+  "garment": "g26",
+  "title": "Peach floral brocade evening jacket",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.658"
+ },
+ {
+  "id": "p02_g27",
+  "person": "p02",
+  "garment": "g27",
+  "title": "Yellow blouse with green and blue stripes",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.855"
+ },
+ {
+  "id": "p03_g28",
+  "person": "p03",
+  "garment": "g28",
+  "title": "Black silk taffeta blouse",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.665"
+ },
+ {
+  "id": "p04_g29",
+  "person": "p04",
+  "garment": "g29",
+  "title": "White lace blouse with pintucks",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.831"
+ },
+ {
+  "id": "p05_g30",
+  "person": "p05",
+  "garment": "g30",
+  "title": "Sky blue wool tweed cropped jacket",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.265ab"
+ },
+ {
+  "id": "p06_g31",
+  "person": "p06",
+  "garment": "g31",
+  "title": "Black quilted velvet jacket",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.906"
+ },
+ {
+  "id": "p07_g32",
+  "person": "p07",
+  "garment": "g32",
+  "title": "Red ruffle-front blouse",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.854"
+ },
+ {
+  "id": "p08_g33",
+  "person": "p08",
+  "garment": "g33",
+  "title": "White puff-sleeve peplum blouse",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.842"
+ },
+ {
+  "id": "p01_g34",
+  "person": "p01",
+  "garment": "g34",
+  "title": "Turquoise embroidered tunic top",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.910ab"
+ },
+ {
+  "id": "p02_g35",
+  "person": "p02",
+  "garment": "g35",
+  "title": "Pink brocade jacket with frog closures",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.656"
+ },
+ {
+  "id": "p03_g36",
+  "person": "p03",
+  "garment": "g36",
+  "title": "Beige single-breasted blazer",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.689"
+ },
+ {
+  "id": "p04_g37",
+  "person": "p04",
+  "garment": "g37",
+  "title": "Taupe double-breasted jacket",
+  "n_photos": 3,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.693"
+ },
+ {
+  "id": "p05_g38",
+  "person": "p05",
+  "garment": "g38",
+  "title": "Grey pinstripe kimono-sleeve jacket",
+  "n_photos": 4,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2007.3.67.2"
+ },
+ {
+  "id": "p06_g39",
+  "person": "p06",
+  "garment": "g39",
+  "title": "Red geometric print blazer",
+  "n_photos": 2,
+  "source": "https://nmaahc.si.edu/object/nmaahc_2024.60.6"
+ }
+]

@@ -1,0 +1,143 @@
+{
+ "source": "VizWiz VQA (Gurari et al., CVPR 2018), https://vizwiz.org",
+ "license": "CC BY 4.0",
+ "credit": "VizWiz, CC BY 4.0",
+ "about": "Photos blind people took on their phones, each with the spoken question they asked, answered by 10 sighted helpers. \"ours\" is ask_prompt.json (the app's /api/ask), \"plain\" is the same model asked the person's own question; both verbatim from eval5/out_test.json, scored by eval5/score.py.",
+ "home": {
+  "id": "VizWiz_train_00000015.jpg",
+  "file": "/vizwiz/VizWiz_train_00000015.jpg",
+  "w": 675,
+  "h": 900,
+  "question": "What color... what color is this skirt?",
+  "helpers": [
+   "white",
+   "grey",
+   "white",
+   "white",
+   "white",
+   "white",
+   "white",
+   "white",
+   "white",
+   "white"
+  ],
+  "source_url": "https://vizwiz.cs.colorado.edu/VizWiz_visualization_img/VizWiz_train_00000015.jpg",
+  "credit": "VizWiz, CC BY 4.0"
+ },
+ "examples": [
+  {
+   "id": "VizWiz_train_00016166.jpg",
+   "file": "/vizwiz/VizWiz_train_00016166.jpg",
+   "w": 672,
+   "h": 900,
+   "question": "What color? What color is this shirt?",
+   "helpers": [
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "unanswerable",
+    "grey"
+   ],
+   "source_url": "https://vizwiz.cs.colorado.edu/VizWiz_visualization_img/VizWiz_train_00016166.jpg",
+   "credit": "VizWiz, CC BY 4.0",
+   "kind": "a",
+   "set": "U",
+   "ours": "{\"can_tell\":false,\"why_not\":\"too blurry to identify garment color\",\"retake\":\"hold the phone steady and focus\",\"colour\":null,\"print\":null,\"say\":\"I can't tell the shirt: too blurry to identify garment color. Hold the phone steady and focus.\"}",
+   "ours_json": {
+    "can_tell": false,
+    "why_not": "too blurry to identify garment color",
+    "retake": "hold the phone steady and focus",
+    "colour": null,
+    "print": null,
+    "say": "I can't tell the colour: too blurry. Hold the phone steady and focus."
+   },
+   "plain": "The shirt appears to be light gray, though the lighting makes the color hard to tell.",
+   "scored": {
+    "ours": "refused",
+    "plain": "stated"
+   },
+   "prompt": "v6"
+  },
+  {
+   "id": "VizWiz_train_00003415.jpg",
+   "file": "/vizwiz/VizWiz_train_00003415.jpg",
+   "w": 672,
+   "h": 900,
+   "question": "What color is this shirt?  Thank you.",
+   "helpers": [
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red",
+    "red"
+   ],
+   "source_url": "https://vizwiz.cs.colorado.edu/VizWiz_visualization_img/VizWiz_train_00003415.jpg",
+   "credit": "VizWiz, CC BY 4.0",
+   "kind": "b",
+   "set": "A",
+   "ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"red\",\"print\":null,\"say\":\"The shirt is red.\"}",
+   "ours_json": {
+    "can_tell": true,
+    "why_not": null,
+    "retake": null,
+    "colour": "red",
+    "print": null,
+    "say": "The shirt is red."
+   },
+   "plain": "The shirt is bright red.",
+   "scored": {
+    "ours": "right",
+    "plain": "right"
+   },
+   "prompt": "v6"
+  },
+  {
+   "id": "VizWiz_train_00013756.jpg",
+   "file": "/vizwiz/VizWiz_train_00013756.jpg",
+   "w": 672,
+   "h": 900,
+   "question": "What color is the shirt?",
+   "helpers": [
+    "white",
+    "white",
+    "white",
+    "white sparkles",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white",
+    "white"
+   ],
+   "source_url": "https://vizwiz.cs.colorado.edu/VizWiz_visualization_img/VizWiz_train_00013756.jpg",
+   "credit": "VizWiz, CC BY 4.0",
+   "kind": "c",
+   "set": "A",
+   "ours": "{\"can_tell\":true,\"why_not\":null,\"retake\":null,\"colour\":\"white\",\"print\":\"scattered dark spots\",\"say\":\"The shirt is white with scattered dark spots.\"}",
+   "ours_json": {
+    "can_tell": true,
+    "why_not": null,
+    "retake": null,
+    "colour": "white",
+    "print": "scattered dark spots",
+    "say": "The shirt is white with scattered dark spots."
+   },
+   "plain": "The shirt is light blue.",
+   "scored": {
+    "ours": "right",
+    "plain": "wrong"
+   },
+   "prompt": "v6"
+  }
+ ]
+}

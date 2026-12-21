@@ -22,4 +22,15 @@ n['home_kept'] = (f"On {k['n_pairs']} real Clothsy try-ons, two AI labellers (Cl
                   f"{r[0]['caught']} and {r[1]['caught']} of them ({k['caught_pct']}%), with {r[0]['false_flags']} false alarm in {r[0]['unchanged_details']} unchanged details each run.")
 n['home'] = (f"Tested on {t['n']} fashion photos labelled by people: this read-out got {round(t['ours_pct'])}% of lengths and sleeves right. "
              f"A general AI photo description got {round(t['generic_pct'])}%; in {t['generic_no_hem']} of the {t['n']} photos it never said where the garment ends.")
+v0 = json.load(open('eval5/score.json')); v = json.load(open('eval5/score_v6_test.json')); vf = json.load(open('eval5/score_v6_fresh2_fresh3.json')); vc = json.load(open('eval5/cases.json'))['counts']; vs = v['c1']
+n['vizwiz'] = {'source': 'VizWiz VQA (Gurari et al., CVPR 2018), CC BY 4.0', 'questions_all': vc['all_questions'], 'clothing': vc['clothing'], 'clothing_colour': vc['clothing_colour'],
+  'colour_share_pct': round(100 * vc['clothing_colour'] / vc['clothing']),
+  'test_n': v['n_test'], 'test_U': v['n_U'], 'test_A': v['n_A'], 'model': 'gpt-6-luna',
+  'ours': vs['ours'], 'plain': vs['plain'], 'diff_wrong': vs['diff_wrong'], 'ci95_diff_wrong': vs['ci95_diff_wrong'],
+  'diff_right_A_pp': vs['diff_right_A_pp'], 'ci95_diff_right_A_pp': vs['ci95_diff_right_A_pp'], 'coders_agree': v['coder_agreement'], 'prompt': 'ask_prompt.json v6',
+  'first_run': {'prompt': 'v3 (pre-registered, eval5/ask_prompt_v3.json)', 'ours': v0['c1']['ours'], 'plain': v0['c1']['plain'], 'ci95_diff_wrong': v0['c1']['ci95_diff_wrong'], 'diff_right_A_pp': v0['c1']['diff_right_A_pp'], 'ci95_diff_right_A_pp': v0['c1']['ci95_diff_right_A_pp']},
+  'fresh': {'n': vf['n_test'], 'ours': vf['c1']['ours'], 'plain': vf['c1']['plain'], 'diff_wrong': vf['c1']['diff_wrong'], 'ci95_diff_wrong': vf['c1']['ci95_diff_wrong'], 'diff_right_A_pp': vf['c1']['diff_right_A_pp'], 'ci95_diff_right_A_pp': vf['c1']['ci95_diff_right_A_pp']}}
+z = n['vizwiz']
+n['home_vizwiz'] = (f"{z['clothing']:,} of the questions blind people sent to sighted helpers with a photo were about clothes; {z['clothing_colour']:,} asked the colour (VizWiz). "
+  f"On {z['fresh']['n']} of those real questions, not the 332 its prompt was revised against, this named a wrong colour {z['fresh']['ours']['wrong_total']} times; the same AI asked plainly, {z['fresh']['plain']['wrong_total']}.")
 json.dump(n, open('public/numbers.json', 'w'), indent=1); print(json.dumps(n, indent=1))

@@ -1,0 +1,461 @@
+[
+ {
+  "case": "p04_g37",
+  "arm": "A",
+  "garment": "g37",
+  "n_photos": 3,
+  "img": "eval2/out/p04_g37_A.jpg",
+  "id": "icbntc",
+  "half": "h1"
+ },
+ {
+  "case": "p04_g37",
+  "arm": "B2",
+  "garment": "g37",
+  "n_photos": 3,
+  "img": "eval2/out/p04_g37_B2.jpg",
+  "id": "ix3j4m",
+  "half": "h1"
+ },
+ {
+  "case": "p03_g19",
+  "arm": "A",
+  "garment": "g19",
+  "n_photos": 3,
+  "img": "eval2/out/p03_g19_A.jpg",
+  "id": "id8qht",
+  "half": "h1"
+ },
+ {
+  "case": "p06_g31",
+  "arm": "A",
+  "garment": "g31",
+  "n_photos": 2,
+  "img": "eval2/out/p06_g31_A.jpg",
+  "id": "i54sde",
+  "half": "h1"
+ },
+ {
+  "case": "p02_g04",
+  "arm": "A",
+  "garment": "g04",
+  "n_photos": 2,
+  "img": "eval2/out/p02_g04_A.jpg",
+  "id": "ian3ap",
+  "half": "h1"
+ },
+ {
+  "case": "p02_g18",
+  "arm": "C",
+  "garment": "g18",
+  "n_photos": 2,
+  "img": "eval2/out/p02_g18_C.jpg",
+  "id": "i8xj7g",
+  "half": "h1"
+ },
+ {
+  "case": "p07_g12",
+  "arm": "C",
+  "garment": "g12",
+  "n_photos": 3,
+  "img": "eval2/out/p07_g12_C.jpg",
+  "id": "idazc7",
+  "half": "h1"
+ },
+ {
+  "case": "p08_g16",
+  "arm": "A",
+  "garment": "g16",
+  "n_photos": 3,
+  "img": "eval2/out/p08_g16_A.jpg",
+  "id": "im3vff",
+  "half": "h1"
+ },
+ {
+  "case": "p06_g23",
+  "arm": "A",
+  "garment": "g23",
+  "n_photos": 2,
+  "img": "eval2/out/p06_g23_A.jpg",
+  "id": "i2knf4",
+  "half": "h1"
+ },
+ {
+  "case": "p07_g32",
+  "arm": "B2",
+  "garment": "g32",
+  "n_photos": 3,
+  "img": "eval2/out/p07_g32_B2.jpg",
+  "id": "i23r4z",
+  "half": "h1"
+ },
+ {
+  "case": "p02_g27",
+  "arm": "A",
+  "garment": "g27",
+  "n_photos": 2,
+  "img": "eval2/out/p02_g27_A.jpg",
+  "id": "ieahdd",
+  "half": "h1"
+ },
+ {
+  "case": "p01_g26",
+  "arm": "A",
+  "garment": "g26",
+  "n_photos": 2,
+  "img": "eval2/out/p01_g26_A.jpg",
+  "id": "i5mzk9",
+  "half": "h1"
+ },
+ {
+  "case": "p04_g20",
+  "arm": "B2",
+  "garment": "g20",
+  "n_photos": 3,
+  "img": "eval2/out/p04_g20_B2.jpg",
+  "id": "ibtsn8",
+  "half": "h1"
+ },
+ {
+  "case": "p06_g11",
+  "arm": "A",
+  "garment": "g11",
+  "n_photos": 4,
+  "img": "eval2/out/p06_g11_A.jpg",
+  "id": "ias7jn",
+  "half": "h1"
+ },
+ {
+  "case": "p08_g33",
+  "arm": "B2",
+  "garment": "g33",
+  "n_photos": 3,
+  "img": "eval2/out/p08_g33_B2.jpg",
+  "id": "i5negc",
+  "half": "h1"
+ },
+ {
+  "case": "p02_g27",
+  "arm": "B2",
+  "garment": "g27",
+  "n_photos": 2,
+  "img": "eval2/out/p02_g27_B2.jpg",
+  "id": "i7sajy",
+  "half": "h1"
+ },
+ {
+  "case": "p05_g30",
+  "arm": "C",
+  "garment": "g30",
+  "n_photos": 3,
+  "img": "eval2/out/p05_g30_C.jpg",
+  "id": "iy9qqa",
+  "half": "h1"
+ },
+ {
+  "case": "p03_g08",
+  "arm": "C",
+  "garment": "g08",
+  "n_photos": 3,
+  "img": "eval2/out/p03_g08_C.jpg",
+  "id": "itwtwy",
+  "half": "h1"
+ },
+ {
+  "case": "p05_g38",
+  "arm": "A",
+  "garment": "g38",
+  "n_photos": 4,
+  "img": "eval2/out/p05_g38_A.jpg",
+  "id": "im6gtt",
+  "half": "h1"
+ },
+ {
+  "case": "p03_g08",
+  "arm": "B2",
+  "garment": "g08",
+  "n_photos": 3,
+  "img": "eval2/out/p03_g08_B2.jpg",
+  "id": "its54w",
+  "half": "h1"
+ },
+ {
+  "case": "p06_g39",
+  "arm": "A",
+  "garment": "g39",
+  "n_photos": 2,
+  "img": "eval2/out/p06_g39_A.jpg",
+  "id": "iswfkv",
+  "half": "h1"
+ },
+ {
+  "case": "p07_g32",
+  "arm": "A",
+  "garment": "g32",
+  "n_photos": 3,
+  "img": "eval2/out/p07_g32_A.jpg",
+  "id": "iuhxhc",
+  "half": "h1"
+ },
+ {
+  "case": "p03_g36",
+  "arm": "B2",
+  "garment": "g36",
+  "n_photos": 3,
+  "img": "eval2/out/p03_g36_B2.jpg",
+  "id": "iwbcy9",
+  "half": "h1"
+ },
+ {
+  "case": "p05_g38",
+  "arm": "B2",
+  "garment": "g38",
+  "n_photos": 4,
+  "img": "eval2/out/p05_g38_B2.jpg",
+  "id": "i8myq5",
+  "half": "h1"
+ },
+ {
+  "case": "p08_g33",
+  "arm": "A",
+  "garment": "g33",
+  "n_photos": 3,
+  "img": "eval2/out/p08_g33_A.jpg",
+  "id": "ie6ez4",
+  "half": "h1"
+ },
+ {
+  "case": "p02_g35",
+  "arm": "A",
+  "garment": "g35",
+  "n_photos": 3,
+  "img": "eval2/out/p02_g35_A.jpg",
+  "id": "ibsa2f",
+  "half": "h1"
+ },
+ {
+  "case": "p03_g28",
+  "arm": "B2",
+  "garment": "g28",
+  "n_photos": 2,
+  "img": "eval2/out/p03_g28_B2.jpg",
+  "id": "iambzv",
+  "half": "h2"
+ },
+ {
+  "case": "p05_g10",
+  "arm": "A",
+  "garment": "g10",
+  "n_photos": 2,
+  "img": "eval2/out/p05_g10_A.jpg",
+  "id": "icujts",
+  "half": "h2"
+ },
+ {
+  "case": "p04_g09",
+  "arm": "A",
+  "garment": "g09",
+  "n_photos": 4,
+  "img": "eval2/out/p04_g09_A.jpg",
+  "id": "inasub",
+  "half": "h2"
+ },
+ {
+  "case": "p01_g01",
+  "arm": "A",
+  "garment": "g01",
+  "n_photos": 2,
+  "img": "eval2/out/p01_g01_A.jpg",
+  "id": "iwekzm",
+  "half": "h2"
+ },
+ {
+  "case": "p02_g18",
+  "arm": "A",
+  "garment": "g18",
+  "n_photos": 2,
+  "img": "eval2/out/p02_g18_A.jpg",
+  "id": "ibhrqs",
+  "half": "h2"
+ },
+ {
+  "case": "p04_g20",
+  "arm": "C",
+  "garment": "g20",
+  "n_photos": 3,
+  "img": "eval2/out/p04_g20_C.jpg",
+  "id": "i2pmmn",
+  "half": "h2"
+ },
+ {
+  "case": "p03_g28",
+  "arm": "A",
+  "garment": "g28",
+  "n_photos": 2,
+  "img": "eval2/out/p03_g28_A.jpg",
+  "id": "i4hbnm",
+  "half": "h2"
+ },
+ {
+  "case": "p07_g12",
+  "arm": "B2",
+  "garment": "g12",
+  "n_photos": 3,
+  "img": "eval2/out/p07_g12_B2.jpg",
+  "id": "i6yyff",
+  "half": "h2"
+ },
+ {
+  "case": "p01_g34",
+  "arm": "A",
+  "garment": "g34",
+  "n_photos": 2,
+  "img": "eval2/out/p01_g34_A.jpg",
+  "id": "ipe3y3",
+  "half": "h2"
+ },
+ {
+  "case": "p02_g27",
+  "arm": "C",
+  "garment": "g27",
+  "n_photos": 2,
+  "img": "eval2/out/p02_g27_C.jpg",
+  "id": "i5vbqz",
+  "half": "h2"
+ },
+ {
+  "case": "p05_g30",
+  "arm": "A",
+  "garment": "g30",
+  "n_photos": 3,
+  "img": "eval2/out/p05_g30_A.jpg",
+  "id": "igkjyx",
+  "half": "h2"
+ },
+ {
+  "case": "p08_g25",
+  "arm": "A",
+  "garment": "g25",
+  "n_photos": 2,
+  "img": "eval2/out/p08_g25_A.jpg",
+  "id": "iz7krz",
+  "half": "h2"
+ },
+ {
+  "case": "p05_g22",
+  "arm": "C",
+  "garment": "g22",
+  "n_photos": 4,
+  "img": "eval2/out/p05_g22_C.jpg",
+  "id": "ik32cj",
+  "half": "h2"
+ },
+ {
+  "case": "p07_g24",
+  "arm": "A",
+  "garment": "g24",
+  "n_photos": 2,
+  "img": "eval2/out/p07_g24_A.jpg",
+  "id": "i45rwq",
+  "half": "h2"
+ },
+ {
+  "case": "p05_g30",
+  "arm": "B2",
+  "garment": "g30",
+  "n_photos": 3,
+  "img": "eval2/out/p05_g30_B2.jpg",
+  "id": "i4wznn",
+  "half": "h2"
+ },
+ {
+  "case": "p07_g12",
+  "arm": "A",
+  "garment": "g12",
+  "n_photos": 3,
+  "img": "eval2/out/p07_g12_A.jpg",
+  "id": "imb5g4",
+  "half": "h2"
+ },
+ {
+  "case": "p01_g17",
+  "arm": "A",
+  "garment": "g17",
+  "n_photos": 3,
+  "img": "eval2/out/p01_g17_A.jpg",
+  "id": "ixyrt2",
+  "half": "h2"
+ },
+ {
+  "case": "p05_g22",
+  "arm": "B2",
+  "garment": "g22",
+  "n_photos": 4,
+  "img": "eval2/out/p05_g22_B2.jpg",
+  "id": "ijwvnr",
+  "half": "h2"
+ },
+ {
+  "case": "p03_g08",
+  "arm": "A",
+  "garment": "g08",
+  "n_photos": 3,
+  "img": "eval2/out/p03_g08_A.jpg",
+  "id": "i7hgvx",
+  "half": "h2"
+ },
+ {
+  "case": "p04_g20",
+  "arm": "A",
+  "garment": "g20",
+  "n_photos": 3,
+  "img": "eval2/out/p04_g20_A.jpg",
+  "id": "ijtkdt",
+  "half": "h2"
+ },
+ {
+  "case": "p04_g29",
+  "arm": "A",
+  "garment": "g29",
+  "n_photos": 2,
+  "img": "eval2/out/p04_g29_A.jpg",
+  "id": "isuvnb",
+  "half": "h2"
+ },
+ {
+  "case": "p03_g36",
+  "arm": "A",
+  "garment": "g36",
+  "n_photos": 3,
+  "img": "eval2/out/p03_g36_A.jpg",
+  "id": "ij2zzu",
+  "half": "h2"
+ },
+ {
+  "case": "p05_g22",
+  "arm": "A",
+  "garment": "g22",
+  "n_photos": 4,
+  "img": "eval2/out/p05_g22_A.jpg",
+  "id": "i46pjs",
+  "half": "h2"
+ },
+ {
+  "case": "p02_g18",
+  "arm": "B2",
+  "garment": "g18",
+  "n_photos": 2,
+  "img": "eval2/out/p02_g18_B2.jpg",
+  "id": "iu26zk",
+  "half": "h2"
+ },
+ {
+  "case": "p03_g28",
+  "arm": "C",
+  "garment": "g28",
+  "n_photos": 2,
+  "img": "eval2/out/p03_g28_C.jpg",
+  "id": "i2jg8z",
+  "half": "h2"
+ }
+]
