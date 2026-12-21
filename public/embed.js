@@ -7,6 +7,9 @@
 // or one of our saved try-ons), or else with the product photo per the AI's comparison, said as the AI's.
 // The sentences are /js/listing.js readAloud, the same as the app's; skirts, trousers and shorts get no sleeve line.
 // Same pictures, same answer: the measurement has nothing random in it.
+// WCAG 1.1.1: while it reads, the try-on image's alt is "Clothsy try-on, reading it"; after, one short checked sentence (listing.js altText),
+// e.g. "Clothsy try-on: burgundy dress, ends just above the knee, short sleeves; colour matches the product photo (measured)".
+// The box then fires "checked-tryon-alt" (detail: {alt}) so the page can show or log it.
 (() => {
   const API = new URL(document.currentScript ? document.currentScript.src : location.href).origin;
   const cap = s => s ? s[0].toUpperCase() + s.slice(1) : '';
@@ -49,6 +52,7 @@
     btn.onclick = async () => {
       if (speechSynthesis.speaking) { speechSynthesis.cancel(); btn.textContent = 'Hear this try-on'; return; }
       btn.disabled = true; btn.textContent = 'Reading the try-on…'; out.textContent = '';
+      const tryEl = document.querySelector(box.dataset.hearTryon), alt0 = tryEl ? tryEl.getAttribute('alt') : null; if (tryEl) tryEl.alt = 'Clothsy try-on, reading it';
       try {
         const photo = await dataUrl(box.dataset.hearTryon, 1280); const product = box.dataset.product ? await dataUrl(box.dataset.product, 1600) : null;
         // a saved Clothsy try-on from this demo's own catalogue: its read-out and check are saved with it
@@ -57,8 +61,9 @@
         const mcP = measure(document.querySelector(box.dataset.hearTryon), box.dataset.product ? document.querySelector(box.dataset.product) : null, personSrc);
         const [rd, cx] = sid ? await Promise.all([post('/api/read', { saved: sid }), post('/api/compare', { saved: sid }).catch(() => null)]) : await Promise.all([post('/api/read', { photo, consent: true }), product ? post('/api/compare', { photo, product, consent: true }).catch(() => null) : undefined]);
         const lsEl = box.dataset.listing ? document.querySelector(box.dataset.listing) : null, L = await listingMod(), g = L && lsEl ? L.parseListing(lsEl.textContent) : null;
-        const t = textOf(rd, cx, await mcP, L, g); out.textContent = t; const u = new SpeechSynthesisUtterance(t); u.onend = () => { btn.textContent = 'Hear this try-on'; }; speechSynthesis.cancel(); speechSynthesis.speak(u); btn.textContent = 'Stop reading';
-      } catch (e) { out.textContent = e.message; btn.textContent = 'Hear this try-on'; }
+        const mc = await mcP, t = textOf(rd, cx, mc, L, g); out.textContent = t;
+        if (tryEl) { const c = mc && mc.cmp; tryEl.alt = L && L.altText ? L.altText(rd, g, { measured: c && c.ok ? c : null, src: 'the product photo' }) : 'Clothsy try-on: ' + t; box.dispatchEvent(new CustomEvent('checked-tryon-alt', { bubbles: true, detail: { alt: tryEl.alt } })); } const u = new SpeechSynthesisUtterance(t); u.onend = () => { btn.textContent = 'Hear this try-on'; }; speechSynthesis.cancel(); speechSynthesis.speak(u); btn.textContent = 'Stop reading';
+      } catch (e) { out.textContent = e.message; btn.textContent = 'Hear this try-on'; if (tryEl && tryEl.alt === 'Clothsy try-on, reading it') { if (alt0 == null) tryEl.removeAttribute('alt'); else tryEl.alt = alt0; } }
       btn.disabled = false;
     };
   }

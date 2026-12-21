@@ -1,5 +1,5 @@
 // Checked Try-On: hash-routed, one thing per screen.
-import { sleeveVsListing, colourVsListing, lengthOf, parseListing, hemVsListing, readAloud, isBottom, shapeChanges, shapeWords, differentGarment, lightnessWord, nameOf, gname, FW, andList } from './listing.js';
+import { sleeveVsListing, colourVsListing, lengthOf, parseListing, hemVsListing, readAloud, isBottom, shapeChanges, shapeWords, differentGarment, lightnessWord, nameOf, gname, FW, andList, altText, ALT_READING } from './listing.js';
 const qs = (s, r = document) => r.querySelector(s);
 const view = qs('#view'), sayBox = qs('#say'), liveEl = qs('#live');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -199,8 +199,28 @@ function setHow(slip, mc, mine = false) {
     if (s && s.masks) fig(maskImg(s.masks.img.data, s.masks.w, s.masks.h, s.masks.measured || s.masks.garment, (mine ? 'The product photo' : 'The shop photo') + ' with the garment cut from its background; the background faded.'), (mine ? 'Product' : 'Shop') + ' photo: the garment cut from its background');
   } catch { }
 }
+// ---------- three questions on a try-on's slip: each says the answer and highlights the line(s) already on the slip ----------
+const QS = [['colour', 'What colour is it?'], ['print', 'Any print?'], ['same', 'Same as the shop photo?']];
+const qHTML = () => '<div class="qbtns" role="group" aria-label="Ask about this try-on">' + QS.map(([k, t]) => '<button class="btn ghost q" type="button" data-q="' + k + '" disabled>' + t + '</button>').join('') + '</div><p class="qa" hidden></p>';
+function qAnswer(k, { rd, g, mc, cmp, mine }) {
+  const bottom = isBottom(g, rd), src = mine ? 'the product photo' : 'the shop photo', it = mine ? 'your photo' : 'the try-on';
+  const c = mc && mc !== 'wait' && mc.cmp, m = c && c.ok ? c : null, ac = !m && !rd.bw ? aiColour(cmp) : null, aiw = rd.bw ? '' : rd.say || rd.colour;
+  const meas = rd.bw ? '' : m ? cap(it) + '\'s colour ' + (m.same ? 'matches ' : 'differs from ') + src + ' (measured).' : ac ? 'The AI\'s comparison, not a measurement, says the colour differs from ' + src + ': ' + String(ac.shop).toLowerCase() + ' there, ' + String(ac.tryon).toLowerCase() + ' in ' + it + '.'
+    : cmp ? 'The colour was not measured: ' + measuredWhy(mc, mine) + '. The AI\'s comparison saw no colour difference (AI comparison, not measured).' : 'The colour was not compared with ' + src + ': ' + measuredWhy(mc, mine) + '.';
+  if (k === 'colour') return { keys: ['colour', 'same'], text: (rd.bw ? 'The picture is black and white or tinted, so I can\'t tell the colour.' : aiw ? 'Colour: ' + aiw + ' (read by AI).' : 'I could not tell the colour.') + (meas ? ' ' + meas : '') };
+  if (k === 'print') { const cc = aiw ? colourVsListing(rd, g) : null, lw = cc && cc.print ? ' The listing says ' + cc.listing.replace(/ \(print\)/, ' print') + '.' : '';
+    return { keys: ['colour'], text: (rd.bw ? 'The picture is black and white or tinted, so I can\'t tell.' : rd.print ? 'Print: ' + rd.print + ' (read by AI).' : rd.say ? 'No print: it looks plain (read by AI).' : 'I could not tell (read by AI).') + lw }; }
+  return { keys: ['same', 'kept'], text: (meas ? meas + ' ' : '') + cap(shapeWords(cmp, bottom, src)) + '.' };
+}
+function wireQuestions(slip, ctx) {
+  const out = qs('.qa', slip); if (!out) return;
+  for (const b of slip.querySelectorAll('.qbtns .q')) { b.disabled = false; b.onclick = () => {
+    const a = qAnswer(b.dataset.q, ctx); slip.querySelectorAll('.line.hl').forEach(x => x.classList.remove('hl')); slip.querySelectorAll('.qbtns .q').forEach(x => x.classList.toggle('on', x === b));
+    const ls = a.keys.map(k => qs('[data-k="' + k + '"]', slip)).filter(Boolean); ls.forEach(x => x.classList.add('hl'));
+    out.hidden = false; out.textContent = a.text; if (ls[0]) ls[0].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' }); speak(a.text); }; }
+}
 function slipHTML(head, opts = {}) {
-  return '<section class="slip" aria-label="Read-out">' + head + '<div class="say row">' + (canSpeak ? '<button class="btn ghost" type="button" data-speak disabled>' + ICON.speak + 'Read it to me</button>' : '') + '</div>' +
+  return '<section class="slip" aria-label="Read-out">' + head + (opts.ask ? qHTML() : '') + '<div class="say row">' + (canSpeak ? '<button class="btn ghost" type="button" data-speak disabled>' + ICON.speak + 'Read it to me</button>' : '') + '</div>' +
     '<ul class="lines">' + (opts.lines || '') + '</ul><p class="total">' + (opts.total || '') + '</p>' + (opts.next ? '<div class="next">' + opts.next + '</div>' : '') + '</section>';
 }
 const garmentHead = g => '<h2>' + esc(g.title) + '</h2><p class="meta">' + credit(g) + '</p>';
@@ -221,22 +241,41 @@ async function readPhoto1(body) {
 }
 
 // ---------- screens ----------
+// the real VizWiz examples (eval5/make_examples.py): a blind person's photo, their exact question, 10 sighted helpers' answers
+const VZ = () => VZP ||= getJSON('/vizwiz/examples.json', null); let VZP = null;
+const VZ_SRC = 'https://vizwiz.org';
+const helperCounts = a => { const m = new Map(); for (const x of a || []) { let k = String(x).trim().toLowerCase().replace(/\bgray\b/g, 'grey'); if (/^(unanswerable|unsuitable( image)?)$/.test(k)) k = 'could not tell'; m.set(k, (m.get(k) || 0) + 1); } return [...m].sort((a, b) => b[1] - a[1]); };
+const countsText = a => helperCounts(a).map(([k, n]) => k + ' ' + n).join(', ');
+const fmtN = n => Number(n).toLocaleString('en');
+const EVAL5 = 'https://github.com/ToukoUrsin/checked-try-on/tree/master/eval5';
+
 async function home() {
-  const D = await DATA; const ex = D.checks.example; const g = ex && D.G[ex.garment]; const p = ex && D.P[ex.person]; const rd = ex && D.readings[ex.person + '_' + ex.garment];
-  const proof = D.numbers && D.numbers.home ? '<p class="proof wide">' + (D.numbers.home_kept ? esc(D.numbers.home_kept) + ' ' : '') + esc(D.numbers.home) + ' <a href="https://github.com/ToukoUrsin/checked-try-on#the-number">How it was tested</a></p>' : '';
-  view.innerHTML = '<div class="home"><div class="intro"><h1 tabindex="-1">Hear the try-on <span class="a">before you buy.</span></h1>' +
-    '<p class="lede">Try a garment on with Clothsy, then hear the try-on read aloud: the colour, where it ends on the body and the sleeves. It measures the try-on\'s colour from the pixels and checks it against the shop\'s own photo; the AI\'s notes on print, collar and sleeves are said as the AI\'s, not checked. Made for shoppers who can\'t see the picture.</p>' +
-    (ex && rd ? '<div class="row"><button class="btn primary big" type="button" id="hear" aria-pressed="false">' + ICON.speak + 'Hear the example</button></div>' : '') +
-    '<div class="row second"><a class="btn ghost" href="#/pick" id="tryBtn">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/read">Read me any photo</a><a class="btn ghost" href="#/shops">For shops</a></div>' + proof + '</div>' +
-    (ex && rd ? '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="AI-generated try-on: ' + esc(g.title) + ' on an AI-generated model." fetchpriority="high"><span class="tag">AI-generated try-on</span>' + '<span class="inset"><img src="' + ((D.compares[ex.person + '_' + ex.garment] || {}).photo ? '/catalogue/' + D.compares[ex.person + '_' + ex.garment].photo : '/catalogue/thumbs/' + g.id + '.jpg') + '" alt="The shop\'s photo of the garment, for comparison." loading="lazy"><span>Shop photo</span></span>' + '</div>' +
-      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(garmentHead(g), { total: '<span>saved try-on · Clothsy · ' + D.numbers.example.latency_s.toFixed(1) + ' s</span><span>read-out and shop-photo check saved with it</span>' }) + '</div>' : '') + proof.replace('proof wide', 'proof narrow') + '</div>';
+  const [D, V] = await Promise.all([DATA, VZ()]); const ex = D.checks.example; const g = ex && D.G[ex.garment]; const p = ex && D.P[ex.person]; const rd = ex && D.readings[ex.person + '_' + ex.garment];
+  const vz = D.numbers && D.numbers.vizwiz, h = V && V.home, top = h ? helperCounts(h.helpers)[0] : null;
+  // the real row first: a blind person's photo and exact words, and what 10 sighted strangers answered
+  const real = h ? '<section class="real" aria-labelledby="realq"><figure class="vzpic"><img src="' + esc(h.file) + '" width="' + h.w + '" height="' + h.h + '" alt="The photo a blind person took of their skirt, held close to the phone." fetchpriority="high"><figcaption>Photo and question: <a href="' + VZ_SRC + '" target="_blank" rel="noopener">VizWiz</a>, CC BY 4.0</figcaption></figure>' +
+    '<div class="realtx"><p class="kick">A real question</p><h1 id="realq" tabindex="-1">\u201c' + esc(h.question) + '\u201d</h1>' +
+    '<p class="ans">Asked by a blind person, answered by ' + h.helpers.length + ' sighted strangers: <b>' + esc(top[0]) + '</b>.</p><p class="cnt">' + esc(countsText(h.helpers)) + '</p>' +
+    (vz ? '<p class="stat">' + fmtN(vz.clothing_colour) + ' of the ' + fmtN(vz.clothing) + ' questions blind people sent about clothes asked the colour.</p>' : '') +
+    '<p class="then">Before you buy, ask the try-on the same question.</p>' +
+    '<div class="row acts"><a class="btn primary" href="#/pick" id="tryBtn">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/ask">Ask about your clothes</a><a class="btn ghost" href="#/shops">For shops</a></div></div></section>'
+    : '<section class="real"><div class="realtx"><h1 tabindex="-1">Hear the try-on before you buy.</h1><div class="row acts"><a class="btn primary" href="#/pick" id="tryBtn">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/ask">Ask about your clothes</a><a class="btn ghost" href="#/shops">For shops</a></div></div></section>';
+  const proof = D.numbers && D.numbers.home_vizwiz ? '<p class="proof">' + esc(D.numbers.home_vizwiz) + ' <a href="' + EVAL5 + '">How it was tested</a></p>' : '';
+  view.innerHTML = '<div class="home">' + real +
+    (ex && rd ? '<section class="exhome" aria-labelledby="h-ex"><div class="exhead"><h2 id="h-ex">The same question, about a try-on</h2><p>A Clothsy try-on read aloud: the colour, where it ends and the sleeves. The colour is measured against the shop\'s own photo.</p>' +
+      '<div class="row"><button class="btn ghost" type="button" id="hear" aria-pressed="false">' + ICON.speak + 'Hear the example</button></div></div>' +
+      '<div class="pair"><figure class="plate" style="--ar:' + ex.w + '/' + ex.h + '"><div class="pic"><img src="/catalogue/home.jpg" width="' + ex.w + '" height="' + ex.h + '" alt="' + ALT_READING + '" loading="lazy">' + '<span class="tag">AI-generated try-on</span>' + '<span class="inset"><img src="' + ((D.compares[ex.person + '_' + ex.garment] || {}).photo ? '/catalogue/' + D.compares[ex.person + '_' + ex.garment].photo : '/catalogue/thumbs/' + g.id + '.jpg') + '" alt="The shop\'s photo of the garment, for comparison." loading="lazy"><span>Shop photo</span></span>' + '</div>' +
+      '<figcaption>Saved example made with Clothsy. The model is AI-generated (' + esc(modelLabel(p)) + ').</figcaption></figure>' + slipHTML(garmentHead(g), { total: '<span>saved try-on · Clothsy · ' + D.numbers.example.latency_s.toFixed(1) + ' s</span><span>read-out and shop-photo check saved with it</span>' }) + '</div>' + proof + '</section>' : proof) + '</div>';
   if (ex && rd) { const slip = qs('.slip', view); const cx = D.compares[ex.person + '_' + ex.garment]; const sid = ex.person + '_' + ex.garment; const mc = await measureSoon({ tryon: '/catalogue/tryons/' + sid + '.jpg', person: personSrc(p), shop: cx && cx.photo ? '/catalogue/' + cx.photo : '/catalogue/thumbs/' + g.id + '.jpg' });
     const lines = cx ? firstIfDifferent([...readLines(rd, g, { mc, cmp: cx }), keptLine(cx, false, isBottom(g, rd))], cx, isBottom(g, rd)) : readLines(rd, g, { mc, cmp: null }), text = readText(rd, g, { mc, cmp: cx || null, shape: !!cx, extra: 'This is a saved try-on.' });
+    const im = qs('.plate .pic > img', view); if (im) im.alt = altOf(rd, g, mc);
     await printLines(slip, lines); setHow(slip, mc); wireSpeak(slip, text);
-    // the big button: read it aloud and print the slip again as it is spoken
+    // the button: read it aloud and print the slip again as it is spoken
     speakButton(qs('#hear', view), text, () => { qs('.lines', slip).innerHTML = ''; printLines(slip, lines); }); }
   const my = nav; status().then(s => { if (my !== nav || !s || isLive(s)) return; const b = qs('#tryBtn', view); if (b) b.innerHTML = 'Saved try-ons' + ICON.arrow; });
 }
+// the try-on picture's alt: one checked sentence (listing.js altText), the measured colour check when there is one
+const altOf = (rd, g, mc, src) => { const c = mc && mc !== 'wait' && mc.cmp; return altText(rd, g, { measured: c && c.ok ? c : null, src }); };
 
 async function pick() {
   const D = await DATA; const s = await statusQuick(); const paused = !isLive(s);
@@ -317,12 +356,12 @@ async function result(gid, pid) {
   }
   view.innerHTML = '<a class="back" href="#/who/' + g.id + '">' + ICON.back + 'Change who wears it</a><div class="result"><h1 tabindex="-1">' + esc(cap(g.garment_type)) + (p ? ' on an AI-generated model' : ' on you') + '</h1>' +
     '<div class="pair"><figure class="plate"><div class="pic"><div class="wait-art"><div><b aria-hidden="true">0 s</b><span class="w" role="status">' + (done ? 'Showing it again…' : 'Sending to Clothsy…') + '</span></div></div></div><figcaption>' + (p ? 'Model: AI-generated (' + esc(modelLabel(p)) + ').' : 'Your photo is used only for this try-on.') + '</figcaption></figure>' +
-    slipHTML(garmentHead(g), { next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: waitLines(isBottom(g)) }) + '</div></div>';
+    slipHTML(garmentHead(g), { ask: true, next: '<a class="btn primary" href="#/pick">Try another garment</a>', lines: waitLines(isBottom(g)) }) + '</div></div>';
   const pic = qs('.pic', view), slip = qs('.slip', view), clock = qs('.wait-art b', view); let w = qs('.wait-art .w', view);
-  const showPic = (ti, res, status) => { pic.parentElement.style.setProperty('--ar', ti.naturalWidth + '/' + ti.naturalHeight); ti.alt = 'AI-generated try-on of the ' + g.garment_type + (p ? ' on an AI-generated model.' : ' on you.');
+  const showPic = (ti, res, status) => { pic.parentElement.style.setProperty('--ar', ti.naturalWidth + '/' + ti.naturalHeight); ti.alt = ALT_READING;
     pic.innerHTML = ''; pic.append(ti); pic.insertAdjacentHTML('beforeend', '<span class="tag">AI-generated try-on' + (res && res.live ? ' · live' : res && res.saved ? ' · saved' : '') + '</span>' + (res ? '<span class="inset"><img src="' + shopSrc(g, res, D, p) + '" alt="The shop\'s photo of the garment, for comparison." loading="lazy"><span>Shop photo</span></span>' : '') + (status ? '<span class="tag st" role="status">' + esc(status) + '</span>' : '')); w = qs('.tag.st', pic) || w; };
   if (done) { // shown again from this visit: same picture, same read-out, same measurement; no new calls
-    try { const ti = await loadImg(done.res.url); if (my !== nav) return; showPic(ti, done.res); await printLines(slip, done.lines); setHow(slip, done.mc); qs('.total', slip).innerHTML = done.total + '<span>shown again from this visit: nothing sent again</span>'; if (done.res.repair && done.res.first && done.res.first.url) showFirst(pic, done.res, g); wireSpeak(view, done.text); sayBox.textContent = done.text; }
+    try { const ti = await loadImg(done.res.url); if (my !== nav) return; showPic(ti, done.res); ti.alt = done.alt; await printLines(slip, done.lines); wireQuestions(slip, done.ctx); setHow(slip, done.mc); qs('.total', slip).innerHTML = done.total + '<span>shown again from this visit: nothing sent again</span>'; if (done.res.repair && done.res.first && done.res.first.url) showFirst(pic, done.res, g); wireSpeak(view, done.text); sayBox.textContent = done.text; }
     catch (e) { DONE.delete(key); if (my === nav) route(); }
     return;
   }
@@ -347,13 +386,13 @@ async function result(gid, pid) {
     const made = inCat ? 'saved try-on, made earlier with Clothsy' : res.live ? 'live try-on, made earlier for this same request (Clothsy ' + (+res.latency || 0).toFixed(1) + ' s' + (res.total_s ? ', ready ' + res.total_s.toFixed(1) + ' s after it started' : '') + '); shown again, no new credit used' : res.saved ? 'try-on made earlier today with Clothsy' + (res.latency ? ' (' + res.latency.toFixed(1) + ' s)' : '') : 'live try-on: picture ' + secs(tPic - t0) + ' s after your click (Clothsy ' + res.latency.toFixed(1) + ' s' + (res.repair && res.repair.latency ? ' + ' + res.repair.latency.toFixed(1) + ' s retry' : '') + (res.wait_s >= 0.1 ? ', waiting in the queue ' + res.wait_s.toFixed(1) + ' s' : '') + ')';
     tot.innerHTML = '<span>' + made + '</span><span>' + (saved ? 'read-out saved with it' : rd.cached ? (res.saved ? 'read earlier (same picture)' : 'read-out reused: Clothsy sent back a picture it had made before') : 'read in ' + secs(performance.now() - t1) + ' s') + '</span>';
     const lines = [...firstIfDifferent([...readLines(rd, g, { mc, cmp }), keptLine(cmp, false, isBottom(g, rd))], cmp, isBottom(g, rd)), ...(res.repair ? [fixLine(res)] : [])];
-    await printLines(slip, lines); if (my !== nav) return; setHow(slip, mc);
+    ti.alt = altOf(rd, g, mc); await printLines(slip, lines); if (my !== nav) return; setHow(slip, mc); const ctx = { rd, g, mc, cmp }; wireQuestions(slip, ctx);
     if (res.repair && res.first && res.first.url) showFirst(pic, res, g);
     if (cmp) tot.insertAdjacentHTML('beforeend', '<span>' + (cmp.saved || sc ? 'shop-photo check saved with it' : res.verified ? ((res.check_s || 0) < 0.1 ? 'check reused (same picture as an earlier try-on)' : 'checked against the shop photo in ' + res.check_s.toFixed(1) + ' s') : cmp.cached ? 'compared earlier (same pictures)' : 'compared live in ' + secs(tc - t1) + ' s') + '</span>');
     if (mc && mc.tryon) tot.insertAdjacentHTML('beforeend', '<span>colour measured in this browser (CIELAB, CIEDE2000)</span>');
     if (!res.saved) tot.insertAdjacentHTML('beforeend', '<span>read-out ready ' + secs(performance.now() - t0) + ' s after your click</span>');
     const text = readText(rd, g, { mc, cmp, shape: true, extra: [fixText(res), res.saved && !res.live ? 'This is a saved try-on.' : ''].filter(Boolean).join(' ') }); wireSpeak(view, text); sayBox.textContent = text;
-    DONE.set(key, { res, lines, mc, total: tot.innerHTML, text });
+    DONE.set(key, { res, lines, mc, total: tot.innerHTML, text, ctx, alt: ti.alt });
   } catch (e) { if (my !== nav) return; await printLines(slip, [lineHTML('colour', 'Colour', 'flag', esc(e.message), '', 'flag')]); }
 }
 // the first try changed a detail: the server asked Clothsy once more with the shop's next photo and the changed detail named in the title
@@ -454,17 +493,77 @@ async function shops() {
     '<h2 class="sh">Put it on your product page</h2><p class="sub">Two lines next to your Try It On button. The try-on and product images must be readable by your page (same site, or served with CORS). data-listing is optional: point it at your product title or description, and a colour, length or sleeve the try-on says differently from your own words is said aloud. Photos are not kept.</p><pre class="snip"><code>' + esc(snip) + '</code></pre>' +
     '<div class="row"><a class="btn primary" href="/demo-shop.html">See it on a demo product page' + ICON.arrow + '</a></div>';
 }
+// ---------- Ask about your clothes: the person's own photo and question (ask_prompt.json, the prompt eval5 tested on real VizWiz questions) ----------
+const ASK_Q = 'What colour is it?';
+async function askApi(body) {
+  const r = await fetch('/api/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The reader did not answer. Try again in a minute.'); return j;
+}
+// what is said aloud: the model's own "say", else built from its fields
+const askSay = a => a.can_tell === false ? 'I can\'t tell the colour' + (a.why_not ? ': ' + a.why_not : '') + (a.retake ? '. ' + cap(a.retake) + '.' : '.') : (a.say || cap(a.colour || '') + (a.print ? ', ' + a.print : '')).replace(/\.?$/, '.');
+function answerHTML(a, how) {
+  if (a.can_tell === false) return '<div class="answer no"><p class="big">I can\'t tell the colour.</p><dl><dt>Why</dt><dd>' + esc(cap(a.why_not || 'the photo is unclear')) + '</dd>' + (a.retake ? '<dt>Try this</dt><dd>' + esc(cap(a.retake)) + '</dd>' : '') + '</dl><p class="how">' + how + '</p></div>';
+  return '<div class="answer"><p class="big">' + esc(cap((a.say || a.colour || '').replace(/\.$/, ''))) + '</p>' + (a.print && !(a.say || '').toLowerCase().includes(String(a.print).toLowerCase()) ? '<p>Print: ' + esc(a.print) + '</p>' : '') + '<p class="how">' + how + '</p></div>';
+}
+async function askPage() {
+  const [D, V] = await Promise.all([DATA, VZ()]); const vz = D.numbers && D.numbers.vizwiz; const exs = (V && V.examples) || [];
+  const proof = vz ? '<p class="proof">On ' + vz.test_n + ' real colour questions blind people sent with photos of their clothes, this answer said a wrong or unsupported colour ' + vz.ours.wrong_total + ' times; the same AI asked the question plainly, ' + vz.plain.wrong_total + ' (95% CI of the difference ' + vz.ci95_diff_wrong[0] + ' to ' + vz.ci95_diff_wrong[1] + '). It was right on ' + vz.ours.A_right + ' of the ' + vz.ours.A_n + ' that the helpers could answer; asked plainly, ' + vz.plain.A_right + '. Everyday photos, not try-ons. Source: ' + esc(vz.source) + '. <a href="' + EVAL5 + '">How it was tested (eval5)</a></p>' : '';
+  view.innerHTML = '<a class="back" href="#/">' + ICON.back + 'Home</a><div class="head"><h1 tabindex="-1">Ask about your clothes</h1><p>Take a photo of a garment and ask about it. The answer is read aloud. When the photo is too dark or blurry to tell, it says so and how to take it again.</p></div>' +
+    '<div class="askgrid"><div class="upload"><div class="file"><span class="btn ghost">' + ICON.camera + '<span class="fl">Take or choose a photo</span></span><input type="file" accept="image/*" capture="environment" aria-label="Take or choose a photo of the garment"></div>' +
+    '<div class="picked" hidden><img alt=""><span></span></div>' +
+    '<label class="listing"><span>Your question</span><input type="text" id="q" maxlength="200" autocomplete="off" value="' + ASK_Q + '"></label>' +
+    '<label class="check"><input type="checkbox" id="consent"> <span>I may use this photo, and anyone in it is me or agreed to it and is 18 or over. It is sent to an AI model to be read and is not kept by this site.</span></label>' +
+    '<button class="btn primary" type="button" id="go" disabled aria-describedby="hint">Ask' + ICON.arrow + '</button><p class="hint" id="hint"></p><p class="err" role="alert" hidden></p></div>' +
+    '<div class="out"></div></div>' +
+    (exs.length ? '<section class="vzsec" aria-labelledby="h-vz"><h2 class="sh" id="h-vz">Real questions from blind people</h2><p class="sub">Photos blind people took on their phones, each with the question they asked. Ten sighted helpers answered each one. Tap one to ask it here.</p>' +
+      '<ul class="vzlist">' + exs.map(e => '<li><button type="button" class="vzb" data-id="' + esc(e.id) + '" aria-pressed="false"><img src="' + esc(e.file) + '" alt="" loading="lazy"><span><q>' + esc(e.question.trim()) + '</q><small>Helpers: ' + esc(countsText(e.helpers)) + '</small></span></button></li>').join('') + '</ul>' +
+      '<div class="vzout"></div>' + proof + '<p class="credit">Photos and questions: <a href="' + VZ_SRC + '" target="_blank" rel="noopener">VizWiz</a> (Gurari et al., CVPR 2018), CC BY 4.0.</p></section>' : '');
+  const inp = qs('input[type=file]', view), go = qs('#go', view), consent = qs('#consent', view), qi = qs('#q', view), err = qs('.err', view), out = qs('.out', view), picked = qs('.picked', view), hint = qs('#hint', view);
+  let url = null, busy = false;
+  const upd = () => { go.disabled = busy || !(url && consent.checked); hint.textContent = busy || !go.disabled ? '' : !url ? 'Take or choose a photo first.' : 'Tick the box to say you may use this photo.'; }; consent.onchange = upd; upd();
+  const fail = m => { err.textContent = m; err.hidden = false; speak(m); };
+  inp.onchange = async () => { const f = inp.files && inp.files[0]; if (!f) return; err.hidden = true; out.innerHTML = ''; url = null; upd();
+    try { url = await shrink(f); } catch { picked.hidden = true; upd(); return fail('That file could not be read as a photo. Try a JPEG or PNG.'); }
+    picked.hidden = false; qs('img', picked).src = url; qs('span', picked).textContent = f.name; qs('.fl', view).textContent = 'Take or choose another photo'; upd(); };
+  qi.onkeydown = e => { if (e.key === 'Enter' && !go.disabled) go.click(); };
+  go.onclick = async () => { if (go.disabled) return; busy = true; err.hidden = true; upd(); const mine = nav; const q = qi.value.trim() || ASK_Q;
+    go.innerHTML = ICON.wait + 'Asking…'; out.setAttribute('aria-busy', 'true'); const t1 = performance.now();
+    try { const a = await askApi({ image: url, question: q, consent: true }); if (mine !== nav) return;
+      out.innerHTML = '<div class="slip ask"><div class="asked"><img src="' + url + '" alt="Your photo."><p><span class="k">You asked</span>\u201c' + esc(a.question || q) + '\u201d</p></div>' + answerHTML(a, 'read by AI · ' + (a.cached ? 'answered earlier (same photo and question)' : 'answered in ' + secs(performance.now() - t1) + ' s')) + '</div>';
+      speak(askSay(a)); }
+    catch (e) { if (mine !== nav) return; fail(e.message); }
+    out.removeAttribute('aria-busy'); go.innerHTML = 'Ask' + ICON.arrow; busy = false; upd(); };
+  // a real example: the blind person's photo and exact question, asked here; the helpers' answers and the plain AI's, verbatim from eval5
+  const vout = qs('.vzout', view);
+  for (const b of view.querySelectorAll('.vzb')) b.onclick = async () => {
+    const e = exs.find(x => x.id === b.dataset.id); if (!e) return; const mine = nav;
+    view.querySelectorAll('.vzb').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    const cnt = countsText(e.helpers), alt = 'The photo a blind person took for this question. Sighted helpers said: ' + cnt + '.';
+    vout.innerHTML = '<div class="pair vzcase"><figure class="plate" style="--ar:' + e.w + '/' + e.h + '"><div class="pic"><img src="' + esc(e.file) + '" alt="' + esc(alt) + '"></div><figcaption><a href="' + esc(e.source_url) + '" target="_blank" rel="noopener">' + esc(e.id) + '</a> · ' + esc(e.credit) + '</figcaption></figure>' +
+      '<div class="slip ask"><p class="k">A blind person asked</p><h3 tabindex="-1">\u201c' + esc(e.question.trim()) + '\u201d</h3>' +
+      '<p class="k">Checked Try-On answers</p><div class="mine"><div class="answer wait"><p class="big">' + ICON.wait + ' Asking…</p></div></div>' +
+      '<p class="k">What ' + e.helpers.length + ' sighted helpers said</p><p class="helpers">' + esc(cnt) + '</p>' +
+      '<p class="k">The same AI asked plainly said</p><blockquote class="plain">' + esc(e.plain) + '</blockquote></div></div>';
+    qs('h3', vout).focus({ preventScroll: true }); vout.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    let a, how; const t1 = performance.now();
+    try { a = await askApi({ example: e.id }); how = a.saved ? 'read by AI · saved answer from our test run (eval5)' : 'read by AI · ' + (a.cached ? 'answered earlier today' : 'answered just now in ' + secs(performance.now() - t1) + ' s'); }
+    catch { a = e.ours_json; how = 'read by AI · saved answer from our test run (eval5)'; }
+    if (mine !== nav || b.getAttribute('aria-pressed') !== 'true') return;
+    qs('.mine', vout).innerHTML = answerHTML(a, how);
+    speak('Checked Try-On: ' + askSay(a) + ' Sighted helpers said: ' + cnt + '. The same AI asked plainly said: ' + e.plain);
+  };
+}
 function notFound() { document.title = 'Not found · Checked Try-On'; view.innerHTML = '<div class="head"><h1 tabindex="-1">Nothing here</h1><p>That page does not exist.</p></div><a class="btn primary" href="#/">Home</a>'; }
 
 // ---------- router ----------
-const TITLES = { '': 'Checked Try-On', pick: 'Pick a garment · Checked Try-On', who: 'Who should wear it? · Checked Try-On', r: 'Your try-on, read aloud · Checked Try-On', read: 'Read me a photo · Checked Try-On', shops: 'For shops · Checked Try-On' };
+const TITLES = { '': 'Checked Try-On', pick: 'Pick a garment · Checked Try-On', who: 'Who should wear it? · Checked Try-On', r: 'Your try-on, read aloud · Checked Try-On', read: 'Read me a photo · Checked Try-On', ask: 'Ask about your clothes · Checked Try-On', shops: 'For shops · Checked Try-On' };
 async function route() {
   if (canSpeak) speechSynthesis.cancel(); sayBox.textContent = ''; if (liveEl.hidden) status();
   if (location.hash && !location.hash.startsWith('#/')) { if (route.ran) return; history.replaceState(null, '', '#/'); }
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean); nav++;
   document.title = TITLES[parts[0] || ''] || TITLES[''];
   const first = !route.ran; route.ran = true;
-  if (!parts.length) await home(); else if (parts[0] === 'pick') await pick(); else if (parts[0] === 'who') await who(parts[1]); else if (parts[0] === 'r') await result(parts[1], parts[2]); else if (parts[0] === 'read') await readAny(); else if (parts[0] === 'shops') await shops(); else notFound();
+  if (!parts.length) await home(); else if (parts[0] === 'pick') await pick(); else if (parts[0] === 'who') await who(parts[1]); else if (parts[0] === 'r') await result(parts[1], parts[2]); else if (parts[0] === 'read') await readAny(); else if (parts[0] === 'ask') await askPage(); else if (parts[0] === 'shops') await shops(); else notFound();
   if (!first) { window.scrollTo(0, 0); const h = qs('h1', view); if (h) h.focus({ preventScroll: true }); }
 }
 addEventListener('hashchange', route); route();

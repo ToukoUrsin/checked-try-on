@@ -18,6 +18,7 @@ h1{font-size:28px;line-height:1.2;margin:0 0 6px}.meta{color:#5b5f66;font-size:1
 .tryon{display:inline-block;font:600 16px/1.2 Plex,system-ui,sans-serif;padding:13px 22px;border-radius:999px;background:#15171a;color:#fff;border:0;text-decoration:none;margin-bottom:6px}.tryon:hover{background:#2b2f35}.tryon:focus-visible{outline:3px solid #15171a;outline-offset:3px}
 .note{font-size:13px;color:#5b5f66;margin:0 0 22px}
 .hear{border-top:1px solid #e3e3e3;padding-top:20px}
+.sr-box{margin-top:22px;border:1px solid #e3e3e3;border-radius:10px;padding:14px 16px;font-size:15px}.sr-box h2{font-size:15px;margin:0 0 8px}.sr-box p{margin:4px 0}.sr-box b{font-weight:600}.sr-box code{font:14px/1.45 ui-monospace,Menlo,monospace;background:#f2f2f2;border-radius:4px;padding:1px 5px}
 </style>
 </head>
 <body>
@@ -33,8 +34,12 @@ h1{font-size:28px;line-height:1.2;margin:0 0 6px}.meta{color:#5b5f66;font-size:1
     <a class="tryon" href="/#/who/g10">Try It On</a>
     <p class="note">The shop's Clothsy button goes here. The try-on shown is saved.</p>
     <div class="hear" data-hear-tryon="#tryon-img" data-product="#product-img" data-listing="#product-title"></div>
+    <section class="sr-box" aria-labelledby="sr-h"><h2 id="sr-h">What a screen reader hears on the try-on picture</h2>
+      <p><b>Without:</b> <code>image</code></p>
+      <p><b>With Checked Try-On:</b> <code id="sr-alt">press Hear this try-on</code></p></section>
   </div>
 </main>
 <script src="/embed.js" defer></script>
+<script>document.addEventListener('checked-tryon-alt', e => { document.getElementById('sr-alt').textContent = e.detail.alt; });</script>
 </body>
 </html>
