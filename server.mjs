@@ -5,12 +5,6 @@ import http from 'node:http'; import fs from 'node:fs'; import path from 'node:p
 const PORT = +process.env.PORT || 8080; const ROOT = path.resolve('public');
 const KEY = process.env.CLOTHSY_API_KEY || ''; const API = 'https://api.clothsyai.fabricvton.com/api/v1';
 const FLOOR = +(process.env.CREDIT_FLOOR || 5);          // never spend below this many credits
-// before judging, keep the try-on allowance for the judges: live try-ons open on the submission deadline
-const JUDGING_FROM = Date.parse(process.env.JUDGING_FROM || '2026-12-31T22:00:00Z');
-const floor = () => Date.now() < JUDGING_FROM ? +(process.env.CREDIT_FLOOR_PRE || 24) : FLOOR;
-const JUDGING_TO = Date.parse(process.env.JUDGING_TO || '2027-01-09T00:00:00Z');
-// spread what is left over the judging days so a judge late in the week still gets a live try-on
-const dayCap = () => { const daysLeft = Math.max(1, Math.ceil((JUDGING_TO - Date.now()) / 864e5)); const spare = credits == null ? DAY_CAP : Math.max(0, credits - FLOOR); return Math.min(DAY_CAP, Math.max(3, Math.ceil(spare / daysLeft))); };
 const PER_IP_DAY = +(process.env.PER_IP_DAY || 4);       // live try-ons per visitor per day
 const DAY_CAP = +(process.env.DAY_CAP || 25);            // live try-ons per day in total
 // before judging opens a reserve is kept for the judges (1-8 Jan 2027)
