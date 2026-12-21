@@ -54,7 +54,7 @@
     "retake": "hold the phone steady and focus",
     "colour": null,
     "print": null,
-    "say": "I can't tell the colour: too blurry to identify garment color. Hold the phone steady and focus."
+    "say": "I can't tell the colour: too blurry. Hold the phone steady and focus."
    },
    "plain": "The shirt appears to be light gray, though the lighting makes the color hard to tell.",
    "scored": {

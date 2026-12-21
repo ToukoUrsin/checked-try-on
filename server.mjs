@@ -87,7 +87,8 @@ async function askOut(buf, mime, q) {
 const askClean = j => { const s = (v, n) => v == null || v === '' ? null : String(v).replace(/[<>]/g, '').replace(/\bgray\b/g, 'grey').replace(/\bGray\b/g, 'Grey').trim().slice(0, n) || null;
   const can = j.can_tell === false ? false : !!s(j.colour, 40); const why = can ? null : s(j.why_not, 60), re = can ? null : s(j.retake, 120); const dot = t => t.replace(/[.!\s]+$/, ''); const up = t => t.charAt(0).toUpperCase() + t.slice(1);
   // a refusal is said the same way every time, built here from its parts (the model's own wording of it varied)
-  const say = can ? s(j.say, 200) : 'I can\'t tell the colour' + (why ? ': ' + dot(why) : ' from this photo') + '.' + (re ? ' ' + up(dot(re)) + '.' : '');
+  const w = why ? dot(why).replace(/\s+to (identify|tell|see|name)( the)?( garment)?('s)? colou?r$/i, '') : null;
+  const say = can ? s(j.say, 200) : (w && /^no\b/i.test(w) ? up(w) + '.' : 'I can\'t tell the colour' + (w ? ': ' + w : ' from this photo') + '.') + (re ? ' ' + up(dot(re)) + '.' : '');
   return { can_tell: can, why_not: why, retake: re, colour: can ? s(j.colour, 40) : null, print: can ? s(j.print, 80) : null, say }; };
 // did the try-on keep the garment? one vision call with the shop photo and the try-on; returns only the fields it changed
 const cmpCache = new Map();
