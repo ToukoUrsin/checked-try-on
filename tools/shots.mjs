@@ -1,5 +1,6 @@
 // screenshots of the live staging app for review packs (run in erun: node test/shots.mjs OUTDIR)
-import { chromium } from 'playwright';
+import { createRequire } from 'module';
+const { chromium } = createRequire((process.env.NODE_PATH || '/usr/lib/node_modules') + '/')('playwright');
 const out = process.argv[2] || 'shots'; const base = process.env.BASE || 'https://hk-htf-next.fly.dev';
 const b = await chromium.launch();
 for (const [w, h, dsf] of [[390, 844, 2], [1440, 900, 1]]) {
