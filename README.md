@@ -8,6 +8,36 @@ Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: t
 
 Why: Sofia Gallo, who is legally blind, asked her sister what colour three "lilac" sweaters really were (one "a white-ish purple", one "closer to light pink") and wrote: "if a website calls something 'lilac,' I have to take them at their word" ("Is This Sweater Purple or Lilac?", Equal Entry, 2019). A try-on picture is one more thing she would have to take on trust.
 
+## Asked by blind people
+
+VizWiz (Gurari et al., CVPR 2018, CC BY 4.0, https://vizwiz.org) is a set of photos blind people took on their phones, each with the question they asked aloud and answered by 10 sighted helpers. Of its 24,842 questions (train and val), 1,583 are about clothes, and 1,026 of those ask the colour. The home page opens with one of them, "What color... what color is this skirt?" (helpers: white 9, grey 1). **Ask about your clothes** (`#/ask`, `POST /api/ask`, prompt `ask_prompt.json`) answers that kind of question about your own photo, and shows three real VizWiz test questions with the helpers' answers and what the same AI said when asked plainly (`public/vizwiz/`, made by `eval5/make_examples.py`). On a try-on, the slip has the same questions as buttons: "What colour is it?", "Any print?", "Same as the shop photo?".
+
+### eval5: the person's own question, asked our way and plainly
+
+Protocol committed before the test run (`eval5/PROTOCOL.md`). 332 test questions: 82 where at least 5 of the 10 helpers could not tell, and 250 where at most 2 could not. Both arms use the same model (gpt-6-luna), the same photo, temperature 0 and image detail high; "plain" is the person's question and the photo, nothing else. Two coders (Claude Opus agents, each working alone, without the arm, photo or helper answers) wrote down for each of the 664 spoken texts whether it refused or which colour it stated; they agreed on all 664. A stated colour is right when its colour family was named by at least 3 of the 10 helpers (`eval5/score.py`).
+
+| | this app (`ask_prompt.json`) | same AI asked plainly |
+|---|---|---|
+| **wrong or unsupported colours said** | **48** | **98** |
+| a colour stated where most helpers could not tell (of 82) | 22 | 54 |
+| right, where the helpers could tell (of 250) | 211 | 201 |
+| wrong, where the helpers could tell | 26 | 44 |
+| no colour given, where the helpers could tell | 13 | 5 |
+
+Wrong colours: 50 fewer, paired bootstrap 95% CI [-67, -34]. Right answers: +4.0 points, 95% CI [-0.8, 8.8]; the lower bound is above the -5-point margin set in the protocol, so it gets as many right (non-inferior), not more. It gives no colour more often on photos the helpers could read (13 vs 5).
+
+What this does not show: these are everyday photos people took of their own clothes, not try-ons; one model (gpt-6-luna); both coders were Claude Opus agents (the protocol asked for two different models, but this environment ran both on the same one), and their full agreement says the short texts were easy to code, not that the coding is independent of the model family. The three examples on `#/ask` are sent to the model as 900-px copies, so a live answer can differ from the stored one; without a relay token the page shows the stored answer, labelled as saved.
+
+Reproduce:
+
+```
+python3 eval5/build_sets.py <VizWiz Annotations dir>     # train.json + val.json -> eval5/cases.json
+OPENAI_API_KEY=... python3 eval5/run.py test            # both arms -> eval5/out_test.json
+# code eval5/coder_input.json with eval5/CODER.md (two coders, each alone) -> eval5/coder_c1.json, eval5/coder_c2.json
+python3 eval5/score.py                                   # -> eval5/score.json
+python3 eval/make_numbers.py                             # -> public/numbers.json ("vizwiz")
+```
+
 ## What is measured and what is AI
 
 | | how | shown as |
@@ -117,7 +147,7 @@ Both images must be readable by the page (same site, or served with CORS). `data
 3. The browser measures the try-on's colour against the person photo and the shop photo (`public/js/measure.js`).
 4. The finished try-on goes to the vision model (`read_prompt.json`, `colour_prompt.json`) for colour words, print, garment, length and sleeves; length and sleeves are checked against the listing.
 5. A second call describes the try-on against the shop photo (`compare_prompt.json`, two looks); the notes are shown, not flagged.
-6. The slip is printed line by line and read aloud (speechSynthesis + an aria-live region). **Read me any photo** does the same for any photo of a person in an outfit; with no before-photo it cannot measure the garment's colour, so it gives the AI's colour words. Black-and-white photos are detected and the colour is not guessed.
+6. The slip is printed line by line and read aloud (speechSynthesis + an aria-live region). Three question buttons above it ("What colour is it?", "Any print?", "Same as the shop photo?") say the answer and highlight its lines, each marked measured or read by AI. The try-on picture's alt text becomes one checked sentence once the read-out exists, e.g. "Clothsy try-on: burgundy dress, ends just above the knee, short sleeves; colour matches the shop photo (measured)" (`public/js/listing.js` altText; the shop button sets it on the shop's own image too). **Read me any photo** does the same for any photo of a person in an outfit; with no before-photo it cannot measure the garment's colour, so it gives the AI's colour words. Black-and-white photos are detected and the colour is not guessed.
 
 ## What is real and what is synthetic
 
@@ -163,8 +193,10 @@ The AI comparison test (protocol `eval2/checker2/PROTOCOL3.md`, 5 looks on each 
 
 - **People:** the garment length and sleeve labels of the 60 Fashionpedia photos (Fashionpedia's own annotators, not us).
 - **AI labellers (Claude agents, each working alone, blind to the method), not people:** coding the two texts per Fashionpedia photo into length and sleeve classes (`eval/fp/EXTRACTOR.md`); the 17-try-on secondary check; the 20 pairs of the earlier check (`eval/kept/`); the eval2 same/changed labels for colour, print, collar, sleeves and type on the 51 Clothsy try-ons (`eval2/LABELLER2.md`, `eval2/labels/`) and the close-look pass (`eval2/LABELLER3.md`); the blind colour-name grades of eval3 (`eval3/LABELLER4.md`).
-- No person who is blind or has low vision has labelled or tested anything yet.
+- **Blind people and sighted helpers (VizWiz), not us:** the photos, questions and 10 helper answers of eval5.
+- **AI coders:** the eval5 spoken texts (`eval5/CODER.md`, two Claude Opus agents, each alone).
+- No person who is blind or has low vision has tested this app yet; eval5 uses their questions, not their use of the app.
 
 Privacy: photos are not kept. On the photo pages the pose model (MediaPipe Tasks Vision, served from this site) runs in the browser; MediaPipe itself sends Google usage logs (which model ran, timings, device type; no photos) to odml.pa.googleapis.com, and we found no documented option to switch that off.
 
-Built by AI agents (Claude) run by Touko Ursin. MIT licence. Fonts: IBM Plex (OFL). MediaPipe Tasks Vision (Apache-2.0). Fashionpedia annotations CC BY 4.0.
+Built by AI agents (Claude) run by Touko Ursin. MIT licence. Fonts: IBM Plex (OFL). MediaPipe Tasks Vision (Apache-2.0). Fashionpedia annotations CC BY 4.0. VizWiz photos, questions and answers (Gurari et al., CVPR 2018) CC BY 4.0.
