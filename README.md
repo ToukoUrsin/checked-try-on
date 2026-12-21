@@ -14,6 +14,8 @@ VizWiz (Gurari et al., CVPR 2018, CC BY 4.0, https://vizwiz.org) is a set of pho
 
 ### eval5: the person's own question, asked our way and plainly
 
+**Headline (questions the prompt was not revised against):** on 343 real colour questions from blind people where the helpers could tell, the app named a wrong colour **32** times; the same AI asked the person's own question, **55** (paired bootstrap 95% CI of the difference [-36, -11]); right 291 vs 285. 93 of these were never run before the final prompt; the other 250 were run once with v5 (see below). The numbers on the 332 it was revised against follow.
+
 Protocol committed before the first test run (`eval5/PROTOCOL.md`, with every later change written down there before it ran). Both arms use the same model (gpt-6-luna), the same photo, temperature 0 and image detail high; "plain" is the person's question and the photo, nothing else. Two coders (Claude Opus agents, each working alone, without the arm, photo or helper answers) wrote down for every spoken text whether it refused or which colour it stated. A stated colour is right when its colour family was named by at least 3 of the 10 helpers (`eval5/score.py`). Test: 332 questions, 82 where at least 5 of the 10 helpers could not tell and 250 where at most 2 could not.
 
 | | this app (`ask_prompt.json`, v6) | same AI asked plainly |
