@@ -33,6 +33,7 @@ We put the real VizWiz colour questions to the app's question prompt and to the 
 - POST /tryons with the listing title (Clothsy's own advice for better placement), consent and an idempotency key; GET /tryons/{id} is polled. Back, Forward and double taps join the running job instead of spending a second credit.
 - The picker sends a front view of the whole garment, not a back or detail shot.
 - Clothsy's measured speed on 30 garments it had never seen: median 17.1 s. On those 30 it kept colour, print, collar, sleeves and type in 26.
+- Clothsy's own colour fidelity, measured from the pixels with no AI against labels we did not make (the Smithsonian's catalogue descriptions): on 43 real Clothsy try-ons of 32 museum garments, wherever the museum's own photo measured in the colour family its catalogue names (25 try-ons), the try-on did too (25 of 25). Across all 43 the try-on measured in that family 30 times (eval6/).
 - The measured colour check depends on how Clothsy works: it is only possible because Clothsy changes the garment and keeps the person and background.
 
 ## For judges
