@@ -1,0 +1,73 @@
+{
+ "c1": {
+  "ours": {
+   "U_n": 82,
+   "U_stated": 22,
+   "U_refused": 60,
+   "A_n": 250,
+   "A_right": 211,
+   "A_wrong": 26,
+   "A_refused": 13,
+   "wrong_total": 48
+  },
+  "plain": {
+   "U_n": 82,
+   "U_stated": 54,
+   "U_refused": 28,
+   "A_n": 250,
+   "A_right": 201,
+   "A_wrong": 44,
+   "A_refused": 5,
+   "wrong_total": 98
+  },
+  "diff_wrong": -50,
+  "ci95_diff_wrong": [
+   -67,
+   -34
+  ],
+  "diff_right_A_pp": 4.0,
+  "ci95_diff_right_A_pp": [
+   -0.8,
+   8.8
+  ]
+ },
+ "c2": {
+  "ours": {
+   "U_n": 82,
+   "U_stated": 22,
+   "U_refused": 60,
+   "A_n": 250,
+   "A_right": 211,
+   "A_wrong": 26,
+   "A_refused": 13,
+   "wrong_total": 48
+  },
+  "plain": {
+   "U_n": 82,
+   "U_stated": 54,
+   "U_refused": 28,
+   "A_n": 250,
+   "A_right": 201,
+   "A_wrong": 44,
+   "A_refused": 5,
+   "wrong_total": 98
+  },
+  "diff_wrong": -50,
+  "ci95_diff_wrong": [
+   -67,
+   -34
+  ],
+  "diff_right_A_pp": 4.0,
+  "ci95_diff_right_A_pp": [
+   -0.8,
+   8.8
+  ]
+ },
+ "coder_agreement": {
+  "same_code": 664,
+  "n": 664
+ },
+ "n_test": 332,
+ "n_U": 82,
+ "n_A": 250
+}

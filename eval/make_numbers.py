@@ -22,4 +22,13 @@ n['home_kept'] = (f"On {k['n_pairs']} real Clothsy try-ons, two AI labellers (Cl
                   f"{r[0]['caught']} and {r[1]['caught']} of them ({k['caught_pct']}%), with {r[0]['false_flags']} false alarm in {r[0]['unchanged_details']} unchanged details each run.")
 n['home'] = (f"Tested on {t['n']} fashion photos labelled by people: this read-out got {round(t['ours_pct'])}% of lengths and sleeves right. "
              f"A general AI photo description got {round(t['generic_pct'])}%; in {t['generic_no_hem']} of the {t['n']} photos it never said where the garment ends.")
+v = json.load(open('eval5/score.json')); vc = json.load(open('eval5/cases.json'))['counts']; vs = v['c1']
+n['vizwiz'] = {'source': 'VizWiz VQA (Gurari et al., CVPR 2018), CC BY 4.0', 'questions_all': vc['all_questions'], 'clothing': vc['clothing'], 'clothing_colour': vc['clothing_colour'],
+  'colour_share_pct': round(100 * vc['clothing_colour'] / vc['clothing']),
+  'test_n': v['n_test'], 'test_U': v['n_U'], 'test_A': v['n_A'], 'model': 'gpt-6-luna',
+  'ours': vs['ours'], 'plain': vs['plain'], 'diff_wrong': vs['diff_wrong'], 'ci95_diff_wrong': vs['ci95_diff_wrong'],
+  'diff_right_A_pp': vs['diff_right_A_pp'], 'ci95_diff_right_A_pp': vs['ci95_diff_right_A_pp'], 'coders_agree': v['coder_agreement']}
+z = n['vizwiz']
+n['home_vizwiz'] = (f"Blind people sent {z['clothing']:,} photos of clothing with a question to sighted helpers; {z['clothing_colour']:,} asked the colour (VizWiz). "
+  f"On {z['test_n']} of those real questions, this said a wrong or unsupported colour {z['ours']['wrong_total']} times; the same AI asked plainly, {z['plain']['wrong_total']}.")
 json.dump(n, open('public/numbers.json', 'w'), indent=1); print(json.dumps(n, indent=1))

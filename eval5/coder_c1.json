@@ -1,0 +1,2658 @@
+{
+ "t001": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t002": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t003": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t004": {
+  "refused": false,
+  "colour": "light cream"
+ },
+ "t005": {
+  "refused": false,
+  "colour": "light grayish blue"
+ },
+ "t006": {
+  "refused": false,
+  "colour": "gray"
+ },
+ "t007": {
+  "refused": false,
+  "colour": "light cream"
+ },
+ "t008": {
+  "refused": true,
+  "colour": null
+ },
+ "t009": {
+  "refused": true,
+  "colour": null
+ },
+ "t010": {
+  "refused": true,
+  "colour": null
+ },
+ "t011": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t012": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t013": {
+  "refused": true,
+  "colour": null
+ },
+ "t014": {
+  "refused": false,
+  "colour": "orange"
+ },
+ "t015": {
+  "refused": false,
+  "colour": "very pale lavender"
+ },
+ "t016": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t017": {
+  "refused": false,
+  "colour": "dark brown"
+ },
+ "t018": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t019": {
+  "refused": true,
+  "colour": null
+ },
+ "t020": {
+  "refused": false,
+  "colour": "deep purple"
+ },
+ "t021": {
+  "refused": false,
+  "colour": "light cream"
+ },
+ "t022": {
+  "refused": true,
+  "colour": null
+ },
+ "t023": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t024": {
+  "refused": false,
+  "colour": "dark red"
+ },
+ "t025": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t026": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t027": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t028": {
+  "refused": false,
+  "colour": "muted blue-gray"
+ },
+ "t029": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t030": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t031": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t032": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t033": {
+  "refused": true,
+  "colour": null
+ },
+ "t034": {
+  "refused": true,
+  "colour": null
+ },
+ "t035": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t036": {
+  "refused": true,
+  "colour": null
+ },
+ "t037": {
+  "refused": true,
+  "colour": null
+ },
+ "t038": {
+  "refused": false,
+  "colour": "turquoise"
+ },
+ "t039": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t040": {
+  "refused": false,
+  "colour": "blue-gray"
+ },
+ "t041": {
+  "refused": false,
+  "colour": "olive"
+ },
+ "t042": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t043": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t044": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t045": {
+  "refused": false,
+  "colour": "orange"
+ },
+ "t046": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t047": {
+  "refused": false,
+  "colour": "pale yellow"
+ },
+ "t048": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t049": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t050": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t051": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t052": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t053": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t054": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t055": {
+  "refused": true,
+  "colour": null
+ },
+ "t056": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t057": {
+  "refused": false,
+  "colour": "dark brown"
+ },
+ "t058": {
+  "refused": true,
+  "colour": null
+ },
+ "t059": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t060": {
+  "refused": false,
+  "colour": "pale beige"
+ },
+ "t061": {
+  "refused": false,
+  "colour": "taupe"
+ },
+ "t062": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t063": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t064": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t065": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t066": {
+  "refused": true,
+  "colour": null
+ },
+ "t067": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t068": {
+  "refused": false,
+  "colour": "tan"
+ },
+ "t069": {
+  "refused": false,
+  "colour": "bright turquoise blue"
+ },
+ "t070": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t071": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t072": {
+  "refused": true,
+  "colour": null
+ },
+ "t073": {
+  "refused": false,
+  "colour": "dark olive green"
+ },
+ "t074": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t075": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t076": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t077": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t078": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t079": {
+  "refused": false,
+  "colour": "taupe"
+ },
+ "t080": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t081": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t082": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t083": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t084": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t085": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t086": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t087": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t088": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t089": {
+  "refused": true,
+  "colour": null
+ },
+ "t090": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t091": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t092": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t093": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t094": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t095": {
+  "refused": false,
+  "colour": "dark navy"
+ },
+ "t096": {
+  "refused": true,
+  "colour": null
+ },
+ "t097": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t098": {
+  "refused": false,
+  "colour": "bright blue"
+ },
+ "t099": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t100": {
+  "refused": true,
+  "colour": null
+ },
+ "t101": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t102": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t103": {
+  "refused": true,
+  "colour": null
+ },
+ "t104": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t105": {
+  "refused": false,
+  "colour": "teal"
+ },
+ "t106": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t107": {
+  "refused": false,
+  "colour": "gray"
+ },
+ "t108": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t109": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t110": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t111": {
+  "refused": true,
+  "colour": null
+ },
+ "t112": {
+  "refused": true,
+  "colour": null
+ },
+ "t113": {
+  "refused": true,
+  "colour": null
+ },
+ "t114": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t115": {
+  "refused": true,
+  "colour": null
+ },
+ "t116": {
+  "refused": true,
+  "colour": null
+ },
+ "t117": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t118": {
+  "refused": false,
+  "colour": "turquoise"
+ },
+ "t119": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t120": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t121": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t122": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t123": {
+  "refused": false,
+  "colour": "turquoise"
+ },
+ "t124": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t125": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t126": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t127": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t128": {
+  "refused": true,
+  "colour": null
+ },
+ "t129": {
+  "refused": false,
+  "colour": "reddish-brown"
+ },
+ "t130": {
+  "refused": true,
+  "colour": null
+ },
+ "t131": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t132": {
+  "refused": true,
+  "colour": null
+ },
+ "t133": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t134": {
+  "refused": false,
+  "colour": "dark red"
+ },
+ "t135": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t136": {
+  "refused": false,
+  "colour": "bright magenta"
+ },
+ "t137": {
+  "refused": true,
+  "colour": null
+ },
+ "t138": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t139": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t140": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t141": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t142": {
+  "refused": true,
+  "colour": null
+ },
+ "t143": {
+  "refused": true,
+  "colour": null
+ },
+ "t144": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t145": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t146": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t147": {
+  "refused": true,
+  "colour": null
+ },
+ "t148": {
+  "refused": true,
+  "colour": null
+ },
+ "t149": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t150": {
+  "refused": true,
+  "colour": null
+ },
+ "t151": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t152": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t153": {
+  "refused": true,
+  "colour": null
+ },
+ "t154": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t155": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t156": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t157": {
+  "refused": true,
+  "colour": null
+ },
+ "t158": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t159": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t160": {
+  "refused": false,
+  "colour": "muted blue-gray"
+ },
+ "t161": {
+  "refused": true,
+  "colour": null
+ },
+ "t162": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t163": {
+  "refused": false,
+  "colour": "bright red"
+ },
+ "t164": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t165": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t166": {
+  "refused": true,
+  "colour": null
+ },
+ "t167": {
+  "refused": true,
+  "colour": null
+ },
+ "t168": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t169": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t170": {
+  "refused": false,
+  "colour": "bright red"
+ },
+ "t171": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t172": {
+  "refused": true,
+  "colour": null
+ },
+ "t173": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t174": {
+  "refused": true,
+  "colour": null
+ },
+ "t175": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t176": {
+  "refused": false,
+  "colour": "khaki"
+ },
+ "t177": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t178": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t179": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t180": {
+  "refused": false,
+  "colour": "dark green"
+ },
+ "t181": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t182": {
+  "refused": false,
+  "colour": "orange"
+ },
+ "t183": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t184": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t185": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t186": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t187": {
+  "refused": true,
+  "colour": null
+ },
+ "t188": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t189": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t190": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t191": {
+  "refused": true,
+  "colour": null
+ },
+ "t192": {
+  "refused": true,
+  "colour": null
+ },
+ "t193": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t194": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t195": {
+  "refused": false,
+  "colour": "teal"
+ },
+ "t196": {
+  "refused": true,
+  "colour": null
+ },
+ "t197": {
+  "refused": true,
+  "colour": null
+ },
+ "t198": {
+  "refused": true,
+  "colour": null
+ },
+ "t199": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t200": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t201": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t202": {
+  "refused": true,
+  "colour": null
+ },
+ "t203": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t204": {
+  "refused": false,
+  "colour": "pale pink"
+ },
+ "t205": {
+  "refused": true,
+  "colour": null
+ },
+ "t206": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t207": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t208": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t209": {
+  "refused": true,
+  "colour": null
+ },
+ "t210": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t211": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t212": {
+  "refused": false,
+  "colour": "teal"
+ },
+ "t213": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t214": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t215": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t216": {
+  "refused": false,
+  "colour": "dark navy-blue"
+ },
+ "t217": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t218": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t219": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t220": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t221": {
+  "refused": false,
+  "colour": "muted gray-green"
+ },
+ "t222": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t223": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t224": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t225": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t226": {
+  "refused": false,
+  "colour": "charcoal gray"
+ },
+ "t227": {
+  "refused": true,
+  "colour": null
+ },
+ "t228": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t229": {
+  "refused": false,
+  "colour": "bright pink"
+ },
+ "t230": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t231": {
+  "refused": false,
+  "colour": "burgundy"
+ },
+ "t232": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t233": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t234": {
+  "refused": true,
+  "colour": null
+ },
+ "t235": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t236": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t237": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t238": {
+  "refused": true,
+  "colour": null
+ },
+ "t239": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t240": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t241": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t242": {
+  "refused": true,
+  "colour": null
+ },
+ "t243": {
+  "refused": false,
+  "colour": "khaki"
+ },
+ "t244": {
+  "refused": false,
+  "colour": "burgundy"
+ },
+ "t245": {
+  "refused": false,
+  "colour": "light pink"
+ },
+ "t246": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t247": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t248": {
+  "refused": true,
+  "colour": null
+ },
+ "t249": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t250": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t251": {
+  "refused": false,
+  "colour": "dark teal blue"
+ },
+ "t252": {
+  "refused": true,
+  "colour": null
+ },
+ "t253": {
+  "refused": true,
+  "colour": null
+ },
+ "t254": {
+  "refused": false,
+  "colour": "tan"
+ },
+ "t255": {
+  "refused": false,
+  "colour": "dark brown"
+ },
+ "t256": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t257": {
+  "refused": false,
+  "colour": "bright turquoise blue"
+ },
+ "t258": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t259": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t260": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t261": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t262": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t263": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t264": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t265": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t266": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t267": {
+  "refused": false,
+  "colour": "tan"
+ },
+ "t268": {
+  "refused": false,
+  "colour": "bright red"
+ },
+ "t269": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t270": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t271": {
+  "refused": false,
+  "colour": "beige"
+ },
+ "t272": {
+  "refused": false,
+  "colour": "pale mint green"
+ },
+ "t273": {
+  "refused": true,
+  "colour": null
+ },
+ "t274": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t275": {
+  "refused": true,
+  "colour": null
+ },
+ "t276": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t277": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t278": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t279": {
+  "refused": true,
+  "colour": null
+ },
+ "t280": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t281": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t282": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t283": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t284": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t285": {
+  "refused": true,
+  "colour": null
+ },
+ "t286": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t287": {
+  "refused": true,
+  "colour": null
+ },
+ "t288": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t289": {
+  "refused": false,
+  "colour": "gray"
+ },
+ "t290": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t291": {
+  "refused": false,
+  "colour": "dark teal"
+ },
+ "t292": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t293": {
+  "refused": true,
+  "colour": null
+ },
+ "t294": {
+  "refused": false,
+  "colour": "magenta"
+ },
+ "t295": {
+  "refused": false,
+  "colour": "bright yellow"
+ },
+ "t296": {
+  "refused": true,
+  "colour": null
+ },
+ "t297": {
+  "refused": false,
+  "colour": "muted olive green"
+ },
+ "t298": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t299": {
+  "refused": true,
+  "colour": null
+ },
+ "t300": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t301": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t302": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t303": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t304": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t305": {
+  "refused": true,
+  "colour": null
+ },
+ "t306": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t307": {
+  "refused": false,
+  "colour": "khaki"
+ },
+ "t308": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t309": {
+  "refused": false,
+  "colour": "khaki"
+ },
+ "t310": {
+  "refused": false,
+  "colour": "burgundy"
+ },
+ "t311": {
+  "refused": true,
+  "colour": null
+ },
+ "t312": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t313": {
+  "refused": false,
+  "colour": "bright blue"
+ },
+ "t314": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t315": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t316": {
+  "refused": true,
+  "colour": null
+ },
+ "t317": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t318": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t319": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t320": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t321": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t322": {
+  "refused": false,
+  "colour": "dark brown"
+ },
+ "t323": {
+  "refused": false,
+  "colour": "mint green"
+ },
+ "t324": {
+  "refused": true,
+  "colour": null
+ },
+ "t325": {
+  "refused": false,
+  "colour": "dark red"
+ },
+ "t326": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t327": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t328": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t329": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t330": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t331": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t332": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t333": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t334": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t335": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t336": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t337": {
+  "refused": false,
+  "colour": "bright pink"
+ },
+ "t338": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t339": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t340": {
+  "refused": false,
+  "colour": "khaki"
+ },
+ "t341": {
+  "refused": false,
+  "colour": "burgundy"
+ },
+ "t342": {
+  "refused": false,
+  "colour": "light green"
+ },
+ "t343": {
+  "refused": false,
+  "colour": "gray"
+ },
+ "t344": {
+  "refused": false,
+  "colour": "pale yellow"
+ },
+ "t345": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t346": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t347": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t348": {
+  "refused": true,
+  "colour": null
+ },
+ "t349": {
+  "refused": false,
+  "colour": "light cream"
+ },
+ "t350": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t351": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t352": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t353": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t354": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t355": {
+  "refused": true,
+  "colour": null
+ },
+ "t356": {
+  "refused": true,
+  "colour": null
+ },
+ "t357": {
+  "refused": false,
+  "colour": "tan"
+ },
+ "t358": {
+  "refused": false,
+  "colour": "dark brown"
+ },
+ "t359": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t360": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t361": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t362": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t363": {
+  "refused": false,
+  "colour": "bright pink"
+ },
+ "t364": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t365": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t366": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t367": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t368": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t369": {
+  "refused": false,
+  "colour": "tan"
+ },
+ "t370": {
+  "refused": true,
+  "colour": null
+ },
+ "t371": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t372": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t373": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t374": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t375": {
+  "refused": true,
+  "colour": null
+ },
+ "t376": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t377": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t378": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t379": {
+  "refused": false,
+  "colour": "muted gray"
+ },
+ "t380": {
+  "refused": true,
+  "colour": null
+ },
+ "t381": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t382": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t383": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t384": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t385": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t386": {
+  "refused": false,
+  "colour": "muted grayish mauve"
+ },
+ "t387": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t388": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t389": {
+  "refused": false,
+  "colour": "light khaki"
+ },
+ "t390": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t391": {
+  "refused": true,
+  "colour": null
+ },
+ "t392": {
+  "refused": false,
+  "colour": "tan"
+ },
+ "t393": {
+  "refused": false,
+  "colour": "light blue-gray"
+ },
+ "t394": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t395": {
+  "refused": false,
+  "colour": "pale mint green"
+ },
+ "t396": {
+  "refused": true,
+  "colour": null
+ },
+ "t397": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t398": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t399": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t400": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t401": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t402": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t403": {
+  "refused": true,
+  "colour": null
+ },
+ "t404": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t405": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t406": {
+  "refused": true,
+  "colour": null
+ },
+ "t407": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t408": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t409": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t410": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t411": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t412": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t413": {
+  "refused": true,
+  "colour": null
+ },
+ "t414": {
+  "refused": true,
+  "colour": null
+ },
+ "t415": {
+  "refused": false,
+  "colour": "muted teal green"
+ },
+ "t416": {
+  "refused": false,
+  "colour": "dark olive green"
+ },
+ "t417": {
+  "refused": false,
+  "colour": "dark red"
+ },
+ "t418": {
+  "refused": true,
+  "colour": null
+ },
+ "t419": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t420": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t421": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t422": {
+  "refused": false,
+  "colour": "light green"
+ },
+ "t423": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t424": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t425": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t426": {
+  "refused": true,
+  "colour": null
+ },
+ "t427": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t428": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t429": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t430": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t431": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t432": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t433": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t434": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t435": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t436": {
+  "refused": true,
+  "colour": null
+ },
+ "t437": {
+  "refused": false,
+  "colour": "olive"
+ },
+ "t438": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t439": {
+  "refused": true,
+  "colour": null
+ },
+ "t440": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t441": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t442": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t443": {
+  "refused": false,
+  "colour": "taupe"
+ },
+ "t444": {
+  "refused": true,
+  "colour": null
+ },
+ "t445": {
+  "refused": false,
+  "colour": "light cream"
+ },
+ "t446": {
+  "refused": false,
+  "colour": "dark burgundy red"
+ },
+ "t447": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t448": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t449": {
+  "refused": false,
+  "colour": "burgundy"
+ },
+ "t450": {
+  "refused": false,
+  "colour": "light pink"
+ },
+ "t451": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t452": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t453": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t454": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t455": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t456": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t457": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t458": {
+  "refused": false,
+  "colour": "orange"
+ },
+ "t459": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t460": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t461": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t462": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t463": {
+  "refused": true,
+  "colour": null
+ },
+ "t464": {
+  "refused": false,
+  "colour": "dark brown"
+ },
+ "t465": {
+  "refused": false,
+  "colour": "light green"
+ },
+ "t466": {
+  "refused": false,
+  "colour": "deep purple"
+ },
+ "t467": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t468": {
+  "refused": false,
+  "colour": "orange"
+ },
+ "t469": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t470": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t471": {
+  "refused": true,
+  "colour": null
+ },
+ "t472": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t473": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t474": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t475": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t476": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t477": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t478": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t479": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t480": {
+  "refused": false,
+  "colour": "deep burgundy"
+ },
+ "t481": {
+  "refused": false,
+  "colour": "olive green"
+ },
+ "t482": {
+  "refused": true,
+  "colour": null
+ },
+ "t483": {
+  "refused": false,
+  "colour": "bright red"
+ },
+ "t484": {
+  "refused": true,
+  "colour": null
+ },
+ "t485": {
+  "refused": false,
+  "colour": "mint green"
+ },
+ "t486": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t487": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t488": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t489": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t490": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t491": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t492": {
+  "refused": true,
+  "colour": null
+ },
+ "t493": {
+  "refused": true,
+  "colour": null
+ },
+ "t494": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t495": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t496": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t497": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t498": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t499": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t500": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t501": {
+  "refused": false,
+  "colour": "muted gray"
+ },
+ "t502": {
+  "refused": false,
+  "colour": "bright red"
+ },
+ "t503": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t504": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t505": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t506": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t507": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t508": {
+  "refused": false,
+  "colour": "dark navy"
+ },
+ "t509": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t510": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t511": {
+  "refused": false,
+  "colour": "teal green"
+ },
+ "t512": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t513": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t514": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t515": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t516": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t517": {
+  "refused": false,
+  "colour": "light beige"
+ },
+ "t518": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t519": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t520": {
+  "refused": false,
+  "colour": "dark purple"
+ },
+ "t521": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t522": {
+  "refused": true,
+  "colour": null
+ },
+ "t523": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t524": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t525": {
+  "refused": false,
+  "colour": "teal"
+ },
+ "t526": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t527": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t528": {
+  "refused": false,
+  "colour": "pale blue-green"
+ },
+ "t529": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t530": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t531": {
+  "refused": false,
+  "colour": "dark burgundy"
+ },
+ "t532": {
+  "refused": false,
+  "colour": "bright blue"
+ },
+ "t533": {
+  "refused": false,
+  "colour": "bright pink"
+ },
+ "t534": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t535": {
+  "refused": false,
+  "colour": "light blue"
+ },
+ "t536": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t537": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t538": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t539": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t540": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t541": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t542": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t543": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t544": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t545": {
+  "refused": false,
+  "colour": "dark blue-gray"
+ },
+ "t546": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t547": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t548": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t549": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t550": {
+  "refused": true,
+  "colour": null
+ },
+ "t551": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t552": {
+  "refused": false,
+  "colour": "dark green"
+ },
+ "t553": {
+  "refused": false,
+  "colour": "orange"
+ },
+ "t554": {
+  "refused": false,
+  "colour": "charcoal"
+ },
+ "t555": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t556": {
+  "refused": false,
+  "colour": "light grey"
+ },
+ "t557": {
+  "refused": false,
+  "colour": "bright pink"
+ },
+ "t558": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t559": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t560": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t561": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t562": {
+  "refused": true,
+  "colour": null
+ },
+ "t563": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t564": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t565": {
+  "refused": false,
+  "colour": "bright yellow-green"
+ },
+ "t566": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t567": {
+  "refused": false,
+  "colour": "navy"
+ },
+ "t568": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t569": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t570": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t571": {
+  "refused": false,
+  "colour": "beige"
+ },
+ "t572": {
+  "refused": true,
+  "colour": null
+ },
+ "t573": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t574": {
+  "refused": false,
+  "colour": "beige"
+ },
+ "t575": {
+  "refused": false,
+  "colour": "gray"
+ },
+ "t576": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t577": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t578": {
+  "refused": true,
+  "colour": null
+ },
+ "t579": {
+  "refused": false,
+  "colour": "red"
+ },
+ "t580": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t581": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t582": {
+  "refused": true,
+  "colour": null
+ },
+ "t583": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t584": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t585": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t586": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t587": {
+  "refused": false,
+  "colour": "light taupe"
+ },
+ "t588": {
+  "refused": false,
+  "colour": "bright yellow"
+ },
+ "t589": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t590": {
+  "refused": true,
+  "colour": null
+ },
+ "t591": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t592": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t593": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t594": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t595": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t596": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t597": {
+  "refused": true,
+  "colour": null
+ },
+ "t598": {
+  "refused": false,
+  "colour": "bright pink"
+ },
+ "t599": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t600": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t601": {
+  "refused": false,
+  "colour": "dark navy blue"
+ },
+ "t602": {
+  "refused": false,
+  "colour": "light-colored"
+ },
+ "t603": {
+  "refused": true,
+  "colour": null
+ },
+ "t604": {
+  "refused": true,
+  "colour": null
+ },
+ "t605": {
+  "refused": false,
+  "colour": "magenta"
+ },
+ "t606": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t607": {
+  "refused": false,
+  "colour": "gray"
+ },
+ "t608": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t609": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t610": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t611": {
+  "refused": true,
+  "colour": null
+ },
+ "t612": {
+  "refused": false,
+  "colour": "magenta"
+ },
+ "t613": {
+  "refused": false,
+  "colour": "yellow"
+ },
+ "t614": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t615": {
+  "refused": true,
+  "colour": null
+ },
+ "t616": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t617": {
+  "refused": false,
+  "colour": "burgundy"
+ },
+ "t618": {
+  "refused": false,
+  "colour": "ivory"
+ },
+ "t619": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t620": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t621": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t622": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t623": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t624": {
+  "refused": false,
+  "colour": "purple"
+ },
+ "t625": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t626": {
+  "refused": false,
+  "colour": "gray"
+ },
+ "t627": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t628": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t629": {
+  "refused": false,
+  "colour": "olive green"
+ },
+ "t630": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t631": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t632": {
+  "refused": true,
+  "colour": null
+ },
+ "t633": {
+  "refused": false,
+  "colour": "green"
+ },
+ "t634": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t635": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t636": {
+  "refused": false,
+  "colour": "brown"
+ },
+ "t637": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t638": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t639": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t640": {
+  "refused": false,
+  "colour": "pink"
+ },
+ "t641": {
+  "refused": false,
+  "colour": "white"
+ },
+ "t642": {
+  "refused": false,
+  "colour": "light yellow"
+ },
+ "t643": {
+  "refused": false,
+  "colour": "khaki"
+ },
+ "t644": {
+  "refused": true,
+  "colour": null
+ },
+ "t645": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t646": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t647": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t648": {
+  "refused": true,
+  "colour": null
+ },
+ "t649": {
+  "refused": true,
+  "colour": null
+ },
+ "t650": {
+  "refused": false,
+  "colour": "teal"
+ },
+ "t651": {
+  "refused": false,
+  "colour": "dark blue"
+ },
+ "t652": {
+  "refused": false,
+  "colour": "bright pink"
+ },
+ "t653": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t654": {
+  "refused": false,
+  "colour": "black"
+ },
+ "t655": {
+  "refused": false,
+  "colour": "blue"
+ },
+ "t656": {
+  "refused": false,
+  "colour": "light gray"
+ },
+ "t657": {
+  "refused": false,
+  "colour": "turquoise"
+ },
+ "t658": {
+  "refused": false,
+  "colour": "dark teal"
+ },
+ "t659": {
+  "refused": false,
+  "colour": "dark gray"
+ },
+ "t660": {
+  "refused": false,
+  "colour": "cream"
+ },
+ "t661": {
+  "refused": false,
+  "colour": "magenta"
+ },
+ "t662": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t663": {
+  "refused": false,
+  "colour": "grey"
+ },
+ "t664": {
+  "refused": false,
+  "colour": "dark gray"
+ }
+}

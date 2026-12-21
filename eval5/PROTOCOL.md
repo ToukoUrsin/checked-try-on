@@ -25,3 +25,7 @@ Two coders (Claude agents, each working alone, different models) get every spoke
 - Primary: wrong colours said = U cases where a colour was stated + A cases where the stated main colour's family is not named by at least 3 helpers. ours minus plain, paired bootstrap 95% CI (10,000 resamples, seed 1). Claim "fewer wrong colours" only if the CI is below 0.
 - Non-inferiority: right on A (stated colour's family named by at least 3 helpers). Claim "as many right answers" only if the CI's lower bound of ours minus plain is above -5 points.
 - Also reported: refusals on U and on A, each coder alone, coder agreement, and what ours said when it refused (why and the retake tip).
+
+## Notes added after the run (2026-12-21 01:38 UTC)
+- Coders: the second coder was asked for on a different model, but this environment runs every subagent on the same model (Claude Opus 5.5), so both coders are Claude Opus 5.5 agents, each working alone. They gave the same refused/colour-family code on all 664 texts (the texts are short: "Grey.", "The shirt appears to be dark gray."); both coders' files and the shuffled key are in this folder.
+- Results: eval5/score.json (python3 eval5/score.py). Nothing in the protocol, prompt or lexicon was changed after the test run.
