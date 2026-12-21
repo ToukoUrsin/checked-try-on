@@ -1,7 +1,10 @@
 # Scores eval5 from the two blind coders' codes (coder_c1.json, coder_c2.json) and the VizWiz helpers' answers.
 import json, re, random, sys
-cases = {c['image']: c for c in json.load(open('eval5/cases.json'))['cases'] if c['split'] == 'test'}
-key = json.load(open('eval5/coder_key.json'))
+# usage: python3 eval5/score.py [KEY C1 C2 SPLIT OUT]  (defaults: the first, pre-registered v3 run)
+A = sys.argv[1:] + [None] * 5
+KEYF, C1F, C2F, SPLIT, OUTF = A[0] or 'eval5/coder_key.json', A[1] or 'eval5/coder_c1.json', A[2] or 'eval5/coder_c2.json', A[3] or 'test', A[4] or 'eval5/score.json'
+cases = {c['image']: c for c in json.load(open('eval5/cases.json'))['cases'] if c['split'] == SPLIT}
+key = [k for k in json.load(open(KEYF)) if k.get('split', 'test') == SPLIT]
 FAM = {'black': ['black', 'charcoal', 'ebony', 'jet'], 'white': ['white', 'ivory', 'cream', 'off white', 'off-white', 'eggshell'], 'grey': ['grey', 'gray', 'silver', 'charcoal', 'heather', 'slate', 'ash'],
  'brown': ['brown', 'tan', 'beige', 'khaki', 'camel', 'chocolate', 'taupe', 'cream', 'rust', 'mocha', 'coffee', 'sand', 'nude', 'bronze', 'copper', 'brownish'],
  'red': ['red', 'maroon', 'burgundy', 'crimson', 'wine', 'rust', 'brick', 'scarlet', 'cherry', 'oxblood', 'reddish'], 'pink': ['pink', 'rose', 'salmon', 'fuchsia', 'fuschia', 'magenta', 'mauve', 'coral', 'blush', 'pinkish', 'hot pink'],
@@ -37,7 +40,7 @@ def boot(res, f, n=10000, seed=1):
     for _ in range(n):
         smp = [rnd.choice(ids) for _ in ids]; vals.append(sum(f(res[i]) for i in smp))
     vals.sort(); return [vals[int(0.025 * n)], vals[int(0.975 * n)]]
-c1 = json.load(open('eval5/coder_c1.json')); c2 = json.load(open('eval5/coder_c2.json'))
+c1 = json.load(open(C1F)); c2 = json.load(open(C2F))
 out = {}
 for name, codes in (('c1', c1), ('c2', c2)):
     res = table(codes); s = summary(res)
@@ -52,4 +55,4 @@ agree = sum(1 for k in key if c1[k['id']]['refused'] == c2[k['id']]['refused'] a
 out['coder_agreement'] = {'same_code': agree, 'n': len(key)}
 # headline: c1 and c2 must agree in sign and CI; report both
 out['n_test'] = len(cases); out['n_U'] = sum(1 for c in cases.values() if c['set'] == 'U'); out['n_A'] = len(cases) - out['n_U']
-json.dump(out, open('eval5/score.json', 'w'), indent=1); print(json.dumps(out, indent=1))
+json.dump(out, open(OUTF, 'w'), indent=1); print(json.dumps(out, indent=1))
