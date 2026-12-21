@@ -14,27 +14,29 @@ VizWiz (Gurari et al., CVPR 2018, CC BY 4.0, https://vizwiz.org) is a set of pho
 
 ### eval5: the person's own question, asked our way and plainly
 
-Protocol committed before the test run (`eval5/PROTOCOL.md`). 332 test questions: 82 where at least 5 of the 10 helpers could not tell, and 250 where at most 2 could not. Both arms use the same model (gpt-6-luna), the same photo, temperature 0 and image detail high; "plain" is the person's question and the photo, nothing else. Two coders (Claude Opus agents, each working alone, without the arm, photo or helper answers) wrote down for each of the 664 spoken texts whether it refused or which colour it stated; they agreed on all 664. A stated colour is right when its colour family was named by at least 3 of the 10 helpers (`eval5/score.py`).
+Protocol committed before the first test run (`eval5/PROTOCOL.md`, with every later change written down there before it ran). Both arms use the same model (gpt-6-luna), the same photo, temperature 0 and image detail high; "plain" is the person's question and the photo, nothing else. Two coders (Claude Opus agents, each working alone, without the arm, photo or helper answers) wrote down for every spoken text whether it refused or which colour it stated. A stated colour is right when its colour family was named by at least 3 of the 10 helpers (`eval5/score.py`). Test: 332 questions, 82 where at least 5 of the 10 helpers could not tell and 250 where at most 2 could not.
 
-| | this app (`ask_prompt.json`) | same AI asked plainly |
+| | this app (`ask_prompt.json`, v6) | same AI asked plainly |
 |---|---|---|
-| **wrong or unsupported colours said** | **48** | **98** |
-| a colour stated where most helpers could not tell (of 82) | 22 | 54 |
-| right, where the helpers could tell (of 250) | 211 | 201 |
-| wrong, where the helpers could tell | 26 | 44 |
-| no colour given, where the helpers could tell | 13 | 5 |
+| **wrong or unsupported colours said (of 332)** | **43** | **98** |
+| a colour stated where most helpers could not tell (of 82) | 19 | 54 |
+| right, where the helpers could tell (of 250) | 212 | 201 |
+| wrong, where the helpers could tell | 24 | 44 |
+| no colour given, where the helpers could tell | 14 | 5 |
 
-Wrong colours: 50 fewer, paired bootstrap 95% CI [-67, -34]. Right answers: +4.0 points, 95% CI [-0.8, 8.8]; the lower bound is above the -5-point margin set in the protocol, so it gets as many right (non-inferior), not more. It gives no colour more often on photos the helpers could read (13 vs 5).
+Wrong colours: 55 fewer, paired bootstrap 95% CI [-71, -39]. Right answers: +4.4 points, 95% CI [-0.8, 9.6]: as many right (the protocol's -5-point margin), not proven more.
 
-What this does not show: these are everyday photos people took of their own clothes, not try-ons; one model (gpt-6-luna); both coders were Claude Opus agents (the protocol asked for two different models, but this environment ran both on the same one), and their full agreement says the short texts were easy to code, not that the coding is independent of the model family. The three examples on `#/ask` are sent to the model as 900-px copies, so a live answer can differ from the stored one; without a relay token the page shows the stored answer, labelled as saved.
+How v6 came about, in order (all in `eval5/PROTOCOL.md`): the pre-registered prompt (v3, `eval5/ask_prompt_v3.json`) scored 48 vs 98 wrong or unsupported on these 332, right 211 vs 201. A fresh tester's 30 inputs on the app then passed only 23 (it answered about the wrong item when the named garment was missing, gave a colour for a photo with no clothing, read printed words out wrongly, and ignored questions beyond colour). v4 and v5 fixed those and failed the protocol's ship rule (v5 also answered English questions in Spanish); v6 passed it. Because the 332 had been seen, v6 was also run on 343 answerable cases never used for v3 (250 seen once by v5, 93 never run before): **32 vs 55 wrong colours** (CI [-36, -11]), right 291 vs 285 (+1.7 points, CI [-2.0, 5.5]). The coders gave the same code on 1,349 of the 1,350 v6 texts.
+
+What this does not show: these are everyday photos people took of their own clothes, not try-ons; one model (gpt-6-luna); both coders were Claude Opus agents (the protocol asked for two different models; this environment ran both on the same one), and their near-total agreement says the short texts were easy to code, not that the coding is independent of the model family. The three examples on `#/ask` are sent to the model as 900-px copies, so a live answer can differ from the stored one; without a relay token the page shows the stored answer, labelled as saved.
 
 Reproduce:
 
 ```
-python3 eval5/build_sets.py <VizWiz Annotations dir>     # train.json + val.json -> eval5/cases.json
-OPENAI_API_KEY=... python3 eval5/run.py test            # both arms -> eval5/out_test.json
-# code eval5/coder_input.json with eval5/CODER.md (two coders, each alone) -> eval5/coder_c1.json, eval5/coder_c2.json
-python3 eval5/score.py                                   # -> eval5/score.json
+python3 eval5/build_sets.py <VizWiz Annotations dir>     # train.json + val.json -> eval5/cases.json (then build_fresh*.py)
+OUT=eval5/out_test_v6.json OPENAI_API_KEY=... python3 eval5/run.py test      # both arms
+# code eval5/coder_input_v6.json with eval5/CODER.md (two coders, each alone) -> eval5/coder_v6_c1.json, eval5/coder_v6_c2.json
+python3 eval5/score.py eval5/coder_key_v6.json eval5/coder_v6_c1.json eval5/coder_v6_c2.json test eval5/score_v6_test.json
 python3 eval/make_numbers.py                             # -> public/numbers.json ("vizwiz")
 ```
 

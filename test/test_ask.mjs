@@ -38,11 +38,11 @@ try {
   const o = await fetch(B + '/api/ask', { method: 'OPTIONS' }); ok(o.status === 204 && o.headers.get('access-control-allow-origin') === '*', 'OPTIONS: 204 with CORS');
   // the examples match eval5 verbatim
   const cases = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(REPO, 'eval5/cases.json'), 'utf8')).cases.map(c => [c.image, c]));
-  const out = JSON.parse(fs.readFileSync(path.join(REPO, 'eval5/out_test.json'), 'utf8'));
+  const out = JSON.parse(fs.readFileSync(path.join(REPO, 'eval5/out_test_v6.json'), 'utf8'));
   ok(V.examples.map(e => e.kind).join('') === 'abc', 'three examples a, b, c');
   for (const e of V.examples) { const c = cases[e.id];
     ok(c && c.split === 'test' && c.q === e.question && JSON.stringify(c.answers) === JSON.stringify(e.helpers) && e.helpers.length === 10, e.id + ': question and 10 helpers from eval5 test set');
-    ok(out[e.id].ours === e.ours && out[e.id].plain === e.plain && JSON.stringify(JSON.parse(e.ours)) === JSON.stringify(e.ours_json), e.id + ': answers verbatim from out_test.json');
+    ok(out[e.id].ours === e.ours && out[e.id].plain === e.plain && JSON.stringify({ ...JSON.parse(e.ours), say: null }) === JSON.stringify({ ...e.ours_json, say: null }) && (e.ours_json.can_tell ? e.ours_json.say === JSON.parse(e.ours).say : /^I can't tell the colour/.test(e.ours_json.say)), e.id + ': answers verbatim from out_test_v6.json (a refusal said the server\'s way)');
     ok(fs.existsSync(path.join(REPO, 'public', e.file)), e.id + ': photo bundled'); }
   ok(V.examples[0].ours_json.can_tell === false && V.examples[0].ours_json.retake && V.examples[0].scored.plain === 'stated', 'a: ours could not tell with a retake tip, plain named a colour');
   ok(V.examples[1].scored.ours === 'right' && V.examples[1].scored.plain === 'right', 'b: both right');
