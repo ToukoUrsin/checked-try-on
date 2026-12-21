@@ -8,7 +8,7 @@ KEY = os.environ['OPENAI_API_KEY']
 split = sys.argv[1]
 ASK = json.load(open('ask_prompt.json'))
 cases = [c for c in json.load(open('eval5/cases.json'))['cases'] if c['split'] == split]
-outp = f'eval5/out_{split}.json'
+outp = os.environ.get('OUT') or f'eval5/out_{split}.json'
 out = json.load(open(outp)) if os.path.exists(outp) else {}
 def call(body):
     for t in range(5):
