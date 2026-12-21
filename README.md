@@ -4,7 +4,9 @@ Try a garment on with the Clothsy try-on API, then hear the try-on read aloud: t
 
 **Live:** https://hk-hackthefashion-global.fly.dev
 
-**Video:** https://youtu.be/zmj3BE3un3w
+**Video:** https://youtu.be/2Zw_vqFwqyw
+
+**Previous version (as first submitted on 9 Dec, kept for reference, saved try-ons only):** https://hk-htf-v1.fly.dev
 
 Why: Sofia Gallo, who is legally blind, asked her sister what colour three "lilac" sweaters really were (one "a white-ish purple", one "closer to light pink") and wrote: "if a website calls something 'lilac,' I have to take them at their word" ("Is This Sweater Purple or Lilac?", Equal Entry, 2019). A try-on picture is one more thing she would have to take on trust.
 

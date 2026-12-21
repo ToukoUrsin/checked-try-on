@@ -2,7 +2,7 @@
 
 For blind and low-vision shoppers: ask a Clothsy try-on "What colour is it?" and hear a checked answer, or an honest "I can't tell".
 
-**Live:** https://hk-hackthefashion-global.fly.dev · **Video:** VIDEO_URL · **Code:** https://github.com/ToukoUrsin/checked-try-on (MIT)
+**Live:** https://hk-hackthefashion-global.fly.dev · **Video:** https://youtu.be/2Zw_vqFwqyw · **Code:** https://github.com/ToukoUrsin/checked-try-on (MIT)
 
 ## "I have to take them at their word"
 
@@ -52,6 +52,6 @@ Live try-ons run on the hackathon key during judging (1–8 Jan), rationed per d
 - Hem length is the weakest read; it says when the feet are cut off.
 - No blind shopper has used this app yet; that is the next step.
 
-Track: Fashion for Everyone. New build, started 8 Dec 2026.
+Track: Fashion for Everyone. New build, started 8 Dec 2026; first submitted 9 Dec, updated 21 Dec (real questions from blind people, "Ask about your clothes", question buttons and checked alt text on try-ons, new film). The 9 Dec version stays reachable at https://hk-htf-v1.fly.dev.
 
 Built by AI agents (Claude) run by Touko Ursin.
