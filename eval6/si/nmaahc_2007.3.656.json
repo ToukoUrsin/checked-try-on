@@ -1,0 +1,285 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1739012811379-1739012813979-0",
+  "title": "Pink and silver brocade jacket with frog closures",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.656",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950-1990"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A pink and silver brocade jacket with frog closures. The jacket is made of peach silk satin brocade with silver metallic threads creating bamboo leaf patterning. The Mandarin style jacket has a band collar and opens in the center front. Three self-fabric frog closures are hand stitched to each side of the center front opening with loops on the proper right side and Chinese button knots on the proper left side. The three-quarter length kimono style sleeves have a dart at the bottom of the underarm and at the top of the shoulder. Cuffs are folded and unstitched at the edge of the sleeves. Wide pockets on each side of the center front opening extend across the full width of the hem. The pockets are six and a half inches long, aligning with the width of jacket\u2019s side slits. The back of the jacket has a center back seam and two darts at the top of the shoulders. The inside of the jacket is lined with white silk and is self-faced along the edge of the center front opening, slide slits, and the collar. There is a small fabric label stitched at the jacket\u2019s interior at the bottom of the neckline which reads [PURE SILK / HAND WASH / S]."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.656"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk brocade, silk, and metal thread"
+     },
+     {
+      "label": "Dimensions",
+      "content": "L x W: 46 1/2 \u00d7 27 in. (118.1 \u00d7 68.6 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5521b4cf0-71d0-4202-9337-9eeab8254346",
+    "title": {
+     "label": "Object Name",
+     "content": "Pink and silver brocade jacket with frog closures"
+    },
+    "record_ID": "nmaahc_2007.3.656",
+    "unit_code": "NMAAHC",
+    "title_sort": "PINK AND SILVER BROCADE JACKET WITH FROG CLOSURES",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.656",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_656_001",
+       "guid": "http://n2t.net/ark:/65665/az9ead9d9cd-c927-4d6f-b777-6c3750bc6306",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_656_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6080,
+       "height": 4487,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Pink and silver brocade jacket with frog closures A pink and silver brocade jacket with frog closures. The jacket is made of peach silk satin brocade with silver metallic threads creating bamboo leaf patterning. The Mandarin style jacket has a band collar and opens in the center front. Three self-fabric frog closures are hand stitched to each side of the center front opening with loops on the proper right side and Chinese button knots on the proper left side. The three-quarter length kimono style sleeves have a dart at the bottom of the underarm and at the top of the shoulder. Cuffs are folded and unstitched at the edge of the sleeves. Wide pockets on each side of the center front opening extend across the full width of the hem. The pockets are six and a half inches long, aligning with the width of jacket's side slits. The back of the jacket has a center back seam and two darts at the top of the shoulders. The inside of the jacket is lined with white silk and is self-faced along the edge of the center front opening, slide slits, and the collar. There is a small fabric label stitched at the jacket's interior at the bottom of the neckline which reads [PURE SILK / HAND WASH / S]. L x W: 46 1/2 \u00d7 27 in. (118.1 \u00d7 68.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_001.tif",
+         "width": 6119,
+         "height": 4516,
+         "dimensions": "6119x4516"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_001.jpg",
+         "width": 6119,
+         "height": 4516,
+         "dimensions": "6119x4516"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_656_002",
+       "guid": "http://n2t.net/ark:/65665/az9c13779ea-c662-48a8-8b18-aa9e8ca436b5",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_656_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3872,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Pink and silver brocade jacket with frog closures A pink and silver brocade jacket with frog closures. The jacket is made of peach silk satin brocade with silver metallic threads creating bamboo leaf patterning. The Mandarin style jacket has a band collar and opens in the center front. Three self-fabric frog closures are hand stitched to each side of the center front opening with loops on the proper right side and Chinese button knots on the proper left side. The three-quarter length kimono style sleeves have a dart at the bottom of the underarm and at the top of the shoulder. Cuffs are folded and unstitched at the edge of the sleeves. Wide pockets on each side of the center front opening extend across the full width of the hem. The pockets are six and a half inches long, aligning with the width of jacket's side slits. The back of the jacket has a center back seam and two darts at the top of the shoulders. The inside of the jacket is lined with white silk and is self-faced along the edge of the center front opening, slide slits, and the collar. There is a small fabric label stitched at the jacket's interior at the bottom of the neckline which reads [PURE SILK / HAND WASH / S]. L x W: 46 1/2 \u00d7 27 in. (118.1 \u00d7 68.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_002.tif",
+         "width": 6041,
+         "height": 4061,
+         "dimensions": "6041x4061"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_002.jpg",
+         "width": 6041,
+         "height": 4061,
+         "dimensions": "6041x4061"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_656_003",
+       "guid": "http://n2t.net/ark:/65665/az91594d2e5-f2fc-47e9-bcff-b19ad0292383",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_656_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 2240,
+       "height": 1801,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_656_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Pink and silver brocade jacket with frog closures A pink and silver brocade jacket with frog closures. The jacket is made of peach silk satin brocade with silver metallic threads creating bamboo leaf patterning. The Mandarin style jacket has a band collar and opens in the center front. Three self-fabric frog closures are hand stitched to each side of the center front opening with loops on the proper right side and Chinese button knots on the proper left side. The three-quarter length kimono style sleeves have a dart at the bottom of the underarm and at the top of the shoulder. Cuffs are folded and unstitched at the edge of the sleeves. Wide pockets on each side of the center front opening extend across the full width of the hem. The pockets are six and a half inches long, aligning with the width of jacket's side slits. The back of the jacket has a center back seam and two darts at the top of the shoulders. The inside of the jacket is lined with white silk and is self-faced along the edge of the center front opening, slide slits, and the collar. There is a small fabric label stitched at the jacket's interior at the bottom of the neckline which reads [PURE SILK / HAND WASH / S]. L x W: 46 1/2 \u00d7 27 in. (118.1 \u00d7 68.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_003.tif",
+         "width": 2272,
+         "height": 1827,
+         "dimensions": "2272x1827"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_003.jpg",
+         "width": 2272,
+         "height": 1827,
+         "dimensions": "2272x1827"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_656_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "9da07b828d2d761f7eab4b80c2c78ff71aee0f69",
+  "docSignature": "4b1e8d5b24b099f5e0e6deb0fb299986",
+  "timestamp": "1739017008",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:44Z"
+}

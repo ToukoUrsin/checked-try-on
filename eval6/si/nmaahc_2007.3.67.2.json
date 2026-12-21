@@ -1,0 +1,647 @@
+{
+ "response": {
+  "id": "ld1-1664883611343-1664883614657-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "mid 20th-late 20th century"
+     }
+    ],
+    "name": [
+     {
+      "label": "Designed by",
+      "content": "Arthur McGee, American, 1933 - 2019"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\"."
+     }
+    ],
+    "place": [
+     {
+      "label": "Place made",
+      "content": "New York City, New York, United States, North and Central America"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.67.2"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool"
+     },
+     {
+      "label": "Dimensions",
+      "content": "H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1960s"
+    ],
+    "name": [
+     "McGee, Arthur L.",
+     "Black Fashion Museum"
+    ],
+    "place": [
+     "New York City",
+     "United States",
+     "North and Central America"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L5": {
+       "type": "City",
+       "content": "New York City"
+      }
+     },
+     {
+      "L3": {
+       "type": "State",
+       "content": "New York"
+      }
+     },
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     },
+     {
+      "L1": {
+       "type": "Continent",
+       "content": "North and Central America"
+      }
+     }
+    ],
+    "object_type": [
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd562292851-e523-484a-82d7-fec07db3c550",
+    "title": {
+     "label": "Object Name",
+     "content": "Grey pinstriped jacket designed by Arthur McGee"
+    },
+    "record_ID": "nmaahc_2007.3.67.2",
+    "unit_code": "NMAAHC",
+    "title_sort": "GREY PINSTRIPED JACKET DESIGNED BY ARTHUR MCGEE",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.67.2",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_67_2_001",
+       "guid": "http://n2t.net/ark:/65665/az9b7ac9f67-e334-4083-ba07-d8ac508a3bb6",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5678,
+       "height": 6400,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_001.tif",
+         "width": 5745,
+         "height": 6475,
+         "dimensions": "5745x6475"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_001.jpg",
+         "width": 5745,
+         "height": 6475,
+         "dimensions": "5745x6475"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_002",
+       "guid": "http://n2t.net/ark:/65665/az9f7f4f2ac-f377-405c-ad5f-50b103e24ff2",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5410,
+       "height": 6080,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_002.tif",
+         "width": 5640,
+         "height": 6339,
+         "dimensions": "5640x6339"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_002.jpg",
+         "width": 5640,
+         "height": 6339,
+         "dimensions": "5640x6339"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_003",
+       "guid": "http://n2t.net/ark:/65665/az9b079cd1a-c2f5-4e55-ac65-2d918e356e3d",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_003.tif",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_003.jpg",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_003_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_004",
+       "guid": "http://n2t.net/ark:/65665/az911e58034-30f7-4060-a0b7-bb3f0c6160b9",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_004",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_004",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_004",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_004.tif",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_004.jpg",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_004_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_004_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_005",
+       "guid": "http://n2t.net/ark:/65665/az9b66727a6-341d-44de-9ced-3a92e1097b5f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_005",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_005",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_005",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_005.tif",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_005.jpg",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_005_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_005_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_006",
+       "guid": "http://n2t.net/ark:/65665/az9e66b7931-3f3b-44d8-b4e2-c20ac2f0167f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_006",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_006",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_006",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_006.tif",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_006.jpg",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_006_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_006_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_007",
+       "guid": "http://n2t.net/ark:/65665/az951a9b6a7-5d3b-4650-bcd2-87fc795a94c6",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_007",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_007",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_007",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_007.tif",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_007.jpg",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_007_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_007_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_008",
+       "guid": "http://n2t.net/ark:/65665/az91e0f7699-a8e3-45cd-8bfe-558f1699ef50",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_008",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5120,
+       "height": 3345,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_008",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_008",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_008.tif",
+         "width": 5274,
+         "height": 3446,
+         "dimensions": "5274x3446"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_008.jpg",
+         "width": 5274,
+         "height": 3446,
+         "dimensions": "5274x3446"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_008_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_008_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_009",
+       "guid": "http://n2t.net/ark:/65665/az97642abe7-a612-4d6c-95c0-50d1171b26b4",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_009",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5120,
+       "height": 3346,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_009",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_009",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_009.tif",
+         "width": 5275,
+         "height": 3447,
+         "dimensions": "5275x3447"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_009.jpg",
+         "width": 5275,
+         "height": 3447,
+         "dimensions": "5275x3447"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_009_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_009_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_010",
+       "guid": "http://n2t.net/ark:/65665/az913d6ed22-ef1e-4be0-89e7-f90feb852886",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_010",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 2560,
+       "height": 1678,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_010",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_010",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_010.tif",
+         "width": 2850,
+         "height": 1868,
+         "dimensions": "2850x1868"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_010.jpg",
+         "width": 2850,
+         "height": 1868,
+         "dimensions": "2850x1868"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_010_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_010_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_2_011",
+       "guid": "http://n2t.net/ark:/65665/az9156158a3-766e-4f28-ad31-674fb018cfba",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_2_011",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 960,
+       "height": 624,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_011",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_2_011",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped jacket designed by Arthur McGee\n Grey wool pinstriped jacket designed by Arthur McGee. It is collarless with kimono style three-quarter length sleeves and falls at the natural waist. It is made from a medium grey wool with white pinstripes. The jacket is open at the center front, fastening with self-fabric ties just below the bust. The body is cut boxy and loose fitting. There is a hidden inset pocket at each front side waist made from the bottom back panel extending around to the front sides and covering the front side panels. The jacket is not lined. A cream fabric label with black embroidered text is sewn at the interior center back bottom yoke seam that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 27 1/4 \u00d7 24 1/2 in. (69.2 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_011.tif",
+         "width": 1005,
+         "height": 653,
+         "dimensions": "1005x653"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_011.jpg",
+         "width": 1005,
+         "height": 653,
+         "dimensions": "1005x653"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_011_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_2_011_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 11
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.67.2",
+  "hash": "28851227fcbe14c45e5a16a79175a29ec45e3d6e",
+  "docSignature": "40896ed581bb5b94656c45afbb1996cb",
+  "timestamp": 1664883627,
+  "lastTimeUpdated": 1793269550,
+  "title": "Grey pinstriped jacket designed by Arthur McGee"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/28.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

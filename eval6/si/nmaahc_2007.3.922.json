@@ -1,0 +1,244 @@
+{
+ "response": {
+  "id": "ld1-1768644485034-1768644488010-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1960s-1980s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A cream pencil skirt with pleats. The skirt is made linen synthetic blend and has a one and a quarter inch waistband. The waistband opens on the proper left side with two metal hooks and one metal eye. An eight-inch zipper with plastic teeth and metal pull is sewn below. Four pleats are sewn on the front of the skirt below the waist band, they are grouped in pairs by each side seam. Two six-inch darts are sewn on the back of the skirt which start below the waistband. The waistband is self-faced. The skirt is lined with cream cotton. A cream synthetic hanger loop is sewn on each side of the skirt below the waistband. The skirt has a single fold hem which is finished with cream synthetic ribbon, it is machine and handsewn. The skirt is unlabeled."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.922"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "skirts"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "linen synthetic blend, cotton, synthetic ribbon, metal, and plastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (waist to hem): 22 3/4 in. (57.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 11 1/4 in. (28.6 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s",
+     "1980s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Skirts (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd55cc1e704-8906-466a-ba3b-3ec49e5a5f21",
+    "title": {
+     "label": "Object Name",
+     "content": "Cream pencil skirt with pleats"
+    },
+    "record_ID": "nmaahc_2007.3.922",
+    "unit_code": "NMAAHC",
+    "title_sort": "CREAM PENCIL SKIRT WITH PLEATS",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.922",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_922_001",
+       "guid": "http://n2t.net/ark:/65665/az956373cbf-ba9a-478f-b644-98dd372c5efc",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_922_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3691,
+       "height": 4480,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_922_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_922_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream pencil skirt with pleats A cream pencil skirt with pleats. The skirt is made linen synthetic blend and has a one and a quarter inch waistband. The waistband opens on the proper left side with two metal hooks and one metal eye. An eight-inch zipper with plastic teeth and metal pull is sewn below. Four pleats are sewn on the front of the skirt below the waist band, they are grouped in pairs by each side seam. Two six-inch darts are sewn on the back of the skirt which start below the waistband. The waistband is self-faced. The skirt is lined with cream cotton. A cream synthetic hanger loop is sewn on each side of the skirt below the waistband. The skirt has a single fold hem which is finished with cream synthetic ribbon, it is machine and handsewn. The skirt is unlabeled. Length (waist to hem): 22 3/4 in. (57.8 cm) \nWaist (flat): 11 1/4 in. (28.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_001.tif",
+         "width": 3736,
+         "height": 4535,
+         "dimensions": "3736x4535"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_001.jpg",
+         "width": 3736,
+         "height": 4535,
+         "dimensions": "3736x4535"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_922_002",
+       "guid": "http://n2t.net/ark:/65665/az91407104a-b476-4462-8f16-9137ad0e0877",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_922_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3691,
+       "height": 4480,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_922_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_922_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream pencil skirt with pleats A cream pencil skirt with pleats. The skirt is made linen synthetic blend and has a one and a quarter inch waistband. The waistband opens on the proper left side with two metal hooks and one metal eye. An eight-inch zipper with plastic teeth and metal pull is sewn below. Four pleats are sewn on the front of the skirt below the waist band, they are grouped in pairs by each side seam. Two six-inch darts are sewn on the back of the skirt which start below the waistband. The waistband is self-faced. The skirt is lined with cream cotton. A cream synthetic hanger loop is sewn on each side of the skirt below the waistband. The skirt has a single fold hem which is finished with cream synthetic ribbon, it is machine and handsewn. The skirt is unlabeled. Length (waist to hem): 22 3/4 in. (57.8 cm) \nWaist (flat): 11 1/4 in. (28.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_002.tif",
+         "width": 3736,
+         "height": 4535,
+         "dimensions": "3736x4535"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_002.jpg",
+         "width": 3736,
+         "height": 4535,
+         "dimensions": "3736x4535"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_922_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.922",
+  "hash": "000039369efa810ce953a04424579e4a840d3347",
+  "docSignature": "806f8a29a2f1eefafd4fb004f8150867",
+  "timestamp": 1768644625,
+  "lastTimeUpdated": 1793269550,
+  "title": "Cream pencil skirt with pleats"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/00.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

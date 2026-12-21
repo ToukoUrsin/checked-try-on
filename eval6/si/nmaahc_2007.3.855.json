@@ -1,0 +1,264 @@
+{
+ "response": {
+  "id": "ld1-1763460231637-1763460235227-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1970s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A yellow blouse with green and blue vertical stripes. The fabric is made from cotton gauze that has been treated to create a pliss\u00e9 effect. There is a pointed, button down collar made from one panel of fabric with a singe, clear .75\" button at each corner. The shirt opens completely at the center front with eight plastic buttons (six buttons for the main front opening and two under the collar). Both the buttons and the button placket are sewn onto a 1\" bias cut self-fabric band. Each sleeve is one panel of fabric, seamed to itself at the inner arm and sewn to a 3\" cuff which closes with two plastic clear .75\" buttons. There is a 1.5\" cuff vent at the end of each sleeve. The bottom .5\" hem is doubled folded and machine sewn into place."
+     },
+     {
+      "label": "Description",
+      "content": "The back of the blouse is made from two panels of fabric, one panel for the back bodice and one 1.5\" wide panel that is sewn in between the back collar and back bodice."
+     },
+     {
+      "label": "Description",
+      "content": "The inside of the blouse is unlined and the brand label at the interior neckline has been cut out."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.855"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "blouses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "cotton gauze and plastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (collar to hem): 25 in. (63.5 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 16 1/2 in. (41.9 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (full): 36 in. (91.4 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1970s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Blouses (main garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd54a253244-f781-42e4-8fde-55f76f677f23",
+    "title": {
+     "label": "Object Name",
+     "content": "Yellow blouse with green and blue vertical stripes"
+    },
+    "record_ID": "nmaahc_2007.3.855",
+    "unit_code": "NMAAHC",
+    "title_sort": "YELLOW BLOUSE WITH GREEN AND BLUE VERTICAL STRIPES",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.855",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_855_001",
+       "guid": "http://n2t.net/ark:/65665/az973a41c7a-7148-4c55-85cb-7b97f565cfc9",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_855_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 10240,
+       "height": 6670,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_855_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_855_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Yellow blouse with green and blue vertical stripes A yellow blouse with green and blue vertical stripes. The fabric is made from cotton gauze that has been treated to create a pliss\u00e9 effect. There is a pointed, button down collar made from one panel of fabric with a singe, clear .75\" button at each corner. The shirt opens completely at the center front with eight plastic buttons (six buttons for the main front opening and two under the collar). Both the buttons and the button placket are sewn onto a 1\" bias cut self-fabric band. Each sleeve is one panel of fabric, seamed to itself at the inner arm and sewn to a 3\" cuff which closes with two plastic clear .75\" buttons. There is a 1.5\" cuff vent at the end of each sleeve. The bottom .5\" hem is doubled folded and machine sewn into place.\n\nThe back of the blouse is made from two panels of fabric, one panel for the back bodice and one 1.5\" wide panel that is sewn in between the back collar and back bodice. \n\nThe inside of the blouse is unlined and the brand label at the interior neckline has been cut out. Length (collar to hem): 25 in. (63.5 cm)\nWidth (shoulder to shoulder): 16 1/2 in. (41.9 cm)\nChest (full): 36 in. (91.4 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_001.tif",
+         "width": 10409,
+         "height": 6780,
+         "dimensions": "10409x6780"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_001.jpg",
+         "width": 10409,
+         "height": 6780,
+         "dimensions": "10409x6780"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_855_002",
+       "guid": "http://n2t.net/ark:/65665/az9f0cb31d5-b772-47d3-ada1-010b11c252d4",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_855_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8960,
+       "height": 6364,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_855_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_855_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Yellow blouse with green and blue vertical stripes A yellow blouse with green and blue vertical stripes. The fabric is made from cotton gauze that has been treated to create a pliss\u00e9 effect. There is a pointed, button down collar made from one panel of fabric with a singe, clear .75\" button at each corner. The shirt opens completely at the center front with eight plastic buttons (six buttons for the main front opening and two under the collar). Both the buttons and the button placket are sewn onto a 1\" bias cut self-fabric band. Each sleeve is one panel of fabric, seamed to itself at the inner arm and sewn to a 3\" cuff which closes with two plastic clear .75\" buttons. There is a 1.5\" cuff vent at the end of each sleeve. The bottom .5\" hem is doubled folded and machine sewn into place.\n\nThe back of the blouse is made from two panels of fabric, one panel for the back bodice and one 1.5\" wide panel that is sewn in between the back collar and back bodice. \n\nThe inside of the blouse is unlined and the brand label at the interior neckline has been cut out. Length (collar to hem): 25 in. (63.5 cm)\nWidth (shoulder to shoulder): 16 1/2 in. (41.9 cm)\nChest (full): 36 in. (91.4 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_002.tif",
+         "width": 9262,
+         "height": 6579,
+         "dimensions": "9262x6579"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_002.jpg",
+         "width": 9262,
+         "height": 6579,
+         "dimensions": "9262x6579"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_855_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.855",
+  "hash": "853db9395aa03c70369b90f13874e0488ba28d32",
+  "docSignature": "cb9b8267a58091c9a98ecc1a38dbfe81",
+  "timestamp": 1763462132,
+  "lastTimeUpdated": 1793269550,
+  "title": "Yellow blouse with green and blue vertical stripes"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/85.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

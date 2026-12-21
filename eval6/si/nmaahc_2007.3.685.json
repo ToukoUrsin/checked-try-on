@@ -1,0 +1,293 @@
+{
+ "response": {
+  "id": "ld1-1743503106385-1743503109143-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "ca. 1960"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Dynasty, Chinese, founded 1953"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A red floral silk synthetic damask sleeveless qipao. The qipao has a Mandarin style band collar that has a slit at the center front. The front of the dress has a yoke with the front dress panel sewn below. Princess seams are sewn to the front of the dress and three darts are sewn below the waist extending diagonally on each side of the dress. The edges of the collar and front dress panel below the yoke have piped seams. A fourteen-inch metal zipper is set into the proper left side seam. Decorative frogs are sewn above a three-inch slit placed along each side seam. The self-fabric frogs have a knot at the center and swirl on each side. The dress ends below the knee and is fitted throughout. Three metal hooks and eyes are sewn to the back of the collar. A six-and-a-half-inch metal zipper is sewn below the collar. A curved dart is sewn to each side of the back of the dress starting at the shoulder seams. At the midpoint of each dart, a shorter dart is sewn which extends to hip level, forming an inverted Y shape. The dress is unlined and mostly machine sewn. The collar is hand sewn; hand stitching is used to secure some of the raw edges of the interior seams. Self-fabric bias tape is sewn to the interior of the armscyes. The selvage end is used on the proper right side seam. The hem is folded inwards, and hand whip stitched. A woven fabric label is sewn to the proper left side of the center back zipper. The label reads [DYNASTAY / TRADE MARK / MADE IN HONG KONG / BRITISH CROWN COLONY]. An additional size tag is sewn below which has the number [12]."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.685"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk synthetic damask and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 44 1/2 in. (113 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 14 3/4 in. (37.5 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 14 1/4 in. (36.2 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s",
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum",
+     "Dynasty"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd581f19cb1-3497-40b2-b58e-fccc9abcf035",
+    "title": {
+     "label": "Object Name",
+     "content": "Red floral sleeveless qipao"
+    },
+    "record_ID": "nmaahc_2007.3.685",
+    "unit_code": "NMAAHC",
+    "title_sort": "RED FLORAL SLEEVELESS QIPAO",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.685",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_685_001",
+       "guid": "http://n2t.net/ark:/65665/az9ed350e2b-a1e4-4afa-82a9-139fec601f46",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_685_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3985,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red floral sleeveless qipao A red floral silk synthetic damask sleeveless qipao. The qipao has a Mandarin style band collar that has a slit at the center front. The front of the dress has a yoke with the front dress panel sewn below. Princess seams are sewn to the front of the dress and three darts are sewn below the waist extending diagonally on each side of the dress. The edges of the collar and front dress panel below the yoke have piped seams. A fourteen-inch metal zipper is set into the proper left side seam. Decorative frogs are sewn above a three-inch slit placed along each side seam. The self-fabric frogs have a knot at the center and swirl on each side. The dress ends below the knee and is fitted throughout. Three metal hooks and eyes are sewn to the back of the collar. A six-and-a-half-inch metal zipper is sewn below the collar. A curved dart is sewn to each side of the back of the dress starting at the shoulder seams. At the midpoint of each dart, a shorter dart is sewn which extends to hip level, forming an inverted Y shape. The dress is unlined and mostly machine sewn. The collar is hand sewn; hand stitching is used to secure some of the raw edges of the interior seams. Self-fabric bias tape is sewn to the interior of the armscyes. The selvage end is used on the proper right side seam. The hem is folded inwards, and hand whip stitched. A woven fabric label is sewn to the proper left side of the center back zipper. The label reads [DYNASTAY / TRADE MARK / MADE IN HONG KONG / BRITISH CROWN COLONY]. An additional size tag is sewn below which has the number [12]. Length (shoulder to hem): 44 1/2 in. (113 cm)   \nWidth (shoulder to shoulder): 14 3/4 in. (37.5 cm) \nWaist (flat): 14 1/4 in. (36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_001.tif",
+         "width": 4179,
+         "height": 6041,
+         "dimensions": "4179x6041"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_001.jpg",
+         "width": 4179,
+         "height": 6041,
+         "dimensions": "4179x6041"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_685_002",
+       "guid": "http://n2t.net/ark:/65665/az9c091cecd-afd7-4ef6-ae95-b44f48d960bc",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_685_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3915,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red floral sleeveless qipao A red floral silk synthetic damask sleeveless qipao. The qipao has a Mandarin style band collar that has a slit at the center front. The front of the dress has a yoke with the front dress panel sewn below. Princess seams are sewn to the front of the dress and three darts are sewn below the waist extending diagonally on each side of the dress. The edges of the collar and front dress panel below the yoke have piped seams. A fourteen-inch metal zipper is set into the proper left side seam. Decorative frogs are sewn above a three-inch slit placed along each side seam. The self-fabric frogs have a knot at the center and swirl on each side. The dress ends below the knee and is fitted throughout. Three metal hooks and eyes are sewn to the back of the collar. A six-and-a-half-inch metal zipper is sewn below the collar. A curved dart is sewn to each side of the back of the dress starting at the shoulder seams. At the midpoint of each dart, a shorter dart is sewn which extends to hip level, forming an inverted Y shape. The dress is unlined and mostly machine sewn. The collar is hand sewn; hand stitching is used to secure some of the raw edges of the interior seams. Self-fabric bias tape is sewn to the interior of the armscyes. The selvage end is used on the proper right side seam. The hem is folded inwards, and hand whip stitched. A woven fabric label is sewn to the proper left side of the center back zipper. The label reads [DYNASTAY / TRADE MARK / MADE IN HONG KONG / BRITISH CROWN COLONY]. An additional size tag is sewn below which has the number [12]. Length (shoulder to hem): 44 1/2 in. (113 cm)   \nWidth (shoulder to shoulder): 14 3/4 in. (37.5 cm) \nWaist (flat): 14 1/4 in. (36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_002.tif",
+         "width": 4062,
+         "height": 5977,
+         "dimensions": "4062x5977"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_002.jpg",
+         "width": 4062,
+         "height": 5977,
+         "dimensions": "4062x5977"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_685_003",
+       "guid": "http://n2t.net/ark:/65665/az9526783dc-45fa-45c9-b154-f3933e6d7b4f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_685_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4160,
+       "height": 2985,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_685_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red floral sleeveless qipao A red floral silk synthetic damask sleeveless qipao. The qipao has a Mandarin style band collar that has a slit at the center front. The front of the dress has a yoke with the front dress panel sewn below. Princess seams are sewn to the front of the dress and three darts are sewn below the waist extending diagonally on each side of the dress. The edges of the collar and front dress panel below the yoke have piped seams. A fourteen-inch metal zipper is set into the proper left side seam. Decorative frogs are sewn above a three-inch slit placed along each side seam. The self-fabric frogs have a knot at the center and swirl on each side. The dress ends below the knee and is fitted throughout. Three metal hooks and eyes are sewn to the back of the collar. A six-and-a-half-inch metal zipper is sewn below the collar. A curved dart is sewn to each side of the back of the dress starting at the shoulder seams. At the midpoint of each dart, a shorter dart is sewn which extends to hip level, forming an inverted Y shape. The dress is unlined and mostly machine sewn. The collar is hand sewn; hand stitching is used to secure some of the raw edges of the interior seams. Self-fabric bias tape is sewn to the interior of the armscyes. The selvage end is used on the proper right side seam. The hem is folded inwards, and hand whip stitched. A woven fabric label is sewn to the proper left side of the center back zipper. The label reads [DYNASTAY / TRADE MARK / MADE IN HONG KONG / BRITISH CROWN COLONY]. An additional size tag is sewn below which has the number [12]. Length (shoulder to hem): 44 1/2 in. (113 cm)   \nWidth (shoulder to shoulder): 14 3/4 in. (37.5 cm) \nWaist (flat): 14 1/4 in. (36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_003.tif",
+         "width": 4260,
+         "height": 3057,
+         "dimensions": "4260x3057"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_003.jpg",
+         "width": 4260,
+         "height": 3057,
+         "dimensions": "4260x3057"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_685_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.685",
+  "hash": "1086e2775c777fe01e909b8ee68e9000ceb52894",
+  "docSignature": "09289b224ee4f55ce68b2d8d46e7656e",
+  "timestamp": 1743504928,
+  "lastTimeUpdated": 1793269550,
+  "title": "Red floral sleeveless qipao"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/10.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

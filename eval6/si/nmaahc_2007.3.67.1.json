@@ -1,0 +1,487 @@
+{
+ "response": {
+  "id": "ld1-1664883611343-1664883614656-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "mid 20th-late 20th century"
+     }
+    ],
+    "name": [
+     {
+      "label": "Designed by",
+      "content": "Arthur McGee, American, 1933 - 2019"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels."
+     }
+    ],
+    "place": [
+     {
+      "label": "Place made",
+      "content": "New York City, New York, United States, North and Central America"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.67.1"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool with metal fasteners"
+     },
+     {
+      "label": "Dimensions",
+      "content": "H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1960s"
+    ],
+    "name": [
+     "McGee, Arthur L.",
+     "Black Fashion Museum"
+    ],
+    "place": [
+     "New York City",
+     "United States",
+     "North and Central America"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L5": {
+       "type": "City",
+       "content": "New York City"
+      }
+     },
+     {
+      "L3": {
+       "type": "State",
+       "content": "New York"
+      }
+     },
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     },
+     {
+      "L1": {
+       "type": "Continent",
+       "content": "North and Central America"
+      }
+     }
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5bedef8bf-058f-4721-9544-2b19e7365102",
+    "title": {
+     "label": "Object Name",
+     "content": "Grey pinstriped dress designed by Arthur McGee"
+    },
+    "record_ID": "nmaahc_2007.3.67.1",
+    "unit_code": "NMAAHC",
+    "title_sort": "GREY PINSTRIPED DRESS DESIGNED BY ARTHUR MCGEE",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.67.1",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_67_1_001",
+       "guid": "http://n2t.net/ark:/65665/az90cb37251-367a-4276-ae72-f94026f3727a",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_1_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5065,
+       "height": 8000,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped dress designed by Arthur McGee Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels. H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_001.tif",
+         "width": 5079,
+         "height": 8022,
+         "dimensions": "5079x8022"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_001.jpg",
+         "width": 5079,
+         "height": 8022,
+         "dimensions": "5079x8022"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_1_002",
+       "guid": "http://n2t.net/ark:/65665/az95d00345d-485a-4a9d-b3a7-468bd90b294c",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_1_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5065,
+       "height": 8000,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped dress designed by Arthur McGee Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels. H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_002.tif",
+         "width": 5079,
+         "height": 8022,
+         "dimensions": "5079x8022"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_002.jpg",
+         "width": 5079,
+         "height": 8022,
+         "dimensions": "5079x8022"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_1_003",
+       "guid": "http://n2t.net/ark:/65665/az9aa5fc155-2117-4782-83fc-1e215e7c1266",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_1_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped dress designed by Arthur McGee Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels. H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_003.tif",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_003.jpg",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_003_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_1_004",
+       "guid": "http://n2t.net/ark:/65665/az9d99f1e76-9226-40a0-8b80-afaebabc67a1",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_1_004",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_004",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_004",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped dress designed by Arthur McGee Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels. H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_004.tif",
+         "width": 2000,
+         "height": 3000,
+         "dimensions": "2000x3000"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_004.jpg",
+         "width": 2000,
+         "height": 3000,
+         "dimensions": "2000x3000"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_004_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_004_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_1_005",
+       "guid": "http://n2t.net/ark:/65665/az9fa4181d0-500b-4d80-b03c-1822696c977d",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_1_005",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_005",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_005",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped dress designed by Arthur McGee Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels. H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_005.tif",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_005.jpg",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_005_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_005_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_1_006",
+       "guid": "http://n2t.net/ark:/65665/az9105ac6b7-ef7c-4f5d-b7d4-fac55e1cb18a",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_1_006",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3404,
+       "height": 4480,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_006",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_006",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped dress designed by Arthur McGee Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels. H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_006.tif",
+         "width": 3579,
+         "height": 4711,
+         "dimensions": "3579x4711"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_006.jpg",
+         "width": 3579,
+         "height": 4711,
+         "dimensions": "3579x4711"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_006_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_006_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_67_1_007",
+       "guid": "http://n2t.net/ark:/65665/az9f736b29a-ff64-4f1f-b251-e3720e6e3f8c",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_67_1_007",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3521,
+       "height": 4480,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_007",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_67_1_007",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Grey pinstriped dress designed by Arthur McGee Grey wool pinstriped dress designed by Arthur McGee. It has a mock turtleneck, elbow length fitted sleeves, and falls below the knee. It is made from a medium grey wool with white pinstripes. A welt pocket is sewn at the proper left front between the bust and the waist. Gussets are sewn at each underarm and the sleeves are fitted with a slight taper. The dress closes at the center back with a zipper and one (1) black hook into a thread loop. The dress is not lined and there are no labels. H x W (flat): 44 \u00d7 24 1/2 in. (111.8 \u00d7 62.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_007.tif",
+         "width": 3626,
+         "height": 4613,
+         "dimensions": "3626x4613"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_007.jpg",
+         "width": 3626,
+         "height": 4613,
+         "dimensions": "3626x4613"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_007_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_67_1_007_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 7
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.67.1",
+  "hash": "5764bd4981ca4274865aed9eee04904cd4391128",
+  "docSignature": "a6101767b8f2b3e4458150927c44b7f3",
+  "timestamp": 1664883627,
+  "lastTimeUpdated": 1793269550,
+  "title": "Grey pinstriped dress designed by Arthur McGee"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/57.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

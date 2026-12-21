@@ -1,0 +1,248 @@
+{
+ "response": {
+  "id": "ld1-1763460231637-1763460235201-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950s-1960s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A short sleeve purple knit dress. The dress is made of lightweight wool knit jersey and has short sleeves with an A-line silhouette. There is self-fabric piping around the neckline and waistline seam. There are no armscye seams; the sleeves are cut into the bodice panels. There is a vertical bust dart extending up from the waistline on each side of the bust. Two decorative self-fabric swirl details are sewn along the center front of the waistline seam. They are made of two thin tubes of the wool jersey that have been tightly rolled into two adjoining swirls. The skirt is gathered along the waistline seam. A twenty-one-inch zipper is sewn along the center back of the dress, the zipper has plastic teeth and a metal pull. The zipper leads into a center back seam. There are two pairs of metal hooks and eyes sewn along the zipper. One set is at the top of the zipper at the center back of the neckline. The other set is at the waistline to conceal the zipper. A vertical back dart is sewn on each side of the center back zipper, ending at the waist seam. The dress has a three-and-a-half-inch single fold hem. Purple seam binding tape is used along the interior waist seam, along the hem on the interior side of the skirt, and on the sleeve ends. The tape is secured with hand herringbone stitches along the skirt hem and hand slip stitching along the sleeve ends. The dress is fully lined with light purple synthetic. The neckline is self-faced. The facing around the neckline is lined with cream synthetic."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.816"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool, synthetic, metal, and plastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 39 in. (99.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 15 in. (38.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 12 in. (30.5 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s",
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5f60b8701-c297-41a0-85ec-22897baff396",
+    "title": {
+     "label": "Object Name",
+     "content": "Short sleeve purple knit dress"
+    },
+    "record_ID": "nmaahc_2007.3.816",
+    "unit_code": "NMAAHC",
+    "title_sort": "SHORT SLEEVE PURPLE KNIT DRESS",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.816",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_816_001",
+       "guid": "http://n2t.net/ark:/65665/az98f96652c-2545-4143-80eb-d4d41127acec",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_816_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4788,
+       "height": 6720,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_816_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_816_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Short sleeve purple knit dress A short sleeve purple knit dress. The dress is made of lightweight wool knit jersey and has short sleeves with an A-line silhouette. There is self-fabric piping around the neckline and waistline seam. There are no armscye seams; the sleeves are cut into the bodice panels. There is a vertical bust dart extending up from the waistline on each side of the bust. Two decorative self-fabric swirl details are sewn along the center front of the waistline seam. They are made of two thin tubes of the wool jersey that have been tightly rolled into two adjoining swirls. The skirt is gathered along the waistline seam. A twenty-one-inch zipper is sewn along the center back of the dress, the zipper has plastic teeth and a metal pull. The zipper leads into a center back seam. There are two pairs of metal hooks and eyes sewn along the zipper. One set is at the top of the zipper at the center back of the neckline. The other set is at the waistline to conceal the zipper. A vertical back dart is sewn on each side of the center back zipper, ending at the waist seam. The dress has a three-and-a-half-inch single fold hem. Purple seam binding tape is used along the interior waist seam, along the hem on the interior side of the skirt, and on the sleeve ends. The tape is secured with hand herringbone stitches along the skirt hem and hand slip stitching along the sleeve ends. The dress is fully lined with light purple synthetic. The neckline is self-faced. The facing around the neckline is lined with cream synthetic. Length (shoulder to hem): 39 in. (99.1 cm) \nWidth (shoulder to shoulder): 15 in. (38.1 cm) \nWaist (flat): 12 in. (30.5 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_001.tif",
+         "width": 4994,
+         "height": 7009,
+         "dimensions": "4994x7009"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_001.jpg",
+         "width": 4994,
+         "height": 7009,
+         "dimensions": "4994x7009"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_816_002",
+       "guid": "http://n2t.net/ark:/65665/az934f6c3a9-e5d8-4e50-9428-b551d8e85e9f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_816_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4788,
+       "height": 6720,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_816_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_816_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Short sleeve purple knit dress A short sleeve purple knit dress. The dress is made of lightweight wool knit jersey and has short sleeves with an A-line silhouette. There is self-fabric piping around the neckline and waistline seam. There are no armscye seams; the sleeves are cut into the bodice panels. There is a vertical bust dart extending up from the waistline on each side of the bust. Two decorative self-fabric swirl details are sewn along the center front of the waistline seam. They are made of two thin tubes of the wool jersey that have been tightly rolled into two adjoining swirls. The skirt is gathered along the waistline seam. A twenty-one-inch zipper is sewn along the center back of the dress, the zipper has plastic teeth and a metal pull. The zipper leads into a center back seam. There are two pairs of metal hooks and eyes sewn along the zipper. One set is at the top of the zipper at the center back of the neckline. The other set is at the waistline to conceal the zipper. A vertical back dart is sewn on each side of the center back zipper, ending at the waist seam. The dress has a three-and-a-half-inch single fold hem. Purple seam binding tape is used along the interior waist seam, along the hem on the interior side of the skirt, and on the sleeve ends. The tape is secured with hand herringbone stitches along the skirt hem and hand slip stitching along the sleeve ends. The dress is fully lined with light purple synthetic. The neckline is self-faced. The facing around the neckline is lined with cream synthetic. Length (shoulder to hem): 39 in. (99.1 cm) \nWidth (shoulder to shoulder): 15 in. (38.1 cm) \nWaist (flat): 12 in. (30.5 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_002.tif",
+         "width": 4994,
+         "height": 7009,
+         "dimensions": "4994x7009"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_002.jpg",
+         "width": 4994,
+         "height": 7009,
+         "dimensions": "4994x7009"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_816_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.816",
+  "hash": "ef3a667bcb1ee1c713b16c79237c0181341ee8ad",
+  "docSignature": "fcdf56fce0f9d093bbac53bed90a69ed",
+  "timestamp": 1763462132,
+  "lastTimeUpdated": 1793269550,
+  "title": "Short sleeve purple knit dress"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/ef.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

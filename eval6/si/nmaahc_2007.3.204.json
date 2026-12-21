@@ -1,0 +1,294 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1759311857404-1759311859754-0",
+  "title": "Cream silk dress with pintucks",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.204",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Designed by",
+      "content": "Ysabel Matthews, American"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A cream silk dress with pintucks. The dress is made of silk shantung, it has a boat neckline with a one-and-a-half-inch wide band sewn along the edge of the neckline. The band ends in a decorative curve on each side of the center front opening. Pintucks are machine sewn throughout the dress. The short sleeves have a gusset and are made of the same panel as the dress bodice. Twelve self-fabric covered buttons are sewn to the proper left side of the center front opening. These buttons align with twelve self-fabric buttonhole loops on the other side of the center front opening. A metal snap is sewn above the top button and loop. A waist seam is sewn along the natural waist below the last button on the bodice panel of the dress. A metal hook with a thread eye and a metal snap are sewn at the waistline. A bust dart is sewn on each side of the center front opening and ends at the waist seam. The center front opening continues below the waist seam. Six self-fabric covered buttons are sewn to the proper left side of the center front opening below the waist seam. These buttons align with seven self-fabric buttonhole loops on the other side of the center front opening. One of the buttons is missing. A self-fabric applique with a decorative curve on each side is hand sewn above each self-lined slanted pocket sewn below the waist seam. The bottom half of the dress is made of eight panels, the seams of the panels are integrated with the pin tucks. Two darts are sewn on the back of the dress which end at the waist seam. The dress has a double fold hem. The dress is self-faced along the center front opening, neckline and sleeves. A waist stay made of cream synthetic petersham ribbon is hand sewn along the waist seam at the interior. The ends of the waist stay are left unstitched to the dress, a metal eye is sewn to the end of the proper left side. The dress is machine sewn; the interior seams have pinked edges. A woven fabric label is handsewn to the center back interior along the self-facing. The label reads [Ysabel / NEW YORK / PHILADELPHIA]."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.204"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk shantung, synthetic petersham ribbon, synthetic ribbon, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 43 1/2 in. (110.5 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 14 1/2 in. (36.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 13 1/2 in. (34.8 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1950s"
+    ],
+    "name": [
+     "Matthews, Ysabel",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5c6904e19-abf8-47ea-99d1-e9eb1279347d",
+    "title": {
+     "label": "Object Name",
+     "content": "Cream silk dress with pintucks"
+    },
+    "record_ID": "nmaahc_2007.3.204",
+    "unit_code": "NMAAHC",
+    "title_sort": "CREAM SILK DRESS WITH PINTUCKS",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.204",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_204_001",
+       "guid": "http://n2t.net/ark:/65665/az985573069-8f98-446d-a880-96e1022c9689",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_204_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7702,
+       "height": 8320,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream silk dress with pintucks A cream silk dress with pintucks. The dress is made of silk shantung, it has a boat neckline with a one-and-a-half-inch wide band sewn along the edge of the neckline. The band ends in a decorative curve on each side of the center front opening. Pintucks are machine sewn throughout the dress. The short sleeves have a gusset and are made of the same panel as the dress bodice. Twelve self-fabric covered buttons are sewn to the proper left side of the center front opening. These buttons align with twelve self-fabric buttonhole loops on the other side of the center front opening. A metal snap is sewn above the top button and loop. A waist seam is sewn along the natural waist below the last button on the bodice panel of the dress. A metal hook with a thread eye and a metal snap are sewn at the waistline. A bust dart is sewn on each side of the center front opening and ends at the waist seam. The center front opening continues below the waist seam. Six self-fabric covered buttons are sewn to the proper left side of the center front opening below the waist seam. These buttons align with seven self-fabric buttonhole loops on the other side of the center front opening. One of the buttons is missing. A self-fabric applique with a decorative curve on each side is hand sewn above each self-lined slanted pocket sewn below the waist seam. The bottom half of the dress is made of eight panels, the seams of the panels are integrated with the pin tucks. Two darts are sewn on the back of the dress which end at the waist seam. The dress has a double fold hem. The dress is self-faced along the center front opening, neckline and sleeves. A waist stay made of cream synthetic petersham ribbon is hand sewn along the waist seam at the interior. The ends of the waist stay are left unstitched to the dress, a metal eye is sewn to the end of the proper left side. The dress is machine sewn; the interior seams have pinked edges. A woven fabric label is handsewn to the center back interior along the self-facing. The label reads [Ysabel / NEW YORK / PHILADELPHIA]. Length (shoulder to hem): 43 1/2 in. (110.5 cm) \nWidth (shoulder to shoulder): 14 1/2 in. (36.8 cm)\nWaist (flat): 13 1/2 in. (34.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_001.tif",
+         "width": 7923,
+         "height": 8559,
+         "dimensions": "7923x8559"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_001.jpg",
+         "width": 7923,
+         "height": 8559,
+         "dimensions": "7923x8559"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_204_002",
+       "guid": "http://n2t.net/ark:/65665/az98c3ddd3c-c690-4cf2-81eb-cda9bea2e6d1",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_204_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8062,
+       "height": 8320,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream silk dress with pintucks A cream silk dress with pintucks. The dress is made of silk shantung, it has a boat neckline with a one-and-a-half-inch wide band sewn along the edge of the neckline. The band ends in a decorative curve on each side of the center front opening. Pintucks are machine sewn throughout the dress. The short sleeves have a gusset and are made of the same panel as the dress bodice. Twelve self-fabric covered buttons are sewn to the proper left side of the center front opening. These buttons align with twelve self-fabric buttonhole loops on the other side of the center front opening. A metal snap is sewn above the top button and loop. A waist seam is sewn along the natural waist below the last button on the bodice panel of the dress. A metal hook with a thread eye and a metal snap are sewn at the waistline. A bust dart is sewn on each side of the center front opening and ends at the waist seam. The center front opening continues below the waist seam. Six self-fabric covered buttons are sewn to the proper left side of the center front opening below the waist seam. These buttons align with seven self-fabric buttonhole loops on the other side of the center front opening. One of the buttons is missing. A self-fabric applique with a decorative curve on each side is hand sewn above each self-lined slanted pocket sewn below the waist seam. The bottom half of the dress is made of eight panels, the seams of the panels are integrated with the pin tucks. Two darts are sewn on the back of the dress which end at the waist seam. The dress has a double fold hem. The dress is self-faced along the center front opening, neckline and sleeves. A waist stay made of cream synthetic petersham ribbon is hand sewn along the waist seam at the interior. The ends of the waist stay are left unstitched to the dress, a metal eye is sewn to the end of the proper left side. The dress is machine sewn; the interior seams have pinked edges. A woven fabric label is handsewn to the center back interior along the self-facing. The label reads [Ysabel / NEW YORK / PHILADELPHIA]. Length (shoulder to hem): 43 1/2 in. (110.5 cm) \nWidth (shoulder to shoulder): 14 1/2 in. (36.8 cm)\nWaist (flat): 13 1/2 in. (34.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_002.tif",
+         "width": 8294,
+         "height": 8559,
+         "dimensions": "8294x8559"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_002.jpg",
+         "width": 8294,
+         "height": 8559,
+         "dimensions": "8294x8559"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_204_003",
+       "guid": "http://n2t.net/ark:/65665/az98620b70a-46f0-4a0c-9de9-a4e75b0e4421",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_204_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7922,
+       "height": 8320,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_204_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream silk dress with pintucks A cream silk dress with pintucks. The dress is made of silk shantung, it has a boat neckline with a one-and-a-half-inch wide band sewn along the edge of the neckline. The band ends in a decorative curve on each side of the center front opening. Pintucks are machine sewn throughout the dress. The short sleeves have a gusset and are made of the same panel as the dress bodice. Twelve self-fabric covered buttons are sewn to the proper left side of the center front opening. These buttons align with twelve self-fabric buttonhole loops on the other side of the center front opening. A metal snap is sewn above the top button and loop. A waist seam is sewn along the natural waist below the last button on the bodice panel of the dress. A metal hook with a thread eye and a metal snap are sewn at the waistline. A bust dart is sewn on each side of the center front opening and ends at the waist seam. The center front opening continues below the waist seam. Six self-fabric covered buttons are sewn to the proper left side of the center front opening below the waist seam. These buttons align with seven self-fabric buttonhole loops on the other side of the center front opening. One of the buttons is missing. A self-fabric applique with a decorative curve on each side is hand sewn above each self-lined slanted pocket sewn below the waist seam. The bottom half of the dress is made of eight panels, the seams of the panels are integrated with the pin tucks. Two darts are sewn on the back of the dress which end at the waist seam. The dress has a double fold hem. The dress is self-faced along the center front opening, neckline and sleeves. A waist stay made of cream synthetic petersham ribbon is hand sewn along the waist seam at the interior. The ends of the waist stay are left unstitched to the dress, a metal eye is sewn to the end of the proper left side. The dress is machine sewn; the interior seams have pinked edges. A woven fabric label is handsewn to the center back interior along the self-facing. The label reads [Ysabel / NEW YORK / PHILADELPHIA]. Length (shoulder to hem): 43 1/2 in. (110.5 cm) \nWidth (shoulder to shoulder): 14 1/2 in. (36.8 cm)\nWaist (flat): 13 1/2 in. (34.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_003.tif",
+         "width": 8150,
+         "height": 8559,
+         "dimensions": "8150x8559"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_003.jpg",
+         "width": 8150,
+         "height": 8559,
+         "dimensions": "8150x8559"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_204_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "5a3399beadfda589f6eb4e9245fbf44a96fe64c2",
+  "docSignature": "d00f3cbd4efaffe318311c6a38f32812",
+  "timestamp": "1759323773",
+  "lastTimeUpdated": "1793206497",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:27:57Z"
+}

@@ -1,0 +1,282 @@
+{
+ "response": {
+  "id": "ld1-1774604146812-1774604162816-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "Mid to late 20th century"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Worn by",
+      "content": "Melvin Van Peebles, American, 1932 - 2021"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A plaid red jacket worn by Melvin Van Peebles. The single-breasted jacket is made from red and tan wool blend fabric. There is a single notched collar, and the jacket closes down the center front with two .75\u201d maroon plastic buttons on the proper right and corresponding buttonholes on the proper left side. The bottom button the proper right is missing. Each sleeve has padding at the shoulder and is made from two panels of fabric. There\u2019s a half- cuff, roughly six inches long, machine sewn to each sleeve end. At the chest proper left chest is a welted pocket, and at the waist, are two pockets \u2013 one at each side, with a 4\u201d wide flap, that secures with a maroon .75\u201d wide plastic button. The button at the proper right waist pocket is missing and cream-colored silk blend fabric lines the underside each pocket flap. The silk blend fabric has an all over pattern of black hexagon outlines filled with solid red hexagons. Two panels of fabric make up the back of the jacket and there is a 11\u201d long vent at the center back bottom. Three panels of cream hexagonal fabric lines the interior body of the jacket, and two panels line each sleeve. There are two interior welt pockets, one at the proper right front chest, and one at the proper left front chest. Sewn above the interior left breast pocket is a white fabric tag that reads [DRY CLEAN ONLY]. There is no brand label."
+     }
+    ],
+    "place": [
+     {
+      "label": "Place made",
+      "content": "United States, North and Central America"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Actors"
+     },
+     {
+      "label": "Topic",
+      "content": "Black Enterprise"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Film"
+     },
+     {
+      "label": "Topic",
+      "content": "Musicians"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Melvin Van Peebles Archive Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2024.60.6"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool synthetic blend, silk synthetic blend, padding, and plastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (collar to hem): 34 1/16 in. (86.5 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulders): 18 in. (45.7 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (flat): 20 in. (50.8 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "name": [
+     "Van Peebles, Melvin"
+    ],
+    "place": [
+     "United States",
+     "North and Central America"
+    ],
+    "topic": [
+     "Black Enterprise",
+     "Actors and actresses",
+     "Clothing and dress",
+     "Motion pictures"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     },
+     {
+      "L1": {
+       "type": "Continent",
+       "content": "North and Central America"
+      }
+     }
+    ],
+    "object_type": [
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5c5cf47f5-6c29-4143-ab76-3f0bf6038cb0",
+    "title": {
+     "label": "Object Name",
+     "content": "Red suit jacket worn by Melvin Van Peebles"
+    },
+    "record_ID": "nmaahc_2024.60.6",
+    "unit_code": "NMAAHC",
+    "title_sort": "RED SUIT JACKET WORN BY MELVIN VAN PEEBLES",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2024.60.6",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2024_60_6_001",
+       "guid": "http://n2t.net/ark:/65665/az999859bba-8a33-40be-82fb-a9e6f8ea3f17",
+       "type": "Images",
+       "idsId": "NMAAHC-2024_60_6_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 9920,
+       "height": 8994,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2024_60_6_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2024_60_6_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red suit jacket worn by Melvin Van Peebles A plaid red jacket worn by Melvin Van Peebles. The single-breasted jacket is made from red and tan wool blend fabric. There is a single notched collar, and the jacket closes down the center front with two .75\" maroon plastic buttons on the proper right and corresponding buttonholes on the proper left side. The bottom button the proper right is missing. Each sleeve has padding at the shoulder and is made from two panels of fabric. There's a half- cuff, roughly six inches long, machine sewn to each sleeve end. At the chest proper left chest is a welted pocket, and at the waist, are two pockets - one at each side, with a 4\" wide flap, that secures with a maroon .75\" wide plastic button. The button at the proper right waist pocket is missing and cream-colored silk blend fabric lines the underside each pocket flap. The silk blend fabric has an all over pattern of black hexagon outlines filled with solid red hexagons. Two panels of fabric make up the back of the jacket and there is a 11\" long vent at the center back bottom. Three panels of cream hexagonal fabric lines the interior body of the jacket, and two panels line each sleeve. There are two interior welt pockets, one at the proper right front chest, and one at the proper left front chest. Sewn above the interior left breast pocket is a white fabric tag that reads [DRY CLEAN ONLY]. There is no brand label. Length (collar to hem): 34 1/16 in. (86.5 cm)\nWidth (shoulders): 18 in. (45.7 cm)\nChest (flat): 20 in. (50.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_001.tif",
+         "width": 9985,
+         "height": 9053,
+         "dimensions": "9985x9053"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_001.jpg",
+         "width": 9985,
+         "height": 9053,
+         "dimensions": "9985x9053"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2024_60_6_002",
+       "guid": "http://n2t.net/ark:/65665/az9ae7fc02c-3525-401f-b8ad-d0f21fe8b6c1",
+       "type": "Images",
+       "idsId": "NMAAHC-2024_60_6_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 10240,
+       "height": 9048,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2024_60_6_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2024_60_6_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red suit jacket worn by Melvin Van Peebles A plaid red jacket worn by Melvin Van Peebles. The single-breasted jacket is made from red and tan wool blend fabric. There is a single notched collar, and the jacket closes down the center front with two .75\" maroon plastic buttons on the proper right and corresponding buttonholes on the proper left side. The bottom button the proper right is missing. Each sleeve has padding at the shoulder and is made from two panels of fabric. There's a half- cuff, roughly six inches long, machine sewn to each sleeve end. At the chest proper left chest is a welted pocket, and at the waist, are two pockets - one at each side, with a 4\" wide flap, that secures with a maroon .75\" wide plastic button. The button at the proper right waist pocket is missing and cream-colored silk blend fabric lines the underside each pocket flap. The silk blend fabric has an all over pattern of black hexagon outlines filled with solid red hexagons. Two panels of fabric make up the back of the jacket and there is a 11\" long vent at the center back bottom. Three panels of cream hexagonal fabric lines the interior body of the jacket, and two panels line each sleeve. There are two interior welt pockets, one at the proper right front chest, and one at the proper left front chest. Sewn above the interior left breast pocket is a white fabric tag that reads [DRY CLEAN ONLY]. There is no brand label. Length (collar to hem): 34 1/16 in. (86.5 cm)\nWidth (shoulders): 18 in. (45.7 cm)\nChest (flat): 20 in. (50.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_002.tif",
+         "width": 10509,
+         "height": 9286,
+         "dimensions": "10509x9286"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_002.jpg",
+         "width": 10509,
+         "height": 9286,
+         "dimensions": "10509x9286"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2024_60_6_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2024.60.6",
+  "hash": "1aac230e07eef57a8c4574a6b14531f0fc72fdd1",
+  "docSignature": "21a052e4d19e54f0da16dcbf6006c8c1",
+  "timestamp": 1774606563,
+  "lastTimeUpdated": 1793269550,
+  "title": "Red suit jacket worn by Melvin Van Peebles"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/1a.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

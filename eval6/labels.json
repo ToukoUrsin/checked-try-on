@@ -1,0 +1,543 @@
+{
+ "what": "eval6 museum labels: rule output (eval6/labels.py) plus a hand check of every full Description, done before any eval6 measurement or AI answer was looked at",
+ "checked_at": "2026-12-21T07:31Z",
+ "counts": {
+  "garments": 35,
+  "ok": 32,
+  "ambiguous": 1,
+  "no_label": 2
+ },
+ "labels": {
+  "nmaahc_2007.3.204": {
+   "garment": "g05",
+   "museum_title": "Cream silk dress with pintucks",
+   "sentence1": "A cream silk dress with pintucks",
+   "rule": "R1",
+   "words": [
+    "cream"
+   ],
+   "families": [
+    "brown",
+    "white"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.225": {
+   "garment": "g24",
+   "museum_title": "Pale green blouse with lace trim",
+   "sentence1": "A pale green blouse with lace trim",
+   "rule": "R1",
+   "words": [
+    "green"
+   ],
+   "families": [
+    "green"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.265ab": {
+   "garment": "g30",
+   "museum_title": "Blue wool tweed jacket and skirt",
+   "sentence1": "A blue wool tweed jacket (a) and matching skirt (b)",
+   "rule": "R1",
+   "words": [
+    "blue"
+   ],
+   "families": [
+    "blue"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.380": {
+   "garment": "g03",
+   "museum_title": "Red and white eyelet dress",
+   "sentence1": "A red and white cotton eyelet dress",
+   "rule": "R1",
+   "words": [
+    "red",
+    "white"
+   ],
+   "families": [
+    "red",
+    "white"
+   ],
+   "check": "ok",
+   "why": "white cotton eyelet stitched with red thread; the museum names both, so both count",
+   "use": true
+  },
+  "nmaahc_2007.3.381": {
+   "garment": "g11",
+   "museum_title": "Red floral dress with bishop sleeves",
+   "sentence1": "A red floral sheath dress with bishop sleeves",
+   "rule": "R1",
+   "words": [
+    "red"
+   ],
+   "families": [
+    "red"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.52.1": {
+   "garment": "g22",
+   "museum_title": "Lavender tweed swing coat designed by Arthur McGee",
+   "sentence1": "Lavender wool tweed swing coat designed by Arthur McGee",
+   "rule": "R1",
+   "words": [
+    "lavender"
+   ],
+   "families": [
+    "purple"
+   ],
+   "check": "ok",
+   "why": "lavender tweed with multi-coloured flecks; lining green (not the outside)",
+   "use": true
+  },
+  "nmaahc_2007.3.632": {
+   "garment": "g17",
+   "museum_title": "Blue ankle length skirt with slit",
+   "sentence1": "A teal blue ankle length skirt with a slit",
+   "rule": "R1",
+   "words": [
+    "teal",
+    "blue"
+   ],
+   "families": [
+    "blue",
+    "green"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.654": {
+   "garment": "g25",
+   "museum_title": "Cream and silver double breasted jacket",
+   "sentence1": "A cream and silver double breasted jacket made with synthetic brocade",
+   "rule": "R1",
+   "words": [
+    "cream",
+    "silver"
+   ],
+   "families": [
+    "brown",
+    "grey",
+    "white"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.656": {
+   "garment": "g35",
+   "museum_title": "Pink and silver brocade jacket with frog closures",
+   "sentence1": "A pink and silver brocade jacket with frog closures",
+   "rule": "R1",
+   "words": [
+    "pink",
+    "silver"
+   ],
+   "families": [
+    "grey",
+    "pink"
+   ],
+   "check": "ambiguous",
+   "why": "sentence 1 says \"pink and silver brocade\", sentence 2 says the brocade is \"peach silk satin\" with silver threads: the main colour is pink in one sentence and peach (orange family) in the next",
+   "use": false
+  },
+  "nmaahc_2007.3.658": {
+   "garment": "g26",
+   "museum_title": "Floral peach brocade evening jacket",
+   "sentence1": "A floral peach brocade evening jacket with a high rounded neckline",
+   "rule": "R1",
+   "words": [
+    "peach"
+   ],
+   "families": [
+    "orange"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.66": {
+   "garment": "g21",
+   "museum_title": "Dark grey swing coat designed by Arthur McGee",
+   "sentence1": "Dark grey wool swing coat designed by Arthur McGee",
+   "rule": "R1",
+   "words": [
+    "grey"
+   ],
+   "families": [
+    "grey"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.665": {
+   "garment": "g28",
+   "museum_title": "Black silk taffeta blouse with back drawstring",
+   "sentence1": "A black silk taffeta blouse with a back drawstring",
+   "rule": "R1",
+   "words": [
+    "black"
+   ],
+   "families": [
+    "black"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.67.1": {
+   "garment": "g09",
+   "museum_title": "Grey pinstriped dress designed by Arthur McGee",
+   "sentence1": "Grey wool pinstriped dress designed by Arthur McGee",
+   "rule": "R1",
+   "words": [
+    "grey"
+   ],
+   "families": [
+    "grey"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.67.2": {
+   "garment": "g38",
+   "museum_title": "Grey pinstriped jacket designed by Arthur McGee",
+   "sentence1": "Grey wool pinstriped jacket designed by Arthur McGee",
+   "rule": "R1",
+   "words": [
+    "grey"
+   ],
+   "families": [
+    "grey"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.685": {
+   "garment": "g08",
+   "museum_title": "Red floral sleeveless qipao",
+   "sentence1": "A red floral silk synthetic damask sleeveless qipao",
+   "rule": "R1",
+   "words": [
+    "red"
+   ],
+   "families": [
+    "red"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.689": {
+   "garment": "g36",
+   "museum_title": "Beige single breasted jacket by Jeffrey Banks",
+   "sentence1": "A wool single breasted man’s jacket by Jeffrey Banks",
+   "rule": null,
+   "words": [],
+   "families": [],
+   "check": "no_label",
+   "why": "sentence 1 names no colour (\"A wool single breasted man's jacket\"); beige and khaki appear only later (sleeve and back panels)",
+   "use": false
+  },
+  "nmaahc_2007.3.691": {
+   "garment": "g16",
+   "museum_title": "Cotton eyelet dress with black flocking",
+   "sentence1": "A \"fit n' flair\" cotton eyelet dress with black flocking and a circle skirt",
+   "rule": null,
+   "words": [],
+   "families": [],
+   "check": "no_label",
+   "why": "sentence 1 names no colour for the fabric (\"natural\" cotton; black is the flocking)",
+   "use": false
+  },
+  "nmaahc_2007.3.693": {
+   "garment": "g37",
+   "museum_title": "Double breasted taupe suit jacket",
+   "sentence1": "A double-breasted taupe suit jacket with a rounded single notched collar and long sleeves",
+   "rule": "R1",
+   "words": [
+    "taupe"
+   ],
+   "families": [
+    "brown"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.695": {
+   "garment": "g12",
+   "museum_title": "Black A-line dress with pink and white stripes",
+   "sentence1": "A black A-line dress with pink and white stripes",
+   "rule": "R1",
+   "words": [
+    "black"
+   ],
+   "families": [
+    "black"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.74": {
+   "garment": "g19",
+   "museum_title": "Dark blue maxi skirt designed by Arthur McGee",
+   "sentence1": "Dark blue silk crepe chiffon maxi skirt designed by Arthur McGee",
+   "rule": "R1",
+   "words": [
+    "blue"
+   ],
+   "families": [
+    "blue"
+   ],
+   "check": "ok",
+   "why": "dark blue; the red lining gives a purplish hue from the facing side, main colour dark blue",
+   "use": true
+  },
+  "nmaahc_2007.3.814": {
+   "garment": "g13",
+   "museum_title": "Red collared dress with pink lining",
+   "sentence1": "A red collared dress with pink lining",
+   "rule": "R1",
+   "words": [
+    "red"
+   ],
+   "families": [
+    "red"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.816": {
+   "garment": "g10",
+   "museum_title": "Short sleeve purple knit dress",
+   "sentence1": "A short sleeve purple knit dress",
+   "rule": "R1",
+   "words": [
+    "purple"
+   ],
+   "families": [
+    "purple"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.819": {
+   "garment": "g14",
+   "museum_title": "Cream fit n flair dress with raglan sleeves",
+   "sentence1": "A cream fit n’ flair dress with raglan sleeves",
+   "rule": "R1",
+   "words": [
+    "cream"
+   ],
+   "families": [
+    "brown",
+    "white"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.831": {
+   "garment": "g29",
+   "museum_title": "White cotton lace blouse with pintucks and embroidery",
+   "sentence1": "A white cotton lace blouse with pintucks and embroidery",
+   "rule": "R1",
+   "words": [
+    "white"
+   ],
+   "families": [
+    "white"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.832": {
+   "garment": "g20",
+   "museum_title": "Black gathered satin wrap skirt",
+   "sentence1": "A full-length black satin wrap skirt",
+   "rule": "R1",
+   "words": [
+    "black"
+   ],
+   "families": [
+    "black"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.842": {
+   "garment": "g33",
+   "museum_title": "Quilted white blouse with beaded embellishment",
+   "sentence1": "A quilted white blouse with a beaded embellishment",
+   "rule": "R1",
+   "words": [
+    "white"
+   ],
+   "families": [
+    "white"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.847": {
+   "garment": "g23",
+   "museum_title": "Purple polka dot blouse with scarf collar",
+   "sentence1": "A purple polka dot blouse with a scarf collar",
+   "rule": "R1",
+   "words": [
+    "purple"
+   ],
+   "families": [
+    "purple"
+   ],
+   "check": "ok",
+   "why": "\"purple polka dot blouse\"; the dot colour is not given; purple facing fabric supports a purple blouse",
+   "use": true
+  },
+  "nmaahc_2007.3.854": {
+   "garment": "g32",
+   "museum_title": "Red blouse with ruffles",
+   "sentence1": "A red silk habotai blouse with ruffles",
+   "rule": "R1",
+   "words": [
+    "red"
+   ],
+   "families": [
+    "red"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.855": {
+   "garment": "g27",
+   "museum_title": "Yellow blouse with green and blue vertical stripes",
+   "sentence1": "A yellow blouse with green and blue vertical stripes",
+   "rule": "R1",
+   "words": [
+    "yellow"
+   ],
+   "families": [
+    "yellow"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.881": {
+   "garment": "g04",
+   "museum_title": "Blue and pink short sleeve printed dress with collar",
+   "sentence1": "A blue and pink short sleeve printed dress with a collar",
+   "rule": "R1",
+   "words": [
+    "blue",
+    "pink"
+   ],
+   "families": [
+    "blue",
+    "pink"
+   ],
+   "check": "ok",
+   "why": "print in pink, white, blue and black; the museum names blue and pink",
+   "use": true
+  },
+  "nmaahc_2007.3.906": {
+   "garment": "g31",
+   "museum_title": "Black velvet quilted jacket with gold trim by Jay Smith",
+   "sentence1": "A black velvet quilted jacket with gold trim by Jay Smith",
+   "rule": "R1",
+   "words": [
+    "black"
+   ],
+   "families": [
+    "black"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.910ab": {
+   "garment": "g34",
+   "museum_title": "Blue tunic with floral embroidery and matching belt?",
+   "sentence1": "A blue tunic with floral embroidery and a matching belt",
+   "rule": "R1",
+   "words": [
+    "blue"
+   ],
+   "families": [
+    "blue"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.922": {
+   "garment": "g18",
+   "museum_title": "Cream pencil skirt with pleats",
+   "sentence1": "A cream pencil skirt with pleats",
+   "rule": "R1",
+   "words": [
+    "cream"
+   ],
+   "families": [
+    "brown",
+    "white"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2007.3.946": {
+   "garment": "g01",
+   "museum_title": "Black silk dress with pink and blue flowers",
+   "sentence1": "A black silk twill mid length dress printed with pink and blue flowers",
+   "rule": "R1",
+   "words": [
+    "black"
+   ],
+   "families": [
+    "black"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  },
+  "nmaahc_2024.60.6": {
+   "garment": "g39",
+   "museum_title": "Red suit jacket worn by Melvin Van Peebles",
+   "sentence1": "A plaid red jacket worn by Melvin Van Peebles",
+   "rule": "R1",
+   "words": [
+    "red"
+   ],
+   "families": [
+    "red"
+   ],
+   "check": "ok",
+   "why": "sentence 1 names the main fabric's colour",
+   "use": true
+  }
+ }
+}

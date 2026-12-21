@@ -1,0 +1,372 @@
+{
+ "response": {
+  "id": "ld1-1643398738600-1643398742586-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "mid 20th-late 20th century"
+     }
+    ],
+    "name": [
+     {
+      "label": "Designed by",
+      "content": "Arthur McGee, American, 1933 - 2019"
+     },
+     {
+      "label": "Worn by",
+      "content": "Fran Fink"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "Dark grey wool swing coat designed by Arthur McGee. The coat has full-length straight sleeves with no cuffs. It falls mid-calf. The short standing collar extends into short ties at the center front neck. The coat does not close down the center front opening beyond the neck ties. The coat is not lined. A cream fabric label with black embroidered text is sewn at the interior center back neck that reads \"ARTHUR McGEE / N.Y.C.\"."
+     }
+    ],
+    "place": [
+     {
+      "label": "Place made",
+      "content": "New York City, New York, United States, North and Central America"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.66"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "coats"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool"
+     },
+     {
+      "label": "Dimensions",
+      "content": "H x W (flat): 48 5/8 \u00d7 85 in. (123.5 \u00d7 215.9 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1960s"
+    ],
+    "name": [
+     "Fink, Fran",
+     "McGee, Arthur L.",
+     "Black Fashion Museum"
+    ],
+    "place": [
+     "New York City",
+     "United States",
+     "North and Central America"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L5": {
+       "type": "City",
+       "content": "New York City"
+      }
+     },
+     {
+      "L3": {
+       "type": "State",
+       "content": "New York"
+      }
+     },
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     },
+     {
+      "L1": {
+       "type": "Continent",
+       "content": "North and Central America"
+      }
+     }
+    ],
+    "object_type": [
+     "Coats (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd528831422-f804-4dbf-a98b-2bea0b95a9f5",
+    "title": {
+     "label": "Object Name",
+     "content": "Dark grey swing coat designed by Arthur McGee"
+    },
+    "record_ID": "nmaahc_2007.3.66",
+    "unit_code": "NMAAHC",
+    "title_sort": "DARK GREY SWING COAT DESIGNED BY ARTHUR MCGEE",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.66",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_66_001",
+       "guid": "http://n2t.net/ark:/65665/az95e7793d7-47b1-4657-a05c-737f99dc66a2",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_66_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4626,
+       "height": 7680,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Dark grey swing coat designed by Arthur McGee\n Dark grey wool swing coat designed by Arthur McGee. The coat has full-length straight sleeves with no cuffs. It falls mid-calf. The short standing collar extends into short ties at the center front neck. The coat does not close down the center front opening beyond the neck ties. The coat is not lined. A cream fabric label with black embroidered text is sewn at the interior center back neck that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 48 5/8 \u00d7 85 in. (123.5 \u00d7 215.9 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_001.tif",
+         "width": 4774,
+         "height": 7925,
+         "dimensions": "4774x7925"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_001.jpg",
+         "width": 4774,
+         "height": 7925,
+         "dimensions": "4774x7925"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_66_002",
+       "guid": "http://n2t.net/ark:/65665/az926c97df3-45d9-4e99-b4b4-8a3e2bbd3b83",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_66_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4626,
+       "height": 7680,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Dark grey swing coat designed by Arthur McGee\n Dark grey wool swing coat designed by Arthur McGee. The coat has full-length straight sleeves with no cuffs. It falls mid-calf. The short standing collar extends into short ties at the center front neck. The coat does not close down the center front opening beyond the neck ties. The coat is not lined. A cream fabric label with black embroidered text is sewn at the interior center back neck that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 48 5/8 \u00d7 85 in. (123.5 \u00d7 215.9 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_002.tif",
+         "width": 4774,
+         "height": 7925,
+         "dimensions": "4774x7925"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_002.jpg",
+         "width": 4774,
+         "height": 7925,
+         "dimensions": "4774x7925"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_66_003",
+       "guid": "http://n2t.net/ark:/65665/az9d6ff1e5c-3b35-4bd3-a8f5-1568463c69d5",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_66_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Dark grey swing coat designed by Arthur McGee\n Dark grey wool swing coat designed by Arthur McGee. The coat has full-length straight sleeves with no cuffs. It falls mid-calf. The short standing collar extends into short ties at the center front neck. The coat does not close down the center front opening beyond the neck ties. The coat is not lined. A cream fabric label with black embroidered text is sewn at the interior center back neck that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 48 5/8 \u00d7 85 in. (123.5 \u00d7 215.9 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_003.tif",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_003.jpg",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_003_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_66_004",
+       "guid": "http://n2t.net/ark:/65665/az9a7f28b9b-6a32-48a9-b042-92d961c838ac",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_66_004",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_004",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_66_004",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Dark grey swing coat designed by Arthur McGee\n Dark grey wool swing coat designed by Arthur McGee. The coat has full-length straight sleeves with no cuffs. It falls mid-calf. The short standing collar extends into short ties at the center front neck. The coat does not close down the center front opening beyond the neck ties. The coat is not lined. A cream fabric label with black embroidered text is sewn at the interior center back neck that reads \"ARTHUR McGEE / N.Y.C.\". H x W (flat): 48 5/8 \u00d7 85 in. (123.5 \u00d7 215.9 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_004.tif",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_004.jpg",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_004_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_66_004_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 4
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.66",
+  "hash": "2dfd3a4ca4040827039599076f4087db2e8fc111",
+  "docSignature": "ccd211caa16e04bcad21dd2c77169979",
+  "timestamp": 1663781623,
+  "lastTimeUpdated": 1793269550,
+  "title": "Dark grey swing coat designed by Arthur McGee"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/2d.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

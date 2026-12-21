@@ -1,0 +1,303 @@
+{
+ "response": {
+  "id": "ld1-1754382679069-1754382682043-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A \"fit n' flair\" cotton eyelet dress with black flocking and a circle skirt. The dress is made from natural plain weave cotton and has an all over eyelet pattern with cut outs edged with black flocking. There are also black flocking zig zag designs throughout the dress. The front of the fitted bodice is made from one panel of natural cotton plain weave fabric and features a rounded neckline and cap sleeves. Both the neckline and sleeves are bound with black synthetic (likely acetate) taffeta. There are two 4.5\u201d horizontal bust darts (one on the left and one on the right) and four vertical shaping darts. The inner darts are 8.25\u201d and the outer darts measure 8\u201d. There are two black thread belt loops at the natural waist and the corresponding belt is missing. The bodice and the full circle skirt are attached at the waistline with machine stitching. Slightly right of the center front on the skirt is a black velvet bow that is hand tacked into place. The black bow is double-looped with a center knot and two 21.5\u201d tails. The front of the skirt is a half-circle panel, sewn to the back half circle panel at the side seams. There is a 3-inch single folded hem at the bottom of the skirt and its fabric edges are finished with a black synthetic faille .5\u201d wide ribbon. The black synthetic faille ribbon is machine stitched to the edge of skirt, folded under, and handstitched to the underside."
+     },
+     {
+      "label": "Description",
+      "content": "The back neckline has a slightly deeper v-neck and closes with a metal hook and black thread eye, Below the hook and eye is a 13\u201d metal zipper with metal teeth that separates the two back panels of the bodice. Like the front construction, there are four vertical shaping darts (two on each side) the inner dart is 8\u201d and the outer dart is 8.5\u201d."
+     },
+     {
+      "label": "Description",
+      "content": "The inside slip is made of black synthetic taffeta. The inner bust features a sweetheart neckline and is made from three panels (one for the front and two for the back). The dart placements mirror that of the outer bust. The inner skirt seam edges are pinked. All interior seams are machine stitched together but the bust is hand tacked to the outer dress at the top of the bust. There is no label."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.691"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "cotton, twill, synthetic taffeta, syntehtic faille, ribbon, synthetic velvet, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 44 in. (111.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 16 in. (40.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest: 39 in. (99.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist: 31 in. (78.7 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd503f143db-161e-45c8-abca-33f8acf3d86e",
+    "title": {
+     "label": "Object Name",
+     "content": "Cotton eyelet dress with black flocking"
+    },
+    "record_ID": "nmaahc_2007.3.691",
+    "unit_code": "NMAAHC",
+    "title_sort": "COTTON EYELET DRESS WITH BLACK FLOCKING",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.691",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_691_001",
+       "guid": "http://n2t.net/ark:/65665/az980ca8f00-4b78-4794-8444-6eb1b8ea3284",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_691_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4965,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cotton eyelet dress with black flocking A \"fit n' flair\" cotton eyelet dress with black flocking and a circle skirt. The dress is made from natural plain weave cotton and has an all over eyelet pattern with cut outs edged with black flocking. There are also black flocking zig zag designs throughout the dress. The front of the fitted bodice is made from one panel of natural cotton plain weave fabric and features a rounded neckline and cap sleeves. Both the neckline and sleeves are bound with black synthetic (likely acetate) taffeta. There are two 4.5\" horizontal bust darts (one on the left and one on the right) and four vertical shaping darts. The inner darts are 8.25\" and the outer darts measure 8\". There are two black thread belt loops at the natural waist and the corresponding belt is missing. The bodice and the full circle skirt are attached at the waistline with machine stitching. Slightly right of the center front on the skirt is a black velvet bow that is hand tacked into place. The black bow is double-looped with a center knot and two 21.5\" tails. The front of the skirt is a half-circle panel, sewn to the back half circle panel at the side seams. There is a 3-inch single folded hem at the bottom of the skirt and its fabric edges are finished with a black synthetic faille .5\" wide ribbon. The black synthetic faille ribbon is machine stitched to the edge of skirt, folded under, and handstitched to the underside. \nThe back neckline has a slightly deeper v-neck and closes with a metal hook and black thread eye, Below the hook and eye is a 13\" metal zipper with metal teeth that separates the two back panels of the bodice. Like the front construction, there are four vertical shaping darts (two on each side) the inner dart is 8\" and the outer dart is 8.5\". \nThe inside slip is made of black synthetic taffeta. The inner bust features a sweetheart neckline and is made from three panels (one for the front and two for the back). The dart placements mirror that of the outer bust. The inner skirt seam edges are pinked. All interior seams are machine stitched together but the bust is hand tacked to the outer dress at the top of the bust. There is no label. \n Length (shoulder to hem): 44 in. (111.8 cm)\nWidth (shoulder to shoulder): 16 in. (40.6 cm)\nChest: 39 in. (99.1 cm)\nWaist: 31 in. (78.7 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_001.tif",
+         "width": 5024,
+         "height": 5828,
+         "dimensions": "5024x5828"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_001.jpg",
+         "width": 5024,
+         "height": 5828,
+         "dimensions": "5024x5828"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_691_002",
+       "guid": "http://n2t.net/ark:/65665/az94d652f08-db04-4239-a629-4fdc4160e503",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_691_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4616,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cotton eyelet dress with black flocking A \"fit n' flair\" cotton eyelet dress with black flocking and a circle skirt. The dress is made from natural plain weave cotton and has an all over eyelet pattern with cut outs edged with black flocking. There are also black flocking zig zag designs throughout the dress. The front of the fitted bodice is made from one panel of natural cotton plain weave fabric and features a rounded neckline and cap sleeves. Both the neckline and sleeves are bound with black synthetic (likely acetate) taffeta. There are two 4.5\" horizontal bust darts (one on the left and one on the right) and four vertical shaping darts. The inner darts are 8.25\" and the outer darts measure 8\". There are two black thread belt loops at the natural waist and the corresponding belt is missing. The bodice and the full circle skirt are attached at the waistline with machine stitching. Slightly right of the center front on the skirt is a black velvet bow that is hand tacked into place. The black bow is double-looped with a center knot and two 21.5\" tails. The front of the skirt is a half-circle panel, sewn to the back half circle panel at the side seams. There is a 3-inch single folded hem at the bottom of the skirt and its fabric edges are finished with a black synthetic faille .5\" wide ribbon. The black synthetic faille ribbon is machine stitched to the edge of skirt, folded under, and handstitched to the underside. \nThe back neckline has a slightly deeper v-neck and closes with a metal hook and black thread eye, Below the hook and eye is a 13\" metal zipper with metal teeth that separates the two back panels of the bodice. Like the front construction, there are four vertical shaping darts (two on each side) the inner dart is 8\" and the outer dart is 8.5\". \nThe inside slip is made of black synthetic taffeta. The inner bust features a sweetheart neckline and is made from three panels (one for the front and two for the back). The dart placements mirror that of the outer bust. The inner skirt seam edges are pinked. All interior seams are machine stitched together but the bust is hand tacked to the outer dress at the top of the bust. There is no label. \n Length (shoulder to hem): 44 in. (111.8 cm)\nWidth (shoulder to shoulder): 16 in. (40.6 cm)\nChest: 39 in. (99.1 cm)\nWaist: 31 in. (78.7 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_002.tif",
+         "width": 4693,
+         "height": 5856,
+         "dimensions": "4693x5856"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_002.jpg",
+         "width": 4693,
+         "height": 5856,
+         "dimensions": "4693x5856"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_691_003",
+       "guid": "http://n2t.net/ark:/65665/az95dd0ae5d-b217-44f0-a3ee-1800c3cf0685",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_691_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4703,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_691_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cotton eyelet dress with black flocking A \"fit n' flair\" cotton eyelet dress with black flocking and a circle skirt. The dress is made from natural plain weave cotton and has an all over eyelet pattern with cut outs edged with black flocking. There are also black flocking zig zag designs throughout the dress. The front of the fitted bodice is made from one panel of natural cotton plain weave fabric and features a rounded neckline and cap sleeves. Both the neckline and sleeves are bound with black synthetic (likely acetate) taffeta. There are two 4.5\" horizontal bust darts (one on the left and one on the right) and four vertical shaping darts. The inner darts are 8.25\" and the outer darts measure 8\". There are two black thread belt loops at the natural waist and the corresponding belt is missing. The bodice and the full circle skirt are attached at the waistline with machine stitching. Slightly right of the center front on the skirt is a black velvet bow that is hand tacked into place. The black bow is double-looped with a center knot and two 21.5\" tails. The front of the skirt is a half-circle panel, sewn to the back half circle panel at the side seams. There is a 3-inch single folded hem at the bottom of the skirt and its fabric edges are finished with a black synthetic faille .5\" wide ribbon. The black synthetic faille ribbon is machine stitched to the edge of skirt, folded under, and handstitched to the underside. \nThe back neckline has a slightly deeper v-neck and closes with a metal hook and black thread eye, Below the hook and eye is a 13\" metal zipper with metal teeth that separates the two back panels of the bodice. Like the front construction, there are four vertical shaping darts (two on each side) the inner dart is 8\" and the outer dart is 8.5\". \nThe inside slip is made of black synthetic taffeta. The inner bust features a sweetheart neckline and is made from three panels (one for the front and two for the back). The dart placements mirror that of the outer bust. The inner skirt seam edges are pinked. All interior seams are machine stitched together but the bust is hand tacked to the outer dress at the top of the bust. There is no label. \n Length (shoulder to hem): 44 in. (111.8 cm)\nWidth (shoulder to shoulder): 16 in. (40.6 cm)\nChest: 39 in. (99.1 cm)\nWaist: 31 in. (78.7 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_003.tif",
+         "width": 4704,
+         "height": 5761,
+         "dimensions": "4704x5761"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_003.jpg",
+         "width": 4704,
+         "height": 5761,
+         "dimensions": "4704x5761"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_691_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.691",
+  "hash": "5ecf3de45aa80c7a35df287a6f2e5a35744270e6",
+  "docSignature": "492eb20d0ec6ea5369e2da179011af22",
+  "timestamp": 1754383264,
+  "lastTimeUpdated": 1793269550,
+  "title": "Cotton eyelet dress with black flocking"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/5e.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

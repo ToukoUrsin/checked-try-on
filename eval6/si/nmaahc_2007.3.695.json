@@ -1,0 +1,301 @@
+{
+ "response": {
+  "id": "ld1-1754382679069-1754382682046-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Styled by Lynbrook, American"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A black A-line dress with pink and white stripes. The sleeveless A-line dress is made from black, glazed cotton fabric, cut on the bias, with pink and white stripes. Two panels, joined at the center front seam, make up the bodice front. There is a deep V-neckline and arm holes that open from the side seam, with no arm\u2019s eye, but there\u2019s a 1.25\u201d vent where the shoulder seam transitions to the armhole. At the center front of the bodice are two double looped 4.5\u201d wide self-fabric bows that are tacked into place with hand stitches. A 13.5\u201d metal zipper with a metal pull is sewn to the proper left seam and two thread belt loops are hand tacked to the hip (one on either side). Two panels joined at the center front make up the skirt front with two knife pleats (one on either side of the skirt waist). There is one inseam pocket on the proper right. The bottom 2\u201d hem has been folded once and hand stitched into place with whipstitching and the back of the dress mirrors the front construction, with a slightly higher neckline. The inside of the dress is unlined, but the horizontal waist seam is reinforced with a gray synthetic plain weave ribbon. At the interior back neckline is a white woven brand label that reads [STYLED BY LYNBROOK] in blue and red script. There are blue stripes at both the top and bottom of the label. Below the brand label is a white size tag with [18] printed in black block text. All the dress seams are machine stitched together and the center front and back seams are finished with pinking."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.695"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "cotton, synthetic ribbon, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem ): 44 1/2 in. (113 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 20 in. (50.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (full): 40 1/2 in. (102.9 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (full): 32 in. (81.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1950s"
+    ],
+    "name": [
+     "Styled by Lynbrook",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd501d503c7-1a88-41ef-b342-9e10250d1fbf",
+    "title": {
+     "label": "Object Name",
+     "content": "Black A-line dress with pink and white stripes"
+    },
+    "record_ID": "nmaahc_2007.3.695",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLACK A-LINE DRESS WITH PINK AND WHITE STRIPES",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.695",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_695_001",
+       "guid": "http://n2t.net/ark:/65665/az99425b1dc-4389-4b57-8aad-9c672b74b8dd",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_695_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4412,
+       "height": 5440,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black A-line dress with pink and white stripes A black A-line dress with pink and white stripes. The sleeveless A-line dress is made from black, glazed cotton fabric, cut on the bias, with pink and white stripes. Two panels, joined at the center front seam, make up the bodice front. There is a deep V-neckline and arm holes that open from the side seam, with no arm's eye, but there's a 1.25\" vent where the shoulder seam transitions to the armhole. At the center front of the bodice are two double looped 4.5\" wide self-fabric bows that are tacked into place with hand stitches. A 13.5\" metal zipper with a metal pull is sewn to the proper left seam and two thread belt loops are hand tacked to the hip (one on either side). Two panels joined at the center front make up the skirt front with two knife pleats (one on either side of the skirt waist). There is one inseam pocket on the proper right. The bottom 2\" hem has been folded once and hand stitched into place with whipstitching and the back of the dress mirrors the front construction, with a slightly higher neckline. The inside of the dress is unlined, but the horizontal waist seam is reinforced with a gray synthetic plain weave ribbon. At the interior back neckline is a white woven brand label that reads [STYLED BY LYNBROOK] in blue and red script. There are blue stripes at both the top and bottom of the label. Below the brand label is a white size tag with [18] printed in black block text. All the dress seams are machine stitched together and the center front and back seams are finished with pinking. Length (shoulder to hem ): 44 1/2 in. (113 cm)\nWidth (shoulder to shoulder): 20 in. (50.8 cm)\nChest (full): 40 1/2 in. (102.9 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_001.tif",
+         "width": 4452,
+         "height": 5489,
+         "dimensions": "4452x5489"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_001.jpg",
+         "width": 4452,
+         "height": 5489,
+         "dimensions": "4452x5489"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_695_002",
+       "guid": "http://n2t.net/ark:/65665/az93183aaf1-fd26-43ff-98bf-b67ec2532d53",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_695_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4903,
+       "height": 5440,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black A-line dress with pink and white stripes A black A-line dress with pink and white stripes. The sleeveless A-line dress is made from black, glazed cotton fabric, cut on the bias, with pink and white stripes. Two panels, joined at the center front seam, make up the bodice front. There is a deep V-neckline and arm holes that open from the side seam, with no arm's eye, but there's a 1.25\" vent where the shoulder seam transitions to the armhole. At the center front of the bodice are two double looped 4.5\" wide self-fabric bows that are tacked into place with hand stitches. A 13.5\" metal zipper with a metal pull is sewn to the proper left seam and two thread belt loops are hand tacked to the hip (one on either side). Two panels joined at the center front make up the skirt front with two knife pleats (one on either side of the skirt waist). There is one inseam pocket on the proper right. The bottom 2\" hem has been folded once and hand stitched into place with whipstitching and the back of the dress mirrors the front construction, with a slightly higher neckline. The inside of the dress is unlined, but the horizontal waist seam is reinforced with a gray synthetic plain weave ribbon. At the interior back neckline is a white woven brand label that reads [STYLED BY LYNBROOK] in blue and red script. There are blue stripes at both the top and bottom of the label. Below the brand label is a white size tag with [18] printed in black block text. All the dress seams are machine stitched together and the center front and back seams are finished with pinking. Length (shoulder to hem ): 44 1/2 in. (113 cm)\nWidth (shoulder to shoulder): 20 in. (50.8 cm)\nChest (full): 40 1/2 in. (102.9 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_002.tif",
+         "width": 5040,
+         "height": 5592,
+         "dimensions": "5040x5592"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_002.jpg",
+         "width": 5040,
+         "height": 5592,
+         "dimensions": "5040x5592"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_695_003",
+       "guid": "http://n2t.net/ark:/65665/az91385b94c-fd1b-4409-a302-2d8ddf673093",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_695_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4480,
+       "height": 3028,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_695_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black A-line dress with pink and white stripes A black A-line dress with pink and white stripes. The sleeveless A-line dress is made from black, glazed cotton fabric, cut on the bias, with pink and white stripes. Two panels, joined at the center front seam, make up the bodice front. There is a deep V-neckline and arm holes that open from the side seam, with no arm's eye, but there's a 1.25\" vent where the shoulder seam transitions to the armhole. At the center front of the bodice are two double looped 4.5\" wide self-fabric bows that are tacked into place with hand stitches. A 13.5\" metal zipper with a metal pull is sewn to the proper left seam and two thread belt loops are hand tacked to the hip (one on either side). Two panels joined at the center front make up the skirt front with two knife pleats (one on either side of the skirt waist). There is one inseam pocket on the proper right. The bottom 2\" hem has been folded once and hand stitched into place with whipstitching and the back of the dress mirrors the front construction, with a slightly higher neckline. The inside of the dress is unlined, but the horizontal waist seam is reinforced with a gray synthetic plain weave ribbon. At the interior back neckline is a white woven brand label that reads [STYLED BY LYNBROOK] in blue and red script. There are blue stripes at both the top and bottom of the label. Below the brand label is a white size tag with [18] printed in black block text. All the dress seams are machine stitched together and the center front and back seams are finished with pinking. Length (shoulder to hem ): 44 1/2 in. (113 cm)\nWidth (shoulder to shoulder): 20 in. (50.8 cm)\nChest (full): 40 1/2 in. (102.9 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_003.tif",
+         "width": 4493,
+         "height": 3037,
+         "dimensions": "4493x3037"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_003.jpg",
+         "width": 4493,
+         "height": 3037,
+         "dimensions": "4493x3037"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_695_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.695",
+  "hash": "2664e2416f5f7b9efca0b397e8aba06947cd2590",
+  "docSignature": "467cf7170eafe393aef7b511295b9dcc",
+  "timestamp": 1754383264,
+  "lastTimeUpdated": 1793269550,
+  "title": "Black A-line dress with pink and white stripes"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/26.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

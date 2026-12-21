@@ -1,0 +1,332 @@
+{
+ "response": {
+  "id": "ld1-1772706593579-1772706597263-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1980s - 1990s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A quilted white blouse with a beaded embellishment. The front of the bodice is made from one panel of white synthetic fabric that is quilted throughout, creating a puffed effect. There are two 9\u201d bust darts (one on each side) and a 1.75\u201d wide standing band collar made from one panel of fabric. At the proper right bust area is a floral embellishment of leaves and stems made of iridescent plastic sequins and outlined by silver glass beads. Each puff sleeve is made from panel of what synthetic fabric, sewn to itself at the inner arm. The sleeves are voluminous at the shoulder and tighten at the upper arm with three vertical darts. Sewn to the waist is a 7.25\u201d wide peplum \u2013 one panel for the front and two panels for the back. The back of the bodice is made from two white quilted panels, bisected by a 20.5\u201d white zipper pull with plastic teeth. At the end of the zipper is a .75\u201d weight wrapped in a 1.625\u201d piece of white synthetic fabric that has been handsewn around it. Three sets of metal hooks and eyes are sewn about the white zipper."
+     },
+     {
+      "label": "Description",
+      "content": "The inside of the blouse is lined with white synthetic fabric and a .5\u201d band of white machine lace lines the cuff of each sleeve. The inner construction matches that of the outer construction and the blouse peplum is self-lined. At the center back neck is a white fabric label that reads [PHILADELPHIA / GTORIGINALS]"
+     }
+    ],
+    "place": [
+     {
+      "label": "Place made",
+      "content": "Philadelphia, Pennsylvania, United States"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.842"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "blouses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "polyester with lace, sequins, glass beads, plastic and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (collar to hem): 27 in. (68.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 15 1/2 in. (39.4 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (full): 37 in. (94 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (full): 32 in. (81.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1980s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "place": [
+     "United States",
+     "Philadelphia",
+     "Pennsylvania"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L5": {
+       "type": "City",
+       "content": "Philadelphia"
+      }
+     },
+     {
+      "L3": {
+       "type": "State",
+       "content": "Pennsylvania"
+      }
+     },
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     }
+    ],
+    "object_type": [
+     "Blouses (main garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd544aaab48-65eb-44c5-9126-937e852bd6e9",
+    "title": {
+     "label": "Object Name",
+     "content": "Quilted white blouse with beaded embellishment"
+    },
+    "record_ID": "nmaahc_2007.3.842",
+    "unit_code": "NMAAHC",
+    "title_sort": "QUILTED WHITE BLOUSE WITH BEADED EMBELLISHMENT",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.842",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_842_001",
+       "guid": "http://n2t.net/ark:/65665/az9c91bd2b9-2255-40ae-b9c5-b5c31612da0b",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_842_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8320,
+       "height": 6603,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Quilted white blouse with beaded embellishment A quilted white blouse with a beaded embellishment. The front of the bodice is made from one panel of white synthetic fabric that is quilted throughout, creating a puffed effect. There are two 9\" bust darts (one on each side) and a 1.75\" wide standing band collar made from one panel of fabric. At the proper right bust area is a floral embellishment of leaves and stems made of iridescent plastic sequins and outlined by silver glass beads. Each puff sleeve is made from panel of what synthetic fabric, sewn to itself at the inner arm. The sleeves are voluminous at the shoulder and tighten at the upper arm with three vertical darts. Sewn to the waist is a 7.25\" wide peplum - one panel for the front and two panels for the back. The back of the bodice is made from two white quilted panels, bisected by a 20.5\" white zipper pull with plastic teeth. At the end of the zipper is a .75\" weight wrapped in a 1.625\" piece of white synthetic fabric that has been handsewn around it. Three sets of metal hooks and eyes are sewn about the white zipper. \nThe inside of the blouse is lined with white synthetic fabric and a .5\" band of white machine lace lines the cuff of each sleeve. The inner construction matches that of the outer construction and the blouse peplum is self-lined. At the center back neck is a white fabric label that reads [PHILADELPHIA / GTORIGINALS] \n Length (collar to hem): 27 in. (68.6 cm)\nWidth (shoulder to shoulder): 15 1/2 in. (39.4 cm)\nChest (full): 37 in. (94 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_001.tif",
+         "width": 8423,
+         "height": 6685,
+         "dimensions": "8423x6685"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_001.jpg",
+         "width": 8423,
+         "height": 6685,
+         "dimensions": "8423x6685"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_842_002",
+       "guid": "http://n2t.net/ark:/65665/az916a868b9-0a86-461d-868b-fef1522877f8",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_842_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8640,
+       "height": 7607,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Quilted white blouse with beaded embellishment A quilted white blouse with a beaded embellishment. The front of the bodice is made from one panel of white synthetic fabric that is quilted throughout, creating a puffed effect. There are two 9\" bust darts (one on each side) and a 1.75\" wide standing band collar made from one panel of fabric. At the proper right bust area is a floral embellishment of leaves and stems made of iridescent plastic sequins and outlined by silver glass beads. Each puff sleeve is made from panel of what synthetic fabric, sewn to itself at the inner arm. The sleeves are voluminous at the shoulder and tighten at the upper arm with three vertical darts. Sewn to the waist is a 7.25\" wide peplum - one panel for the front and two panels for the back. The back of the bodice is made from two white quilted panels, bisected by a 20.5\" white zipper pull with plastic teeth. At the end of the zipper is a .75\" weight wrapped in a 1.625\" piece of white synthetic fabric that has been handsewn around it. Three sets of metal hooks and eyes are sewn about the white zipper. \nThe inside of the blouse is lined with white synthetic fabric and a .5\" band of white machine lace lines the cuff of each sleeve. The inner construction matches that of the outer construction and the blouse peplum is self-lined. At the center back neck is a white fabric label that reads [PHILADELPHIA / GTORIGINALS] \n Length (collar to hem): 27 in. (68.6 cm)\nWidth (shoulder to shoulder): 15 1/2 in. (39.4 cm)\nChest (full): 37 in. (94 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_002.tif",
+         "width": 8952,
+         "height": 7882,
+         "dimensions": "8952x7882"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_002.jpg",
+         "width": 8952,
+         "height": 7882,
+         "dimensions": "8952x7882"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_842_003",
+       "guid": "http://n2t.net/ark:/65665/az9eb06ef4c-c84a-4aae-8579-0ebec5975a62",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_842_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3728,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_842_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Quilted white blouse with beaded embellishment A quilted white blouse with a beaded embellishment. The front of the bodice is made from one panel of white synthetic fabric that is quilted throughout, creating a puffed effect. There are two 9\" bust darts (one on each side) and a 1.75\" wide standing band collar made from one panel of fabric. At the proper right bust area is a floral embellishment of leaves and stems made of iridescent plastic sequins and outlined by silver glass beads. Each puff sleeve is made from panel of what synthetic fabric, sewn to itself at the inner arm. The sleeves are voluminous at the shoulder and tighten at the upper arm with three vertical darts. Sewn to the waist is a 7.25\" wide peplum - one panel for the front and two panels for the back. The back of the bodice is made from two white quilted panels, bisected by a 20.5\" white zipper pull with plastic teeth. At the end of the zipper is a .75\" weight wrapped in a 1.625\" piece of white synthetic fabric that has been handsewn around it. Three sets of metal hooks and eyes are sewn about the white zipper. \nThe inside of the blouse is lined with white synthetic fabric and a .5\" band of white machine lace lines the cuff of each sleeve. The inner construction matches that of the outer construction and the blouse peplum is self-lined. At the center back neck is a white fabric label that reads [PHILADELPHIA / GTORIGINALS] \n Length (collar to hem): 27 in. (68.6 cm)\nWidth (shoulder to shoulder): 15 1/2 in. (39.4 cm)\nChest (full): 37 in. (94 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_003.tif",
+         "width": 3890,
+         "height": 4007,
+         "dimensions": "3890x4007"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_003.jpg",
+         "width": 3890,
+         "height": 4007,
+         "dimensions": "3890x4007"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_842_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.842",
+  "hash": "8be634f62277638cea2fa5dc2c041c2c622da8d3",
+  "docSignature": "c76d98d6167e415bead7ba6894c7ef36",
+  "timestamp": 1772708838,
+  "lastTimeUpdated": 1793269550,
+  "title": "Quilted white blouse with beaded embellishment"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/8b.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

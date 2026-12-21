@@ -1,0 +1,245 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1733913842397-1733913845838-1",
+  "title": "Cream and silver double breasted jacket",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.654",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "ca. 1978"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A cream and silver double breasted jacket made with synthetic brocade. The brocade is formed of circles and flowers woven with synthetic cream and metallic thread. The jacket has a notched collar, with an oversized lapel. The fabric used on the collar goes in a different grain starting at the notch. The jacket has long set in sleeves with three plastic decorative buttons sewn at the wrist. The jacket opens at the center front with the proper left side slightly covering the proper right side. Three white plastic buttons and a dart are sewn to each side of the center front opening. The buttons on the proper left side are decorative. The back of the jacket has a center back seam. The inside of the jacket is lined with cream synthetic and faced with brocade along the neckline, center front opening, and hem. A plastic button is sewn to the inside of the jacket at the proper left opening along the facing. Padding is encased between the brocade and lining at the shoulders. The seams on the jacket are machine stitched. The lining is stitched to ends of the sleeves and the jacket\u2019s hem with machine overcast stitches."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.654"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "synthetic brocade, synthetic, metallic thread, and plastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "L x W: 25 3/4 \u00d7 17 in. (65.4 \u00d7 43.2 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1980s",
+     "1970s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5e997e1b0-81b2-4486-a66f-2b8fe7ceb6a8",
+    "title": {
+     "label": "Object Name",
+     "content": "Cream and silver double breasted jacket"
+    },
+    "record_ID": "nmaahc_2007.3.654",
+    "unit_code": "NMAAHC",
+    "title_sort": "CREAM AND SILVER DOUBLE BREASTED JACKET",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.654",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_654_001",
+       "guid": "http://n2t.net/ark:/65665/az9a7a3d980-f771-4e6c-8282-e90d685a3f20",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_654_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6720,
+       "height": 5102,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_654_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_654_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream and silver double breasted jacket A cream and silver double breasted jacket made with synthetic brocade. The brocade is formed of circles and flowers woven with synthetic cream and metallic thread. The jacket has a notched collar, with an oversized lapel. The fabric used on the collar goes in a different grain starting at the notch. The jacket has long set in sleeves with three plastic decorative buttons sewn at the wrist. The jacket opens at the center front with the proper left side slightly covering the proper right side. Three white plastic buttons and a dart are sewn to each side of the center front opening. The buttons on the proper left side are decorative. The back of the jacket has a center back seam. The inside of the jacket is lined with cream synthetic and faced with brocade along the neckline, center front opening, and hem. A plastic button is sewn to the inside of the jacket at the proper left opening along the facing. Padding is encased between the brocade and lining at the shoulders. The seams on the jacket are machine stitched. The lining is stitched to ends of the sleeves and the jacket's hem with machine overcast stitches. L x W: 25 3/4 \u00d7 17 in. (65.4 \u00d7 43.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_001.tif",
+         "width": 6854,
+         "height": 5204,
+         "dimensions": "6854x5204"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_001.jpg",
+         "width": 6854,
+         "height": 5204,
+         "dimensions": "6854x5204"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_654_002",
+       "guid": "http://n2t.net/ark:/65665/az9d30d911c-40fb-45d7-93a4-b3213bd0df4f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_654_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6720,
+       "height": 5102,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_654_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_654_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream and silver double breasted jacket A cream and silver double breasted jacket made with synthetic brocade. The brocade is formed of circles and flowers woven with synthetic cream and metallic thread. The jacket has a notched collar, with an oversized lapel. The fabric used on the collar goes in a different grain starting at the notch. The jacket has long set in sleeves with three plastic decorative buttons sewn at the wrist. The jacket opens at the center front with the proper left side slightly covering the proper right side. Three white plastic buttons and a dart are sewn to each side of the center front opening. The buttons on the proper left side are decorative. The back of the jacket has a center back seam. The inside of the jacket is lined with cream synthetic and faced with brocade along the neckline, center front opening, and hem. A plastic button is sewn to the inside of the jacket at the proper left opening along the facing. Padding is encased between the brocade and lining at the shoulders. The seams on the jacket are machine stitched. The lining is stitched to ends of the sleeves and the jacket's hem with machine overcast stitches. L x W: 25 3/4 \u00d7 17 in. (65.4 \u00d7 43.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_002.tif",
+         "width": 6857,
+         "height": 5206,
+         "dimensions": "6857x5206"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_002.jpg",
+         "width": 6857,
+         "height": 5206,
+         "dimensions": "6857x5206"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_654_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "6b014fcf32afa9176ebe5d46d7f6f235c1cbf8bc",
+  "docSignature": "a69b1928b25689773768190b3302f633",
+  "timestamp": "1733917054",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:36Z"
+}

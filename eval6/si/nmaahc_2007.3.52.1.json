@@ -1,0 +1,492 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1643398738600-1643398742571-0",
+  "title": "Lavender tweed swing coat designed by Arthur McGee",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.52.1",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "mid 20th-late 20th century"
+     }
+    ],
+    "name": [
+     {
+      "label": "Designed by",
+      "content": "Arthur McGee, American, 1933 - 2019"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders."
+     },
+     {
+      "label": "Description",
+      "content": "The coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels."
+     }
+    ],
+    "place": [
+     {
+      "label": "Place made",
+      "content": "New York City, New York, United States, North and Central America"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.52.1"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "coats"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool, silk satin, and metal fasteners"
+     },
+     {
+      "label": "Dimensions",
+      "content": "H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1960s"
+    ],
+    "name": [
+     "McGee, Arthur L.",
+     "Black Fashion Museum"
+    ],
+    "place": [
+     "New York City",
+     "United States",
+     "North and Central America"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L5": {
+       "type": "City",
+       "content": "New York City"
+      }
+     },
+     {
+      "L3": {
+       "type": "State",
+       "content": "New York"
+      }
+     },
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     },
+     {
+      "L1": {
+       "type": "Continent",
+       "content": "North and Central America"
+      }
+     }
+    ],
+    "object_type": [
+     "Coats (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5a292c91e-7d63-4022-8c14-b9c18217ffa1",
+    "title": {
+     "label": "Object Name",
+     "content": "Lavender tweed swing coat designed by Arthur McGee"
+    },
+    "record_ID": "nmaahc_2007.3.52.1",
+    "unit_code": "NMAAHC",
+    "title_sort": "LAVENDER TWEED SWING COAT DESIGNED BY ARTHUR MCGEE",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.52.1",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_52_1_001",
+       "guid": "http://n2t.net/ark:/65665/az99f231c05-0e78-4e07-9d81-353c187c55a4",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_52_1_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5280,
+       "height": 8000,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Lavender tweed swing coat designed by Arthur McGee\n Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders.\n\nThe coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels. H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_001.tif",
+         "width": 5356,
+         "height": 8115,
+         "dimensions": "5356x8115"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_001.jpg",
+         "width": 5356,
+         "height": 8115,
+         "dimensions": "5356x8115"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_52_1_002",
+       "guid": "http://n2t.net/ark:/65665/az9fa492806-74dd-4642-b127-6cdd64df8f98",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_52_1_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5280,
+       "height": 8000,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Lavender tweed swing coat designed by Arthur McGee\n Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders.\n\nThe coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels. H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_002.tif",
+         "width": 5356,
+         "height": 8115,
+         "dimensions": "5356x8115"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_002.jpg",
+         "width": 5356,
+         "height": 8115,
+         "dimensions": "5356x8115"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_52_1_003",
+       "guid": "http://n2t.net/ark:/65665/az91b152345-e7fb-4ef3-b450-14540f21bbfd",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_52_1_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Lavender tweed swing coat designed by Arthur McGee\n Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders.\n\nThe coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels. H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_003.tif",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_003.jpg",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_003_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_52_1_004",
+       "guid": "http://n2t.net/ark:/65665/az9b56bd1fc-f2a1-424d-8ec1-c729fd6cc845",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_52_1_004",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_004",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_004",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Lavender tweed swing coat designed by Arthur McGee\n Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders.\n\nThe coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels. H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_004.tif",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_004.jpg",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_004_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_004_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_52_1_005",
+       "guid": "http://n2t.net/ark:/65665/az9642c815c-ea73-460e-b5dd-f5a7dd6f6687",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_52_1_005",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_005",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_005",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Lavender tweed swing coat designed by Arthur McGee\n Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders.\n\nThe coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels. H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_005.tif",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_005.jpg",
+         "width": 3840,
+         "height": 5760,
+         "dimensions": "3840x5760"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_005_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_005_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_52_1_006",
+       "guid": "http://n2t.net/ark:/65665/az9b38314d6-59af-4e87-9c32-b97a0a7517a6",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_52_1_006",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_006",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_006",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Lavender tweed swing coat designed by Arthur McGee\n Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders.\n\nThe coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels. H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_006.tif",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_006.jpg",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_006_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_006_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_52_1_007",
+       "guid": "http://n2t.net/ark:/65665/az9f50b8ef0-098f-4113-beca-36fe1337e587",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_52_1_007",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5760,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_007",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_52_1_007",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Lavender tweed swing coat designed by Arthur McGee\n Lavender wool tweed swing coat designed by Arthur McGee. The fabric has multi-colored wool woven flecks. The coat has a spread collar, full-length flared sleeves, and falls just below the knee. It closes at the center front neck with one (1) snap and one (1) large round metal decorative brooch-like button with a purple rhinestone at the center. The rest of the front center opening does not fasten. There is one (1) horizontal pocket sewn at the proper left front waist. Pleats are sewn at each underarm to create additional flare at the sides. The back is made extra full with a deep box pleat sewn at the center back just below the shoulders.\n\nThe coat is fully lined in green silk satin. The body has an additional lining between the facing and the satin made from green wool. The linings of the body are not seamed to the interior bottom hem, but are instead left loose with a turned hem finish. The wool lining is slightly shorter than the satin lining. There are no labels. H x W (flat): 45 \u00d7 45 1/2 in. (114.3 \u00d7 115.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_007.tif",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_007.jpg",
+         "width": 5760,
+         "height": 3840,
+         "dimensions": "5760x3840"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_007_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_52_1_007_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 7
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "1d2d80edf26be65050b2b88bfa20c1482f8afd98",
+  "docSignature": "13146e1c37df566b1265e1027fd10299",
+  "timestamp": "1663781623",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:26Z"
+}

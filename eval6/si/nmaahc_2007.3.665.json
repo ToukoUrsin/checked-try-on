@@ -1,0 +1,256 @@
+{
+ "response": {
+  "id": "ld1-1743503106385-1743503109126-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1900s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A black silk taffeta blouse with a back drawstring. The blouse features a 1\" band collar made from one panel of fabric. The front of the blouse is made from two panels of fabric that are pleated at the shoulder seams. They close down the center front with five metal snaps hand sewn to a 1 \u00bc\u201d wide button placket. Both sleaves are made from one panel of fabric that are seamed at the inner arm. They are gathered and sewn into both the shoulder seams and 3\u201d cuffs. Each cuff has a 4\u201d placket leading to it. The interior and exterior cuff panels encase a layer of stiffener (possibly buckram) between them. The back of the blouse is one panel of fabric that is slightly shorter than the front. The back is gathered near the hem and sewn to a 1\u201d self-fabric drawstring channel that contains a 3/8\u201d width self-fabric drawstring. The interior of the blouse is unlined and there is no label."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Craftsmanship"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Blsck Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.665"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "blouses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk taffeta, buckram, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (collar to waist): 21 3/4 in (55.2 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): \u00d7 16 1/2 in. (41.9 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist: 44 in. (111.8 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1900s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion",
+     "Craftsmanship"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Blouses (main garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd564677470-2ff2-41ed-84c7-2081cf4e686d",
+    "title": {
+     "label": "Object Name",
+     "content": "Black silk taffeta blouse with back drawstring"
+    },
+    "record_ID": "nmaahc_2007.3.665",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLACK SILK TAFFETA BLOUSE WITH BACK DRAWSTRING",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.665",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_665_001",
+       "guid": "http://n2t.net/ark:/65665/az999ad0456-1e67-4c4e-a3a4-bd0230cf183b",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_665_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7360,
+       "height": 5508,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_665_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_665_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black silk taffeta blouse with back drawstring A black silk taffeta blouse with a back drawstring. The blouse features a 1\" band collar made from one panel of fabric. The front of the blouse is made from two panels of fabric that are pleated at the shoulder seams. They close down the center front with five metal snaps hand sewn to a 1 \u00bc\" wide button placket. Both sleaves are made from one panel of fabric that are seamed at the inner arm. They are gathered and sewn into both the shoulder seams and 3\" cuffs. Each cuff has a 4\" placket leading to it. The interior and exterior cuff panels encase a layer of stiffener (possibly buckram) between them. The back of the blouse is one panel of fabric that is slightly shorter than the front. The back is gathered near the hem and sewn to a 1\" self-fabric drawstring channel that contains a 3/8\" width self-fabric drawstring. The interior of the blouse is unlined and there is no label. Length (collar to waist): 21 3/4 in  (55.2 cm) \nWidth (shoulder to shoulder): \u00d7 16 1/2 in. (41.9 cm)\nWaist: 44 in. (111.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_001.tif",
+         "width": 7476,
+         "height": 5595,
+         "dimensions": "7476x5595"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_001.jpg",
+         "width": 7476,
+         "height": 5595,
+         "dimensions": "7476x5595"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_665_002",
+       "guid": "http://n2t.net/ark:/65665/az930d068b2-9909-4d78-9b4b-093ead5b374f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_665_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7040,
+       "height": 5524,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_665_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_665_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black silk taffeta blouse with back drawstring A black silk taffeta blouse with a back drawstring. The blouse features a 1\" band collar made from one panel of fabric. The front of the blouse is made from two panels of fabric that are pleated at the shoulder seams. They close down the center front with five metal snaps hand sewn to a 1 \u00bc\" wide button placket. Both sleaves are made from one panel of fabric that are seamed at the inner arm. They are gathered and sewn into both the shoulder seams and 3\" cuffs. Each cuff has a 4\" placket leading to it. The interior and exterior cuff panels encase a layer of stiffener (possibly buckram) between them. The back of the blouse is one panel of fabric that is slightly shorter than the front. The back is gathered near the hem and sewn to a 1\" self-fabric drawstring channel that contains a 3/8\" width self-fabric drawstring. The interior of the blouse is unlined and there is no label. Length (collar to waist): 21 3/4 in  (55.2 cm) \nWidth (shoulder to shoulder): \u00d7 16 1/2 in. (41.9 cm)\nWaist: 44 in. (111.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_002.tif",
+         "width": 7285,
+         "height": 5716,
+         "dimensions": "7285x5716"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_002.jpg",
+         "width": 7285,
+         "height": 5716,
+         "dimensions": "7285x5716"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_665_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.665",
+  "hash": "fcd27ab16c13ff90b17b3d04b2ab2180340efee9",
+  "docSignature": "bc0cc020499524c119395747a96ef3af",
+  "timestamp": 1743504928,
+  "lastTimeUpdated": 1793269550,
+  "title": "Black silk taffeta blouse with back drawstring"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/fc.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

@@ -1,0 +1,449 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1756975001566-1756975004131-0",
+  "title": "Blue wool tweed jacket and skirt",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.265ab",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1960s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Pasternak, American, 1903 - 1961"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A blue wool tweed jacket (a) and matching skirt (b). The blue wool collarless tweed jacket features a boxy cut and opens center front with three abalone shell buttons measuring roughly 1.5\" in diameter. The abalone buttons are hand sewn to the proper left panel and correspond to three buttonholes on the proper left. One metal hook and eye set is sewn to the top and bottom of the jacket opening for extra security. There are two 3\u201d diagonal bust darts, one on each side, that each intersect with two vertical bust shaping darts. Towards the hem of the jacket are two 5\u201d long faux welt pockets. Each sleeve is made from one panel of wool tweed sewn to itself at the inner arm."
+     },
+     {
+      "label": "Description",
+      "content": "The back of the jacket is made from two panels of wool tweed sewn together at the center back seam and there are two darts at each shoulder side. The outer dart is 2\" and the inner darts is 1\". Blue synthetic plain weave fabric lines the inside of the jacket and the lining construction mirrors that of the outside of the jacket. All interior lining is machine sewn to itself and handstitched the jacket\u2019s exterior. Padding is sewn to each shoulder interior. Sewn to the interior neck is a cream-colored brands label that reads [PASTERNAK / WASHINGTON, D.C.] in cream block text. A union label sewn to the interior proper right reads [NATIONAL / COAT AND SUIT INDUSTRY / RECOVERY BOARD] in blue text. A cream-colored fabric label sewn to the interior proper left panel reads [IMPORTED FABRIC / GLENHUNT] in green text."
+     },
+     {
+      "label": "Description",
+      "content": "A matching high waist, A-line skirt made from powder blue wool tweed (b). The front of the skirt is made from one panel that has been gathered and sewn into a 1\u201d waist band. There are two welt pockets, one on each side, that are lined with blue silk crepe. The skirt closes at the proper left with two sets of metal hooks and eyes sewn to the waistband and below the waistband is a 7\u201d blue metal zipper with metal teeth that has been handstitched into place. Two panels of blue wool tweed sewn together at the center back seam create the back of the skirt, and each panel has two 3\u201d darts that start at the waistband. At the bottom of the skirt is a 3.5\u201d single folded hem which is secured with blue synthetic binding tape. The inside of the skirt is lined with blue silk crepe that is machine sewn to itself but handsewn to the outside of the skirt. All interior wool seams have been pressed open and left raw. There is an internal hanging loop sewn to the interior proper right made from blue synthetic bias tape. There is no label."
+     }
+    ],
+    "place": [
+     {
+      "label": "Place used",
+      "content": "Washington, District of Columbia, United States, North and Central America"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     },
+     {
+      "label": "Topic",
+      "content": "Local and regional"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.265ab"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     },
+     {
+      "label": "Type",
+      "content": "skirts"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool tweed, plain weave lining, silk crepe, abalone shell, metal, canvas, and padding"
+     },
+     {
+      "label": "Dimensions",
+      "content": "a: jacket"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (a: collar to hem): 19 1/2 in. (49.5 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (a: shoulder to shouler): 14 in. (35.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (a: flat): 19 1/4 in. (48.9 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (a: flat): 17 1/4 in. (43.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "b: skirt"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (b: waist to hem): 24 in. (61 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (b: flat): 12 3/4 in. (32.4 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s"
+    ],
+    "name": [
+     "Pasternak",
+     "Black Fashion Museum"
+    ],
+    "place": [
+     "District of Columbia",
+     "United States",
+     "North and Central America",
+     "Washington"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L5": {
+       "type": "City",
+       "content": "Washington"
+      }
+     },
+     {
+      "L3": {
+       "type": "State",
+       "content": "District of Columbia"
+      }
+     },
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     },
+     {
+      "L1": {
+       "type": "Continent",
+       "content": "North and Central America"
+      }
+     }
+    ],
+    "object_type": [
+     "Skirts (garments)",
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5b0896d02-1832-437d-8dab-3888b8bae492",
+    "title": {
+     "label": "Object Name",
+     "content": "Blue wool tweed jacket and skirt"
+    },
+    "record_ID": "nmaahc_2007.3.265ab",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLUE WOOL TWEED JACKET AND SKIRT",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.265ab",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_265a_001",
+       "guid": "http://n2t.net/ark:/65665/az9165c1bb9-5016-49b7-8288-c05a966d0b82",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_265a_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6720,
+       "height": 4066,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue wool tweed jacket and skirt A blue wool tweed jacket (a) and matching skirt (b). The blue wool collarless tweed jacket features a boxy cut and opens center front with three abalone shell buttons measuring roughly 1.5\" in diameter. The abalone buttons are hand sewn to the proper left panel and correspond to three buttonholes on the proper left. One metal hook and eye set is sewn to the top and bottom of the jacket opening for extra security. There are two 3\" diagonal bust darts, one on each side, that each intersect with two vertical bust shaping darts. Towards the hem of the jacket are two 5\" long faux welt pockets. Each sleeve is made from one panel of wool tweed sewn to itself at the inner arm. \n\nThe back of the jacket is made from two panels of wool tweed sewn together at the center back seam and there are two darts at each shoulder side. The outer dart is 2\" and the inner darts is 1\". Blue synthetic plain weave fabric lines the inside of the jacket and the lining construction mirrors that of the outside of the jacket. All interior lining is machine sewn to itself and handstitched the jacket's exterior. Padding is sewn to each shoulder interior. Sewn to the interior neck is a cream-colored brands label that reads [PASTERNAK / WASHINGTON, D.C.] in cream block text. A union label sewn to the interior proper right reads [NATIONAL / COAT AND SUIT INDUSTRY / RECOVERY BOARD] in blue text. A cream-colored fabric label sewn to the interior proper left panel reads [IMPORTED FABRIC / GLENHUNT] in green text. \n\nA matching high waist, A-line skirt made from powder blue wool tweed (b). The front of the skirt is made from one panel that has been gathered and sewn into a 1\" waist band. There are two welt pockets, one on each side, that are lined with blue silk crepe. The skirt closes at the proper left with two sets of metal hooks and eyes sewn to the waistband and below the waistband is a 7\" blue metal zipper with metal teeth that has been handstitched into place. Two panels of blue wool tweed sewn together at the center back seam create the back of the skirt, and each panel has two 3\" darts that start at the waistband. At the bottom of the skirt is a 3.5\" single folded hem which is secured with blue synthetic binding tape. The inside of the skirt is lined with blue silk crepe that is machine sewn to itself but handsewn to the outside of the skirt. All interior wool seams have been pressed open and left raw. There is an internal hanging loop sewn to the interior proper right made from blue synthetic bias tape. There is no label.\n a: jacket\nLength (a: collar to hem): 19 1/2 in. (49.5 cm)\nWidth (a: shoulder to shouler): 14 in. (35.6 cm)\nChest (a: flat): 19 1/4 in. (48.9 cm)\nWaist (a: flat): 17 1/4 in. (43.8 cm)\n\nb: skirt\nLength (b: waist to hem): 24 in. (61 cm)\nWaist (b: flat): 12 3/4 in. (32.4 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_001.tif",
+         "width": 6726,
+         "height": 4070,
+         "dimensions": "6726x4070"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_001.jpg",
+         "width": 6726,
+         "height": 4070,
+         "dimensions": "6726x4070"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_265a_002",
+       "guid": "http://n2t.net/ark:/65665/az9f20549fd-4ad8-443a-8253-b2761d44c1af",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_265a_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 10240,
+       "height": 5978,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue wool tweed jacket and skirt A blue wool tweed jacket (a) and matching skirt (b). The blue wool collarless tweed jacket features a boxy cut and opens center front with three abalone shell buttons measuring roughly 1.5\" in diameter. The abalone buttons are hand sewn to the proper left panel and correspond to three buttonholes on the proper left. One metal hook and eye set is sewn to the top and bottom of the jacket opening for extra security. There are two 3\" diagonal bust darts, one on each side, that each intersect with two vertical bust shaping darts. Towards the hem of the jacket are two 5\" long faux welt pockets. Each sleeve is made from one panel of wool tweed sewn to itself at the inner arm. \n\nThe back of the jacket is made from two panels of wool tweed sewn together at the center back seam and there are two darts at each shoulder side. The outer dart is 2\" and the inner darts is 1\". Blue synthetic plain weave fabric lines the inside of the jacket and the lining construction mirrors that of the outside of the jacket. All interior lining is machine sewn to itself and handstitched the jacket's exterior. Padding is sewn to each shoulder interior. Sewn to the interior neck is a cream-colored brands label that reads [PASTERNAK / WASHINGTON, D.C.] in cream block text. A union label sewn to the interior proper right reads [NATIONAL / COAT AND SUIT INDUSTRY / RECOVERY BOARD] in blue text. A cream-colored fabric label sewn to the interior proper left panel reads [IMPORTED FABRIC / GLENHUNT] in green text. \n\nA matching high waist, A-line skirt made from powder blue wool tweed (b). The front of the skirt is made from one panel that has been gathered and sewn into a 1\" waist band. There are two welt pockets, one on each side, that are lined with blue silk crepe. The skirt closes at the proper left with two sets of metal hooks and eyes sewn to the waistband and below the waistband is a 7\" blue metal zipper with metal teeth that has been handstitched into place. Two panels of blue wool tweed sewn together at the center back seam create the back of the skirt, and each panel has two 3\" darts that start at the waistband. At the bottom of the skirt is a 3.5\" single folded hem which is secured with blue synthetic binding tape. The inside of the skirt is lined with blue silk crepe that is machine sewn to itself but handsewn to the outside of the skirt. All interior wool seams have been pressed open and left raw. There is an internal hanging loop sewn to the interior proper right made from blue synthetic bias tape. There is no label.\n a: jacket\nLength (a: collar to hem): 19 1/2 in. (49.5 cm)\nWidth (a: shoulder to shouler): 14 in. (35.6 cm)\nChest (a: flat): 19 1/4 in. (48.9 cm)\nWaist (a: flat): 17 1/4 in. (43.8 cm)\n\nb: skirt\nLength (b: waist to hem): 24 in. (61 cm)\nWaist (b: flat): 12 3/4 in. (32.4 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_002.tif",
+         "width": 14119,
+         "height": 8242,
+         "dimensions": "14119x8242"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_002.jpg",
+         "width": 14119,
+         "height": 8242,
+         "dimensions": "14119x8242"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_265a_003",
+       "guid": "http://n2t.net/ark:/65665/az9deab330a-374e-4b94-addc-76e61721fdc2",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_265a_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8640,
+       "height": 6562,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265a_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue wool tweed jacket and skirt A blue wool tweed jacket (a) and matching skirt (b). The blue wool collarless tweed jacket features a boxy cut and opens center front with three abalone shell buttons measuring roughly 1.5\" in diameter. The abalone buttons are hand sewn to the proper left panel and correspond to three buttonholes on the proper left. One metal hook and eye set is sewn to the top and bottom of the jacket opening for extra security. There are two 3\" diagonal bust darts, one on each side, that each intersect with two vertical bust shaping darts. Towards the hem of the jacket are two 5\" long faux welt pockets. Each sleeve is made from one panel of wool tweed sewn to itself at the inner arm. \n\nThe back of the jacket is made from two panels of wool tweed sewn together at the center back seam and there are two darts at each shoulder side. The outer dart is 2\" and the inner darts is 1\". Blue synthetic plain weave fabric lines the inside of the jacket and the lining construction mirrors that of the outside of the jacket. All interior lining is machine sewn to itself and handstitched the jacket's exterior. Padding is sewn to each shoulder interior. Sewn to the interior neck is a cream-colored brands label that reads [PASTERNAK / WASHINGTON, D.C.] in cream block text. A union label sewn to the interior proper right reads [NATIONAL / COAT AND SUIT INDUSTRY / RECOVERY BOARD] in blue text. A cream-colored fabric label sewn to the interior proper left panel reads [IMPORTED FABRIC / GLENHUNT] in green text. \n\nA matching high waist, A-line skirt made from powder blue wool tweed (b). The front of the skirt is made from one panel that has been gathered and sewn into a 1\" waist band. There are two welt pockets, one on each side, that are lined with blue silk crepe. The skirt closes at the proper left with two sets of metal hooks and eyes sewn to the waistband and below the waistband is a 7\" blue metal zipper with metal teeth that has been handstitched into place. Two panels of blue wool tweed sewn together at the center back seam create the back of the skirt, and each panel has two 3\" darts that start at the waistband. At the bottom of the skirt is a 3.5\" single folded hem which is secured with blue synthetic binding tape. The inside of the skirt is lined with blue silk crepe that is machine sewn to itself but handsewn to the outside of the skirt. All interior wool seams have been pressed open and left raw. There is an internal hanging loop sewn to the interior proper right made from blue synthetic bias tape. There is no label.\n a: jacket\nLength (a: collar to hem): 19 1/2 in. (49.5 cm)\nWidth (a: shoulder to shouler): 14 in. (35.6 cm)\nChest (a: flat): 19 1/4 in. (48.9 cm)\nWaist (a: flat): 17 1/4 in. (43.8 cm)\n\nb: skirt\nLength (b: waist to hem): 24 in. (61 cm)\nWaist (b: flat): 12 3/4 in. (32.4 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_003.tif",
+         "width": 8934,
+         "height": 6785,
+         "dimensions": "8934x6785"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_003.jpg",
+         "width": 8934,
+         "height": 6785,
+         "dimensions": "8934x6785"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265a_003_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_265b_001",
+       "guid": "http://n2t.net/ark:/65665/az91f2ac6d5-ac8d-4f88-aa3a-38e504c1f22f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_265b_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8556,
+       "height": 9600,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265b_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265b_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue wool tweed jacket and skirt A blue wool tweed jacket (a) and matching skirt (b). The blue wool collarless tweed jacket features a boxy cut and opens center front with three abalone shell buttons measuring roughly 1.5\" in diameter. The abalone buttons are hand sewn to the proper left panel and correspond to three buttonholes on the proper left. One metal hook and eye set is sewn to the top and bottom of the jacket opening for extra security. There are two 3\" diagonal bust darts, one on each side, that each intersect with two vertical bust shaping darts. Towards the hem of the jacket are two 5\" long faux welt pockets. Each sleeve is made from one panel of wool tweed sewn to itself at the inner arm. \n\nThe back of the jacket is made from two panels of wool tweed sewn together at the center back seam and there are two darts at each shoulder side. The outer dart is 2\" and the inner darts is 1\". Blue synthetic plain weave fabric lines the inside of the jacket and the lining construction mirrors that of the outside of the jacket. All interior lining is machine sewn to itself and handstitched the jacket's exterior. Padding is sewn to each shoulder interior. Sewn to the interior neck is a cream-colored brands label that reads [PASTERNAK / WASHINGTON, D.C.] in cream block text. A union label sewn to the interior proper right reads [NATIONAL / COAT AND SUIT INDUSTRY / RECOVERY BOARD] in blue text. A cream-colored fabric label sewn to the interior proper left panel reads [IMPORTED FABRIC / GLENHUNT] in green text. \n\nA matching high waist, A-line skirt made from powder blue wool tweed (b). The front of the skirt is made from one panel that has been gathered and sewn into a 1\" waist band. There are two welt pockets, one on each side, that are lined with blue silk crepe. The skirt closes at the proper left with two sets of metal hooks and eyes sewn to the waistband and below the waistband is a 7\" blue metal zipper with metal teeth that has been handstitched into place. Two panels of blue wool tweed sewn together at the center back seam create the back of the skirt, and each panel has two 3\" darts that start at the waistband. At the bottom of the skirt is a 3.5\" single folded hem which is secured with blue synthetic binding tape. The inside of the skirt is lined with blue silk crepe that is machine sewn to itself but handsewn to the outside of the skirt. All interior wool seams have been pressed open and left raw. There is an internal hanging loop sewn to the interior proper right made from blue synthetic bias tape. There is no label.\n a: jacket\nLength (a: collar to hem): 19 1/2 in. (49.5 cm)\nWidth (a: shoulder to shouler): 14 in. (35.6 cm)\nChest (a: flat): 19 1/4 in. (48.9 cm)\nWaist (a: flat): 17 1/4 in. (43.8 cm)\n\nb: skirt\nLength (b: waist to hem): 24 in. (61 cm)\nWaist (b: flat): 12 3/4 in. (32.4 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_001.tif",
+         "width": 8773,
+         "height": 9844,
+         "dimensions": "8773x9844"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_001.jpg",
+         "width": 8773,
+         "height": 9844,
+         "dimensions": "8773x9844"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_265b_002",
+       "guid": "http://n2t.net/ark:/65665/az9859f4b93-be5e-4e28-9f88-daacf3c8569c",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_265b_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8587,
+       "height": 9600,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265b_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_265b_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue wool tweed jacket and skirt A blue wool tweed jacket (a) and matching skirt (b). The blue wool collarless tweed jacket features a boxy cut and opens center front with three abalone shell buttons measuring roughly 1.5\" in diameter. The abalone buttons are hand sewn to the proper left panel and correspond to three buttonholes on the proper left. One metal hook and eye set is sewn to the top and bottom of the jacket opening for extra security. There are two 3\" diagonal bust darts, one on each side, that each intersect with two vertical bust shaping darts. Towards the hem of the jacket are two 5\" long faux welt pockets. Each sleeve is made from one panel of wool tweed sewn to itself at the inner arm. \n\nThe back of the jacket is made from two panels of wool tweed sewn together at the center back seam and there are two darts at each shoulder side. The outer dart is 2\" and the inner darts is 1\". Blue synthetic plain weave fabric lines the inside of the jacket and the lining construction mirrors that of the outside of the jacket. All interior lining is machine sewn to itself and handstitched the jacket's exterior. Padding is sewn to each shoulder interior. Sewn to the interior neck is a cream-colored brands label that reads [PASTERNAK / WASHINGTON, D.C.] in cream block text. A union label sewn to the interior proper right reads [NATIONAL / COAT AND SUIT INDUSTRY / RECOVERY BOARD] in blue text. A cream-colored fabric label sewn to the interior proper left panel reads [IMPORTED FABRIC / GLENHUNT] in green text. \n\nA matching high waist, A-line skirt made from powder blue wool tweed (b). The front of the skirt is made from one panel that has been gathered and sewn into a 1\" waist band. There are two welt pockets, one on each side, that are lined with blue silk crepe. The skirt closes at the proper left with two sets of metal hooks and eyes sewn to the waistband and below the waistband is a 7\" blue metal zipper with metal teeth that has been handstitched into place. Two panels of blue wool tweed sewn together at the center back seam create the back of the skirt, and each panel has two 3\" darts that start at the waistband. At the bottom of the skirt is a 3.5\" single folded hem which is secured with blue synthetic binding tape. The inside of the skirt is lined with blue silk crepe that is machine sewn to itself but handsewn to the outside of the skirt. All interior wool seams have been pressed open and left raw. There is an internal hanging loop sewn to the interior proper right made from blue synthetic bias tape. There is no label.\n a: jacket\nLength (a: collar to hem): 19 1/2 in. (49.5 cm)\nWidth (a: shoulder to shouler): 14 in. (35.6 cm)\nChest (a: flat): 19 1/4 in. (48.9 cm)\nWaist (a: flat): 17 1/4 in. (43.8 cm)\n\nb: skirt\nLength (b: waist to hem): 24 in. (61 cm)\nWaist (b: flat): 12 3/4 in. (32.4 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_002.tif",
+         "width": 8772,
+         "height": 9807,
+         "dimensions": "8772x9807"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_002.jpg",
+         "width": 8772,
+         "height": 9807,
+         "dimensions": "8772x9807"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_265b_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 5
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "646f4ffac9a6fa9ebe55d6d8950b49e4c40d0b92",
+  "docSignature": "39adcf8a86d475c05d3e967f2b83be6c",
+  "timestamp": "1756998306",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:08Z"
+}

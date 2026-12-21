@@ -1,0 +1,247 @@
+{
+ "response": {
+  "id": "ld1-1767262347358-1767262350159-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1960s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A blue and pink short sleeve printed dress with a collar. The dress is made of cotton sateen printed with clusters of arabesque shapes in pink, white, blue and black and has a self-fabric collar. A seven-inch long button placet is sewn at the center front below the collar. Three self-fabric covered metal buttons are sewn along the button placket. The short sleeves are made of the same panel as the dress and have no armscye seams. Two vertical shaping darts twelve inches long are sewn on the front of the dress. A diagonal bust dart is sewn on each side, ending at the side seams. The dress has a center back seam and two box pleats sewn on each side of the center back seam. An eleven-inch metal zipper is sewn along the proper left side seam and runs from the bottom of the armscye and ends at the waistline. A self-fabric three-inch-wide panel is sewn at hip level with a self-fabric bow sewn to the center. The center back seam continues into a seven-and-a-half-inch long vent at the bottom of the dress. The dress is unlined with the exception for the back of the dress above the waist seam which is lined with blue cotton. Blue bias tape is sewn along the lining fabric above the bottom of the armscye. The single fold hem is three inches long and has a blue synthetic ribbon sewn at the edge. The dress is unlabeled."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.881"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "cotton sateen, cotton, synthetic ribbon, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 44 3/4 in. (113.7 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 16 in. (40.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 16 1/4 in. (41.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd508819c0b-7ca2-426d-91b8-937721f70439",
+    "title": {
+     "label": "Object Name",
+     "content": "Blue and pink short sleeve printed dress with collar"
+    },
+    "record_ID": "nmaahc_2007.3.881",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLUE AND PINK SHORT SLEEVE PRINTED DRESS WITH COLLAR",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.881",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_881_001",
+       "guid": "http://n2t.net/ark:/65665/az93f87fb18-490f-46f8-aece-95025fef1c6e",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_881_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4884,
+       "height": 8640,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_881_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_881_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue and pink short sleeve printed dress with collar A blue and pink short sleeve printed dress with a collar. The dress is made of cotton sateen printed with clusters of arabesque shapes in pink, white, blue and black and has a self-fabric collar. A seven-inch long button placet is sewn at the center front below the collar. Three self-fabric covered metal buttons are sewn along the button placket. The short sleeves are made of the same panel as the dress and have no armscye seams. Two vertical shaping darts twelve inches long are sewn on the front of the dress. A diagonal bust dart is sewn on each side, ending at the side seams. The dress has a center back seam and two box pleats sewn on each side of the center back seam. An eleven-inch metal zipper is sewn along the proper left side seam and runs from the bottom of the armscye and ends at the waistline. A self-fabric three-inch-wide panel is sewn at hip level with a self-fabric bow sewn to the center. The center back seam continues into a seven-and-a-half-inch long vent at the bottom of the dress. The dress is unlined with the exception for the back of the dress above the waist seam which is lined with blue cotton. Blue bias tape is sewn along the lining fabric above the bottom of the armscye. The single fold hem is three inches long and has a blue synthetic ribbon sewn at the edge. The dress is unlabeled. Length (shoulder to hem): 44 3/4 in. (113.7 cm) \nWidth (shoulder to shoulder): 16 in. (40.6 cm) \nWaist (flat): 16 1/4 in. (41.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_001.tif",
+         "width": 4988,
+         "height": 8824,
+         "dimensions": "4988x8824"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_001.jpg",
+         "width": 4988,
+         "height": 8824,
+         "dimensions": "4988x8824"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_881_002",
+       "guid": "http://n2t.net/ark:/65665/az98c4eae7c-3e8e-46dc-91b4-ea1411d49b8b",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_881_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4866,
+       "height": 8640,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_881_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_881_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue and pink short sleeve printed dress with collar A blue and pink short sleeve printed dress with a collar. The dress is made of cotton sateen printed with clusters of arabesque shapes in pink, white, blue and black and has a self-fabric collar. A seven-inch long button placet is sewn at the center front below the collar. Three self-fabric covered metal buttons are sewn along the button placket. The short sleeves are made of the same panel as the dress and have no armscye seams. Two vertical shaping darts twelve inches long are sewn on the front of the dress. A diagonal bust dart is sewn on each side, ending at the side seams. The dress has a center back seam and two box pleats sewn on each side of the center back seam. An eleven-inch metal zipper is sewn along the proper left side seam and runs from the bottom of the armscye and ends at the waistline. A self-fabric three-inch-wide panel is sewn at hip level with a self-fabric bow sewn to the center. The center back seam continues into a seven-and-a-half-inch long vent at the bottom of the dress. The dress is unlined with the exception for the back of the dress above the waist seam which is lined with blue cotton. Blue bias tape is sewn along the lining fabric above the bottom of the armscye. The single fold hem is three inches long and has a blue synthetic ribbon sewn at the edge. The dress is unlabeled. Length (shoulder to hem): 44 3/4 in. (113.7 cm) \nWidth (shoulder to shoulder): 16 in. (40.6 cm) \nWaist (flat): 16 1/4 in. (41.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_002.tif",
+         "width": 4942,
+         "height": 8775,
+         "dimensions": "4942x8775"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_002.jpg",
+         "width": 4942,
+         "height": 8775,
+         "dimensions": "4942x8775"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_881_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.881",
+  "hash": "922f10fe103e8fed1a4d9bb5490d914cfa190f46",
+  "docSignature": "7d01f927276fef02ef44e7b4bff2b077",
+  "timestamp": 1767264454,
+  "lastTimeUpdated": 1793269550,
+  "title": "Blue and pink short sleeve printed dress with collar"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/92.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

@@ -1,0 +1,301 @@
+{
+ "response": {
+  "id": "ld1-1767262347358-1767262350121-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1960s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Gunter Project 2, German, 1968 - 1979"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A red collared dress with pink lining. The body of the dress is made from three panels of red synthetic plain weave fabric - two for the front, and one for the back. A pointed collar, made from one panel and fabric is sewn to the top. The dress opens center front with six 1.125\u201d wide red and white marbled plastic buttons that are sewn to the proper left of the dress. A single fabric covered snap is sewn to the very top proper left panel and the very bottom. The buttons correspond to six vertical buttonholes on the proper right. Each cap sleeve is made from one panel of fabric that\u2019s sewn to itself at the inner arm. There are two large ovoid panels \u2013 one on each side- sewn into the waist area, cinching the waist. A single thread belt loop is sewn into each side. One panel of red synthetic plain weave fabric makes up the main body of the coat. There are two darts under the collar, on the shoulders \u2013 one on each side. Similarly to the front, there are two side ovoid panels, that cinch the back waist. Bright pink synthetic plain weave fabric lines the inside of the coat. At the interior neck is a cream-colored fabric label that reads [GUNTER / PROJECT 2] in black text."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.814"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "synthetic plain weave, synthetic faille, plastic, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 38 1/2 in. (97.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 15 in. (38.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (full): 36 in. (91.4 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (full): 32 in. (81.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s"
+    ],
+    "name": [
+     "Gunter Project 2",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd574c55b9a-7909-4d5b-851c-c8a99b421f36",
+    "title": {
+     "label": "Object Name",
+     "content": "Red collared dress with pink lining"
+    },
+    "record_ID": "nmaahc_2007.3.814",
+    "unit_code": "NMAAHC",
+    "title_sort": "RED COLLARED DRESS WITH PINK LINING",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.814",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_814_001",
+       "guid": "http://n2t.net/ark:/65665/az9353a0b20-c086-40c6-91fe-e613dc8c8171",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_814_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4758,
+       "height": 7040,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red collared dress with pink lining A red collared dress with pink lining. The body of the dress is made from three panels of red synthetic plain weave fabric - two for the front, and one for the back. A pointed collar, made from one panel and fabric is sewn to the top. The dress opens center front with six 1.125\" wide red and white marbled plastic buttons that are sewn to the proper left of the dress. A single fabric covered snap is sewn to the very top proper left panel and the very bottom. The buttons correspond to six vertical buttonholes on the proper right. Each cap sleeve is made from one panel of fabric that's sewn to itself at the inner arm. There are two large ovoid panels - one on each side- sewn into the waist area, cinching the waist. A single thread belt loop is sewn into each side. One panel of red synthetic plain weave fabric makes up the main body of the coat. There are two darts under the collar, on the shoulders - one on each side. Similarly to the front, there are two side ovoid panels, that cinch the back waist. Bright pink synthetic plain weave fabric lines the inside of the coat. At the interior neck is a cream-colored fabric label that reads [GUNTER / PROJECT 2] in black text. Length (shoulder to hem): 38 1/2 in. (97.8 cm)\nWidth (shoulder to shoulder): 15 in. (38.1 cm)\nChest (full): 36 in. (91.4 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_001.tif",
+         "width": 4901,
+         "height": 7251,
+         "dimensions": "4901x7251"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_001.jpg",
+         "width": 4901,
+         "height": 7251,
+         "dimensions": "4901x7251"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_814_002",
+       "guid": "http://n2t.net/ark:/65665/az96d752f26-6012-432e-b13c-053ed6c31fc1",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_814_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5897,
+       "height": 8960,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red collared dress with pink lining A red collared dress with pink lining. The body of the dress is made from three panels of red synthetic plain weave fabric - two for the front, and one for the back. A pointed collar, made from one panel and fabric is sewn to the top. The dress opens center front with six 1.125\" wide red and white marbled plastic buttons that are sewn to the proper left of the dress. A single fabric covered snap is sewn to the very top proper left panel and the very bottom. The buttons correspond to six vertical buttonholes on the proper right. Each cap sleeve is made from one panel of fabric that's sewn to itself at the inner arm. There are two large ovoid panels - one on each side- sewn into the waist area, cinching the waist. A single thread belt loop is sewn into each side. One panel of red synthetic plain weave fabric makes up the main body of the coat. There are two darts under the collar, on the shoulders - one on each side. Similarly to the front, there are two side ovoid panels, that cinch the back waist. Bright pink synthetic plain weave fabric lines the inside of the coat. At the interior neck is a cream-colored fabric label that reads [GUNTER / PROJECT 2] in black text. Length (shoulder to hem): 38 1/2 in. (97.8 cm)\nWidth (shoulder to shoulder): 15 in. (38.1 cm)\nChest (full): 36 in. (91.4 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_002.tif",
+         "width": 6083,
+         "height": 9242,
+         "dimensions": "6083x9242"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_002.jpg",
+         "width": 6083,
+         "height": 9242,
+         "dimensions": "6083x9242"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_814_003",
+       "guid": "http://n2t.net/ark:/65665/az9f51b814b-e3d0-42b3-bed6-ee348f34b87d",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_814_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3711,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_814_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red collared dress with pink lining A red collared dress with pink lining. The body of the dress is made from three panels of red synthetic plain weave fabric - two for the front, and one for the back. A pointed collar, made from one panel and fabric is sewn to the top. The dress opens center front with six 1.125\" wide red and white marbled plastic buttons that are sewn to the proper left of the dress. A single fabric covered snap is sewn to the very top proper left panel and the very bottom. The buttons correspond to six vertical buttonholes on the proper right. Each cap sleeve is made from one panel of fabric that's sewn to itself at the inner arm. There are two large ovoid panels - one on each side- sewn into the waist area, cinching the waist. A single thread belt loop is sewn into each side. One panel of red synthetic plain weave fabric makes up the main body of the coat. There are two darts under the collar, on the shoulders - one on each side. Similarly to the front, there are two side ovoid panels, that cinch the back waist. Bright pink synthetic plain weave fabric lines the inside of the coat. At the interior neck is a cream-colored fabric label that reads [GUNTER / PROJECT 2] in black text. Length (shoulder to hem): 38 1/2 in. (97.8 cm)\nWidth (shoulder to shoulder): 15 in. (38.1 cm)\nChest (full): 36 in. (91.4 cm)\nWaist (full): 32 in. (81.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_003.tif",
+         "width": 3953,
+         "height": 4090,
+         "dimensions": "3953x4090"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_003.jpg",
+         "width": 3953,
+         "height": 4090,
+         "dimensions": "3953x4090"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_814_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.814",
+  "hash": "c39dd6661a62f979695c33114515731a92652303",
+  "docSignature": "fa50181978da670fe0be26339a8010f1",
+  "timestamp": 1767264454,
+  "lastTimeUpdated": 1793269550,
+  "title": "Red collared dress with pink lining"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/c3.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

@@ -1,0 +1,247 @@
+{
+ "response": {
+  "id": "ld1-1772706593579-1772706597350-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A black silk twill mid length dress printed with pink and blue flowers. The dress has a wide round neckline with a two inch wide folded collar. The short sleeves have no armscye seam and are made from the same panel of fabric as the bodice of the dress. A gusset is sewn on each sleeve. The dress has a center front seam which starts at the top of the neckline and ends below the bust. Silk velvet cording is sewn below the bustline, a decorative bow is sewn at the center front along the cording. The bust panels are gathered above the silk velvet cording. The dress has a waist seam, the dress is gathered below the waist seam. A center front seam starts below the waist seam and continues to the hemline. A single inverted box pleat is sewn to the center front of the dress below the waist seam. The dress is gathered below the waist seam around the pleat. A metal zipper is sewn along the proper left side seam which starts below velvet cording. Two darts are sewn below the neckline at the back of the dress which measure two inches. Two vertical shaping darts are sewn on the back of the dress which are seven inches long and end at the waist seam. A thread belt loop is sewn on each side of the dress at the waist seam. The dress has a center back seam which starts below the waist seam. A lingerie strap is sewn on the underside of each shoulder, the straps open and close with metal snaps. A one inch wide black petersham ribbon is sewn along the waist seam at the interior. The waist ribbon fastens on the proper left side with two pairs of metal hooks and eyes. Synthetic gauze is sewn between the velvet cording and waist seam at the interior of the dress. The dress has a two inch wide single fold hem. Half inch wide black ribbon is sewn along the edge of the hem. The dress is unlabeled."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.946"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk twill, silk velvet, synthetic petersham ribbon, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 43 in. (109.2 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 16 in. (40.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 11 1/4 in. (28.6 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5f04ca90c-42e0-41c2-bf70-01f00e4bb460",
+    "title": {
+     "label": "Object Name",
+     "content": "Black silk dress with pink and blue flowers"
+    },
+    "record_ID": "nmaahc_2007.3.946",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLACK SILK DRESS WITH PINK AND BLUE FLOWERS",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.946",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_946_001",
+       "guid": "http://n2t.net/ark:/65665/az94621c346-4d09-4936-a777-54ad232a84f8",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_946_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6080,
+       "height": 6080,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_946_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_946_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black silk dress with pink and blue flowers A black silk twill mid length dress printed with pink and blue flowers. The dress has a wide round neckline with a two inch wide folded collar. The short sleeves have no armscye seam and are made from the same panel of fabric as the bodice of the dress. A gusset is sewn on each sleeve. The dress has a center front seam which starts at the top of the neckline and ends below the bust. Silk velvet cording is sewn below the bustline, a decorative bow is sewn at the center front along the cording. The bust panels are gathered above the silk velvet cording. The dress has a waist seam, the dress is gathered below the waist seam. A center front seam starts below the waist seam and continues to the hemline. A single inverted box pleat is sewn to the center front of the dress below the waist seam. The dress is gathered below the waist seam around the pleat. A metal zipper is sewn along the proper left side seam which starts below velvet cording. Two darts are sewn below the neckline at the back of the dress which measure two inches. Two vertical shaping darts are sewn on the back of the dress which are seven inches long and end at the waist seam. A thread belt loop is sewn on each side of the dress at the waist seam. The dress has a center back seam which starts below the waist seam. A lingerie strap is sewn on the underside of each shoulder, the straps open and close with metal snaps. A one inch wide black petersham ribbon is sewn along the waist seam at the interior. The waist ribbon fastens on the proper left side with two pairs of metal hooks and eyes. Synthetic gauze is sewn between the velvet cording and waist seam at the interior of the dress. The dress has a two inch wide single fold hem. Half inch wide black ribbon is sewn along the edge of the hem. The dress is unlabeled. Length (shoulder to hem): 43 in. (109.2 cm) \nWidth (shoulder to shoulder): 16 in. (40.6 cm) \nWaist (flat): 11 1/4 in. (28.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_001.tif",
+         "width": 6144,
+         "height": 6144,
+         "dimensions": "6144x6144"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_001.jpg",
+         "width": 6144,
+         "height": 6144,
+         "dimensions": "6144x6144"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_946_002",
+       "guid": "http://n2t.net/ark:/65665/az9df245ac5-2611-487d-af3d-51cb7a0eeb6a",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_946_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6080,
+       "height": 6080,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_946_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_946_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black silk dress with pink and blue flowers A black silk twill mid length dress printed with pink and blue flowers. The dress has a wide round neckline with a two inch wide folded collar. The short sleeves have no armscye seam and are made from the same panel of fabric as the bodice of the dress. A gusset is sewn on each sleeve. The dress has a center front seam which starts at the top of the neckline and ends below the bust. Silk velvet cording is sewn below the bustline, a decorative bow is sewn at the center front along the cording. The bust panels are gathered above the silk velvet cording. The dress has a waist seam, the dress is gathered below the waist seam. A center front seam starts below the waist seam and continues to the hemline. A single inverted box pleat is sewn to the center front of the dress below the waist seam. The dress is gathered below the waist seam around the pleat. A metal zipper is sewn along the proper left side seam which starts below velvet cording. Two darts are sewn below the neckline at the back of the dress which measure two inches. Two vertical shaping darts are sewn on the back of the dress which are seven inches long and end at the waist seam. A thread belt loop is sewn on each side of the dress at the waist seam. The dress has a center back seam which starts below the waist seam. A lingerie strap is sewn on the underside of each shoulder, the straps open and close with metal snaps. A one inch wide black petersham ribbon is sewn along the waist seam at the interior. The waist ribbon fastens on the proper left side with two pairs of metal hooks and eyes. Synthetic gauze is sewn between the velvet cording and waist seam at the interior of the dress. The dress has a two inch wide single fold hem. Half inch wide black ribbon is sewn along the edge of the hem. The dress is unlabeled. Length (shoulder to hem): 43 in. (109.2 cm) \nWidth (shoulder to shoulder): 16 in. (40.6 cm) \nWaist (flat): 11 1/4 in. (28.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_002.tif",
+         "width": 6144,
+         "height": 6144,
+         "dimensions": "6144x6144"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_002.jpg",
+         "width": 6144,
+         "height": 6144,
+         "dimensions": "6144x6144"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_946_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.946",
+  "hash": "720e1d3f05b2698efa1750051a73bd9914d7b624",
+  "docSignature": "90741bf5e6adfc9eee0fe3153919c48a",
+  "timestamp": 1772708838,
+  "lastTimeUpdated": 1793206497,
+  "title": "Black silk dress with pink and blue flowers"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/72.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

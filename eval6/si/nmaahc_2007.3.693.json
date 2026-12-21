@@ -1,0 +1,292 @@
+{
+ "response": {
+  "id": "ld1-1747135278264-1747135281252-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "ca. 1940"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A double-breasted taupe suit jacket with a rounded single notched collar and long sleeves. The jacket has princess seams and a shaping dart on each side. A self-fabric decorative flap mimicking a pocket continues from the side panel. Three decorative metal buttons with an embossed flower are sewn on the proper right side. Two of the same buttons are sewn on the proper left side (the top button is missing) which align with three bound buttonholes on the proper left side. The bottom of the center front opening has rounded edges. The back of the jacket has a center back seam and a dart at the top of each shoulder. The back princess seams come to a point at the waist and angle downwards, ending at the center back seam. An inverted box pleat is sewn below the convergence of the princess seams. A shaping dart at waist level is sewn to each side. The jacket is lined with light brown silk synthetic blend. The jacket is self-faced along the collar, neckline, and center front opening. The lining is machine sewn to the facing along the neckline and center front opening but is hand sewn along the hem. Shoulder pads are placed between the exterior and lining."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.693"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool blend, silk synthetic blend, linen canvas, padding and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length: (shoulder to hem): 28 in. (71.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width: (shoulder to shoulder): 17 in. (43.2 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist: (flat): 16 3/4 in. (42.5 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1940s",
+     "1930s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5772b7954-1339-4a3b-9dd1-eac5983a847d",
+    "title": {
+     "label": "Object Name",
+     "content": "Double breasted taupe suit jacket"
+    },
+    "record_ID": "nmaahc_2007.3.693",
+    "unit_code": "NMAAHC",
+    "title_sort": "DOUBLE BREASTED TAUPE SUIT JACKET",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.693",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_693_001",
+       "guid": "http://n2t.net/ark:/65665/az953a66d9f-495a-46f5-867a-9c5223e9a631",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_693_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5440,
+       "height": 4124,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Double breasted taupe suit jacket A double-breasted taupe suit jacket with a rounded single notched collar and long sleeves. The jacket has princess seams and a shaping dart on each side. A self-fabric decorative flap mimicking a pocket continues from the side panel. Three decorative metal buttons with an embossed flower are sewn on the proper right side. Two of the same buttons are sewn on the proper left side (the top button is missing) which align with three bound buttonholes on the proper left side. The bottom of the center front opening has rounded edges. The back of the jacket has a center back seam and a dart at the top of each shoulder. The back princess seams come to a point at the waist and angle downwards, ending at the center back seam. An inverted box pleat is sewn below the convergence of the princess seams. A shaping dart at waist level is sewn to each side. The jacket is lined with light brown silk synthetic blend. The jacket is self-faced along the collar, neckline, and center front opening. The lining is machine sewn to the facing along the neckline and center front opening but is hand sewn along the hem. Shoulder pads are placed between the exterior and lining. Length: (shoulder to hem): 28 in. (71.1 cm)   \nWidth: (shoulder to shoulder): 17 in. (43.2 cm)   \nWaist: (flat): 16 3/4 in. (42.5 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_001.tif",
+         "width": 5656,
+         "height": 4288,
+         "dimensions": "5656x4288"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_001.jpg",
+         "width": 5656,
+         "height": 4288,
+         "dimensions": "5656x4288"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_693_002",
+       "guid": "http://n2t.net/ark:/65665/az9e47e5872-ba48-4248-8922-dfd2bd8d1bf4",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_693_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5440,
+       "height": 4301,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Double breasted taupe suit jacket A double-breasted taupe suit jacket with a rounded single notched collar and long sleeves. The jacket has princess seams and a shaping dart on each side. A self-fabric decorative flap mimicking a pocket continues from the side panel. Three decorative metal buttons with an embossed flower are sewn on the proper right side. Two of the same buttons are sewn on the proper left side (the top button is missing) which align with three bound buttonholes on the proper left side. The bottom of the center front opening has rounded edges. The back of the jacket has a center back seam and a dart at the top of each shoulder. The back princess seams come to a point at the waist and angle downwards, ending at the center back seam. An inverted box pleat is sewn below the convergence of the princess seams. A shaping dart at waist level is sewn to each side. The jacket is lined with light brown silk synthetic blend. The jacket is self-faced along the collar, neckline, and center front opening. The lining is machine sewn to the facing along the neckline and center front opening but is hand sewn along the hem. Shoulder pads are placed between the exterior and lining. Length: (shoulder to hem): 28 in. (71.1 cm)   \nWidth: (shoulder to shoulder): 17 in. (43.2 cm)   \nWaist: (flat): 16 3/4 in. (42.5 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_002.tif",
+         "width": 5518,
+         "height": 4363,
+         "dimensions": "5518x4363"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_002.jpg",
+         "width": 5518,
+         "height": 4363,
+         "dimensions": "5518x4363"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_693_003",
+       "guid": "http://n2t.net/ark:/65665/az93a303d42-d673-4515-b71f-5e99f85ad8f4",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_693_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 2960,
+       "height": 3840,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_693_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Double breasted taupe suit jacket A double-breasted taupe suit jacket with a rounded single notched collar and long sleeves. The jacket has princess seams and a shaping dart on each side. A self-fabric decorative flap mimicking a pocket continues from the side panel. Three decorative metal buttons with an embossed flower are sewn on the proper right side. Two of the same buttons are sewn on the proper left side (the top button is missing) which align with three bound buttonholes on the proper left side. The bottom of the center front opening has rounded edges. The back of the jacket has a center back seam and a dart at the top of each shoulder. The back princess seams come to a point at the waist and angle downwards, ending at the center back seam. An inverted box pleat is sewn below the convergence of the princess seams. A shaping dart at waist level is sewn to each side. The jacket is lined with light brown silk synthetic blend. The jacket is self-faced along the collar, neckline, and center front opening. The lining is machine sewn to the facing along the neckline and center front opening but is hand sewn along the hem. Shoulder pads are placed between the exterior and lining. Length: (shoulder to hem): 28 in. (71.1 cm)   \nWidth: (shoulder to shoulder): 17 in. (43.2 cm)   \nWaist: (flat): 16 3/4 in. (42.5 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_003.tif",
+         "width": 3200,
+         "height": 4152,
+         "dimensions": "3200x4152"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_003.jpg",
+         "width": 3200,
+         "height": 4152,
+         "dimensions": "3200x4152"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_693_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.693",
+  "hash": "9ebdb60df20c557dcdc321f9337652c8afc2090f",
+  "docSignature": "24b610f91b6b6d2010a2ee70cd31def0",
+  "timestamp": 1747143359,
+  "lastTimeUpdated": 1793269550,
+  "title": "Double breasted taupe suit jacket"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/9e.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

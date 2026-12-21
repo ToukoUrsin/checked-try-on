@@ -1,0 +1,285 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1733913842397-1733913845827-0",
+  "title": "Blue ankle length skirt with slit",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.632",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1963-1974"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A teal blue ankle length skirt with a slit. The skirt is made of synthetic satin, it has a straight silhouette with a waistband. Four darts are sewn to the front of the skirt starting at the bottom of the waistband. The front of the skirt is made of one panel and has a slit along the proper left side seam. Two metal hooks with two thread eyes and a metal snap are sewn to the back of the waistband. A metal zipper is sewn to the back of the dress starting at the bottom of the waistband, continuing into the center back seam. Four darts are sewn to the back of the skirt below the waistband mirroring the darts at the front. The dress is lined with white synthetic organza and self-fabric facing is placed along the waistline, hem and skirt slit. The hem and skirt slit edges are finished with synthetic blue ribbon. The skirt is machine stitched, the side and back seams are pined and pressed open."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.632"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "skirts"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "synthetic satin, synthetic organza, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "L x W: 38 3/4 \u00d7 14 1/4 in. (98.4 \u00d7 36.2 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s",
+     "1970s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Skirts (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5677bd38b-228a-49f0-82b6-a3af2d2a4209",
+    "title": {
+     "label": "Object Name",
+     "content": "Blue ankle length skirt with slit"
+    },
+    "record_ID": "nmaahc_2007.3.632",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLUE ANKLE LENGTH SKIRT WITH SLIT",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.632",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_632_001",
+       "guid": "http://n2t.net/ark:/65665/az9091224b8-2077-478e-b656-6eb6d334af4c",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_632_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3443,
+       "height": 4480,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue ankle length skirt with slit A teal blue ankle length skirt with a slit. The skirt is made of synthetic satin, it has a straight silhouette with a waistband. Four darts are sewn to the front of the skirt starting at the bottom of the waistband. The front of the skirt is made of one panel and has a slit along the proper left side seam. Two metal hooks with two thread eyes and a metal snap are sewn to the back of the waistband. A metal zipper is sewn to the back of the dress starting at the bottom of the waistband, continuing into the center back seam. Four darts are sewn to the back of the skirt below the waistband mirroring the darts at the front. The dress is lined with white synthetic organza and self-fabric facing is placed along the waistline, hem and skirt slit. The hem and skirt slit edges are finished with synthetic blue ribbon. The skirt is machine stitched, the side and back seams are pined and pressed open. L x W: 38 3/4 \u00d7 14 1/4 in. (98.4 \u00d7 36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_001.tif",
+         "width": 3491,
+         "height": 4542,
+         "dimensions": "3491x4542"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_001.jpg",
+         "width": 3491,
+         "height": 4542,
+         "dimensions": "3491x4542"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_632_002",
+       "guid": "http://n2t.net/ark:/65665/az94497b29c-3e69-4d68-816e-fd1be888ca0e",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_632_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3443,
+       "height": 4480,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue ankle length skirt with slit A teal blue ankle length skirt with a slit. The skirt is made of synthetic satin, it has a straight silhouette with a waistband. Four darts are sewn to the front of the skirt starting at the bottom of the waistband. The front of the skirt is made of one panel and has a slit along the proper left side seam. Two metal hooks with two thread eyes and a metal snap are sewn to the back of the waistband. A metal zipper is sewn to the back of the dress starting at the bottom of the waistband, continuing into the center back seam. Four darts are sewn to the back of the skirt below the waistband mirroring the darts at the front. The dress is lined with white synthetic organza and self-fabric facing is placed along the waistline, hem and skirt slit. The hem and skirt slit edges are finished with synthetic blue ribbon. The skirt is machine stitched, the side and back seams are pined and pressed open. L x W: 38 3/4 \u00d7 14 1/4 in. (98.4 \u00d7 36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_002.tif",
+         "width": 3491,
+         "height": 4542,
+         "dimensions": "3491x4542"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_002.jpg",
+         "width": 3491,
+         "height": 4542,
+         "dimensions": "3491x4542"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_632_003",
+       "guid": "http://n2t.net/ark:/65665/az99b16a89d-d04b-4056-85ed-ce9ae85761fe",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_632_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 2111,
+       "height": 2880,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_632_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue ankle length skirt with slit A teal blue ankle length skirt with a slit. The skirt is made of synthetic satin, it has a straight silhouette with a waistband. Four darts are sewn to the front of the skirt starting at the bottom of the waistband. The front of the skirt is made of one panel and has a slit along the proper left side seam. Two metal hooks with two thread eyes and a metal snap are sewn to the back of the waistband. A metal zipper is sewn to the back of the dress starting at the bottom of the waistband, continuing into the center back seam. Four darts are sewn to the back of the skirt below the waistband mirroring the darts at the front. The dress is lined with white synthetic organza and self-fabric facing is placed along the waistline, hem and skirt slit. The hem and skirt slit edges are finished with synthetic blue ribbon. The skirt is machine stitched, the side and back seams are pined and pressed open. L x W: 38 3/4 \u00d7 14 1/4 in. (98.4 \u00d7 36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_003.tif",
+         "width": 2158,
+         "height": 2944,
+         "dimensions": "2158x2944"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_003.jpg",
+         "width": 2158,
+         "height": 2944,
+         "dimensions": "2158x2944"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_632_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "6b85012440069407e17f22bd983eb420bbce570f",
+  "docSignature": "a6a25064c3beb8763bcc626e224ef8cb",
+  "timestamp": "1733917054",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:31Z"
+}

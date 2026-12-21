@@ -1,0 +1,247 @@
+{
+ "response": {
+  "id": "ld1-1763460231637-1763460235221-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1960s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A purple polka dot blouse with a scarf collar. The blouse is made of synthetic and has a scarf collar. The ends of the collar loop through a gold metal ring that is sewn on the proper left side below the neckline. It has a center front opening with five self-fabric covered metal buttons sewn to the proper left side. A metal snap is sewn above the top button. The blouse has short sleeves with a five-inch bust dart and a ten-inch waist dart on each side of the center front opening. Two waist darts are sewn on the back of the blouse which mirror the waist darts on the front. The blouse has a one-inch machine sewn hem. It is faced around the collar and the center front opening. Purple cotton is sewn along the facing on each side of the center front opening. A fabric label is sewn along the facing of the proper right side of the blouse which reads [Lot / 12-32]."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.847"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "blouses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "synthetic, cotton, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 22 in. (55.9 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 15 in. (38.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 16 in. (40.6 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Blouses (main garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5ad77f9c2-e8d7-4640-9349-00867c1051f4",
+    "title": {
+     "label": "Object Name",
+     "content": "Purple polka dot blouse with scarf collar"
+    },
+    "record_ID": "nmaahc_2007.3.847",
+    "unit_code": "NMAAHC",
+    "title_sort": "PURPLE POLKA DOT BLOUSE WITH SCARF COLLAR",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.847",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_847_001",
+       "guid": "http://n2t.net/ark:/65665/az9ea8324c8-73bf-4141-9a9b-5ae8ec01832d",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_847_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7360,
+       "height": 7360,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_847_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_847_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Purple polka dot blouse with scarf collar A purple polka dot blouse with a scarf collar. The blouse is made of synthetic and has a scarf collar. The ends of the collar loop through a gold metal ring that is sewn on the proper left side below the neckline. It has a center front opening with five self-fabric covered metal buttons sewn to the proper left side. A metal snap is sewn above the top button. The blouse has short sleeves with a five-inch bust dart and a ten-inch waist dart on each side of the center front opening. Two waist darts are sewn on the back of the blouse which mirror the waist darts on the front. The blouse has a one-inch machine sewn hem. It is faced around the collar and the center front opening. Purple cotton is sewn along the facing on each side of the center front opening. A fabric label is sewn along the facing of the proper right side of the blouse which reads [Lot / 12-32]. Length (shoulder to hem): 22 in. (55.9 cm) \nWidth (shoulder to shoulder): 15 in. (38.1 cm) \nWaist (flat): 16 in. (40.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_001.tif",
+         "width": 7557,
+         "height": 7557,
+         "dimensions": "7557x7557"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_001.jpg",
+         "width": 7557,
+         "height": 7557,
+         "dimensions": "7557x7557"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_847_002",
+       "guid": "http://n2t.net/ark:/65665/az9b2a97273-2e58-46f9-9af5-50e9aadef8d5",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_847_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7040,
+       "height": 7040,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_847_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_847_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Purple polka dot blouse with scarf collar A purple polka dot blouse with a scarf collar. The blouse is made of synthetic and has a scarf collar. The ends of the collar loop through a gold metal ring that is sewn on the proper left side below the neckline. It has a center front opening with five self-fabric covered metal buttons sewn to the proper left side. A metal snap is sewn above the top button. The blouse has short sleeves with a five-inch bust dart and a ten-inch waist dart on each side of the center front opening. Two waist darts are sewn on the back of the blouse which mirror the waist darts on the front. The blouse has a one-inch machine sewn hem. It is faced around the collar and the center front opening. Purple cotton is sewn along the facing on each side of the center front opening. A fabric label is sewn along the facing of the proper right side of the blouse which reads [Lot / 12-32]. Length (shoulder to hem): 22 in. (55.9 cm) \nWidth (shoulder to shoulder): 15 in. (38.1 cm) \nWaist (flat): 16 in. (40.6 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_002.tif",
+         "width": 7287,
+         "height": 7287,
+         "dimensions": "7287x7287"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_002.jpg",
+         "width": 7287,
+         "height": 7287,
+         "dimensions": "7287x7287"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_847_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.847",
+  "hash": "045d941cdce79cebb2c7c30f177d4ffcf64b5d3a",
+  "docSignature": "be6c57e6aa17b599b8940da8c5dc8838",
+  "timestamp": 1763462132,
+  "lastTimeUpdated": 1793269550,
+  "title": "Purple polka dot blouse with scarf collar"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/04.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

@@ -1,0 +1,271 @@
+{
+ "response": {
+  "id": "ld1-1767262347358-1767262350173-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "ca. 1982"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Jay Smith, American, 1942 - 1986"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A black velvet quilted jacket with gold trim by Jay Smith. The jacket is composed of black velveteen fabric that has linear top stitching at regular intervals, creating a quilted effect. Two panels of fabric make up the front of the jacket and it features a rounded neckline that slightly curves upwards. At the mid-point of the bust, both center front panels overlap slightly with the right panel over the left. A gold metal button meant to resemble a coiled, braided rope is hand sewn to the proper right panel (at a later date, by a textile conservator) and there is no corresponding buttonhole on the proper left panel. Braided cord wrapped in metallic thread trims the neckline and center front opening. It is machine stitched into place in a looped pattern. Each sleeve is one panel and sewn to itself at the inner arm. There is a 1.75\u201d cuff at the end of each sleeve, which a panel of elastic encased inside. All outside seams are encased with .5\u201d black cotton twill tape. The bottom of the jacket is unfinished and has raw edges and the back of the jacket is made with one panel of quilted velveteen fabric. Black cotton twill lines the inside of the jacket and the interior construction mirrors that of the outside. There is no label."
+     },
+     {
+      "label": "Description",
+      "content": "The Black Fashion Museum Collection holds a group of similar garments designed by Jay Smith: 2007.3.347, 2007.3.348, 2007.907, 2007.3.908."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.906"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "coats"
+     },
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "velveteen, cotton twill, metallic thread, batting, cording, elastic, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (collar to hem): 26 3/4 in. (67.9 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 22 3/4 in. (57.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (flat): 21 1/4 in. (54 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 20 1/2 in. (52.1 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1980s",
+     "1970s"
+    ],
+    "name": [
+     "Black Fashion Museum",
+     "Smith, Jay"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Coats (garments)",
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd540487bb6-daf1-42a5-ab70-fafb0ab8ddb7",
+    "title": {
+     "label": "Object Name",
+     "content": "Black velvet quilted jacket with gold trim by Jay Smith"
+    },
+    "record_ID": "nmaahc_2007.3.906",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLACK VELVET QUILTED JACKET WITH GOLD TRIM BY JAY SMITH",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.906",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_906_001",
+       "guid": "http://n2t.net/ark:/65665/az984f527a5-29f0-45bf-bd90-64d74fad7438",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_906_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7680,
+       "height": 6144,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_906_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_906_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black velvet quilted jacket with gold trim by Jay Smith A black velvet quilted jacket with gold trim by Jay Smith. The jacket is composed of black velveteen fabric that has linear top stitching at regular intervals, creating a quilted effect. Two panels of fabric make up the front of the jacket and it features a rounded neckline that slightly curves upwards. At the mid-point of the bust, both center front panels overlap slightly with the right panel over the left. A gold metal button meant to resemble a coiled, braided rope is hand sewn to the proper right panel (at a later date, by a textile conservator) and there is no corresponding buttonhole on the proper left panel. Braided cord wrapped in metallic thread trims the neckline and center front opening. It is machine stitched into place in a looped pattern. Each sleeve is one panel and sewn to itself at the inner arm. There is a 1.75\" cuff at the end of each sleeve, which a panel of elastic encased inside. All outside seams are encased with .5\" black cotton twill tape. The bottom of the jacket is unfinished and has raw edges and the back of the jacket is made with one panel of quilted velveteen fabric. Black cotton twill lines the inside of the jacket and the interior construction mirrors that of the outside. There is no label.\nThe Black Fashion Museum Collection holds a group of similar garments designed by Jay Smith: 2007.3.347, 2007.3.348, 2007.907, 2007.3.908.\n Length (collar to hem): 26 3/4 in. (67.9 cm)\nWidth (shoulder to shoulder): 22 3/4 in. (57.8 cm)\nChest (flat): 21 1/4 in. (54 cm)\nWaist (flat): 20 1/2 in. (52.1 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_001.tif",
+         "width": 7964,
+         "height": 6371,
+         "dimensions": "7964x6371"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_001.jpg",
+         "width": 7964,
+         "height": 6371,
+         "dimensions": "7964x6371"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_906_002",
+       "guid": "http://n2t.net/ark:/65665/az9ad071183-ceb7-4496-a752-34b3b2fd58a6",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_906_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8640,
+       "height": 6912,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_906_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_906_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black velvet quilted jacket with gold trim by Jay Smith A black velvet quilted jacket with gold trim by Jay Smith. The jacket is composed of black velveteen fabric that has linear top stitching at regular intervals, creating a quilted effect. Two panels of fabric make up the front of the jacket and it features a rounded neckline that slightly curves upwards. At the mid-point of the bust, both center front panels overlap slightly with the right panel over the left. A gold metal button meant to resemble a coiled, braided rope is hand sewn to the proper right panel (at a later date, by a textile conservator) and there is no corresponding buttonhole on the proper left panel. Braided cord wrapped in metallic thread trims the neckline and center front opening. It is machine stitched into place in a looped pattern. Each sleeve is one panel and sewn to itself at the inner arm. There is a 1.75\" cuff at the end of each sleeve, which a panel of elastic encased inside. All outside seams are encased with .5\" black cotton twill tape. The bottom of the jacket is unfinished and has raw edges and the back of the jacket is made with one panel of quilted velveteen fabric. Black cotton twill lines the inside of the jacket and the interior construction mirrors that of the outside. There is no label.\nThe Black Fashion Museum Collection holds a group of similar garments designed by Jay Smith: 2007.3.347, 2007.3.348, 2007.907, 2007.3.908.\n Length (collar to hem): 26 3/4 in. (67.9 cm)\nWidth (shoulder to shoulder): 22 3/4 in. (57.8 cm)\nChest (flat): 21 1/4 in. (54 cm)\nWaist (flat): 20 1/2 in. (52.1 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_002.tif",
+         "width": 8874,
+         "height": 7099,
+         "dimensions": "8874x7099"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_002.jpg",
+         "width": 8874,
+         "height": 7099,
+         "dimensions": "8874x7099"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_906_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.906",
+  "hash": "41328b4b4e44d8fcb1b18b7dd4aaa2368da83929",
+  "docSignature": "477b7804158e97db7b5c9c332b567e2f",
+  "timestamp": 1767264454,
+  "lastTimeUpdated": 1793269550,
+  "title": "Black velvet quilted jacket with gold trim by Jay Smith"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/41.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

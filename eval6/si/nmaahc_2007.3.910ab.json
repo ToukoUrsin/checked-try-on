@@ -1,0 +1,349 @@
+{
+ "response": {
+  "id": "ld1-1768644485034-1768644488003-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "mid-to late 20th century"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A blue tunic with floral embroidery and a matching belt. The tunic (a) is made of wool twill and has a band collar with a six inch notch down the center front. The three quarter length sleeves have square armscyes. Orange and red flowers with yellow centers, green leaves and black stems are chain stitched along the collar. A metal hook and eye are sewn at the center of the collar. An orange zig zag line flanked by two lines is embroidered around the collar and notch opening on the front of the tunic. Red, orange, brown, yellow, and maroon flowers with yellow centers, green leaves, and black stems are chain stitched the top of the shirt around the notch opening. A band of flowers is also embroidered at the edge of the sleeves. A five inch long slit is placed at the bottom of each side seam. On the back of the shirt a self fabric belt loop is sewn along each side seam at hip level. The notch opening is self faced. The single fold hem is machine sewn and hand finished. The interior side seams are pinked at the interior, the other interior seams are left raw. The tunic is unlabeled and unlined."
+     },
+     {
+      "label": "Description",
+      "content": "The belt (b) is made of the same fabric as the tunic. It is made of two lengths of fabric sewn at the center back and made into a tube. The edges of the belt are angled."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.910ab"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "tunics"
+     },
+     {
+      "label": "Type",
+      "content": "belts (costume accessories)"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool twill, cotton embroidery thread, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "a: tunic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (a: shoulder to hem): 28 in. (71.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (a: shoulder to shoulder): 14 3/4 in. (37.5 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (a: flat): 20 1/2 in. (52.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "b: belt"
+     },
+     {
+      "label": "Dimensions",
+      "content": "L x W (b): 53 \u00d7 1 1/2 in. (134.6 \u00d7 3.8 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Belts (costume accessories)",
+     "tunics"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd52e0e02b1-b7ed-4007-8569-9c31ef307a86",
+    "title": {
+     "label": "Object Name",
+     "content": "Blue tunic with floral embroidery and matching belt?"
+    },
+    "record_ID": "nmaahc_2007.3.910ab",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLUE TUNIC WITH FLORAL EMBROIDERY AND MATCHING BELT?",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.910ab",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_910a_001",
+       "guid": "http://n2t.net/ark:/65665/az96fb921f8-edb9-4b5e-a945-b2d80d59f93c",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_910a_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7680,
+       "height": 5103,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910a_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910a_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue tunic with floral embroidery and matching belt\ufeff A blue tunic with floral embroidery and a matching belt. The tunic (a) is made of wool twill and has a band collar with a six inch notch down the center front. The three quarter length sleeves have square armscyes. Orange and red flowers with yellow centers, green leaves and black stems are chain stitched along the collar. A metal hook and eye are sewn at the center of the collar. An orange zig zag line flanked by two lines is embroidered around the collar and notch opening on the front of the tunic. Red, orange, brown, yellow, and maroon flowers with yellow centers, green leaves, and black stems are chain stitched the top of the shirt around the notch opening. A band of flowers is also embroidered at the edge of the sleeves. A five inch long slit is placed at the bottom of each side seam. On the back of the shirt a self fabric belt loop is sewn along each side seam at hip level. The notch opening is self faced. The single fold hem is machine sewn and hand finished. The interior side seams are pinked at the interior, the other interior seams are left raw. The tunic is unlabeled and unlined. \nThe belt (b) is made of the same fabric as the tunic. It is made of two lengths of fabric sewn at the center back and made into a tube. The edges of the belt are angled.\n a: tunic\nLength (a: shoulder to hem): 28 in. (71.1 cm) \nWidth (a: shoulder to shoulder): 14 3/4 in. (37.5 cm) \nWaist (a: flat): 20 1/2 in. (52.1 cm)\nb: belt\nL x W (b): 53 \u00d7 1 1/2 in. (134.6 \u00d7 3.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_001.tif",
+         "width": 7867,
+         "height": 5227,
+         "dimensions": "7867x5227"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_001.jpg",
+         "width": 7867,
+         "height": 5227,
+         "dimensions": "7867x5227"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_910a_002",
+       "guid": "http://n2t.net/ark:/65665/az94a84b577-30b9-4166-a4f5-ad8796fe8af7",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_910a_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7680,
+       "height": 5103,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910a_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910a_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue tunic with floral embroidery and matching belt\ufeff A blue tunic with floral embroidery and a matching belt. The tunic (a) is made of wool twill and has a band collar with a six inch notch down the center front. The three quarter length sleeves have square armscyes. Orange and red flowers with yellow centers, green leaves and black stems are chain stitched along the collar. A metal hook and eye are sewn at the center of the collar. An orange zig zag line flanked by two lines is embroidered around the collar and notch opening on the front of the tunic. Red, orange, brown, yellow, and maroon flowers with yellow centers, green leaves, and black stems are chain stitched the top of the shirt around the notch opening. A band of flowers is also embroidered at the edge of the sleeves. A five inch long slit is placed at the bottom of each side seam. On the back of the shirt a self fabric belt loop is sewn along each side seam at hip level. The notch opening is self faced. The single fold hem is machine sewn and hand finished. The interior side seams are pinked at the interior, the other interior seams are left raw. The tunic is unlabeled and unlined. \nThe belt (b) is made of the same fabric as the tunic. It is made of two lengths of fabric sewn at the center back and made into a tube. The edges of the belt are angled.\n a: tunic\nLength (a: shoulder to hem): 28 in. (71.1 cm) \nWidth (a: shoulder to shoulder): 14 3/4 in. (37.5 cm) \nWaist (a: flat): 20 1/2 in. (52.1 cm)\nb: belt\nL x W (b): 53 \u00d7 1 1/2 in. (134.6 \u00d7 3.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_002.tif",
+         "width": 7867,
+         "height": 5227,
+         "dimensions": "7867x5227"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_002.jpg",
+         "width": 7867,
+         "height": 5227,
+         "dimensions": "7867x5227"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910a_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_910b_001",
+       "guid": "http://n2t.net/ark:/65665/az90aece7b1-ef63-4609-9e19-c0c6ec244704",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_910b_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8640,
+       "height": 2014,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910b_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910b_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue tunic with floral embroidery and matching belt\ufeff A blue tunic with floral embroidery and a matching belt. The tunic (a) is made of wool twill and has a band collar with a six inch notch down the center front. The three quarter length sleeves have square armscyes. Orange and red flowers with yellow centers, green leaves and black stems are chain stitched along the collar. A metal hook and eye are sewn at the center of the collar. An orange zig zag line flanked by two lines is embroidered around the collar and notch opening on the front of the tunic. Red, orange, brown, yellow, and maroon flowers with yellow centers, green leaves, and black stems are chain stitched the top of the shirt around the notch opening. A band of flowers is also embroidered at the edge of the sleeves. A five inch long slit is placed at the bottom of each side seam. On the back of the shirt a self fabric belt loop is sewn along each side seam at hip level. The notch opening is self faced. The single fold hem is machine sewn and hand finished. The interior side seams are pinked at the interior, the other interior seams are left raw. The tunic is unlabeled and unlined. \nThe belt (b) is made of the same fabric as the tunic. It is made of two lengths of fabric sewn at the center back and made into a tube. The edges of the belt are angled.\n a: tunic\nLength (a: shoulder to hem): 28 in. (71.1 cm) \nWidth (a: shoulder to shoulder): 14 3/4 in. (37.5 cm) \nWaist (a: flat): 20 1/2 in. (52.1 cm)\nb: belt\nL x W (b): 53 \u00d7 1 1/2 in. (134.6 \u00d7 3.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_001.tif",
+         "width": 8736,
+         "height": 2036,
+         "dimensions": "8736x2036"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_001.jpg",
+         "width": 8736,
+         "height": 2036,
+         "dimensions": "8736x2036"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_910b_002",
+       "guid": "http://n2t.net/ark:/65665/az970cdef29-1212-4445-bf65-568a4ec36971",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_910b_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8640,
+       "height": 2031,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910b_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_910b_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Blue tunic with floral embroidery and matching belt\ufeff A blue tunic with floral embroidery and a matching belt. The tunic (a) is made of wool twill and has a band collar with a six inch notch down the center front. The three quarter length sleeves have square armscyes. Orange and red flowers with yellow centers, green leaves and black stems are chain stitched along the collar. A metal hook and eye are sewn at the center of the collar. An orange zig zag line flanked by two lines is embroidered around the collar and notch opening on the front of the tunic. Red, orange, brown, yellow, and maroon flowers with yellow centers, green leaves, and black stems are chain stitched the top of the shirt around the notch opening. A band of flowers is also embroidered at the edge of the sleeves. A five inch long slit is placed at the bottom of each side seam. On the back of the shirt a self fabric belt loop is sewn along each side seam at hip level. The notch opening is self faced. The single fold hem is machine sewn and hand finished. The interior side seams are pinked at the interior, the other interior seams are left raw. The tunic is unlabeled and unlined. \nThe belt (b) is made of the same fabric as the tunic. It is made of two lengths of fabric sewn at the center back and made into a tube. The edges of the belt are angled.\n a: tunic\nLength (a: shoulder to hem): 28 in. (71.1 cm) \nWidth (a: shoulder to shoulder): 14 3/4 in. (37.5 cm) \nWaist (a: flat): 20 1/2 in. (52.1 cm)\nb: belt\nL x W (b): 53 \u00d7 1 1/2 in. (134.6 \u00d7 3.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_002.tif",
+         "width": 8660,
+         "height": 2036,
+         "dimensions": "8660x2036"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_002.jpg",
+         "width": 8660,
+         "height": 2036,
+         "dimensions": "8660x2036"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_910b_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 4
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.910ab",
+  "hash": "bc7adb40d8d4d5687b14dd1861c0ee153a12e9a3",
+  "docSignature": "b37c95d11b6868231407423cfd727a73",
+  "timestamp": 1768644625,
+  "lastTimeUpdated": 1793269550,
+  "title": "Blue tunic with floral embroidery and matching belt?"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/bc.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

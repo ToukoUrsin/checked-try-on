@@ -1,0 +1,259 @@
+{
+ "response": {
+  "id": "ld1-1763460231637-1763460235201-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A cream fit n\u2019 flair dress with raglan sleeves. The dress features a lapel collar made from two panels of cream-colored synthetic satin acetate, joined together at the center back seam. A layer of cotton gauze backs the collar for extra stiffness. The two front bust panels create a V-neckline, but the center seam has been split completely open. At the bust are two diagonal darts, one on each side, measuring about 5\u201d each. The raglan sleeves are each made from two panels of fabric, and the sleeve cuffs are finished with a single 1.75\u201d fold, machine stitched to a .5\u201d synthetic twill tape, which is hand basted into place. The front bodice and skirt are two separate pieces, sewn together at the waist, which also has a length of elastic sewn to it. At the hip, are two welt pockets, one on each side, measuring 5.75\u201d, and two thread belt loops. The belt is missing. The skirt front is composed of four panels and has a 3\u201d single fold hem at the bottom, sewn to a .5\u201d synthetic blend tape that is basted to the inside of the skirt. The back bodice is made from one panel, and the back of the skirt mirrors the construction of the front. The inside of the dress is unlined, and all the interior seam allowances are pinked. The interior elastic at the waist is backed by a layer of self-fabric. There is no label."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.819"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     },
+     {
+      "label": "Type",
+      "content": "cocktail dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "cellulose acetate, elastic, cotton gauze, and twill"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (collar to hem): 48 1/2 in. (123.2 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 13 in. (33 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (full): 33 in. (83.8 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (full): 21 1/2 in. (54.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Hem Circumference: 120 in. (304.8 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5d0ff66be-63ce-4d15-b004-39c253a43d97",
+    "title": {
+     "label": "Object Name",
+     "content": "Cream fit n flair dress with raglan sleeves"
+    },
+    "record_ID": "nmaahc_2007.3.819",
+    "unit_code": "NMAAHC",
+    "title_sort": "CREAM FIT N FLAIR DRESS WITH RAGLAN SLEEVES",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.819",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_819_001",
+       "guid": "http://n2t.net/ark:/65665/az9d709dee4-b9f1-4d3a-8b90-43d4adf4d8f7",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_819_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6162,
+       "height": 8320,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_819_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_819_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream fit n flair dress with raglan sleeves A cream fit n' flair dress with raglan sleeves. The dress features a lapel collar made from two panels of cream-colored synthetic satin acetate, joined together at the center back seam. A layer of cotton gauze backs the collar for extra stiffness. The two front bust panels create a V-neckline, but the center seam has been split completely open. At the bust are two diagonal darts, one on each side, measuring about 5\" each. The raglan sleeves are each made from two panels of fabric, and the sleeve cuffs are finished with a single 1.75\" fold, machine stitched to a .5\" synthetic twill tape, which is hand basted into place. The front bodice and skirt are two separate pieces, sewn together at the waist, which also has a length of elastic sewn to it. At the hip, are two welt pockets, one on each side, measuring 5.75\", and two thread belt loops. The belt is missing. The skirt front is composed of four panels and has a 3\" single fold hem at the bottom, sewn to a .5\" synthetic blend tape that is basted to the inside of the skirt. The back bodice is made from one panel, and the back of the skirt mirrors the construction of the front. The inside of the dress is unlined, and all the interior seam allowances are pinked. The interior elastic at the waist is backed by a layer of self-fabric. There is no label. Length (collar to hem): 48 1/2 in. (123.2 cm)\nWidth (shoulder to shoulder): 13 in. (33 cm)\nChest (full): 33 in. (83.8 cm)\nWaist (full): 21 1/2 in. (54.6 cm)\nHem Circumference: 120 in. (304.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_001.tif",
+         "width": 6292,
+         "height": 8495,
+         "dimensions": "6292x8495"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_001.jpg",
+         "width": 6292,
+         "height": 8495,
+         "dimensions": "6292x8495"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_819_002",
+       "guid": "http://n2t.net/ark:/65665/az95490a11f-64f5-4c3e-958c-b23711bf0d12",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_819_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6386,
+       "height": 8320,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_819_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_819_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Cream fit n flair dress with raglan sleeves A cream fit n' flair dress with raglan sleeves. The dress features a lapel collar made from two panels of cream-colored synthetic satin acetate, joined together at the center back seam. A layer of cotton gauze backs the collar for extra stiffness. The two front bust panels create a V-neckline, but the center seam has been split completely open. At the bust are two diagonal darts, one on each side, measuring about 5\" each. The raglan sleeves are each made from two panels of fabric, and the sleeve cuffs are finished with a single 1.75\" fold, machine stitched to a .5\" synthetic twill tape, which is hand basted into place. The front bodice and skirt are two separate pieces, sewn together at the waist, which also has a length of elastic sewn to it. At the hip, are two welt pockets, one on each side, measuring 5.75\", and two thread belt loops. The belt is missing. The skirt front is composed of four panels and has a 3\" single fold hem at the bottom, sewn to a .5\" synthetic blend tape that is basted to the inside of the skirt. The back bodice is made from one panel, and the back of the skirt mirrors the construction of the front. The inside of the dress is unlined, and all the interior seam allowances are pinked. The interior elastic at the waist is backed by a layer of self-fabric. There is no label. Length (collar to hem): 48 1/2 in. (123.2 cm)\nWidth (shoulder to shoulder): 13 in. (33 cm)\nChest (full): 33 in. (83.8 cm)\nWaist (full): 21 1/2 in. (54.6 cm)\nHem Circumference: 120 in. (304.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_002.tif",
+         "width": 6520,
+         "height": 8495,
+         "dimensions": "6520x8495"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_002.jpg",
+         "width": 6520,
+         "height": 8495,
+         "dimensions": "6520x8495"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_819_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.819",
+  "hash": "87bdd551d113499be0acf53a157a3ccc7b4eb798",
+  "docSignature": "6d7dba3a1a0f444b5f8136d9e86ea66c",
+  "timestamp": 1763462132,
+  "lastTimeUpdated": 1793269550,
+  "title": "Cream fit n flair dress with raglan sleeves"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/87.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

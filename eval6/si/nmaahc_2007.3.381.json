@@ -1,0 +1,325 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1738839773771-1738839776299-0",
+  "title": "Red floral dress with bishop sleeves",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.381",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "ca.1960"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A red floral sheath dress with bishop sleeves. The full length dress is made of silk chiffon printed floral in red, white, pink, and grey. Machine embroidery made with synthetic thread of meandering curvilineal lines and circles covers the surface of the silk chiffon. The dress has a draped boatneck collar and set in bishop sleeves with elastic at the cuffs. Three darts are sewn on each side of the center front bodice starting at the waistline with gathering sewn on the skirt panel underneath. The skirt panel has a center front seam that is off set to the proper left. This seam is unstitched eighteen and a half inches below the waistline creating a slit that continues to the hem. Four plastic faceted buttons with four fabric loops are attached to the center back of the collar. Underneath the collar is a center back plastic zipper with a metal pull that leads into the center back seam. Two darts are sewn on each side of the center back bodice starting at the waistline with gathering sewn on the skirt panel underneath. The dress is lined in light pink silk and the hem is whip stitched with pink thread. Pink synthetic knit fabric is sewn in between the silk chiffon and silk lining. Small hanger loops made of chain stitched thread are tacked to the shoulders."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.381"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk chiffon, silk, synthetic fabric, synthetic thread, plastic, metal and elastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "L x W: 55 1/2 \u00d7 20 1/2 in. (141 \u00d7 52.1 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist: 13 in. (33 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1960s",
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5b295c78e-c41a-4c43-8763-cb1fe73a1cb1",
+    "title": {
+     "label": "Object Name",
+     "content": "Red floral dress with bishop sleeves"
+    },
+    "record_ID": "nmaahc_2007.3.381",
+    "unit_code": "NMAAHC",
+    "title_sort": "RED FLORAL DRESS WITH BISHOP SLEEVES",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.381",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_381_001",
+       "guid": "http://n2t.net/ark:/65665/az975c34378-b08d-4116-a652-687bd5edc61f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_381_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3911,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red floral dress with bishop sleeves A red floral sheath dress with bishop sleeves. The full length dress is made of silk chiffon printed floral in red, white, pink, and grey. Machine embroidery made with synthetic thread of meandering curvilineal lines and circles covers the surface of the silk chiffon. The dress has a draped boatneck collar and set in bishop sleeves with elastic at the cuffs. Three darts are sewn on each side of the center front bodice starting at the waistline with gathering sewn on the skirt panel underneath. The skirt panel has a center front seam that is off set to the proper left. This seam is unstitched eighteen and a half inches below the waistline creating a slit that continues to the hem. Four plastic faceted buttons with four fabric loops are attached to the center back of the collar. Underneath the collar is a center back plastic zipper with a metal pull that leads into the center back seam. Two darts are sewn on each side of the center back bodice starting at the waistline with gathering sewn on the skirt panel underneath. The dress is lined in light pink silk and the hem is whip stitched with pink thread. Pink synthetic knit fabric is sewn in between the silk chiffon and silk lining. Small hanger loops made of chain stitched thread are tacked to the shoulders. L x W: 55 1/2 \u00d7 20 1/2 in. (141 \u00d7 52.1 cm)\nWaist: 13 in. (33 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_001.tif",
+         "width": 4062,
+         "height": 5982,
+         "dimensions": "4062x5982"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_001.jpg",
+         "width": 4062,
+         "height": 5982,
+         "dimensions": "4062x5982"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_381_002",
+       "guid": "http://n2t.net/ark:/65665/az980bd78dc-30dd-44be-ab58-3831f2e6acc2",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_381_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4040,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red floral dress with bishop sleeves A red floral sheath dress with bishop sleeves. The full length dress is made of silk chiffon printed floral in red, white, pink, and grey. Machine embroidery made with synthetic thread of meandering curvilineal lines and circles covers the surface of the silk chiffon. The dress has a draped boatneck collar and set in bishop sleeves with elastic at the cuffs. Three darts are sewn on each side of the center front bodice starting at the waistline with gathering sewn on the skirt panel underneath. The skirt panel has a center front seam that is off set to the proper left. This seam is unstitched eighteen and a half inches below the waistline creating a slit that continues to the hem. Four plastic faceted buttons with four fabric loops are attached to the center back of the collar. Underneath the collar is a center back plastic zipper with a metal pull that leads into the center back seam. Two darts are sewn on each side of the center back bodice starting at the waistline with gathering sewn on the skirt panel underneath. The dress is lined in light pink silk and the hem is whip stitched with pink thread. Pink synthetic knit fabric is sewn in between the silk chiffon and silk lining. Small hanger loops made of chain stitched thread are tacked to the shoulders. L x W: 55 1/2 \u00d7 20 1/2 in. (141 \u00d7 52.1 cm)\nWaist: 13 in. (33 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_002.tif",
+         "width": 4210,
+         "height": 6002,
+         "dimensions": "4210x6002"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_002.jpg",
+         "width": 4210,
+         "height": 6002,
+         "dimensions": "4210x6002"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_381_003",
+       "guid": "http://n2t.net/ark:/65665/az913a9229c-c7a1-463a-b88c-ef64b877f827",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_381_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 1600,
+       "height": 1187,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red floral dress with bishop sleeves A red floral sheath dress with bishop sleeves. The full length dress is made of silk chiffon printed floral in red, white, pink, and grey. Machine embroidery made with synthetic thread of meandering curvilineal lines and circles covers the surface of the silk chiffon. The dress has a draped boatneck collar and set in bishop sleeves with elastic at the cuffs. Three darts are sewn on each side of the center front bodice starting at the waistline with gathering sewn on the skirt panel underneath. The skirt panel has a center front seam that is off set to the proper left. This seam is unstitched eighteen and a half inches below the waistline creating a slit that continues to the hem. Four plastic faceted buttons with four fabric loops are attached to the center back of the collar. Underneath the collar is a center back plastic zipper with a metal pull that leads into the center back seam. Two darts are sewn on each side of the center back bodice starting at the waistline with gathering sewn on the skirt panel underneath. The dress is lined in light pink silk and the hem is whip stitched with pink thread. Pink synthetic knit fabric is sewn in between the silk chiffon and silk lining. Small hanger loops made of chain stitched thread are tacked to the shoulders. L x W: 55 1/2 \u00d7 20 1/2 in. (141 \u00d7 52.1 cm)\nWaist: 13 in. (33 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_003.tif",
+         "width": 1866,
+         "height": 1384,
+         "dimensions": "1866x1384"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_003.jpg",
+         "width": 1866,
+         "height": 1384,
+         "dimensions": "1866x1384"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_003_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_381_004",
+       "guid": "http://n2t.net/ark:/65665/az95a4ae5ce-123e-4817-a925-64af552e8340",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_381_004",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 1428,
+       "height": 1920,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_004",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_381_004",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red floral dress with bishop sleeves A red floral sheath dress with bishop sleeves. The full length dress is made of silk chiffon printed floral in red, white, pink, and grey. Machine embroidery made with synthetic thread of meandering curvilineal lines and circles covers the surface of the silk chiffon. The dress has a draped boatneck collar and set in bishop sleeves with elastic at the cuffs. Three darts are sewn on each side of the center front bodice starting at the waistline with gathering sewn on the skirt panel underneath. The skirt panel has a center front seam that is off set to the proper left. This seam is unstitched eighteen and a half inches below the waistline creating a slit that continues to the hem. Four plastic faceted buttons with four fabric loops are attached to the center back of the collar. Underneath the collar is a center back plastic zipper with a metal pull that leads into the center back seam. Two darts are sewn on each side of the center back bodice starting at the waistline with gathering sewn on the skirt panel underneath. The dress is lined in light pink silk and the hem is whip stitched with pink thread. Pink synthetic knit fabric is sewn in between the silk chiffon and silk lining. Small hanger loops made of chain stitched thread are tacked to the shoulders. L x W: 55 1/2 \u00d7 20 1/2 in. (141 \u00d7 52.1 cm)\nWaist: 13 in. (33 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_004.tif",
+         "width": 1532,
+         "height": 2060,
+         "dimensions": "1532x2060"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_004.jpg",
+         "width": 1532,
+         "height": 2060,
+         "dimensions": "1532x2060"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_004_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_381_004_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 4
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "79d8fbbc972083e025d5ba97f34a944161ce4ca2",
+  "docSignature": "a61749040b886d4b00da6b1990743b4a",
+  "timestamp": "1738843800",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:20Z"
+}

@@ -1,0 +1,297 @@
+{
+ "response": {
+  "id": "ld1-1747135278264-1747135281251-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1980s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Designed by",
+      "content": "Jeffrey Banks, American, born 1955"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A wool single breasted man\u2019s jacket by Jeffrey Banks. The jacket features a single panel collar with a notched lapel. The underside of the collar is backed with a single panel of wool felt. The jacket closes proper right over left with two round plastic buttons on the jacket right and two corresponding keyhole buttonholes on the proper left. Each side of the jacket has an 8.75\u201d vertical waist dart. There is one welt pocket at the proper left breast and two flap pockets, one at each side of the waist that still have their tacking closure stitches. The sleeves are composed of two panels of beige wool blend fabric that are seamed at the inner and outer arm. Each sleeve end has four round plastic faux tortoise shell decorative buttons sewn to the cuff. The back of the blazer is composed of two panels of khaki wool blend fabric that are sewn together at the center back. The inside of the jacket features ten panels of light gray synthetic lining six for the body and two for each sleeve) all machine stitched together. There is a brown woven label with a gold border at the interior proper right that reads [JEFFREY BANKS] in white block letters. Below the brand label is welt pocket with a triangular flap with a keyhole style buttonhole in the center of it, the buttonhole secures with a .5\" marbleized plastic button. An additional brand label is sewn to the interior center back collar. The label is brown and reads [JEFFREY BANKS] in white block text. The brand name is surrounded by a gold border. At the proper left interior is a brown woven label that reads [DRY CLEAN ONLY] in white block letters, which is surrounded by a gold border. Below the care label are two interior welt pockets, The interior lining is sewn to the bottom hem of the jacket with monofilament thread. The entire jacket is mix of hand and machine stitching, Center back pleat in the center lining at tucked at the center back with a few hand stitches."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.689"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "wool blend, synthetic lining, cotton canvas, vwool felt, and plastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (center back neck to hem): 32 3/4 in. (83.2 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (full): 40 in. (101.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (full): 42 1/4 in. (107.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1980s"
+    ],
+    "name": [
+     "Banks, Jeffrey",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd58d54f239-dee9-495e-a190-3aa0219fa221",
+    "title": {
+     "label": "Object Name",
+     "content": "Beige single breasted jacket by Jeffrey Banks"
+    },
+    "record_ID": "nmaahc_2007.3.689",
+    "unit_code": "NMAAHC",
+    "title_sort": "BEIGE SINGLE BREASTED JACKET BY JEFFREY BANKS",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.689",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_689_001",
+       "guid": "http://n2t.net/ark:/65665/az9d46bf71f-07ed-4225-8b90-c2ed72077d9e",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_689_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5087,
+       "height": 5120,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Beige single breasted jacket by Jeffrey Banks A wool single breasted man's jacket by Jeffrey Banks. The jacket features a single panel collar with a notched lapel. The underside of the collar is backed with a single panel of wool felt. The jacket closes proper right over left with two round plastic buttons on the jacket right and two corresponding keyhole buttonholes on the proper left. Each side of the jacket has an 8.75\" vertical waist dart. There is one welt pocket at the proper left breast and two flap pockets, one at each side of the waist that still have their tacking closure stitches. The sleeves are composed of two panels of beige wool blend fabric that are seamed at the inner and outer arm. Each sleeve end has four round plastic faux tortoise shell decorative buttons sewn to the cuff. The back of the blazer is composed of two panels of khaki wool blend fabric that are sewn together at the center back. The inside of the jacket features ten panels of light gray synthetic lining six for the body and two for each sleeve) all machine stitched together. There is a brown woven label with a gold border at the interior proper right that reads [JEFFREY BANKS] in white block letters. Below the brand label is welt pocket with a triangular flap with a keyhole style buttonhole in the center of it, the buttonhole secures with a .5\" marbleized plastic button. An additional brand label is sewn to the interior center back collar. The label is brown and reads [JEFFREY BANKS] in white block text. The brand name is surrounded by a gold border. At the proper left interior is a brown woven label that reads [DRY CLEAN ONLY] in white block letters, which is surrounded by a gold border. Below the care label are two interior welt pockets, The interior lining is sewn to the bottom hem of the jacket with monofilament thread. The entire jacket is mix of hand and machine stitching, Center back pleat in the center lining at tucked at the center back with a few hand stitches. Length (center back neck to hem): 32 3/4 in. (83.2 cm)\nWaist (full): 40 in. (101.6 cm)\nChest (full): 42 1/4 in. (107.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_001.tif",
+         "width": 5219,
+         "height": 5253,
+         "dimensions": "5219x5253"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_001.jpg",
+         "width": 5219,
+         "height": 5253,
+         "dimensions": "5219x5253"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_689_002",
+       "guid": "http://n2t.net/ark:/65665/az9f025cd62-6403-49e8-907f-397535465de7",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_689_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4919,
+       "height": 5120,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Beige single breasted jacket by Jeffrey Banks A wool single breasted man's jacket by Jeffrey Banks. The jacket features a single panel collar with a notched lapel. The underside of the collar is backed with a single panel of wool felt. The jacket closes proper right over left with two round plastic buttons on the jacket right and two corresponding keyhole buttonholes on the proper left. Each side of the jacket has an 8.75\" vertical waist dart. There is one welt pocket at the proper left breast and two flap pockets, one at each side of the waist that still have their tacking closure stitches. The sleeves are composed of two panels of beige wool blend fabric that are seamed at the inner and outer arm. Each sleeve end has four round plastic faux tortoise shell decorative buttons sewn to the cuff. The back of the blazer is composed of two panels of khaki wool blend fabric that are sewn together at the center back. The inside of the jacket features ten panels of light gray synthetic lining six for the body and two for each sleeve) all machine stitched together. There is a brown woven label with a gold border at the interior proper right that reads [JEFFREY BANKS] in white block letters. Below the brand label is welt pocket with a triangular flap with a keyhole style buttonhole in the center of it, the buttonhole secures with a .5\" marbleized plastic button. An additional brand label is sewn to the interior center back collar. The label is brown and reads [JEFFREY BANKS] in white block text. The brand name is surrounded by a gold border. At the proper left interior is a brown woven label that reads [DRY CLEAN ONLY] in white block letters, which is surrounded by a gold border. Below the care label are two interior welt pockets, The interior lining is sewn to the bottom hem of the jacket with monofilament thread. The entire jacket is mix of hand and machine stitching, Center back pleat in the center lining at tucked at the center back with a few hand stitches. Length (center back neck to hem): 32 3/4 in. (83.2 cm)\nWaist (full): 40 in. (101.6 cm)\nChest (full): 42 1/4 in. (107.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_002.tif",
+         "width": 5123,
+         "height": 5332,
+         "dimensions": "5123x5332"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_002.jpg",
+         "width": 5123,
+         "height": 5332,
+         "dimensions": "5123x5332"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_689_003",
+       "guid": "http://n2t.net/ark:/65665/az92a81de3a-5dbd-424f-9516-e3175718e21f",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_689_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3840,
+       "height": 2710,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_689_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Beige single breasted jacket by Jeffrey Banks A wool single breasted man's jacket by Jeffrey Banks. The jacket features a single panel collar with a notched lapel. The underside of the collar is backed with a single panel of wool felt. The jacket closes proper right over left with two round plastic buttons on the jacket right and two corresponding keyhole buttonholes on the proper left. Each side of the jacket has an 8.75\" vertical waist dart. There is one welt pocket at the proper left breast and two flap pockets, one at each side of the waist that still have their tacking closure stitches. The sleeves are composed of two panels of beige wool blend fabric that are seamed at the inner and outer arm. Each sleeve end has four round plastic faux tortoise shell decorative buttons sewn to the cuff. The back of the blazer is composed of two panels of khaki wool blend fabric that are sewn together at the center back. The inside of the jacket features ten panels of light gray synthetic lining six for the body and two for each sleeve) all machine stitched together. There is a brown woven label with a gold border at the interior proper right that reads [JEFFREY BANKS] in white block letters. Below the brand label is welt pocket with a triangular flap with a keyhole style buttonhole in the center of it, the buttonhole secures with a .5\" marbleized plastic button. An additional brand label is sewn to the interior center back collar. The label is brown and reads [JEFFREY BANKS] in white block text. The brand name is surrounded by a gold border. At the proper left interior is a brown woven label that reads [DRY CLEAN ONLY] in white block letters, which is surrounded by a gold border. Below the care label are two interior welt pockets, The interior lining is sewn to the bottom hem of the jacket with monofilament thread. The entire jacket is mix of hand and machine stitching, Center back pleat in the center lining at tucked at the center back with a few hand stitches. Length (center back neck to hem): 32 3/4 in. (83.2 cm)\nWaist (full): 40 in. (101.6 cm)\nChest (full): 42 1/4 in. (107.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_003.tif",
+         "width": 4000,
+         "height": 2823,
+         "dimensions": "4000x2823"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_003.jpg",
+         "width": 4000,
+         "height": 2823,
+         "dimensions": "4000x2823"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_689_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.689",
+  "hash": "a8fd6bc4e72c79e21b258d133815c205237ae0bc",
+  "docSignature": "b672d71769cdd3aebe1f552425b0c631",
+  "timestamp": 1747143359,
+  "lastTimeUpdated": 1793269550,
+  "title": "Beige single breasted jacket by Jeffrey Banks"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/a8.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

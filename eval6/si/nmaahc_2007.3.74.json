@@ -1,0 +1,326 @@
+{
+ "response": {
+  "id": "ld1-1643398738600-1643398742596-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1984"
+     }
+    ],
+    "name": [
+     {
+      "label": "Designed by",
+      "content": "Arthur McGee, American, 1933 - 2019"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "Dark blue silk crepe chiffon maxi skirt designed by Arthur McGee. The skirt has a thin red silk crepe chiffon waistband with the body of the skirt heavily gathered and pleated around the bottom of the waistband. There is a slit at the proper left side waist and an opening in the waistband, which fastens with three (3) metal hook-and-eyes. The skirt is fully lined in red silk crepe chiffon, which gives a purplish hue to the skirt from the facing side. A white fabric label with black embroidered text is sewn at the interior proper left side that reads \"me and mcgee / for / alba\"."
+     }
+    ],
+    "place": [
+     {
+      "label": "Place made",
+      "content": "New York City, New York, United States, North and Central America"
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion design"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.74"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "skirts"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk chiffon with metal hook-and-eyes"
+     },
+     {
+      "label": "Dimensions",
+      "content": "H x W (flat): 43 1/4 \u00d7 43 in. (109.9 \u00d7 109.2 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1980s"
+    ],
+    "name": [
+     "McGee, Arthur L.",
+     "Black Fashion Museum"
+    ],
+    "place": [
+     "New York City",
+     "United States",
+     "North and Central America"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "geoLocation": [
+     {
+      "L5": {
+       "type": "City",
+       "content": "New York City"
+      }
+     },
+     {
+      "L3": {
+       "type": "State",
+       "content": "New York"
+      }
+     },
+     {
+      "L2": {
+       "type": "Country",
+       "content": "United States"
+      }
+     },
+     {
+      "L1": {
+       "type": "Continent",
+       "content": "North and Central America"
+      }
+     }
+    ],
+    "object_type": [
+     "Skirts (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5394b705a-5803-418c-9c65-fe08bbe9dfda",
+    "title": {
+     "label": "Object Name",
+     "content": "Dark blue maxi skirt designed by Arthur McGee"
+    },
+    "record_ID": "nmaahc_2007.3.74",
+    "unit_code": "NMAAHC",
+    "title_sort": "DARK BLUE MAXI SKIRT DESIGNED BY ARTHUR MCGEE",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.74",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_74_001",
+       "guid": "http://n2t.net/ark:/65665/az98f0f82d7-fca9-429c-932e-ff9430318813",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_74_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4168,
+       "height": 7680,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Dark blue maxi skirt designed by Arthur McGee\n Dark blue silk crepe chiffon maxi skirt designed by Arthur McGee. The skirt has a thin red silk crepe chiffon waistband with the body of the skirt heavily gathered and pleated around the bottom of the waistband. There is a slit at the proper left side waist and an opening in the waistband, which fastens with three (3) metal hook-and-eyes. The skirt is fully lined in red silk crepe chiffon, which gives a purplish hue to the skirt from the facing side. A white fabric label with black embroidered text is sewn at the interior proper left side that reads \"me and mcgee / for / alba\". H x W (flat): 43 1/4 \u00d7 43 in. (109.9 \u00d7 109.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_001.tif",
+         "width": 4221,
+         "height": 7778,
+         "dimensions": "4221x7778"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_001.jpg",
+         "width": 4221,
+         "height": 7778,
+         "dimensions": "4221x7778"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_74_002",
+       "guid": "http://n2t.net/ark:/65665/az9ce72c31f-c6bb-42bb-b745-99260806b799",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_74_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4168,
+       "height": 7680,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Dark blue maxi skirt designed by Arthur McGee\n Dark blue silk crepe chiffon maxi skirt designed by Arthur McGee. The skirt has a thin red silk crepe chiffon waistband with the body of the skirt heavily gathered and pleated around the bottom of the waistband. There is a slit at the proper left side waist and an opening in the waistband, which fastens with three (3) metal hook-and-eyes. The skirt is fully lined in red silk crepe chiffon, which gives a purplish hue to the skirt from the facing side. A white fabric label with black embroidered text is sewn at the interior proper left side that reads \"me and mcgee / for / alba\". H x W (flat): 43 1/4 \u00d7 43 in. (109.9 \u00d7 109.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_002.tif",
+         "width": 4221,
+         "height": 7778,
+         "dimensions": "4221x7778"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_002.jpg",
+         "width": 4221,
+         "height": 7778,
+         "dimensions": "4221x7778"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_74_003",
+       "guid": "http://n2t.net/ark:/65665/az91d33ae3d-0696-4594-a7d3-379213f1df92",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_74_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3200,
+       "height": 2133,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_74_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Dark blue maxi skirt designed by Arthur McGee\n Dark blue silk crepe chiffon maxi skirt designed by Arthur McGee. The skirt has a thin red silk crepe chiffon waistband with the body of the skirt heavily gathered and pleated around the bottom of the waistband. There is a slit at the proper left side waist and an opening in the waistband, which fastens with three (3) metal hook-and-eyes. The skirt is fully lined in red silk crepe chiffon, which gives a purplish hue to the skirt from the facing side. A white fabric label with black embroidered text is sewn at the interior proper left side that reads \"me and mcgee / for / alba\". H x W (flat): 43 1/4 \u00d7 43 in. (109.9 \u00d7 109.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_003.tif",
+         "width": 3264,
+         "height": 2176,
+         "dimensions": "3264x2176"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_003.jpg",
+         "width": 3264,
+         "height": 2176,
+         "dimensions": "3264x2176"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_74_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.74",
+  "hash": "bbae7bc9c8bb64ee3cf4570693091236e827c074",
+  "docSignature": "03bdbba1a05408f2a80959050faea6f6",
+  "timestamp": 1663781623,
+  "lastTimeUpdated": 1793269550,
+  "title": "Dark blue maxi skirt designed by Arthur McGee"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/bb.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

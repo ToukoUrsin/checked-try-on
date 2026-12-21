@@ -1,0 +1,274 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1767262347358-1767262349727-0",
+  "title": "Pale green blouse with lace trim",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.225",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1940s - 1960s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Theresa Wilson-Brown, American"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A pale green blouse with lace trim. The blouse is made from pale green silk de chine fabric and features a Peter Pan collar made from one panel of fabic trimmed with white machine lace. There are three shaping darts on each front panel and eah darts measures 5\". The blouse closes at one point under the collar with a .25\" pale green shell button on the proper left and a corresponding thread loop on the proper right. Each loose fitting sleeve is made from one panel of fabric, sewn to iself at the inner arm. It's gathered and sewn into a 1\" cuff that closes with two pale green .75\" shell buttons. The cuff is trimmed with .25\" panel of white machine lace."
+     },
+     {
+      "label": "Description",
+      "content": "One panel of pale green silk makes up the back of the blouse. The inside of the blouse is unlined but the center opening is self-lined on either side with a 2.75\" wide placket. There is no label and the entire blouse is handsewn."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Craftsmanship"
+     },
+     {
+      "label": "Topic",
+      "content": "Design"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     },
+     {
+      "label": "Topic",
+      "content": "Sportswear"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.225"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "blouses"
+     },
+     {
+      "label": "Type",
+      "content": "shirts"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk crepe, machine lace, and shell"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (collar to hem): 21 1/2 in. (54.6 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 13 1/2 in. (34.3 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Chest (flat): 21 in. (53.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1940s",
+     "1960s"
+    ],
+    "name": [
+     "Wilson-Brown, Theresa",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Design",
+     "Clothing and dress",
+     "Fashion",
+     "Craftsmanship",
+     "Sportswear"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Shirts",
+     "Blouses (main garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5b17c0dd6-bd02-477c-9b6d-f4f0b567c223",
+    "title": {
+     "label": "Object Name",
+     "content": "Pale green blouse with lace trim"
+    },
+    "record_ID": "nmaahc_2007.3.225",
+    "unit_code": "NMAAHC",
+    "title_sort": "PALE GREEN BLOUSE WITH LACE TRIM",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.225",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_225_001",
+       "guid": "http://n2t.net/ark:/65665/az99a8cdadd-ffa1-4e9d-9302-3e5fae214793",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_225_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 10240,
+       "height": 7680,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_225_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_225_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Pale green blouse with lace trim A pale green blouse with lace trim. The blouse is made from pale green silk de chine fabric and features a Peter Pan collar made from one panel of fabic trimmed with white machine lace. There are three shaping darts on each front panel and eah darts measures 5\". The blouse closes at one point under the collar with a .25\" pale green shell button on the proper left and a corresponding thread loop on the proper right. Each loose fitting sleeve is made from one panel of fabric, sewn to iself at the inner arm. It's gathered and sewn into a 1\" cuff that closes with two pale green .75\" shell buttons. The cuff is trimmed with .25\" panel of white machine lace.\n\nOne panel of pale green silk makes up the back of the blouse. The inside of the blouse is unlined but the center opening is self-lined on either side with a 2.75\" wide placket. There is no label and the entire blouse is handsewn. \n Length (collar to hem): 21 1/2 in. (54.6 cm)\nWidth (shoulder to shoulder): 13 1/2 in. (34.3 cm)\nChest (flat): 21 in. (53.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_001.tif",
+         "width": 11687,
+         "height": 8765,
+         "dimensions": "11687x8765"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_001.jpg",
+         "width": 11687,
+         "height": 8765,
+         "dimensions": "11687x8765"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_225_002",
+       "guid": "http://n2t.net/ark:/65665/az93fa4ca75-47af-461b-bc35-f9f2ca366477",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_225_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 10240,
+       "height": 7077,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_225_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_225_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Pale green blouse with lace trim A pale green blouse with lace trim. The blouse is made from pale green silk de chine fabric and features a Peter Pan collar made from one panel of fabic trimmed with white machine lace. There are three shaping darts on each front panel and eah darts measures 5\". The blouse closes at one point under the collar with a .25\" pale green shell button on the proper left and a corresponding thread loop on the proper right. Each loose fitting sleeve is made from one panel of fabric, sewn to iself at the inner arm. It's gathered and sewn into a 1\" cuff that closes with two pale green .75\" shell buttons. The cuff is trimmed with .25\" panel of white machine lace.\n\nOne panel of pale green silk makes up the back of the blouse. The inside of the blouse is unlined but the center opening is self-lined on either side with a 2.75\" wide placket. There is no label and the entire blouse is handsewn. \n Length (collar to hem): 21 1/2 in. (54.6 cm)\nWidth (shoulder to shoulder): 13 1/2 in. (34.3 cm)\nChest (flat): 21 in. (53.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_002.tif",
+         "width": 12125,
+         "height": 8380,
+         "dimensions": "12125x8380"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_002.jpg",
+         "width": 12125,
+         "height": 8380,
+         "dimensions": "12125x8380"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_225_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "3b3c32e10a9b939bb0c0f6c3e7e991163d9a0897",
+  "docSignature": "a9c8075cd0c3acb3060b3a73e5b17786",
+  "timestamp": "1767264453",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:03Z"
+}

@@ -1,0 +1,289 @@
+{
+ "response": {
+  "id": "ld1-1763460231637-1763460235226-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1970s-1990s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Sports Galore"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A red silk habotai blouse with ruffles. The blouse has a one-inch band collar with an additional two-inch ruffled collar sewn overtop. The blouse has a center front opening with seven red plastic buttons sewn down the proper left side of the center front opening. A self-fabric ruffle is sewn along the top eleven inches of each side of the center front opening. The long sleeves are gathered at the wrists in a one-inch-wide band with a self-fabric ruffle sewn below. Each sleeve has a five-inch slit along the side which closes at the cuff with a red plastic button. The blouse is unlined, machine sewn, and has a double fold hem. A woven fabric label is sewn to the center back interior of the blouse. The label reads [SPORTS / GALORE\u2122]. To the proper left side of the label is the remains of a smaller tag that was cut out."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.854"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "blouses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk habotai and plastic"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 26 1/4 in. (66.7 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 17 1/2 in. (44.5 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 20 in. (50.8 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1990s",
+     "1970s"
+    ],
+    "name": [
+     "Sports Galore",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Blouses (main garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5bea15974-345d-43dc-95a7-b481f18150b0",
+    "title": {
+     "label": "Object Name",
+     "content": "Red blouse with ruffles"
+    },
+    "record_ID": "nmaahc_2007.3.854",
+    "unit_code": "NMAAHC",
+    "title_sort": "RED BLOUSE WITH RUFFLES",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.854",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_854_001",
+       "guid": "http://n2t.net/ark:/65665/az959739c2d-bc16-4b4f-ac59-4f3fe0681c77",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_854_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 9280,
+       "height": 6959,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red blouse with ruffles A red silk habotai blouse with ruffles. The blouse has a one-inch band collar with an additional two-inch ruffled collar sewn overtop. The blouse has a center front opening with seven red plastic buttons sewn down the proper left side of the center front opening. A self-fabric ruffle is sewn along the top eleven inches of each side of the center front opening. The long sleeves are gathered at the wrists in a one-inch-wide band with a self-fabric ruffle sewn below. Each sleeve has a five-inch slit along the side which closes at the cuff with a red plastic button. The blouse is unlined, machine sewn, and has a double fold hem. A woven fabric label is sewn to the center back interior of the blouse. The label reads [SPORTS / GALORE\u2122]. To the proper left side of the label is the remains of a smaller tag that was cut out. Length (shoulder to hem): 26 1/4 in. (66.7 cm) \nWidth (shoulder to shoulder): 17 1/2 in. (44.5 cm) \nWaist (flat): 20 in. (50.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_001.tif",
+         "width": 9488,
+         "height": 7115,
+         "dimensions": "9488x7115"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_001.jpg",
+         "width": 9488,
+         "height": 7115,
+         "dimensions": "9488x7115"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_854_002",
+       "guid": "http://n2t.net/ark:/65665/az9393aa240-5dec-4aec-9784-e3d2e4452b65",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_854_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 9920,
+       "height": 6999,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red blouse with ruffles A red silk habotai blouse with ruffles. The blouse has a one-inch band collar with an additional two-inch ruffled collar sewn overtop. The blouse has a center front opening with seven red plastic buttons sewn down the proper left side of the center front opening. A self-fabric ruffle is sewn along the top eleven inches of each side of the center front opening. The long sleeves are gathered at the wrists in a one-inch-wide band with a self-fabric ruffle sewn below. Each sleeve has a five-inch slit along the side which closes at the cuff with a red plastic button. The blouse is unlined, machine sewn, and has a double fold hem. A woven fabric label is sewn to the center back interior of the blouse. The label reads [SPORTS / GALORE\u2122]. To the proper left side of the label is the remains of a smaller tag that was cut out. Length (shoulder to hem): 26 1/4 in. (66.7 cm) \nWidth (shoulder to shoulder): 17 1/2 in. (44.5 cm) \nWaist (flat): 20 in. (50.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_002.tif",
+         "width": 9999,
+         "height": 7055,
+         "dimensions": "9999x7055"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_002.jpg",
+         "width": 9999,
+         "height": 7055,
+         "dimensions": "9999x7055"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_854_003",
+       "guid": "http://n2t.net/ark:/65665/az999148f1b-2c17-4b97-b410-81bf902c24ef",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_854_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 6446,
+       "height": 8000,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_854_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red blouse with ruffles A red silk habotai blouse with ruffles. The blouse has a one-inch band collar with an additional two-inch ruffled collar sewn overtop. The blouse has a center front opening with seven red plastic buttons sewn down the proper left side of the center front opening. A self-fabric ruffle is sewn along the top eleven inches of each side of the center front opening. The long sleeves are gathered at the wrists in a one-inch-wide band with a self-fabric ruffle sewn below. Each sleeve has a five-inch slit along the side which closes at the cuff with a red plastic button. The blouse is unlined, machine sewn, and has a double fold hem. A woven fabric label is sewn to the center back interior of the blouse. The label reads [SPORTS / GALORE\u2122]. To the proper left side of the label is the remains of a smaller tag that was cut out. Length (shoulder to hem): 26 1/4 in. (66.7 cm) \nWidth (shoulder to shoulder): 17 1/2 in. (44.5 cm) \nWaist (flat): 20 in. (50.8 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_003.tif",
+         "width": 6573,
+         "height": 8158,
+         "dimensions": "6573x8158"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_003.jpg",
+         "width": 6573,
+         "height": 8158,
+         "dimensions": "6573x8158"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_854_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.854",
+  "hash": "fb6ce6187b3b2ff3839035f0895ee5d0de658102",
+  "docSignature": "e5d6cccb8728039c63eb99d3a247b9eb",
+  "timestamp": 1763462132,
+  "lastTimeUpdated": 1793269550,
+  "title": "Red blouse with ruffles"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/fb.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

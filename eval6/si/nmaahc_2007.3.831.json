@@ -1,0 +1,248 @@
+{
+ "response": {
+  "id": "ld1-1763460231637-1763460235212-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "ca.1905"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A white cotton lace blouse with pintucks and embroidery. The blouse has a two inch wide band collar made of two bands of crochet chain stitch and bands of cotton. Three pieces of thin metal boning encased in cotton are sewn at the interior of the collar. Two inserted bands of crochet chain stitch are machine sewn to the center chest of the blouse. The blouse has elbow length sleeves, twelve pintucks grouped in fours run down the length of the sleeves. The sleeves have cuffs made of four pin tucks flanked by two bands of crochet chain stich, matching the bands seen on the collar and the front of the chest. A gusset is sewn at each armscye. An inch and a half band of floral lace is machine sewn on each side of the blouse starting at the shoulder seam and ending two and a half inches above the hem. Machine embroidery of clusters of grapes is sewn along the center front panel between the lace bands. The blouse opens in the center back with seven shell buttons on the proper left side which align with seven buttonholes. Eight pin tucks are sewn on each side of the center back opening clustered in groups of four. The center back panel is five inches shorter than the front panel. The blouse is machine sewn, unlabeled, and unlined."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.831"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "blouses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "cotton, cotton lace, metal, and shell"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (shoulder to hem): 23 1/2 in. (59.7 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Width (shoulder to shoulder): 19 in. (48.3 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 16 1/2 in. (41.9 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1910s",
+     "1900s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Blouses (main garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd550ca345f-e2b5-4b7f-82d8-e0e6cd3f4eb9",
+    "title": {
+     "label": "Object Name",
+     "content": "White cotton lace blouse with pintucks and embroidery"
+    },
+    "record_ID": "nmaahc_2007.3.831",
+    "unit_code": "NMAAHC",
+    "title_sort": "WHITE COTTON LACE BLOUSE WITH PINTUCKS AND EMBROIDERY",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.831",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_831_001",
+       "guid": "http://n2t.net/ark:/65665/az9bcde9251-eb9b-4b1f-8f88-6c3aac332c5e",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_831_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 8000,
+       "height": 5713,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_831_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_831_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "White cotton lace blouse with pintucks and embroidery A white cotton lace blouse with pintucks and embroidery. The blouse has a two inch wide band collar made of two bands of crochet chain stitch and bands of cotton. Three pieces of thin metal boning encased in cotton are sewn at the interior of the collar. Two inserted bands of crochet chain stitch are machine sewn to the center chest of the blouse. The blouse has elbow length sleeves, twelve pintucks grouped in fours run down the length of the sleeves. The sleeves have cuffs made of four pin tucks flanked by two bands of crochet chain stich, matching the bands seen on the collar and the front of the chest. A gusset is sewn at each armscye. An inch and a half band of floral lace is machine sewn on each side of the blouse starting at the shoulder seam and ending two and a half inches above the hem. Machine embroidery of clusters of grapes is sewn along the center front panel between the lace bands. The blouse opens in the center back with seven shell buttons on the proper left side which align with seven buttonholes. Eight pin tucks are sewn on each side of the center back opening clustered in groups of four. The center back panel is five inches shorter than the front panel. The blouse is machine sewn, unlabeled, and unlined. Length (shoulder to hem): 23 1/2 in. (59.7 cm) \nWidth (shoulder to shoulder): 19 in. (48.3 cm) \nWaist (flat): 16 1/2 in. (41.9 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_001.tif",
+         "width": 8304,
+         "height": 5930,
+         "dimensions": "8304x5930"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_001.jpg",
+         "width": 8304,
+         "height": 5930,
+         "dimensions": "8304x5930"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_831_002",
+       "guid": "http://n2t.net/ark:/65665/az9d7c274c9-ecea-4e0d-8e1d-b7c37e847b19",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_831_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 7040,
+       "height": 5157,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_831_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_831_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "White cotton lace blouse with pintucks and embroidery A white cotton lace blouse with pintucks and embroidery. The blouse has a two inch wide band collar made of two bands of crochet chain stitch and bands of cotton. Three pieces of thin metal boning encased in cotton are sewn at the interior of the collar. Two inserted bands of crochet chain stitch are machine sewn to the center chest of the blouse. The blouse has elbow length sleeves, twelve pintucks grouped in fours run down the length of the sleeves. The sleeves have cuffs made of four pin tucks flanked by two bands of crochet chain stich, matching the bands seen on the collar and the front of the chest. A gusset is sewn at each armscye. An inch and a half band of floral lace is machine sewn on each side of the blouse starting at the shoulder seam and ending two and a half inches above the hem. Machine embroidery of clusters of grapes is sewn along the center front panel between the lace bands. The blouse opens in the center back with seven shell buttons on the proper left side which align with seven buttonholes. Eight pin tucks are sewn on each side of the center back opening clustered in groups of four. The center back panel is five inches shorter than the front panel. The blouse is machine sewn, unlabeled, and unlined. Length (shoulder to hem): 23 1/2 in. (59.7 cm) \nWidth (shoulder to shoulder): 19 in. (48.3 cm) \nWaist (flat): 16 1/2 in. (41.9 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_002.tif",
+         "width": 7192,
+         "height": 5268,
+         "dimensions": "7192x5268"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_002.jpg",
+         "width": 7192,
+         "height": 5268,
+         "dimensions": "7192x5268"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_831_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.831",
+  "hash": "1f1cc7e423fdce1b0195f3057e8069ecb4c6afed",
+  "docSignature": "0da9c5914ad8171c6f49fc2dacc902cf",
+  "timestamp": 1763462132,
+  "lastTimeUpdated": 1793269550,
+  "title": "White cotton lace blouse with pintucks and embroidery"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/1f.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

@@ -1,0 +1,326 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "id": "ld1-1738839773771-1738839776298-0",
+  "title": "Red and white eyelet dress",
+  "unitCode": "NMAAHC",
+  "type": "edanmdm",
+  "url": "edanmdm:nmaahc_2007.3.380",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1932-1941"
+     }
+    ],
+    "name": [
+     {
+      "label": "Manufactured by",
+      "content": "Fashion Originators Guild, American, 1932 - 1941"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A red and white cotton eyelet dress. The dress is made of white cotton eyelet also known as broderie anglaise stitched with red cotton thread. The dress is sleeveless and has a V neckline with a rounded point. Ruffled eyelet trim with scalloped edges finished with red thread is stitched to the neckline and armscyes. There is an inverted V shaped panel that starts under the bustline and ends at the waist, it\u2019s point at the top aligns with the center front seam. Hip panels are stitched to the bottom of the waistline, starting at a point at the center and curving outwards five inches below the waistline at the side seams. The same trim used at the bodice of the dress is stitched to the edges of the hip panels. The dress has a straight fitted silhouette but flairs out at the knees from the four added godets at the front. The dress opens on the proper left side starting at the bottom of the armscye and ending below the waistline with seven metal snaps and one metal hook and eye. The back has a low straight neckline and thinner straps then at the front. The curved hip panels at the front continue straight across on the back. Three godets are placed at the back of the dress. The dress is made with mostly machine stitches. Cotton organdy seam binding is hand tacked at the neckline and armscyes. Cream synthetic ribbon is basted to the back of the waistline at the interior. The dress is unlined and has a label along the proper left side seam that reads [A Registered ORIGINAL DESIGN WITH FASHION ORIGINATORS GUILD]."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.380"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "dresses"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No Known Copyright Restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "cotton, cotton thread, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "L x W: 56 5/8 \u00d7 12 3/16 in. (143.8 \u00d7 31 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist: 13 1/2 in. (34.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1940s",
+     "1930s"
+    ],
+    "name": [
+     "Fashion Originators Guild",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Dresses (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd59b9ea457-1499-456b-a6cf-d40fa22fd35c",
+    "title": {
+     "label": "Object Name",
+     "content": "Red and white eyelet dress"
+    },
+    "record_ID": "nmaahc_2007.3.380",
+    "unit_code": "NMAAHC",
+    "title_sort": "RED AND WHITE EYELET DRESS",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.380",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_380_001",
+       "guid": "http://n2t.net/ark:/65665/az98fc535c0-0920-42e7-b212-daace0608946",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_380_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3854,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red and white eyelet dress A red and white cotton eyelet dress. The dress is made of white cotton eyelet also known as broderie anglaise stitched with red cotton thread. The dress is sleeveless and has a V neckline with a rounded point. Ruffled eyelet trim with scalloped edges finished with red thread is stitched to the neckline and armscyes. There is an inverted V shaped panel that starts under the bustline and ends at the waist, it's point at the top aligns with the center front seam. Hip panels are stitched to the bottom of the waistline, starting at a point at the center and curving outwards five inches below the waistline at the side seams. The same trim used at the bodice of the dress is stitched to the edges of the hip panels. The dress has a straight fitted silhouette but flairs out at the knees from the four added godets at the front. The dress opens on the proper left side starting at the bottom of the armscye and ending below the waistline with seven metal snaps and one metal hook and eye. The back has a low straight neckline and thinner straps then at the front. The curved hip panels at the front continue straight across on the back. Three godets are placed at the back of the dress. The dress is made with mostly machine stitches. Cotton organdy seam binding is hand tacked at the neckline and armscyes. Cream synthetic ribbon is basted to the back of the waistline at the interior. The dress is unlined and has a label along the proper left side seam that reads [A Registered ORIGINAL DESIGN WITH FASHION ORIGINATORS GUILD]. L x W: 56 5/8 \u00d7 12 3/16 in. (143.8 \u00d7 31 cm)\nWaist: 13 1/2 in. (34.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_001.tif",
+         "width": 4025,
+         "height": 6016,
+         "dimensions": "4025x6016"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_001.jpg",
+         "width": 4025,
+         "height": 6016,
+         "dimensions": "4025x6016"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_380_002",
+       "guid": "http://n2t.net/ark:/65665/az996c19314-3da2-425c-8c61-8b3de5a313ba",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_380_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3606,
+       "height": 5760,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red and white eyelet dress A red and white cotton eyelet dress. The dress is made of white cotton eyelet also known as broderie anglaise stitched with red cotton thread. The dress is sleeveless and has a V neckline with a rounded point. Ruffled eyelet trim with scalloped edges finished with red thread is stitched to the neckline and armscyes. There is an inverted V shaped panel that starts under the bustline and ends at the waist, it's point at the top aligns with the center front seam. Hip panels are stitched to the bottom of the waistline, starting at a point at the center and curving outwards five inches below the waistline at the side seams. The same trim used at the bodice of the dress is stitched to the edges of the hip panels. The dress has a straight fitted silhouette but flairs out at the knees from the four added godets at the front. The dress opens on the proper left side starting at the bottom of the armscye and ending below the waistline with seven metal snaps and one metal hook and eye. The back has a low straight neckline and thinner straps then at the front. The curved hip panels at the front continue straight across on the back. Three godets are placed at the back of the dress. The dress is made with mostly machine stitches. Cotton organdy seam binding is hand tacked at the neckline and armscyes. Cream synthetic ribbon is basted to the back of the waistline at the interior. The dress is unlined and has a label along the proper left side seam that reads [A Registered ORIGINAL DESIGN WITH FASHION ORIGINATORS GUILD]. L x W: 56 5/8 \u00d7 12 3/16 in. (143.8 \u00d7 31 cm)\nWaist: 13 1/2 in. (34.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_002.tif",
+         "width": 3794,
+         "height": 6061,
+         "dimensions": "3794x6061"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_002.jpg",
+         "width": 3794,
+         "height": 6061,
+         "dimensions": "3794x6061"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_380_003",
+       "guid": "http://n2t.net/ark:/65665/az9fd86913e-56e8-40ac-bf1a-22f0cb297a53",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_380_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 960,
+       "height": 1280,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_003",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red and white eyelet dress A red and white cotton eyelet dress. The dress is made of white cotton eyelet also known as broderie anglaise stitched with red cotton thread. The dress is sleeveless and has a V neckline with a rounded point. Ruffled eyelet trim with scalloped edges finished with red thread is stitched to the neckline and armscyes. There is an inverted V shaped panel that starts under the bustline and ends at the waist, it's point at the top aligns with the center front seam. Hip panels are stitched to the bottom of the waistline, starting at a point at the center and curving outwards five inches below the waistline at the side seams. The same trim used at the bodice of the dress is stitched to the edges of the hip panels. The dress has a straight fitted silhouette but flairs out at the knees from the four added godets at the front. The dress opens on the proper left side starting at the bottom of the armscye and ending below the waistline with seven metal snaps and one metal hook and eye. The back has a low straight neckline and thinner straps then at the front. The curved hip panels at the front continue straight across on the back. Three godets are placed at the back of the dress. The dress is made with mostly machine stitches. Cotton organdy seam binding is hand tacked at the neckline and armscyes. Cream synthetic ribbon is basted to the back of the waistline at the interior. The dress is unlined and has a label along the proper left side seam that reads [A Registered ORIGINAL DESIGN WITH FASHION ORIGINATORS GUILD]. L x W: 56 5/8 \u00d7 12 3/16 in. (143.8 \u00d7 31 cm)\nWaist: 13 1/2 in. (34.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_003.tif",
+         "width": 1033,
+         "height": 1378,
+         "dimensions": "1033x1378"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_003.jpg",
+         "width": 1033,
+         "height": 1378,
+         "dimensions": "1033x1378"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_003_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_380_004",
+       "guid": "http://n2t.net/ark:/65665/az961b7b2b6-d501-4e4d-98bb-951650e0b496",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_380_004",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3520,
+       "height": 3148,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_004",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_380_004",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Red and white eyelet dress A red and white cotton eyelet dress. The dress is made of white cotton eyelet also known as broderie anglaise stitched with red cotton thread. The dress is sleeveless and has a V neckline with a rounded point. Ruffled eyelet trim with scalloped edges finished with red thread is stitched to the neckline and armscyes. There is an inverted V shaped panel that starts under the bustline and ends at the waist, it's point at the top aligns with the center front seam. Hip panels are stitched to the bottom of the waistline, starting at a point at the center and curving outwards five inches below the waistline at the side seams. The same trim used at the bodice of the dress is stitched to the edges of the hip panels. The dress has a straight fitted silhouette but flairs out at the knees from the four added godets at the front. The dress opens on the proper left side starting at the bottom of the armscye and ending below the waistline with seven metal snaps and one metal hook and eye. The back has a low straight neckline and thinner straps then at the front. The curved hip panels at the front continue straight across on the back. Three godets are placed at the back of the dress. The dress is made with mostly machine stitches. Cotton organdy seam binding is hand tacked at the neckline and armscyes. Cream synthetic ribbon is basted to the back of the waistline at the interior. The dress is unlined and has a label along the proper left side seam that reads [A Registered ORIGINAL DESIGN WITH FASHION ORIGINATORS GUILD]. L x W: 56 5/8 \u00d7 12 3/16 in. (143.8 \u00d7 31 cm)\nWaist: 13 1/2 in. (34.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_004.tif",
+         "width": 3740,
+         "height": 3345,
+         "dimensions": "3740x3345"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_004.jpg",
+         "width": 3740,
+         "height": 3345,
+         "dimensions": "3740x3345"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_004_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_380_004_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 4
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "hash": "17819a551ddbd659834c68cdcfd95c559eb3318c",
+  "docSignature": "b782f07177d190d39ec48986c277936f",
+  "timestamp": "1738843800",
+  "lastTimeUpdated": "1793269550",
+  "version": ""
+ },
+ "_fetched_from": "content",
+ "_fetched_at": "2026-12-21T07:28:15Z"
+}

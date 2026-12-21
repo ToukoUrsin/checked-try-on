@@ -1,0 +1,285 @@
+{
+ "response": {
+  "id": "ld1-1763460231637-1763460235213-0",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1970s-1980s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "GT Originals, American"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A full-length black satin wrap skirt. The skirt has a three-inch-wide waistband. It opens on the proper left side with two metal hooks and eyes sewn to the proper left side. An additional set of hooks and eyes are sewn on the proper right side of the waistband at the interior. The skirt is gathered below the waistband. The vertical edges of the wrap skirt are self-faced and interfaced with felt. The skirt is lined with black synthetic. The hem of the exterior fabric has a single fold and is machine sewn to a band a of black synthetic lace. The hem of the lining has a machine sewn double fold hem. A black synthetic hanger loop is sewn on each side of the skirt at the bottom of the waistband. A woven fabric label is hand sewn to the center back interior of the skirt along the waistband. The label reads [PHILADELPHIA / GT / Originals]."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.832"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "skirts"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "synthetic satin, synthetic, synthetic lace, felt, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Length (waist to hem): 42 1/2 in. (108 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist (flat): 14 1/2 in. (36.2 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1980s",
+     "1970s"
+    ],
+    "name": [
+     "GT Originals",
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "Skirts (garments)"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd51c0bea57-f1d7-47ce-8c73-42cb7f20d92e",
+    "title": {
+     "label": "Object Name",
+     "content": "Black gathered satin wrap skirt"
+    },
+    "record_ID": "nmaahc_2007.3.832",
+    "unit_code": "NMAAHC",
+    "title_sort": "BLACK GATHERED SATIN WRAP SKIRT",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.832",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_832_001",
+       "guid": "http://n2t.net/ark:/65665/az98559a019-2cdd-4f71-927a-94db1f23d0dd",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_832_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5970,
+       "height": 6720,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_001",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black gathered satin wrap skirt A full-length black satin wrap skirt. The skirt has a three-inch-wide waistband. It opens on the proper left side with two metal hooks and eyes sewn to the proper left side. An additional set of hooks and eyes  are sewn on the proper right side of the waistband at the interior. The skirt is gathered below the waistband. The vertical edges of the wrap skirt are self-faced and interfaced with felt. The skirt is lined with black synthetic. The hem of the exterior fabric has a single fold and is machine sewn to a band a of black synthetic lace. The hem of the lining has a machine sewn double fold hem. A black synthetic hanger loop is sewn on each side of the skirt at the bottom of the waistband. A woven fabric label is hand sewn to the center back interior of the skirt along the waistband. The label reads [PHILADELPHIA / GT / Originals]. Length (waist to hem): 42 1/2 in. (108 cm) \nWaist (flat): 14 1/2 in. (36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_001.tif",
+         "width": 6063,
+         "height": 6825,
+         "dimensions": "6063x6825"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_001.jpg",
+         "width": 6063,
+         "height": 6825,
+         "dimensions": "6063x6825"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_832_002",
+       "guid": "http://n2t.net/ark:/65665/az9a0efe3c1-ec29-4379-ba9c-b3acc1d25184",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_832_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5970,
+       "height": 6720,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_002",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black gathered satin wrap skirt A full-length black satin wrap skirt. The skirt has a three-inch-wide waistband. It opens on the proper left side with two metal hooks and eyes sewn to the proper left side. An additional set of hooks and eyes  are sewn on the proper right side of the waistband at the interior. The skirt is gathered below the waistband. The vertical edges of the wrap skirt are self-faced and interfaced with felt. The skirt is lined with black synthetic. The hem of the exterior fabric has a single fold and is machine sewn to a band a of black synthetic lace. The hem of the lining has a machine sewn double fold hem. A black synthetic hanger loop is sewn on each side of the skirt at the bottom of the waistband. A woven fabric label is hand sewn to the center back interior of the skirt along the waistband. The label reads [PHILADELPHIA / GT / Originals]. Length (waist to hem): 42 1/2 in. (108 cm) \nWaist (flat): 14 1/2 in. (36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_002.tif",
+         "width": 6063,
+         "height": 6825,
+         "dimensions": "6063x6825"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_002.jpg",
+         "width": 6063,
+         "height": 6825,
+         "dimensions": "6063x6825"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_002_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_832_003",
+       "guid": "http://n2t.net/ark:/65665/az9a7ac7b33-90d5-4eac-9168-2f08f92c2a50",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_832_003",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 3832,
+       "height": 4480,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_003",
+       "maxsize": 0,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_832_003",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Black gathered satin wrap skirt A full-length black satin wrap skirt. The skirt has a three-inch-wide waistband. It opens on the proper left side with two metal hooks and eyes sewn to the proper left side. An additional set of hooks and eyes  are sewn on the proper right side of the waistband at the interior. The skirt is gathered below the waistband. The vertical edges of the wrap skirt are self-faced and interfaced with felt. The skirt is lined with black synthetic. The hem of the exterior fabric has a single fold and is machine sewn to a band a of black synthetic lace. The hem of the lining has a machine sewn double fold hem. A black synthetic hanger loop is sewn on each side of the skirt at the bottom of the waistband. A woven fabric label is hand sewn to the center back interior of the skirt along the waistband. The label reads [PHILADELPHIA / GT / Originals]. Length (waist to hem): 42 1/2 in. (108 cm) \nWaist (flat): 14 1/2 in. (36.2 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_003.tif",
+         "width": 3906,
+         "height": 4566,
+         "dimensions": "3906x4566"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_003.jpg",
+         "width": 3906,
+         "height": 4566,
+         "dimensions": "3906x4566"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_003_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_832_003_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 3
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.832",
+  "hash": "fc47a93e30a594110a24c7c2cf3d1a65a51a0242",
+  "docSignature": "7810be064375fdea49bd65456f3b6d45",
+  "timestamp": 1763462132,
+  "lastTimeUpdated": 1793269550,
+  "title": "Black gathered satin wrap skirt"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/fc.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}

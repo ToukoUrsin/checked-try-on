@@ -1,0 +1,247 @@
+{
+ "response": {
+  "id": "ld1-1739012811379-1739012813980-1",
+  "version": "",
+  "unitCode": "NMAAHC",
+  "linkedId": "",
+  "type": "edanmdm",
+  "content": {
+   "freetext": {
+    "date": [
+     {
+      "label": "Date",
+      "content": "1950s"
+     }
+    ],
+    "name": [
+     {
+      "label": "Created by",
+      "content": "Unidentified"
+     },
+     {
+      "label": "Subject of",
+      "content": "Black Fashion Museum, American, 1979 - 2007"
+     }
+    ],
+    "notes": [
+     {
+      "label": "Description",
+      "content": "A floral peach brocade evening jacket with a high rounded neckline. The jacket is made of a millefleur brocade that has a peach satin ground with peach and gold metallic thread depicting birds, foliage, and meandering lines. Pleating at the neckline extends downwards to the center front button placket. The jacket has a center front opening with four metal fabric covered buttons on the proper left side and four bound buttonholes on the proper right side. The long set-in sleeves slightly taper at the wrists. The jacket has a fitted waist and slightly flares out at the hips. Two darts are sewn to each side of the center front opening starting at the hem and extending upwards to the bustline. The back of the jacket has a center back seam and a slit at the center back of the neckline. A single vent starts from the center back seam, ending at the hem. The inside of the jacket is lined with light peach silk and is self-faced with brocade along neckline, and the edge of the center front opening. The edge of the lining fabric and brocade are stitched together with hand whip stitches, the other seams are machine stitched."
+     },
+     {
+      "label": "Cataloging Notes",
+      "content": "This project received Federal support from the Smithsonian American Women\u2019s History Initiative Pool, administered by the Smithsonian American Women\u2019s History Museum."
+     }
+    ],
+    "topic": [
+     {
+      "label": "Topic",
+      "content": "African American"
+     },
+     {
+      "label": "Topic",
+      "content": "Clothing and dress"
+     },
+     {
+      "label": "Topic",
+      "content": "Fashion"
+     }
+    ],
+    "setName": [
+     {
+      "label": "See more items in",
+      "content": "National Museum of African American History and Culture Collection"
+     },
+     {
+      "label": "Collection title",
+      "content": "Black Fashion Museum Collection"
+     },
+     {
+      "label": "Classification",
+      "content": "Clothing - Fashion and Historical"
+     }
+    ],
+    "creditLine": [
+     {
+      "label": "Credit Line",
+      "content": "Collection of the Smithsonian National Museum of African American History and Culture, Gift of the Black Fashion Museum founded by Lois K. Alexander-Lane"
+     }
+    ],
+    "dataSource": [
+     {
+      "label": "Data Source",
+      "content": "National Museum of African American History and Culture"
+     }
+    ],
+    "identifier": [
+     {
+      "label": "Object number",
+      "content": "2007.3.658"
+     }
+    ],
+    "objectType": [
+     {
+      "label": "Type",
+      "content": "jackets"
+     }
+    ],
+    "objectRights": [
+     {
+      "label": "Restrictions & Rights",
+      "content": "No known copyright restrictions"
+     },
+     {
+      "label": "Restrictions & Rights",
+      "content": "Proper usage is the responsibility of the user."
+     }
+    ],
+    "physicalDescription": [
+     {
+      "label": "Medium",
+      "content": "silk brocade, crepe de chine, and metal"
+     },
+     {
+      "label": "Dimensions",
+      "content": "L x W: 22 \u00d7 15 1/2 in. (55.9 \u00d7 39.4 cm)"
+     },
+     {
+      "label": "Dimensions",
+      "content": "Waist: 13 1/2 in. (34.3 cm)"
+     }
+    ]
+   },
+   "indexedStructured": {
+    "date": [
+     "1950s"
+    ],
+    "name": [
+     "Black Fashion Museum"
+    ],
+    "topic": [
+     "Clothing and dress",
+     "Fashion"
+    ],
+    "culture": [
+     "African Americans"
+    ],
+    "object_type": [
+     "jackets"
+    ],
+    "online_media_type": [
+     "Images"
+    ],
+    "online_media_rights": [
+     "No Known Copyright Restrictions"
+    ]
+   },
+   "descriptiveNonRepeating": {
+    "guid": "http://n2t.net/ark:/65665/fd5b13a4552-ed03-401f-8054-1730ed470705",
+    "title": {
+     "label": "Object Name",
+     "content": "Floral peach brocade evening jacket"
+    },
+    "record_ID": "nmaahc_2007.3.658",
+    "unit_code": "NMAAHC",
+    "title_sort": "FLORAL PEACH BROCADE EVENING JACKET",
+    "data_source": "National Museum of African American History and Culture",
+    "record_link": "https://nmaahc.si.edu/object/nmaahc_2007.3.658",
+    "online_media": {
+     "media": [
+      {
+       "id": "media:NMAAHC-2007_3_658_001",
+       "guid": "http://n2t.net/ark:/65665/az92019e716-dd44-4035-9d62-804dfa521a68",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_658_001",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 4800,
+       "height": 4002,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_658_001",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_658_001",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Floral peach brocade evening jacket A floral peach brocade evening jacket with a high rounded neckline. The jacket is made of a millefleur brocade that has a peach satin ground with peach and gold metallic thread depicting birds, foliage, and meandering lines. Pleating at the neckline extends downwards to the center front button placket. The jacket has a center front opening with four metal fabric covered buttons on the proper left side and four bound buttonholes on the proper right side. The long set-in sleeves slightly taper at the wrists. The jacket has a fitted waist and slightly flares out at the hips. Two darts are sewn to each side of the center front opening starting at the hem and extending upwards to the bustline. The back of the jacket has a center back seam and a slit at the center back of the neckline. A single vent starts from the center back seam, ending at the hem. The inside of the jacket is lined with light peach silk and is self-faced with brocade along neckline, and the edge of the center front opening. The edge of the lining fabric and brocade are stitched together with hand whip stitches, the other seams are machine stitched. L x W: 22 \u00d7 15 1/2 in. (55.9 \u00d7 39.4 cm)\nWaist: 13 1/2 in. (34.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_001.tif",
+         "width": 4897,
+         "height": 4083,
+         "dimensions": "4897x4083"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_001.jpg",
+         "width": 4897,
+         "height": 4083,
+         "dimensions": "4897x4083"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_001_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_001_thumb"
+        }
+       ]
+      },
+      {
+       "id": "media:NMAAHC-2007_3_658_002",
+       "guid": "http://n2t.net/ark:/65665/az9952e86ce-498d-4e5a-8483-69f96fe1a9c8",
+       "type": "Images",
+       "idsId": "NMAAHC-2007_3_658_002",
+       "usage": {
+        "access": "CC0"
+       },
+       "width": 5120,
+       "height": 4169,
+       "content": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_658_002",
+       "maxsize": 3000,
+       "thumbnail": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2007_3_658_002",
+       "altTextAccessibility": "",
+       "extDescrAccessibility": "Floral peach brocade evening jacket A floral peach brocade evening jacket with a high rounded neckline. The jacket is made of a millefleur brocade that has a peach satin ground with peach and gold metallic thread depicting birds, foliage, and meandering lines. Pleating at the neckline extends downwards to the center front button placket. The jacket has a center front opening with four metal fabric covered buttons on the proper left side and four bound buttonholes on the proper right side. The long set-in sleeves slightly taper at the wrists. The jacket has a fitted waist and slightly flares out at the hips. Two darts are sewn to each side of the center front opening starting at the hem and extending upwards to the bustline. The back of the jacket has a center back seam and a slit at the center back of the neckline. A single vent starts from the center back seam, ending at the hem. The inside of the jacket is lined with light peach silk and is self-faced with brocade along neckline, and the edge of the center front opening. The edge of the lining fabric and brocade are stitched together with hand whip stitches, the other seams are machine stitched. L x W: 22 \u00d7 15 1/2 in. (55.9 \u00d7 39.4 cm)\nWaist: 13 1/2 in. (34.3 cm)",
+       "resources": [
+        {
+         "label": "High-resolution TIFF",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_002.tif",
+         "width": 5200,
+         "height": 4234,
+         "dimensions": "5200x4234"
+        },
+        {
+         "label": "High-resolution JPEG",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_002.jpg",
+         "width": 5200,
+         "height": 4234,
+         "dimensions": "5200x4234"
+        },
+        {
+         "label": "Screen Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_002_screen"
+        },
+        {
+         "label": "Thumbnail Image",
+         "url": "https://ids.si.edu/ids/download?id=NMAAHC-2007_3_658_002_thumb"
+        }
+       ]
+      }
+     ],
+     "mediaCount": 2
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   }
+  },
+  "url": "edanmdm:nmaahc_2007.3.658",
+  "hash": "81ebd1230db3785326d65cef6e3ee51c2e883eab",
+  "docSignature": "3cff27991ef112188eceede9ab9728b5",
+  "timestamp": 1739017008,
+  "lastTimeUpdated": 1793269550,
+  "title": "Floral peach brocade evening jacket"
+ },
+ "_fetched_from": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/nmaahc/81.txt",
+ "_fetched_at": "2026-12-21T07:31:03Z"
+}
