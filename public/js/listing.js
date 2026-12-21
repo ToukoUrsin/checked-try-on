@@ -111,6 +111,21 @@ export function shapeWords(c, bottom = false, src = 'the shop photo') {
 // a measured colour this dark or light is near black or white whatever its hue (CIELAB L and chroma)
 export const lightnessWord = lab => { if (!lab) return ''; const c = Math.hypot(lab[1], lab[2]); return lab[0] < 22 && c < 12 ? 'very dark' : lab[0] >= 88 && c < 12 ? 'very light' : ''; };
 
+// ---------- the try-on picture's alt text (WCAG 1.1.1): one short checked sentence ----------
+// "Clothsy try-on: burgundy dress, ends just above the knee, short sleeves; colour matches the shop photo (measured)"
+// o: name, measured ({ok, same} from measure.js compareMain, or null), src (what the shop's photo is called)
+export const ALT_READING = 'Clothsy try-on, reading it';
+export function altText(rd, g, o = {}) {
+  if (!rd) return ALT_READING;
+  const the = s => String(s || '').replace(/\byour\b/g, 'the').replace(/\.$/, '').trim();
+  const bottom = isBottom(g, rd), name = o.name != null ? o.name : nameOf(rd, g), m = o.measured, src = o.src || 'the shop photo';
+  const col = rd.bw ? '' : low(rd.colour || ''), pr = rd.bw || !rd.print ? '' : low(rd.print);
+  const what = [col, name || 'garment'].filter(Boolean).join(' ') + (pr ? ' with ' + pr : '');
+  const parts = [what, rd.hem ? the(ends(rd.hem)) : '', !bottom && rd.sleeve ? the(rd.sleeve) : ''].filter(Boolean);
+  const check = rd.bw ? 'black and white, so no colour' : m && m.ok ? 'colour ' + (m.same ? 'matches ' : 'differs from ') + src + ' (measured)' : 'colour not measured against ' + src;
+  return 'Clothsy try-on: ' + parts.join(', ') + '; ' + check;
+}
+
 // ---------- the spoken read-out: ordered by what matters, each warning once, the "read by AI" caveat once at the end ----------
 const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
 const low = v => String(v).toLowerCase().replace(/\.$/, '');

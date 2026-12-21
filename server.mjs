@@ -20,6 +20,11 @@ const SAVED_READ = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/reading
 const SAVED_BY_SHA = new Map(); for (const id of Object.keys(SAVED_READ)) { try { SAVED_BY_SHA.set(crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'catalogue/tryons', id + '.jpg'))).digest('hex'), id); } catch { } }
 const COL = JSON.parse(fs.readFileSync(path.resolve('colour_prompt.json'), 'utf8'));   // base colour + print, a second call in parallel (eval/colour)   // the exact prompt the test in eval/fp scored
 const CMP = JSON.parse(fs.readFileSync(path.resolve('compare_prompt.json'), 'utf8'));   // try-on vs shop photo
+// "Ask about your clothes": a blind person's own question about a photo (eval5: real VizWiz colour questions), one call, sent exactly as eval5/run.py sends it
+const ASK = JSON.parse(fs.readFileSync(path.resolve('ask_prompt.json'), 'utf8')); const ASK_DEFAULT = 'What colour is it?';
+// the real VizWiz examples (public/vizwiz/examples.json, eval5/make_examples.py): photo and question from the bundle, never from the client
+const VZ = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'vizwiz/examples.json'), 'utf8')); } catch { return { examples: [] }; } })();
+const VZ_EX = new Map(VZ.examples.map(e => [e.id, e]));
 const READ_PER_IP_DAY = +(process.env.READ_PER_IP_DAY || 20), READ_DAY_CAP = +(process.env.READ_DAY_CAP || 300);
 const TMP = '/tmp/checked'; fs.mkdirSync(TMP, { recursive: true });
 const GARMENTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue/garments.json'), 'utf8'));
@@ -66,6 +71,21 @@ async function colourOut(buf) {
   let r, tries = 0; while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 2000 * tries)); }
   if (!r.ok) return null; try { return JSON.parse((await r.json()).choices[0].message.content); } catch { return null; }
 }
+const askCache = new Map(); // sha(image) + question -> answer
+const askKey = (buf, q) => crypto.createHash('sha256').update(buf).update('\n' + q).digest('hex');
+async function askOut(buf, mime, q) {
+  const h = askKey(buf, q); if (askCache.has(h)) return { ...askCache.get(h), cached: true };
+  const t0 = Date.now();
+  const bodyJ = { model: ASK.model, temperature: 0, max_tokens: ASK.max_tokens, response_format: { type: 'json_object' }, messages: [{ role: 'user', content: [{ type: 'text', text: ASK.prompt.split('{question}').join(q) }, { type: 'image_url', image_url: { url: 'data:image/' + mime + ';base64,' + buf.toString('base64'), detail: 'high' } }] }] };
+  let r, tries = 0; while (true) { r = await fetch(RELAY, { method: 'POST', headers: { Authorization: 'Bearer ' + RELAY_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(bodyJ) }); if (r.ok || tries++ >= 2 || r.status < 500) break; await new Promise(ok => setTimeout(ok, 2000 * tries)); }
+  if (!r.ok) throw new Error('ask ' + r.status);
+  let j; try { j = JSON.parse((await r.json()).choices[0].message.content); } catch { throw new Error('ask: not JSON'); }
+  const out = { ...askClean(j), ms: Date.now() - t0 };
+  askCache.set(h, out); if (askCache.size > 300) askCache.delete(askCache.keys().next().value); return out;
+}
+// the model's JSON, kept to its six keys; "gray" said the way the rest of the app says it
+const askClean = j => { const s = (v, n) => v == null || v === '' ? null : String(v).replace(/[<>]/g, '').replace(/\bgray\b/g, 'grey').replace(/\bGray\b/g, 'Grey').trim().slice(0, n) || null;
+  const can = j.can_tell === false ? false : !!s(j.colour, 40); return { can_tell: can, why_not: can ? null : s(j.why_not, 60), retake: can ? null : s(j.retake, 120), colour: can ? s(j.colour, 40) : null, print: can ? s(j.print, 80) : null, say: s(j.say, 160) }; };
 // did the try-on keep the garment? one vision call with the shop photo and the try-on; returns only the fields it changed
 const cmpCache = new Map();
 async function compareOut(prod, tryon) {
@@ -156,7 +176,7 @@ function ipOf(req) { return (req.headers['fly-client-ip'] || req.socket.remoteAd
 http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x'); const p = url.pathname;
-    if (req.method === 'OPTIONS' && (p === '/api/read' || p === '/api/compare')) { res.writeHead(204, { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' }); return res.end(); }
+    if (req.method === 'OPTIONS' && (p === '/api/read' || p === '/api/compare' || p === '/api/ask')) { res.writeHead(204, { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' }); return res.end(); }
     if (p === '/api/status') { const c = await getCredits(); const why = !KEY || c == null || c <= floor() ? 'credits' : limitReason(ipOf(req)); return send(res, 200, { live: !why, ...(why ? { reason: why } : {}), queue: queue.length + (busy ? 1 : 0) }); }
     if (p === '/api/tryon' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); const g = G[j.garment]; if (!g) return send(res, 400, { error: 'Unknown garment.' });
@@ -203,6 +223,30 @@ http.createServer(async (req, res) => {
       if (!readAllowed(ip)) return send(res, 429, { error: 'This demo reads ' + READ_PER_IP_DAY + ' photos per visitor per day. Saved results still work.' });
       readBump(ip);
       try { return send(res, 200, await readOut(buf, j.noperson === true)); } catch (e) { return send(res, 502, { error: 'The reader did not answer. Try again in a minute.' }); }
+    }
+    if (p === '/api/ask' && req.method === 'POST') {
+      let j; try { j = JSON.parse((await body(req)).toString()); } catch { return send(res, 400, { error: 'Please send the photo and question as JSON.' }); }
+      if (!j || typeof j !== 'object') return send(res, 400, { error: 'Please send the photo and question as JSON.' });
+      let buf, mime = 'jpeg', q, ex = null;
+      if (j.example != null) { ex = VZ_EX.get(String(j.example)); if (!ex) return send(res, 400, { error: 'Unknown example.' });
+        q = ex.question; try { buf = fs.readFileSync(path.join(ROOT, 'vizwiz', path.basename(ex.id))); } catch { return send(res, 404, { error: 'That example photo is missing.' }); } }
+      else {
+        if (j.question != null && typeof j.question !== 'string') return send(res, 400, { error: 'The question must be text.' });
+        q = String(j.question || '').replace(/[\u0000-\u001f\u007f]+/g, ' ').replace(/\s+/g, ' ').trim() || ASK_DEFAULT;
+        if (q.length > 200) return send(res, 400, { error: 'Please keep the question under 200 characters.' });
+        if (j.consent !== true) return send(res, 400, { error: 'Please confirm you may use this photo and any person in it is you or agreed, and 18 or over.' });
+        const m = /^data:image\/(jpeg|png);base64,(.+)$/.exec(typeof j.image === 'string' ? j.image : ''); if (!m) return send(res, 400, { error: 'Please send a JPEG or PNG photo.' });
+        buf = Buffer.from(m[2], 'base64'); mime = m[1]; if (buf.length < 100) return send(res, 400, { error: 'Please send a JPEG or PNG photo.' }); if (buf.length > 4e6) return send(res, 400, { error: 'The photo must be under 4 MB.' });
+      }
+      // an example's answer from the eval5 test run, verbatim: shown when no live answer can be had, so the page still works
+      const stored = ex ? { ...ex.ours_json, question: q, example: ex.id, saved: true } : null;
+      const ip = ipOf(req);
+      if (!RELAY_TOKEN) return stored ? send(res, 200, stored) : send(res, 503, { error: 'Asking is switched off on this server.' });
+      const hit = askCache.get(askKey(buf, q)); if (hit) return send(res, 200, { ...hit, cached: true, question: q, ...(ex ? { example: ex.id } : {}) }); // asked before: no new call, not counted
+      if (!readAllowed(ip)) return stored ? send(res, 200, stored) : send(res, 429, { error: 'This demo answers ' + READ_PER_IP_DAY + ' photos per visitor per day.' });
+      readBump(ip);
+      try { return send(res, 200, { ...(await askOut(buf, mime, q)), question: q, ...(ex ? { example: ex.id } : {}) }); }
+      catch (e) { return stored ? send(res, 200, stored) : send(res, 502, { error: 'The reader did not answer. Try again in a minute.' }); }
     }
     if (p === '/api/compare' && req.method === 'POST') {
       const j = JSON.parse((await body(req)).toString()); let prod, tbuf;
