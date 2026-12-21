@@ -85,13 +85,13 @@
   "model": "gpt-6-luna",
   "ours": {
    "U_n": 82,
-   "U_stated": 22,
-   "U_refused": 60,
+   "U_stated": 19,
+   "U_refused": 63,
    "A_n": 250,
-   "A_right": 211,
-   "A_wrong": 26,
-   "A_refused": 13,
-   "wrong_total": 48
+   "A_right": 212,
+   "A_wrong": 24,
+   "A_refused": 14,
+   "wrong_total": 43
   },
   "plain": {
    "U_n": 82,
@@ -103,20 +103,86 @@
    "A_refused": 5,
    "wrong_total": 98
   },
-  "diff_wrong": -50,
+  "diff_wrong": -55,
   "ci95_diff_wrong": [
-   -67,
-   -34
+   -71,
+   -39
   ],
-  "diff_right_A_pp": 4.0,
+  "diff_right_A_pp": 4.4,
   "ci95_diff_right_A_pp": [
    -0.8,
-   8.8
+   9.6
   ],
   "coders_agree": {
    "same_code": 664,
    "n": 664
+  },
+  "prompt": "ask_prompt.json v6",
+  "first_run": {
+   "prompt": "v3 (pre-registered, eval5/ask_prompt_v3.json)",
+   "ours": {
+    "U_n": 82,
+    "U_stated": 22,
+    "U_refused": 60,
+    "A_n": 250,
+    "A_right": 211,
+    "A_wrong": 26,
+    "A_refused": 13,
+    "wrong_total": 48
+   },
+   "plain": {
+    "U_n": 82,
+    "U_stated": 54,
+    "U_refused": 28,
+    "A_n": 250,
+    "A_right": 201,
+    "A_wrong": 44,
+    "A_refused": 5,
+    "wrong_total": 98
+   },
+   "ci95_diff_wrong": [
+    -67,
+    -34
+   ],
+   "diff_right_A_pp": 4.0,
+   "ci95_diff_right_A_pp": [
+    -0.8,
+    8.8
+   ]
+  },
+  "fresh": {
+   "n": 343,
+   "ours": {
+    "U_n": 0,
+    "U_stated": 0,
+    "U_refused": 0,
+    "A_n": 343,
+    "A_right": 291,
+    "A_wrong": 32,
+    "A_refused": 20,
+    "wrong_total": 32
+   },
+   "plain": {
+    "U_n": 0,
+    "U_stated": 0,
+    "U_refused": 0,
+    "A_n": 343,
+    "A_right": 285,
+    "A_wrong": 55,
+    "A_refused": 3,
+    "wrong_total": 55
+   },
+   "diff_wrong": -23,
+   "ci95_diff_wrong": [
+    -36,
+    -11
+   ],
+   "diff_right_A_pp": 1.7,
+   "ci95_diff_right_A_pp": [
+    -2.0,
+    5.5
+   ]
   }
  },
- "home_vizwiz": "1,583 of the questions blind people sent to sighted helpers with a photo were about clothes; 1,026 asked the colour (VizWiz). On 332 of those real questions, this said a wrong or unsupported colour 48 times; the same AI asked plainly, 98."
+ "home_vizwiz": "1,583 of the questions blind people sent to sighted helpers with a photo were about clothes; 1,026 asked the colour (VizWiz). On 332 of those real questions, this said a wrong or unsupported colour 43 times; the same AI asked plainly, 98."
 }

@@ -3,8 +3,8 @@ import json, re, random, sys
 # usage: python3 eval5/score.py [KEY C1 C2 SPLIT OUT]  (defaults: the first, pre-registered v3 run)
 A = sys.argv[1:] + [None] * 5
 KEYF, C1F, C2F, SPLIT, OUTF = A[0] or 'eval5/coder_key.json', A[1] or 'eval5/coder_c1.json', A[2] or 'eval5/coder_c2.json', A[3] or 'test', A[4] or 'eval5/score.json'
-cases = {c['image']: c for c in json.load(open('eval5/cases.json'))['cases'] if c['split'] == SPLIT}
-key = [k for k in json.load(open(KEYF)) if k.get('split', 'test') == SPLIT]
+cases = {c['image']: c for c in json.load(open('eval5/cases.json'))['cases'] if c['split'] in SPLIT.split(',')}
+key = [k for k in json.load(open(KEYF)) if k.get('split', 'test') in SPLIT.split(',')]
 FAM = {'black': ['black', 'charcoal', 'ebony', 'jet'], 'white': ['white', 'ivory', 'cream', 'off white', 'off-white', 'eggshell'], 'grey': ['grey', 'gray', 'silver', 'charcoal', 'heather', 'slate', 'ash'],
  'brown': ['brown', 'tan', 'beige', 'khaki', 'camel', 'chocolate', 'taupe', 'cream', 'rust', 'mocha', 'coffee', 'sand', 'nude', 'bronze', 'copper', 'brownish'],
  'red': ['red', 'maroon', 'burgundy', 'crimson', 'wine', 'rust', 'brick', 'scarlet', 'cherry', 'oxblood', 'reddish'], 'pink': ['pink', 'rose', 'salmon', 'fuchsia', 'fuschia', 'magenta', 'mauve', 'coral', 'blush', 'pinkish', 'hot pink'],
