@@ -63,6 +63,7 @@ async function readOut(buf, noperson = false) {
   const clean = v => { const s = String(v || '').trim(); return /^(unknown|not visible|none|n\/a|unclear|no garment|-)$/i.test(s) ? '' : s; };
   if (noperson && j.clothing === false) { const out = { garment: 'no garment', colour: '', hem: null, sleeve: null, ms: Date.now() - t0 }; readCache.set(h, out); return out; }
   const out = { garment: clean(j.garment).slice(0, 60), colour: clean(j.colour).replace(/\bgray\b/g, 'grey').replace(/\bGray\b/g, 'Grey').slice(0, 40), hem: READ.hem.includes(j.hem) ? j.hem : null, sleeve: READ.sleeve.includes(j.sleeve) ? j.sleeve : null, ms: Date.now() - t0 };
+  if (noperson) out.hem = null; // no person in the photo: where it ends on a body cannot be read
   const col = await colP; if (col && clean(col.colour)) { out.colour = clean(col.colour).replace(/\bgray\b/gi, 'grey').slice(0, 40); out.print = clean(col.print).slice(0, 60); out.say = clean(col.say).replace(/\bgray\b/gi, 'grey').slice(0, 80); out.ms = Date.now() - t0; }
   readCache.set(h, out); if (readCache.size > 500) readCache.delete(readCache.keys().next().value); return out;
 }

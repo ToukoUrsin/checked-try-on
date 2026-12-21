@@ -65,6 +65,7 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:8px clamp(16px,4vw
 .real .ans{font-size:clamp(17px,1.6vw,20px);margin-top:16px;max-width:40ch}
 .real .ans b{font-weight:600}
 .real .cnt{font:400 14px/1.4 var(--mono);color:var(--ink-2);margin-top:4px}
+.real .why{margin-top:10px;max-width:46ch;color:var(--ink-2);font-size:16px;line-height:1.45}
 .real .stat{margin-top:22px;padding-top:16px;border-top:1px solid var(--rule);max-width:44ch;color:var(--ink-2);font-size:16px}
 .real .then{margin-top:8px;font-size:clamp(19px,1.9vw,24px);font-weight:600;letter-spacing:-.012em;color:var(--accent);max-width:30ch;line-height:1.25}
 .real .acts{margin-top:20px}

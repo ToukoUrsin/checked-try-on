@@ -257,7 +257,7 @@ async function home() {
     '<div class="realtx"><p class="kick">A real question</p><h1 id="realq" tabindex="-1">\u201c' + esc(h.question) + '\u201d</h1>' +
     '<p class="ans">Asked by a blind person, answered by ' + h.helpers.length + ' sighted strangers: <b>' + esc(top[0]) + '</b>.</p><p class="cnt">' + esc(countsText(h.helpers)) + '</p>' +
     (vz ? '<p class="stat">' + fmtN(vz.clothing_colour) + ' of the ' + fmtN(vz.clothing) + ' questions blind people sent about clothes asked the colour.</p>' : '') +
-    '<p class="then">Before you buy, ask the try-on the same question.</p>' +
+    '<p class="then">Before you buy, ask the try-on the same question.</p><p class="why">A try-on on your own photo is the only picture of the garment on your body. Read aloud, it says where it ends on you, and whether it still matches the shop\'s photo.</p>' +
     '<div class="row acts"><a class="btn primary" href="#/pick" id="tryBtn">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/ask">Ask about your clothes</a><a class="btn ghost" href="#/shops">For shops</a></div></div></section>'
     : '<section class="real"><div class="realtx"><h1 tabindex="-1">Hear the try-on before you buy.</h1><div class="row acts"><a class="btn primary" href="#/pick" id="tryBtn">Try on a garment' + ICON.arrow + '</a><a class="btn ghost" href="#/ask">Ask about your clothes</a><a class="btn ghost" href="#/shops">For shops</a></div></div></section>';
   const proof = D.numbers && D.numbers.home_vizwiz ? '<p class="proof">' + esc(D.numbers.home_vizwiz) + ' <a href="' + EVAL5 + '">How it was tested</a></p>' : '';
