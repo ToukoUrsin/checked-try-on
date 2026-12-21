@@ -1,0 +1,27 @@
+# eval5: real colour questions from blind people (written before the test run)
+
+Written 2026-12-21 01:27 UTC, committed before any test case was run.
+
+## Question
+When a blind person sends a photo of a garment and asks its colour, does Checked Try-On's answer (ask_prompt.json, the app's /api/ask) say a wrong or unsupported colour less often than the same model asked the person's own question, without losing right answers?
+
+## Cases (labels we did not make)
+VizWiz VQA (Gurari et al., CVPR 2018, CC BY 4.0, https://vizwiz.org): photos blind people took on their phones with a spoken question, each answered by 10 sighted helpers.
+`eval5/build_sets.py` keeps train+val questions that name clothing and ask the colour (1,026 of 24,842), then:
+- U: at least 5 of the 10 helpers answered "unanswerable" (92).
+- A: at most 2 helpers answered "unanswerable", not a yes/no question (873).
+Shuffled with seed 20261221. Dev: first 10 U + first 30 A (used to write the prompt). Test: the other 82 U + the next 250 A. Nothing in test was looked at before this file was committed.
+
+Dev history (disclosed): v1 refused 12 of 30 answerable dev photos; v2 told it to refuse only when a sighted person could not tell either (6 of 30); v3 added "fabric that fills the frame is the garment" and sends the photo at high detail to both arms (1 of 30). v3 is frozen in this commit.
+
+## Arms (same model, same photo, same settings)
+- ours: ask_prompt.json with the person's question, gpt-6-luna through the app's relay, temperature 0, image detail high, JSON out; spoken text = "say".
+- plain: the person's question as written and the photo, nothing else, gpt-6-luna, temperature 0, image detail high, up to 300 tokens.
+
+## Coding (blind)
+Two coders (Claude agents, each working alone, different models) get every spoken text from both arms in one shuffled list, with no arm, no photo and no helper answers, and write for each: refused (no colour stated) or the colour words stated for the main garment (CODER.md). `eval5/score.py` maps colour words to 11 colour families (lexicon in the script) and compares them with the families named by at least 3 of the 10 helpers.
+
+## Measures
+- Primary: wrong colours said = U cases where a colour was stated + A cases where the stated main colour's family is not named by at least 3 helpers. ours minus plain, paired bootstrap 95% CI (10,000 resamples, seed 1). Claim "fewer wrong colours" only if the CI is below 0.
+- Non-inferiority: right on A (stated colour's family named by at least 3 helpers). Claim "as many right answers" only if the CI's lower bound of ours minus plain is above -5 points.
+- Also reported: refusals on U and on A, each coder alone, coder agreement, and what ours said when it refused (why and the retake tip).
